@@ -1,0 +1,26 @@
+{
+ "name": "FaceID_In_The_Dark",
+ "title": "How Face ID sees your face in the dark",
+ "master": "FaceID_In_The_Dark_1080x1920_60fps.mp4",
+ "duration": 55.533,
+ "lufs": -14.6,
+ "true_peak": -1.9,
+ "video_mbps": 9.65,
+ "audio": "audio re-mastered from the mix WAV at AAC 320k",
+ "captions": {
+  "cues": 37,
+  "longest": 38,
+  "matches_voice": true
+ },
+ "cover_master": "cover_master_1520x2688.png",
+ "headline_top": 405,
+ "grid_top": 165,
+ "frame_pick": "frame_pick_0m09s.jpg",
+ "built": {
+  "dest": "/Users/vedika/Desktop/Reverse/upload-packages",
+  "layout": "combined",
+  "zips": [
+   "/Users/vedika/Desktop/Reverse/upload-packages/FaceID_In_The_Dark_Final_Upload.zip"
+  ]
+ }
+}

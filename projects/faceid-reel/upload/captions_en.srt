@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:01,501
+Right now, your phone is firing
+
+2
+00:00:01,521 --> 00:00:02,766
+over thirty thousand invisible
+
+3
+00:00:02,786 --> 00:00:03,930
+dots at your face.
+
+4
+00:00:04,063 --> 00:00:05,855
+That's how Face ID knows it's you,
+
+5
+00:00:05,875 --> 00:00:07,204
+even in total darkness.
+
+6
+00:00:07,558 --> 00:00:08,664
+Think of it like throwing a net
+
+7
+00:00:08,684 --> 00:00:10,014
+of light over your face.
+
+8
+00:00:10,286 --> 00:00:12,170
+First, a flood illuminator washes
+
+9
+00:00:12,190 --> 00:00:13,810
+your face in infrared light.
+
+10
+00:00:13,897 --> 00:00:15,029
+Invisible to you.
+
+11
+00:00:15,383 --> 00:00:16,933
+Bright as day to the sensor.
+
+12
+00:00:17,391 --> 00:00:18,335
+Then the dot projector
+
+13
+00:00:18,355 --> 00:00:19,487
+fires the pattern.
+
+14
+00:00:19,760 --> 00:00:21,017
+Wherever your skin is closer,
+
+15
+00:00:21,037 --> 00:00:22,878
+the dots land in a different spot.
+
+16
+00:00:23,231 --> 00:00:24,825
+An infrared camera reads every
+
+17
+00:00:24,845 --> 00:00:26,767
+shift and builds a 3D depth map.
+
+18
+00:00:27,120 --> 00:00:28,343
+Inside a locked vault called
+
+19
+00:00:28,363 --> 00:00:29,469
+the Secure Enclave,
+
+20
+00:00:29,489 --> 00:00:30,444
+a neural network turns
+
+21
+00:00:30,464 --> 00:00:31,736
+that map into math.
+
+22
+00:00:32,008 --> 00:00:33,079
+It checks that math against
+
+23
+00:00:33,099 --> 00:00:34,313
+the face you enrolled.
+
+24
+00:00:34,586 --> 00:00:35,715
+The images are thrown away,
+
+25
+00:00:35,735 --> 00:00:37,250
+and nothing leaves your phone.
+
+26
+00:00:37,383 --> 00:00:38,884
+A printed photo has no depth,
+
+27
+00:00:38,904 --> 00:00:39,816
+so it fails.
+
+28
+00:00:39,844 --> 00:00:40,695
+And your phone's dot
+
+29
+00:00:40,715 --> 00:00:41,740
+pattern is random,
+
+30
+00:00:41,760 --> 00:00:43,067
+unique to that device.
+
+31
+00:00:43,339 --> 00:00:45,362
+The odds a random stranger unlocks it?
+
+32
+00:00:45,382 --> 00:00:46,968
+Less than one in a million.
+
+33
+00:00:47,321 --> 00:00:48,930
+Your eyes even have to be open.
+
+34
+00:00:49,202 --> 00:00:50,065
+So next time your phone
+
+35
+00:00:50,085 --> 00:00:51,275
+unlocks in the dark,
+
+36
+00:00:51,304 --> 00:00:53,109
+thirty thousand dots just said hello.
+
+37
+00:00:53,196 --> 00:00:54,584
+Follow for the next one.

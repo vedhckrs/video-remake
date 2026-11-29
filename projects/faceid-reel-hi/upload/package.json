@@ -1,0 +1,26 @@
+{
+ "name": "FaceID_In_The_Dark_Hinglish",
+ "title": "Face ID andhere mein kaise kaam karta hai",
+ "master": "FaceID_In_The_Dark_Hinglish_1080x1920_60fps.mp4",
+ "duration": 74.733,
+ "lufs": -15.2,
+ "true_peak": -1.8,
+ "video_mbps": 9.11,
+ "audio": "audio re-mastered from the mix WAV at AAC 320k",
+ "captions": {
+  "cues": 46,
+  "longest": 38,
+  "matches_voice": true
+ },
+ "cover_master": "cover_master_1520x2688.png",
+ "headline_top": 405,
+ "grid_top": 165,
+ "frame_pick": "frame_pick_0m12s.jpg",
+ "built": {
+  "dest": "/Users/vedika/Desktop/Reverse/upload-packages",
+  "layout": "combined",
+  "zips": [
+   "/Users/vedika/Desktop/Reverse/upload-packages/FaceID_In_The_Dark_Hinglish_Final_Upload.zip"
+  ]
+ }
+}

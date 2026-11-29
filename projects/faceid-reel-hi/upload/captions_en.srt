@@ -1,0 +1,183 @@
+1
+00:00:00,000 --> 00:00:01,341
+Abhi is moment,
+
+2
+00:00:01,509 --> 00:00:03,509
+aapka phone aapke face par thirty
+
+3
+00:00:03,529 --> 00:00:05,472
+thousand se zyada invisible
+
+4
+00:00:05,492 --> 00:00:07,843
+infrared dots fire kar raha hai.
+
+5
+00:00:08,081 --> 00:00:09,593
+Isi tarah Face ID aapko
+
+6
+00:00:09,613 --> 00:00:10,777
+recognise karta hai,
+
+7
+00:00:10,797 --> 00:00:12,255
+total darkness mein bhi.
+
+8
+00:00:12,783 --> 00:00:13,970
+Simple bolu toh,
+
+9
+00:00:13,990 --> 00:00:15,514
+aapke face par light ka ek
+
+10
+00:00:15,534 --> 00:00:16,829
+net throw hota hai.
+
+11
+00:00:17,241 --> 00:00:19,682
+First, flood illuminator aapke face ko
+
+12
+00:00:19,702 --> 00:00:21,728
+infrared light se wash karta hai.
+
+13
+00:00:21,896 --> 00:00:23,757
+Aapki eyes ke liye invisible,
+
+14
+00:00:23,777 --> 00:00:25,777
+but sensor ke liye full daylight.
+
+15
+00:00:25,797 --> 00:00:26,753
+Phir dot projector
+
+16
+00:00:26,773 --> 00:00:28,207
+pattern fire karta hai.
+
+17
+00:00:29,013 --> 00:00:30,387
+Jahan skin closer hai,
+
+18
+00:00:30,407 --> 00:00:31,734
+wahan dots different spot
+
+19
+00:00:31,754 --> 00:00:32,839
+par land karte hain.
+
+20
+00:00:33,495 --> 00:00:34,566
+Infrared camera har
+
+21
+00:00:34,586 --> 00:00:35,762
+shift read karta hai,
+
+22
+00:00:35,782 --> 00:00:38,029
+aur ek 3D depth map build karta hai.
+
+23
+00:00:38,139 --> 00:00:40,093
+Ye data jaata hai Secure Enclave mein,
+
+24
+00:00:40,113 --> 00:00:41,254
+ek locked vault,
+
+25
+00:00:41,274 --> 00:00:42,902
+jahan neural network map ko math
+
+26
+00:00:42,922 --> 00:00:44,183
+mein convert karta hai.
+
+27
+00:00:44,351 --> 00:00:46,095
+Ye math aapke enrolled face
+
+28
+00:00:46,115 --> 00:00:47,210
+se match hota hai.
+
+29
+00:00:47,230 --> 00:00:48,777
+Images delete ho jaati hain,
+
+30
+00:00:48,797 --> 00:00:49,961
+aur data kabhi phone se
+
+31
+00:00:49,981 --> 00:00:51,137
+bahar nahi jaata.
+
+32
+00:00:51,549 --> 00:00:53,479
+Printed photo mein depth hi nahi hoti,
+
+33
+00:00:53,499 --> 00:00:54,620
+toh wo fail.
+
+34
+00:00:55,148 --> 00:00:56,150
+Aur har phone ka dot
+
+35
+00:00:56,170 --> 00:00:57,345
+pattern random hai,
+
+36
+00:00:57,365 --> 00:00:58,924
+har device ke liye unique.
+
+37
+00:00:58,944 --> 00:01:00,608
+Random stranger unlock kar le,
+
+38
+00:01:00,628 --> 00:01:01,853
+iske chances?
+
+39
+00:01:02,509 --> 00:01:03,899
+One in a million se bhi kam.
+
+40
+00:01:04,427 --> 00:01:06,299
+Aur aapki eyes open honi chahiye.
+
+41
+00:01:06,319 --> 00:01:07,437
+Toh next time phone dark
+
+42
+00:01:07,457 --> 00:01:08,366
+mein unlock ho,
+
+43
+00:01:08,386 --> 00:01:09,782
+samajh lena, thirty thousand
+
+44
+00:01:09,802 --> 00:01:11,039
+dots ne hello bola.
+
+45
+00:01:11,370 --> 00:01:12,766
+Aise hi tech breakdowns ke liye,
+
+46
+00:01:12,786 --> 00:01:13,791
+follow karo.
