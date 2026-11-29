@@ -42,27 +42,28 @@
       "hits": [
         {
           "frame": 3,
-          "sfx": "success"
+          "sfx": "padlock"
         },
         {
-          "frame": 12,
-          "sfx": "riser"
+          "frame": 8,
+          "sfx": "rewind"
         },
         {
           "word": "firing",
-          "sfx": "shutter"
+          "sfx": "laser"
         },
         {
           "word": "thirty",
-          "sfx": "hit"
+          "sfx": "data"
         },
         {
           "word": "invisible",
-          "sfx": "glint"
+          "sfx": "glitch"
         },
         {
           "word": "face.",
-          "sfx": "whoosh_in"
+          "sfx": "w_deep",
+          "db": -2
         }
       ],
       "visual": "v2 hook (Ved 29 Nov: microscopic camera-module shot + rewind): opens on the payoff (phone unlocks on the dot-covered face), a VHS REWIND scrubs backward while one log-depth dive enters the camera cut-out, a microscopic macro of the dot projector fires on 'firing', counter to 30,000, then one pull-back to the dot-wrapped face (S02 framing)."
@@ -79,11 +80,11 @@
       "hits": [
         {
           "word": "Face",
-          "sfx": "notify"
+          "sfx": "scan"
         },
         {
           "word": "darkness.",
-          "sfx": "hit"
+          "sfx": "power_down"
         }
       ],
       "visual": "Lock screen padlock springs open on 'knows it's you' (success tick); on 'darkness' every light in the room world switches off, the face stays lit only in the IR view."
@@ -99,11 +100,7 @@
       "hits": [
         {
           "word": "throwing",
-          "sfx": "whoosh_in"
-        },
-        {
-          "word": "net",
-          "sfx": "zip"
+          "sfx": "w_pass"
         }
       ],
       "visual": "A glowing grid net flies in flat, then drapes over the face and bends around nose, cheeks and eyes (the hook object returns as the net)."
@@ -120,11 +117,7 @@
       "hits": [
         {
           "word": "flood",
-          "sfx": "riser"
-        },
-        {
-          "word": "day",
-          "sfx": "glint"
+          "sfx": "power_up"
         }
       ],
       "visual": "NanoZoom into the notch: the TrueDepth module as a 2.5D cut-away with three labelled parts; the flood illuminator pulses a soft IR wash; split view 'your eye' (black) vs 'sensor' (bright IR portrait)."
@@ -141,11 +134,7 @@
       "hits": [
         {
           "word": "fires",
-          "sfx": "shutter"
-        },
-        {
-          "word": "closer,",
-          "sfx": "pop"
+          "sfx": "laser"
         }
       ],
       "visual": "Side view: dots fly from the projector to a face profile; dots hitting the nose tip land shifted versus dots on the cheek; tiny arrows show each shift."
@@ -161,11 +150,7 @@
       "hits": [
         {
           "word": "reads",
-          "sfx": "type_run"
-        },
-        {
-          "word": "depth",
-          "sfx": "success"
+          "sfx": "scan"
         }
       ],
       "visual": "The dot cloud lifts into a rotating 3D height map of the face, coloured near-to-far; a scan line sweeps it."
@@ -182,11 +167,15 @@
       "hits": [
         {
           "word": "locked",
-          "sfx": "click"
+          "sfx": "vault"
+        },
+        {
+          "word": "neural",
+          "sfx": "data"
         },
         {
           "word": "math.",
-          "sfx": "zip"
+          "sfx": "glitch"
         }
       ],
       "visual": "Portal zoom into the chip: a vault door labelled Secure Enclave closes; inside, a neural-net graph lights layer by layer and the depth map collapses into a column of numbers."
@@ -207,11 +196,12 @@
         },
         {
           "word": "away,",
-          "sfx": "swish"
+          "sfx": "paper"
         },
         {
           "word": "nothing",
-          "sfx": "hit"
+          "sfx": "stamp",
+          "db": -2
         }
       ],
       "visual": "Two number columns slide together and match line by line (green ticks); the IR photo crumples into a bin; a generic cloud icon is struck out - the data stays inside the phone outline."
@@ -228,11 +218,11 @@
       "hits": [
         {
           "word": "fails.",
-          "sfx": "hit"
+          "sfx": "stamp"
         },
         {
           "word": "random,",
-          "sfx": "zip"
+          "sfx": "glitch"
         }
       ],
       "visual": "A flat printed photo held up: the dots land in a perfectly flat grid, red X stamp; then two phones side by side project two different random dot patterns."
@@ -253,7 +243,7 @@
         },
         {
           "word": "open.",
-          "sfx": "success"
+          "sfx": "padlock"
         }
       ],
       "visual": "A crowd of tiny face icons ripples out to fill the frame (counter to 1,000,000), one lone icon glows red; then a close-up eye opens and the lock clicks open only when it does."
@@ -270,7 +260,7 @@
       "hits": [
         {
           "word": "unlocks",
-          "sfx": "success"
+          "sfx": "padlock"
         }
       ],
       "visual": "Pull back to the opening phone in a dark room; it unlocks, the dot cloud shimmers once across the face and fades - mirror of the hook frame for a seamless loop."
@@ -291,5 +281,6 @@
       ],
       "visual": "Social CTA card (no handle) over the fading dot field."
     }
-  ]
+  ],
+  "gl": "angle"
 }

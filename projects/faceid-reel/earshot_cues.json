@@ -3,32 +3,32 @@
  "events": [
   {
    "f": 6,
-   "kind": "success",
+   "kind": "padlock",
    "id": "S01 3"
   },
   {
+   "f": 16,
+   "kind": "rewind",
+   "id": "S01 8"
+  },
+  {
    "f": 71,
-   "kind": "shutter",
+   "kind": "laser",
    "id": "S01 firing"
   },
   {
    "f": 104,
-   "kind": "hit",
+   "kind": "data",
    "id": "S01 thirty"
   },
   {
-   "f": 104,
-   "kind": "sub",
-   "id": "sub under hit S01"
-  },
-  {
    "f": 141,
-   "kind": "glint",
+   "kind": "glitch",
    "id": "S01 invisible"
   },
   {
    "f": 197,
-   "kind": "whoosh_in",
+   "kind": "w_deep",
    "id": "S01 face."
   },
   {
@@ -43,18 +43,13 @@
   },
   {
    "f": 267,
-   "kind": "notify",
+   "kind": "scan",
    "id": "S02 Face"
   },
   {
    "f": 386,
-   "kind": "hit",
+   "kind": "power_down",
    "id": "S02 darkness."
-  },
-  {
-   "f": 386,
-   "kind": "sub",
-   "id": "sub under hit S02"
   },
   {
    "f": 435,
@@ -68,13 +63,8 @@
   },
   {
    "f": 486,
-   "kind": "whoosh_in",
+   "kind": "w_pass",
    "id": "S03 throwing"
-  },
-  {
-   "f": 511,
-   "kind": "zip",
-   "id": "S03 net"
   },
   {
    "f": 601,
@@ -87,9 +77,9 @@
    "id": "cut accent S04"
   },
   {
-   "f": 949,
-   "kind": "glint",
-   "id": "S04 day"
+   "f": 669,
+   "kind": "power_up",
+   "id": "S04 flood"
   },
   {
    "f": 1022,
@@ -103,13 +93,8 @@
   },
   {
    "f": 1101,
-   "kind": "shutter",
+   "kind": "laser",
    "id": "S05 fires"
-  },
-  {
-   "f": 1238,
-   "kind": "pop",
-   "id": "S05 closer,"
   },
   {
    "f": 1376,
@@ -123,13 +108,8 @@
   },
   {
    "f": 1450,
-   "kind": "type_run",
+   "kind": "scan",
    "id": "S06 reads"
-  },
-  {
-   "f": 1557,
-   "kind": "success",
-   "id": "S06 depth"
   },
   {
    "f": 1609,
@@ -143,12 +123,17 @@
   },
   {
    "f": 1659,
-   "kind": "click",
+   "kind": "vault",
    "id": "S07 locked"
   },
   {
+   "f": 1780,
+   "kind": "data",
+   "id": "S07 neural"
+  },
+  {
    "f": 1865,
-   "kind": "zip",
+   "kind": "glitch",
    "id": "S07 math."
   },
   {
@@ -168,18 +153,13 @@
   },
   {
    "f": 2126,
-   "kind": "swish",
+   "kind": "paper",
    "id": "S08 away,"
   },
   {
    "f": 2155,
-   "kind": "hit",
+   "kind": "stamp",
    "id": "S08 nothing"
-  },
-  {
-   "f": 2155,
-   "kind": "sub",
-   "id": "sub under hit S08"
   },
   {
    "f": 2231,
@@ -193,17 +173,12 @@
   },
   {
    "f": 2350,
-   "kind": "hit",
+   "kind": "stamp",
    "id": "S09 fails."
   },
   {
-   "f": 2350,
-   "kind": "sub",
-   "id": "sub under hit S09"
-  },
-  {
    "f": 2470,
-   "kind": "zip",
+   "kind": "glitch",
    "id": "S09 random,"
   },
   {
@@ -228,7 +203,7 @@
   },
   {
    "f": 2896,
-   "kind": "success",
+   "kind": "padlock",
    "id": "S10 open."
   },
   {
@@ -243,7 +218,7 @@
   },
   {
    "f": 3005,
-   "kind": "success",
+   "kind": "padlock",
    "id": "S11 unlocks"
   },
   {

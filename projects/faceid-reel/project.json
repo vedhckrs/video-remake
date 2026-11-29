@@ -49,28 +49,28 @@
     },
     "sfx": [
       {
-        "src": "faceid-reel/sfx/shutter_1.wav",
+        "src": "faceid-reel/sfx/laser_1.wav",
         "frame": 71,
         "volume": 0.4,
-        "type": "shutter"
+        "type": "laser"
       },
       {
-        "src": "faceid-reel/sfx/hit_1.wav",
+        "src": "faceid-reel/sfx/data_1.wav",
         "frame": 104,
         "volume": 0.4,
-        "type": "hit"
+        "type": "data"
       },
       {
-        "src": "faceid-reel/sfx/glint_1.wav",
+        "src": "faceid-reel/sfx/glitch_1.wav",
         "frame": 141,
         "volume": 0.4,
-        "type": "glint"
+        "type": "glitch"
       },
       {
-        "src": "faceid-reel/sfx/whoosh_in_1.wav",
+        "src": "faceid-reel/sfx/w_deep_1.wav",
         "frame": 197,
         "volume": 0.4,
-        "type": "whoosh_in"
+        "type": "w_deep"
       },
       {
         "src": "faceid-reel/sfx/swish_1.wav",
@@ -79,16 +79,16 @@
         "type": "swish"
       },
       {
-        "src": "faceid-reel/sfx/notify_1.wav",
+        "src": "faceid-reel/sfx/scan_1.wav",
         "frame": 267,
         "volume": 0.4,
-        "type": "notify"
+        "type": "scan"
       },
       {
-        "src": "faceid-reel/sfx/hit_1.wav",
+        "src": "faceid-reel/sfx/power_down_1.wav",
         "frame": 386,
         "volume": 0.4,
-        "type": "hit"
+        "type": "power_down"
       },
       {
         "src": "faceid-reel/sfx/swish_1.wav",
@@ -97,16 +97,10 @@
         "type": "swish"
       },
       {
-        "src": "faceid-reel/sfx/whoosh_in_1.wav",
+        "src": "faceid-reel/sfx/w_pass_1.wav",
         "frame": 486,
         "volume": 0.4,
-        "type": "whoosh_in"
-      },
-      {
-        "src": "faceid-reel/sfx/zip_1.wav",
-        "frame": 511,
-        "volume": 0.4,
-        "type": "zip"
+        "type": "w_pass"
       },
       {
         "src": "faceid-reel/sfx/swish_1.wav",
@@ -115,16 +109,10 @@
         "type": "swish"
       },
       {
-        "src": "faceid-reel/sfx/riser_1.wav",
+        "src": "faceid-reel/sfx/power_up_1.wav",
         "frame": 669,
         "volume": 0.4,
-        "type": "riser"
-      },
-      {
-        "src": "faceid-reel/sfx/glint_1.wav",
-        "frame": 949,
-        "volume": 0.4,
-        "type": "glint"
+        "type": "power_up"
       },
       {
         "src": "faceid-reel/sfx/swish_1.wav",
@@ -133,16 +121,10 @@
         "type": "swish"
       },
       {
-        "src": "faceid-reel/sfx/shutter_1.wav",
+        "src": "faceid-reel/sfx/laser_1.wav",
         "frame": 1101,
         "volume": 0.4,
-        "type": "shutter"
-      },
-      {
-        "src": "faceid-reel/sfx/pop_1.wav",
-        "frame": 1238,
-        "volume": 0.4,
-        "type": "pop"
+        "type": "laser"
       },
       {
         "src": "faceid-reel/sfx/swish_1.wav",
@@ -151,16 +133,10 @@
         "type": "swish"
       },
       {
-        "src": "faceid-reel/sfx/type_run_1.wav",
+        "src": "faceid-reel/sfx/scan_1.wav",
         "frame": 1450,
         "volume": 0.4,
-        "type": "type_run"
-      },
-      {
-        "src": "faceid-reel/sfx/success_1.wav",
-        "frame": 1557,
-        "volume": 0.4,
-        "type": "success"
+        "type": "scan"
       },
       {
         "src": "faceid-reel/sfx/swish_1.wav",
@@ -169,16 +145,22 @@
         "type": "swish"
       },
       {
-        "src": "faceid-reel/sfx/click_1.wav",
+        "src": "faceid-reel/sfx/vault_1.wav",
         "frame": 1659,
         "volume": 0.4,
-        "type": "click"
+        "type": "vault"
       },
       {
-        "src": "faceid-reel/sfx/zip_1.wav",
+        "src": "faceid-reel/sfx/data_1.wav",
+        "frame": 1780,
+        "volume": 0.4,
+        "type": "data"
+      },
+      {
+        "src": "faceid-reel/sfx/glitch_1.wav",
         "frame": 1865,
         "volume": 0.4,
-        "type": "zip"
+        "type": "glitch"
       },
       {
         "src": "faceid-reel/sfx/swish_1.wav",
@@ -193,16 +175,16 @@
         "type": "success"
       },
       {
-        "src": "faceid-reel/sfx/swish_1.wav",
+        "src": "faceid-reel/sfx/paper_1.wav",
         "frame": 2126,
         "volume": 0.4,
-        "type": "swish"
+        "type": "paper"
       },
       {
-        "src": "faceid-reel/sfx/hit_1.wav",
+        "src": "faceid-reel/sfx/stamp_1.wav",
         "frame": 2155,
         "volume": 0.4,
-        "type": "hit"
+        "type": "stamp"
       },
       {
         "src": "faceid-reel/sfx/swish_1.wav",
@@ -211,16 +193,16 @@
         "type": "swish"
       },
       {
-        "src": "faceid-reel/sfx/hit_1.wav",
+        "src": "faceid-reel/sfx/stamp_1.wav",
         "frame": 2350,
         "volume": 0.4,
-        "type": "hit"
+        "type": "stamp"
       },
       {
-        "src": "faceid-reel/sfx/zip_1.wav",
+        "src": "faceid-reel/sfx/glitch_1.wav",
         "frame": 2470,
         "volume": 0.4,
-        "type": "zip"
+        "type": "glitch"
       },
       {
         "src": "faceid-reel/sfx/swish_1.wav",
@@ -235,10 +217,10 @@
         "type": "hit"
       },
       {
-        "src": "faceid-reel/sfx/success_1.wav",
+        "src": "faceid-reel/sfx/padlock_1.wav",
         "frame": 2896,
         "volume": 0.4,
-        "type": "success"
+        "type": "padlock"
       },
       {
         "src": "faceid-reel/sfx/swish_1.wav",
@@ -247,10 +229,10 @@
         "type": "swish"
       },
       {
-        "src": "faceid-reel/sfx/success_1.wav",
+        "src": "faceid-reel/sfx/padlock_1.wav",
         "frame": 3005,
         "volume": 0.4,
-        "type": "success"
+        "type": "padlock"
       },
       {
         "src": "faceid-reel/sfx/swish_1.wav",
@@ -3190,5 +3172,6 @@
     "count": 138,
     "words": 109,
     "per_s": 2.48
-  }
+  },
+  "gl": "angle"
 }

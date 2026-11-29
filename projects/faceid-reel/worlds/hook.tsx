@@ -4,7 +4,7 @@
 // to S02's opening framing. The camera is a single function depth(t); every word changes the world, not the camera.
 import React from 'react';
 import type {SceneProps} from '../../../src/kit/types';
-import {World, type WorldDef, type WorldDrawProps} from '../../../src/kit/explainer/world';
+import {SafeFrame, World, type WorldDef, type WorldDrawProps} from '../../../src/kit/explainer/world';
 import {FONT, MONO} from '../../../src/kit/explainer/stage';
 import {mix, sp} from '../../../src/kit/explainer/tokens';
 import {at, clamp01, COOL, easeIO, f1, flash, GRN, HX, HY, lerp, RED, REDG, rnd, smooth, WH, WW} from './face_kit';
@@ -244,7 +244,8 @@ const Micro: React.FC<{t: number; k: MT}> = ({t, k}) => {
 };
 
 // ------------------------------------------------------------------------------------------------------ the scene
-const Draw: React.FC<WorldDrawProps> = ({t, beats}) => {
+const Draw: React.FC<WorldDrawProps> = ({t, beats, cam, W, H}) => {
+  const safe = React.useContext(SafeFrame);
   const tNow = at(beats, 'now', 0, 6.5), tPhone = at(beats, 'phone', 0, 24.5), tYour = tPhone - 4.5, tFire = at(beats, 'firing', 0, 34.5), tIs = tFire - 2.5;
   const tThirty = at(beats, 'thirty', 0, 51), tOver = tThirty - 5.5, tThou = at(beats, 'thousand', 0, 59), tInv = at(beats, 'invisible', 0, 69.5), tSnap = tInv + 7.5;
   const D = depth(t), Z = Math.pow(10, D), late = t > 50;
@@ -260,6 +261,11 @@ const Draw: React.FC<WorldDrawProps> = ({t, beats}) => {
   const wrapA = smooth((t - 100) / 9);
   const scr: Screen = late ? {on: 1, open: 0, slide: 0, green: 0, glare: 0.3, fire: 0.7 * (1 - wrapA)}
     : {on: 1, open: green, slide: 0, green, glare: 0.3 + t / 30, fire: 0.9 * smooth((r - 0.5) / 0.4)};
+  // the real 3D phone: cut its canvas to what the dive shows and render it at the on-screen density (stays crisp)
+  const vs = cam.s * safe.zoom, ox = W / 2 - cam.x * vs + cam.shakeX, oy = H * safe.focusY - cam.y * vs + cam.shakeY;
+  const qx = (x: number) => (x - (AX - fx * Z)) / Z, qy = (y: number) => (y - (AY - fy * Z)) / Z;
+  const view = {x0: qx(-ox / vs) - 8, y0: qy(-oy / vs) - 8, x1: qx((W - ox) / vs) + 8, y1: qy((H - oy) / vs) + 8};
+  const phoneLod = {view, res: Math.max(0.6, Math.min(vs * Z, Math.sqrt(2.4e6 / Math.max(1, (view.x1 - view.x0) * (view.y1 - view.y0)))))};
   const fringe = rw > 0.02 ? `drop-shadow(${f1(5 * rw)}px 0 0 rgba(255,0,70,0.55)) drop-shadow(${f1(-5 * rw)}px 0 0 rgba(0,225,255,0.5))` : undefined;
   const lit = 1 - 0.6 * r, tc = Math.max(0, 3.87 * (1 - clamp01((t - tNow + 0.5) / 13)));
   const tcs = `00:00:0${Math.floor(tc)}:${String(Math.floor((tc % 1) * 60)).padStart(2, '0')}`;
@@ -272,7 +278,7 @@ const Draw: React.FC<WorldDrawProps> = ({t, beats}) => {
             <Room uid="s01h" t={t} slat={() => (late ? 0 : lit)} pool={mix(COOL, GRN, green)} poolA={late ? 0 : 0.3 + 0.4 * green} px={pose.x} py={1500} ring={late ? 0 : 1} />
             <Head uid="s01h" amb={late ? 0 : 0.8 * lit} key2={late ? 0 : 0.3 + 0.6 * green} keyColor={mix(COOL, GRN, 0.85 * green)} ir={late ? 1 : 0} grain={late ? 1 : 0} t={t} />
           </SvgLayer>
-          <div style={{position: 'absolute', left: 0, top: 0, filter: fringe}}><Phone uid="s01hp" pose={pose} scr={scr} t={t} /></div>
+          <div style={{position: 'absolute', left: 0, top: 0, filter: fringe}}><Phone uid="s01hp" pose={pose} scr={scr} t={t} {...phoneLod} /></div>
           <div style={{position: 'absolute', left: 0, top: 0, filter: fringe}}>
             <SvgLayer>
               <Cone uid="s01h" t={t} src={src} a={late ? 0.6 * (1 - wrapA) : 0.8 * Math.sin(Math.PI * r)} color={late ? IRDOT : RED} />

@@ -1,109 +1,133 @@
-// face_phone - the premium dark-glass phone: a CSS-3D slab (matrix3d, so phonePoint() matches exactly) with a titanium
-// rim, a pill camera cut-out, reflections, a lit lock screen with a padlock that springs open, and a home screen under it.
+// face_phone - the REAL iPhone 18 Pro (Apple's own AR model via the cine3d kit) placed in the 2D world with the same
+// Pose the old code-drawn slab used, so every scene keeps its choreography.
+//
+// Pose mapping. The old slab was CSS: world = T(x,y) . Persp(2600) . Rz . Rx . Ry . S(s) . local, local in px of a
+// 640 x 1320 box (y down, z toward the viewer). That is an on-axis pinhole camera 2600 px in front of the phone
+// centre. Here the model (10 units tall = 1320 px, so u = 132 px/unit) is rendered by a three.js camera 2600/(u.s)
+// units in front of it on +z, vertical fov = 2.atan(halfH/2600) for a canvas of half-height halfH px centred on
+// (pose.x, pose.y). The CSS rotation R = Rz.Rx.Ry maps to the model as C.R.C^-1.Y180 with C = diag(1,-1,1)
+// (CSS y-down -> three y-up) and Y180 turning the screen (model -z) to the camera. phonePoint() is the same CSS maths
+// (now with depth), so dots and beams land exactly on the real glass and the real Dynamic Island.
 import React from 'react';
-import {FONT} from '../../../src/kit/explainer/stage';
-import {clamp01, GRN, lerp, RED, rnd} from './face_kit';
+import {useFrame, useThree} from '@react-three/fiber';
+import * as THREE from 'three';
+import {DEG, PHONE, PhoneModel, quadMatrix3d, Stage3D, Studio, type Cam} from '../../../src/kit/cine3d';
+import {clamp01, lerp, RED} from './face_kit';
+import {IOSScreen, SH as IH, SW as IW} from './face_ios';
 
 export const PW = 640, PH = 1320;
+const U = PH / PHONE.h;                       // px per model unit at s = 1
 export type Pose = {x: number; y: number; rx: number; ry: number; rz: number; s: number};
 export const mixPose = (a: Pose, b: Pose, p: number): Pose => ({x: lerp(a.x, b.x, p), y: lerp(a.y, b.y, p), rx: lerp(a.rx, b.rx, p), ry: lerp(a.ry, b.ry, p), rz: lerp(a.rz, b.rz, p), s: lerp(a.s, b.s, p)});
 type M = number[];   // 4x4 row-major
 const mul = (a: M, b: M): M => { const o = new Array<number>(16).fill(0); for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++) for (let k = 0; k < 4; k++) o[r * 4 + c] += a[r * 4 + k] * b[k * 4 + c]; return o; };
 const PERSP = 2600;
-const poseM = (p: Pose): M => {
-  const d = Math.PI / 180, cx = Math.cos(p.rx * d), sx = Math.sin(p.rx * d), cy = Math.cos(p.ry * d), sy = Math.sin(p.ry * d), cz = Math.cos(p.rz * d), sz = Math.sin(p.rz * d);
-  const T: M = [1, 0, 0, p.x, 0, 1, 0, p.y, 0, 0, 1, 0, 0, 0, 0, 1], Pm: M = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, -1 / PERSP, 1];
+const rotM = (p: Pose): M => {
+  const cx = Math.cos(p.rx * DEG), sx = Math.sin(p.rx * DEG), cy = Math.cos(p.ry * DEG), sy = Math.sin(p.ry * DEG), cz = Math.cos(p.rz * DEG), sz = Math.sin(p.rz * DEG);
   const Rz: M = [cz, -sz, 0, 0, sz, cz, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1], Rx: M = [1, 0, 0, 0, 0, cx, -sx, 0, 0, sx, cx, 0, 0, 0, 0, 1];
-  const Ry: M = [cy, 0, sy, 0, 0, 1, 0, 0, -sy, 0, cy, 0, 0, 0, 0, 1], S: M = [p.s, 0, 0, 0, 0, p.s, 0, 0, 0, 0, p.s, 0, 0, 0, 0, 1];
-  return mul(T, mul(Pm, mul(Rz, mul(Rx, mul(Ry, S)))));
+  const Ry: M = [cy, 0, sy, 0, 0, 1, 0, 0, -sy, 0, cy, 0, 0, 0, 0, 1];
+  return mul(Rz, mul(Rx, Ry));
 };
-/** world px of a point on the phone face; (lx, ly) from the phone centre */
-export const phonePoint = (p: Pose, lx: number, ly: number): [number, number] => {
-  const m = poseM(p), w = m[12] * lx + m[13] * ly + m[15];
-  return [(m[0] * lx + m[1] * ly + m[3]) / w, (m[4] * lx + m[5] * ly + m[7]) / w];
+const poseM = (p: Pose): M => {
+  const T: M = [1, 0, 0, p.x, 0, 1, 0, p.y, 0, 0, 1, 0, 0, 0, 0, 1], Pm: M = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, -1 / PERSP, 1];
+  const S: M = [p.s, 0, 0, 0, 0, p.s, 0, 0, 0, 0, p.s, 0, 0, 0, 0, 1];
+  return mul(T, mul(Pm, mul(rotM(p), S)));
 };
-export const NOTCH: [number, number] = [28, -PH / 2 + 62];   // the IR emitter inside the pill
+/** depth (px, toward the viewer) of the screen glass in the phone box */
+export const GLASS_Z = -PHONE.zScreen * U;
+/** world px of a point on the phone; (lx, ly) px from the phone centre (y down), lz px toward the viewer (default:
+ *  on the screen glass) */
+export const phonePoint = (p: Pose, lx: number, ly: number, lz = GLASS_Z): [number, number] => {
+  const m = poseM(p), w = m[12] * lx + m[13] * ly + m[14] * lz + m[15];
+  return [(m[0] * lx + m[1] * ly + m[2] * lz + m[3]) / w, (m[4] * lx + m[5] * ly + m[6] * lz + m[7]) / w];
+};
+/** the IR dot projector: right half of the real Dynamic Island (model y 4.467) */
+export const NOTCH: [number, number] = [28, -4.467 * U];
 export const notchOf = (p: Pose) => phonePoint(p, NOTCH[0], NOTCH[1]);
 
 export type Screen = {on: number; open: number; slide: number; green: number; fire: number; glare: number; label?: string};
-const ICONS = ['#3B8CFF', '#34E89E', '#FFB020', '#FF4D5E', '#7A5CFF', '#3DF5FF', '#E6E9F2', '#FF6B7F'];
 
-export const Phone: React.FC<{uid: string; pose: Pose; scr: Screen; t: number}> = ({uid, pose, scr, t}) => {
-  const m = poseM(pose);
-  const css = `matrix3d(${[0, 1, 2, 3].map((c) => [0, 1, 2, 3].map((r) => m[r * 4 + c].toFixed(6)).join(',')).join(',')})`;
-  const {on, open, slide, green, fire, glare} = scr;
-  const o = clamp01(open), lockC = green > 0.5 ? GRN : '#F4F6FF', ui = 1 - clamp01(slide);
-  const SW = PW - 36, SH = PH - 36;
+// ---------------------------------------------------------------------------------------------- 3D helpers
+const C = new THREE.Matrix4().makeScale(1, -1, 1);
+const Y180 = new THREE.Matrix4().makeRotationY(Math.PI);
+const modelPose = (p: Pose) => {
+  const r = rotM(p);
+  const R = new THREE.Matrix4().set(r[0], r[1], r[2], 0, r[4], r[5], r[6], 0, r[8], r[9], r[10], 0, 0, 0, 0, 1);
+  const Mx = new THREE.Matrix4().multiplyMatrices(C, R).multiply(C).multiply(Y180);
+  const e = new THREE.Euler().setFromRotationMatrix(Mx, 'YXZ');
+  return {pitch: e.x / DEG, yaw: e.y / DEG, roll: e.z / DEG, pos: [0, 0, 0] as [number, number, number]};
+};
+/** sets the off-centre window of the full (phone-centred) frustum: lets the canvas cover only what is on screen */
+const ViewOffset: React.FC<{full: [number, number]; off: [number, number, number, number]}> = ({full, off}) => {
+  const {camera} = useThree();
+  const c = camera as THREE.PerspectiveCamera & {manual?: boolean};
+  c.manual = true;   // r3f must not reset the aspect on a canvas resize (that would shift the 3D layer against the 2D)
+  const ref = React.useRef({full, off});
+  ref.current = {full, off};
+  const apply = () => {
+    const {full: f, off: o} = ref.current;
+    c.aspect = f[0] / f[1];
+    c.setViewOffset(f[0], f[1], o[0], o[1], o[2], o[3]);
+  };
+  apply();
+  useFrame(apply, 0.5);   // again right before the effects pipeline renders (priority 1)
+  return null;
+};
+
+/** body corners in box px (for the canvas bounds) */
+const CORNERS: [number, number, number][] = [];
+for (const x of [-1, 1]) for (const y of [-1, 1]) for (const z of [-0.47, 0.47]) CORNERS.push([x * (PHONE.w / 2) * U, y * (PHONE.h / 2) * U, z * U]);
+const SCR = {w: PHONE.screenW * U, h: PHONE.screenH * U};
+const SS = 3;   // supersampling of the DOM screen
+
+export type PhoneView = {x0: number; y0: number; x1: number; y1: number};
+/** `view`: optional world-px rect that is actually visible (the canvas is cut to it); `res`: canvas px per world px */
+export const Phone: React.FC<{uid: string; pose: Pose; scr: Screen; t: number; view?: PhoneView; res?: number}> = ({uid, pose, scr, t, view, res = 1}) => {
+  // canvas: a box centred on the phone (the perspective centre), cut to the visible rect
+  let hx = 0, hy = 0;
+  for (const c of CORNERS) { const q = phonePoint(pose, c[0], c[1], c[2]); hx = Math.max(hx, Math.abs(q[0] - pose.x)); hy = Math.max(hy, Math.abs(q[1] - pose.y)); }
+  const pad = 30 * pose.s + 12;
+  hx = Math.ceil((hx + pad) / 8) * 8; hy = Math.ceil((hy + pad) / 8) * 8;
+  let x0 = pose.x - hx, y0 = pose.y - hy, x1 = pose.x + hx, y1 = pose.y + hy;
+  if (view) { x0 = Math.max(x0, Math.floor(view.x0)); y0 = Math.max(y0, Math.floor(view.y0)); x1 = Math.min(x1, Math.ceil(view.x1)); y1 = Math.min(y1, Math.ceil(view.y1)); }
+  const k = res, cw = Math.max(8, Math.round((x1 - x0) * k)), ch = Math.max(8, Math.round((y1 - y0) * k));
+  const fov = (2 * Math.atan(hy / PERSP)) / DEG;
+  const dist = PERSP / (U * pose.s);
+  const cam: Cam = {pos: [0, 0, dist], tgt: [0, 0, 0], fov, focus: [0, 0, 0], roll: 0, focusDist: dist};
+  const visible = x1 > x0 + 2 && y1 > y0 + 2;
+  // the live display: the 402 x 874 iOS box mapped onto the real glass
+  const q = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([sx, sy]) => { const r = phonePoint(pose, (sx * SCR.w) / 2, (sy * SCR.h) / 2); return {x: r[0], y: r[1]}; });
+  const sm = quadMatrix3d(IW * SS, IH * SS, q);
+  const n = notchOf(pose), fire = clamp01(scr.fire), on = clamp01(scr.on);
+  const gx = ((scr.glare % 1.6) + 1.6) % 1.6;
   return (
-    <div style={{position: 'absolute', left: 0, top: 0, width: 0, height: 0, transformOrigin: '0 0', transform: css, transformStyle: 'preserve-3d'}}>
-      {Array.from({length: 6}).map((_, k) => (
-        <div key={k} style={{position: 'absolute', left: -PW / 2, top: -PH / 2, width: PW, height: PH, borderRadius: 98, transform: `translateZ(${-(6 - k) * 5}px)`,
-          background: k === 0 ? '#050608' : `linear-gradient(100deg,#6F737C,#2B2D34 30%,#B9BDC6 52%,#3A3D45 75%,#8A8E97)`, boxShadow: k === 0 ? '0 60px 120px rgba(0,0,0,0.8)' : undefined}} />
-      ))}
-      <svg width={PW} height={PH} viewBox={`0 0 ${PW} ${PH}`} style={{position: 'absolute', left: -PW / 2, top: -PH / 2, overflow: 'visible'}}>
-        <defs>
-          <linearGradient id={`${uid}-ti`} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#D9DDE6" /><stop offset="0.3" stopColor="#4A4D56" /><stop offset="0.55" stopColor="#C4C8D1" /><stop offset="0.8" stopColor="#3A3D45" /><stop offset="1" stopColor="#A7ABB5" /></linearGradient>
-          <linearGradient id={`${uid}-wp`} x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stopColor="#101A44" /><stop offset="0.5" stopColor="#1B1248" /><stop offset="1" stopColor="#070A1C" /></linearGradient>
-          <radialGradient id={`${uid}-b1`}><stop offset="0" stopColor="#4F6BFF" stopOpacity={0.9} /><stop offset="1" stopColor="#4F6BFF" stopOpacity={0} /></radialGradient>
-          <radialGradient id={`${uid}-b2`}><stop offset="0" stopColor="#B14DFF" stopOpacity={0.75} /><stop offset="1" stopColor="#B14DFF" stopOpacity={0} /></radialGradient>
-          <radialGradient id={`${uid}-b3`}><stop offset="0" stopColor="#24D3E6" stopOpacity={0.6} /><stop offset="1" stopColor="#24D3E6" stopOpacity={0} /></radialGradient>
-          <radialGradient id={`${uid}-gr`}><stop offset="0" stopColor={GRN} stopOpacity={0.75} /><stop offset="1" stopColor={GRN} stopOpacity={0} /></radialGradient>
-          <linearGradient id={`${uid}-gl`} x1="0" y1="0" x2="1" y2="0.6"><stop offset="0" stopColor="#FFF" stopOpacity={0} /><stop offset="0.5" stopColor="#FFF" stopOpacity={0.3} /><stop offset="1" stopColor="#FFF" stopOpacity={0} /></linearGradient>
-          <radialGradient id={`${uid}-lens`} cx="35%" cy="35%"><stop offset="0" stopColor="#3A4A8A" /><stop offset="0.6" stopColor="#0B0F24" /><stop offset="1" stopColor="#000" /></radialGradient>
-          <radialGradient id={`${uid}-fire`}><stop offset="0" stopColor="#FFF" /><stop offset="0.25" stopColor={RED} /><stop offset="1" stopColor={RED} stopOpacity={0} /></radialGradient>
-          <clipPath id={`${uid}-scr`}><rect x={18} y={18} width={SW} height={SH} rx={82} /></clipPath>
-        </defs>
-        <rect width={PW} height={PH} rx={98} fill={`url(#${uid}-ti)`} />
-        <rect x={7} y={7} width={PW - 14} height={PH - 14} rx={92} fill="#020305" />
-        <g clipPath={`url(#${uid}-scr)`}>
-          <rect x={18} y={18} width={SW} height={SH} fill="#04050A" />
-          <g opacity={clamp01(on)}>
-            <rect x={18} y={18} width={SW} height={SH} fill={`url(#${uid}-wp)`} />
-            <ellipse cx={160 + 30 * Math.sin(t / 40)} cy={420} rx={420} ry={380} fill={`url(#${uid}-b1)`} />
-            <ellipse cx={520} cy={860 + 40 * Math.sin(t / 53 + 1)} rx={400} ry={430} fill={`url(#${uid}-b2)`} />
-            <ellipse cx={200} cy={1180} rx={360} ry={300} fill={`url(#${uid}-b3)`} />
-            <ellipse cx={PW / 2} cy={360} rx={520} ry={520} fill={`url(#${uid}-gr)`} opacity={clamp01(green)} />
-            {/* home screen (under the lock UI) */}
-            <g opacity={clamp01(slide)} transform={`translate(0,${(1 - clamp01(slide)) * 60})`}>
-              {Array.from({length: 20}).map((_, i) => <rect key={i} x={62 + (i % 4) * 136} y={170 + Math.floor(i / 4) * 168} width={108} height={108} rx={28} fill={ICONS[Math.floor(rnd(i * 3.3) * 8)]} opacity={0.88} />)}
-              <rect x={44} y={1090} width={PW - 88} height={150} rx={50} fill="#FFF" opacity={0.16} />
-              {[0, 1, 2, 3].map((i) => <rect key={i} x={72 + i * 131} y={1111} width={108} height={108} rx={28} fill={ICONS[(i * 3 + 1) % 8]} />)}
-            </g>
-            {/* lock UI */}
-            <g opacity={ui} transform={`translate(0,${-clamp01(slide) * 700})`}>
-              <g transform={`translate(${PW / 2},330)`}>
-                <circle r={168} fill="none" stroke={GRN} strokeWidth={9} strokeDasharray={1056} strokeDashoffset={1056 * (1 - clamp01(green))} transform="rotate(-90)" strokeLinecap="round" />
-                <circle r={168} fill="#FFF" opacity={0.06} />
-                <g transform={`translate(50,${-26 * o}) scale(${(1 - 2 * o).toFixed(3)},1) translate(-50,0)`}>
-                  <path d="M-50 -18 V-62 A50 50 0 0 1 50 -62 V-18" fill="none" stroke={lockC} strokeWidth={22} strokeLinecap="round" />
-                </g>
-                <rect x={-88} y={-22} width={176} height={132} rx={30} fill={lockC} />
-                <circle cx={0} cy={32} r={17} fill="#0A0C14" /><rect x={-6.5} y={36} width={13} height={36} rx={6} fill="#0A0C14" />
-              </g>
-              <text x={PW / 2} y={590} textAnchor="middle" fontFamily={FONT} fontWeight={600} fontSize={46} fill="#FFF" opacity={0.92}>{scr.label ?? 'Face ID'}</text>
-              {[0, 1].map((i) => (
-                <g key={i} transform={`translate(40,${690 + i * 156})`}>
-                  <rect width={PW - 80} height={134} rx={36} fill="#FFF" opacity={0.13} />
-                  <rect x={22} y={24} width={86} height={86} rx={22} fill={ICONS[i * 4]} opacity={0.9} />
-                  <rect x={130} y={36} width={250 - i * 60} height={18} rx={9} fill="#FFF" opacity={0.75} /><rect x={130} y={74} width={340} height={14} rx={7} fill="#FFF" opacity={0.35} />
-                </g>
-              ))}
-              <circle cx={100} cy={1178} r={48} fill="#FFF" opacity={0.16} /><circle cx={PW - 100} cy={1178} r={48} fill="#FFF" opacity={0.16} />
-            </g>
-            <rect x={PW / 2 - 110} y={1272} width={220} height={9} rx={4.5} fill="#FFF" opacity={0.8} />
-          </g>
-          {/* glass reflections */}
-          <polygon points={`${-200 + glare * 1300},0 ${60 + glare * 1300},0 ${-340 + glare * 1300},${PH} ${-600 + glare * 1300},${PH}`} fill={`url(#${uid}-gl)`} opacity={0.5 + 0.5 * (1 - on)} />
-          <polygon points={`${PW * 0.55},0 ${PW},0 ${PW},${PH * 0.42}`} fill="#FFF" opacity={0.035} />
-        </g>
-        {/* camera cut-out: lens, flood window, IR dot projector */}
-        <rect x={PW / 2 - 96} y={34} width={192} height={56} rx={28} fill="#000" stroke="#1A1D26" strokeWidth={1.5} />
-        <circle cx={PW / 2 - 54} cy={62} r={15} fill={`url(#${uid}-lens)`} stroke="#232838" strokeWidth={2} /><circle cx={PW / 2 - 59} cy={57} r={4} fill="#9FB4FF" opacity={0.7} />
-        <rect x={PW / 2 - 22} y={54} width={26} height={16} rx={8} fill="#12060A" stroke="#2A1016" />
-        <circle cx={PW / 2 + NOTCH[0]} cy={62} r={9} fill="#1A070B" stroke="#3A1218" strokeWidth={1.5} />
-        {fire > 0.01 ? <circle cx={PW / 2 + NOTCH[0]} cy={62} r={30 + 46 * fire} fill={`url(#${uid}-fire)`} opacity={clamp01(fire)} /> : null}
-        <rect x={3} y={3} width={PW - 6} height={PH - 6} rx={95} fill="none" stroke="#FFF" strokeOpacity={0.16} strokeWidth={1.5} />
-      </svg>
+    <div style={{position: 'absolute', left: 0, top: 0, width: 0, height: 0}}>
+      {visible ? (
+        <div style={{position: 'absolute', left: x0, top: y0, width: cw, height: ch, transformOrigin: '0 0', transform: k !== 1 ? `scale(${(1 / k).toFixed(5)})` : undefined}}>
+          <Stage3D t={t} W={cw} H={ch} cam={cam} fx={{dof: false, bloom: {threshold: 0.92, intensity: 0.25}}}>
+            <ViewOffset full={[2 * hx * k, 2 * hy * k]} off={[(x0 - (pose.x - hx)) * k, (y0 - (pose.y - hy)) * k, cw, ch]} />
+            <Studio radius={7} />
+            <PhoneModel pose={modelPose(pose)} />
+          </Stage3D>
+        </div>
+      ) : null}
+      {/* the iOS UI, over the model's own display (Apple's wallpaper shows through) */}
+      <div style={{position: 'absolute', left: 0, top: 0, width: IW * SS, height: IH * SS, transformOrigin: '0 0', transform: sm, overflow: 'hidden', borderRadius: IW * SS * 0.135}}>
+        <div style={{position: 'absolute', left: 0, top: 0, width: IW, height: IH, transformOrigin: '0 0', transform: `scale(${SS})`}}>
+          <IOSScreen s={scr} t={t} />
+          {/* glass reflection drifting with `glare` (stronger on a dark screen) */}
+          <div style={{position: 'absolute', left: -300 + gx * 700, top: -200, width: 150, height: 1300, transform: 'rotate(24deg)', opacity: 0.1 + 0.22 * (1 - on),
+            background: 'linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.55) 50%, rgba(255,255,255,0) 100%)'}} />
+          <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(160deg, rgba(255,255,255,0.07) 0%, rgba(255,255,255,0) 35%)'}} />
+        </div>
+      </div>
+      {/* infrared glow at the cut-out: on the glass, over everything */}
+      {fire > 0.01 ? (
+        <svg width={1} height={1} style={{position: 'absolute', left: 0, top: 0, overflow: 'visible', mixBlendMode: 'screen'}}>
+          <defs><radialGradient id={`${uid}-ir`}><stop offset="0" stopColor="#FFE3E8" /><stop offset="0.22" stopColor={RED} stopOpacity={0.85} /><stop offset="1" stopColor={RED} stopOpacity={0} /></radialGradient></defs>
+          <circle cx={n[0]} cy={n[1]} r={(16 + 34 * fire) * pose.s} fill={`url(#${uid}-ir)`} opacity={0.85 * fire} />
+        </svg>
+      ) : null}
     </div>
   );
 };

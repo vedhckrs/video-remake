@@ -42,26 +42,27 @@
       "hits": [
         {
           "frame": 6.6,
-          "sfx": "success"
+          "sfx": "padlock"
         },
         {
-          "frame": 26.9,
-          "sfx": "riser"
+          "frame": 17.7,
+          "sfx": "rewind"
         },
         {
-          "sfx": "shutter",
+          "sfx": "laser",
           "frame": 89.0
         },
         {
-          "sfx": "hit",
+          "sfx": "data",
           "frame": 97.0
         },
         {
-          "sfx": "glint",
+          "sfx": "glitch",
           "frame": 148.5
         },
         {
-          "sfx": "whoosh_in",
+          "sfx": "w_deep",
+          "db": -2,
           "frame": 217.5
         }
       ],
@@ -77,11 +78,11 @@
       },
       "hits": [
         {
-          "sfx": "notify",
+          "sfx": "scan",
           "frame": 24.0
         },
         {
-          "sfx": "hit",
+          "sfx": "power_down",
           "frame": 101.0
         }
       ],
@@ -97,12 +98,8 @@
       },
       "hits": [
         {
-          "sfx": "whoosh_in",
+          "sfx": "w_pass",
           "frame": 58.0
-        },
-        {
-          "sfx": "zip",
-          "frame": 94.0
         }
       ],
       "visual": "A glowing grid net flies in flat, then drapes over the face and bends around nose, cheeks and eyes (the hook object returns as the net)."
@@ -118,12 +115,8 @@
       },
       "hits": [
         {
-          "sfx": "riser",
+          "sfx": "power_up",
           "frame": 31.5
-        },
-        {
-          "sfx": "glint",
-          "frame": 242.5
         }
       ],
       "visual": "NanoZoom into the notch: the TrueDepth module as a 2.5D cut-away with three labelled parts; the flood illuminator pulses a soft IR wash; split view 'your eye' (black) vs 'sensor' (bright IR portrait)."
@@ -138,12 +131,8 @@
       },
       "hits": [
         {
-          "sfx": "shutter",
+          "sfx": "laser",
           "frame": 32.5
-        },
-        {
-          "sfx": "pop",
-          "frame": 118.0
         }
       ],
       "visual": "Side view: dots fly from the projector to a face profile; dots hitting the nose tip land shifted versus dots on the cheek; tiny arrows show each shift."
@@ -156,12 +145,8 @@
       "keywords": {},
       "hits": [
         {
-          "sfx": "type_run",
+          "sfx": "scan",
           "frame": 35.8
-        },
-        {
-          "sfx": "success",
-          "frame": 104.5
         }
       ],
       "visual": "The dot cloud lifts into a rotating 3D height map of the face, coloured near-to-far; a scan line sweeps it."
@@ -176,11 +161,15 @@
       },
       "hits": [
         {
-          "sfx": "click",
+          "sfx": "vault",
           "frame": 17.5
         },
         {
-          "sfx": "zip",
+          "sfx": "data",
+          "frame": 110.5
+        },
+        {
+          "sfx": "glitch",
           "frame": 153.5
         }
       ],
@@ -200,11 +189,12 @@
           "frame": 62.5
         },
         {
-          "sfx": "swish",
+          "sfx": "paper",
           "frame": 116.5
         },
         {
-          "sfx": "hit",
+          "sfx": "stamp",
+          "db": -2,
           "frame": 156.5
         }
       ],
@@ -220,11 +210,11 @@
       },
       "hits": [
         {
-          "sfx": "hit",
+          "sfx": "stamp",
           "frame": 82.5
         },
         {
-          "sfx": "zip",
+          "sfx": "glitch",
           "frame": 158.5
         }
       ],
@@ -245,7 +235,7 @@
           "frame": 123.0
         },
         {
-          "sfx": "success",
+          "sfx": "padlock",
           "frame": 191.5
         }
       ],
@@ -261,7 +251,7 @@
       },
       "hits": [
         {
-          "sfx": "success",
+          "sfx": "padlock",
           "frame": 22.5
         }
       ],
@@ -284,5 +274,6 @@
       "visual": "Social CTA card (no handle) over the fading dot field."
     }
   ],
-  "language": "hinglish"
+  "language": "hinglish",
+  "gl": "angle"
 }

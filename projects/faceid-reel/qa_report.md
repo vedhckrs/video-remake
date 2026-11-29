@@ -1,6 +1,6 @@
 # QA - faceid-reel
 
-15/18 measured gates pass, 2 hard failures.
+16/18 measured gates pass, 1 hard failures.
 
 | Gate | Result | Value | Target |
 |---|---|---|---|
@@ -9,19 +9,19 @@
 | At most one keyword box per phrase | PASS | 0 over | 0 |
 | Keyword boxes ~ one per sentence | warn | 5 boxes / 19 sentences | >= 0.5 per sentence |
 | Caption lead before the voice | PASS | 49 ms median | 2-5 frames @60 (33-83 ms) |
-| SFX density | PASS | 6.8 per 10 s | 4-6 per 10 s |
-| No silent stretch (SFX) > 8 s | PASS | longest 4.7 s | <= 8 s |
+| SFX density | PASS | 6.3 per 10 s | 4-6 per 10 s |
+| No silent stretch (SFX) > 8 s | PASS | longest 5.9 s | <= 8 s |
 | Render 1080x1920 @ 60 | PASS | 1080x1920 @ 60 | 1080x1920 @ 60 |
 | No span > 1.5 s without visible change | PASS | longest 0.12 s at 22.9 s | <= 1.5 s |
-| Something moves on frame 0 | PASS | 2.84 | > 0.35 |
-| >= 3 visual states in the first 3 s | PASS | 24 big changes | >= 3 |
-| Visual beat rate (info) | PASS | 6.00 big changes / s | world mode: every word |
+| Something moves on frame 0 | PASS | 1.95 | > 0.35 |
+| >= 3 visual states in the first 3 s | PASS | 23 big changes | >= 3 |
+| Visual beat rate (info) | PASS | 5.98 big changes / s | world mode: every word |
 | Visual change on every spoken word | PASS | 108/109 words (99 %) | >= 90 % |
 | Never still > 1.0 s (15 fps) | PASS | longest 0.33 s | <= 1.0 s |
-| Camera smooth: jiggle | FAIL | rms 1.438 (119.2 frames/min) | rms <= 0.9 |
-| Camera smooth: direction reversals | FAIL | 11.0 / min | <= 6 / min (v2 was 43) |
-| Loudness -14 LUFS integrated | PASS | -14.7 LUFS | -14 +- 1 |
-| True peak <= -1 dBTP | PASS | -1.8 dBTP | <= -1 |
+| Camera smooth: jiggle | FAIL | rms 1.158 (150.7 frames/min) | rms <= 0.9 |
+| Camera smooth: direction reversals | PASS | 5.5 / min | <= 6 / min (v2 was 43) |
+| Loudness -14 LUFS integrated | PASS | -14.6 LUFS | -14 +- 1 |
+| True peak <= -1 dBTP | PASS | -1.7 dBTP | <= -1 |
 
 ## Check by eye (contact sheet)
 
