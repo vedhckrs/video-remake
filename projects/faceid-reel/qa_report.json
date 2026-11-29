@@ -84,7 +84,7 @@
   {
    "gate": "Visual beat rate (info)",
    "pass": true,
-   "value": "5.98 big changes / s",
+   "value": "6.10 big changes / s",
    "target": "world mode: every word",
    "hard": false
   },
@@ -105,7 +105,7 @@
   {
    "gate": "Camera smooth: jiggle",
    "pass": false,
-   "value": "rms 1.158 (150.7 frames/min)",
+   "value": "rms 1.334 (124.7 frames/min)",
    "target": "rms <= 0.9",
    "hard": true
   },

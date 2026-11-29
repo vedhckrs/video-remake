@@ -113,7 +113,7 @@ const D02: React.FC<WorldDrawProps> = ({t, beats}) => {
   const tIts = tKnows + 7, tYou = tKnows + 11.5, tEven = at(beats, 'even', 0, 59), tTotal = at(beats, 'total', 0, 69), tDark = at(beats, 'darkness', 0, 76);
   const irv = t < tDark ? 1 - smooth((t - tThats + 3) / 6) : clamp01((t - tDark - 2.5) / 1.5);
   const dark = clamp01((t - tDark) / 2), room = (1 - (t < tDark ? irv : 0)) * (1 - dark);
-  const pose = mixPose(mixPose(LIE, HOLD, ramp(t, tHow - 3, 10)), LIE, ramp(t, tEven, 13));
+  const pose = mixPose(mixPose(LIE, HOLD, ramp(t, tHow - 3, 10)), LIE, ramp(t, tEven - 14, 50))  /* v5: phone lowers over ~1.7 s (was 0.43 s: read as a camera jump at 5.9 s) */;
   pose.y += 6 * Math.sin((t + 116) / 21);
   const on = 1 - smooth((t - tTotal) / 6), open = sp(t, tIts, 'bouncy'), green = smooth((t - tYou) / 3), gl = flash(t, tYou, 16) * green;
   const slat = (i: number) => (t >= tEven + (((i * 3) % 8) + 1) * ((tDark - tEven) / 8.6) ? 0 : 1) * room;
@@ -154,7 +154,7 @@ const D03: React.FC<WorldDrawProps> = ({t, beats}) => {
     amb: 0.6 * (1 - irv), key: (0.3 + 0.35 * k + 0.3 * flash(t, tFace, 9)) * (1 - irv), keyColor: mix(COOL, RED, 0.25 + 0.6 * k), ir: irv,
     pose, scr: {on: 0.7 * (1 - irv), open: 0, slide: 0, green: 0, glare: 0.4 + t / 70, fire: (1 - irv) * (0.55 + 0.45 * flash(t, tThrow, 6))}, phoneDim: irv,
     dots: {t0: -99, stream: 0, tWrap: -99, alpha: 0.5 * irv, color: IRDOT, glow: '#FFFFFF'},
-    net: {a: sp(t, tThink + 1), fly: 0.13 * smooth((t - tThink) / 9) + 0.87 * ramp(t, tThrow, tNet - tThrow + 2), drop, pulse: flash(t, tNet, 6) + flash(t, tFace, 8) + 0.6 * flash(t, tThrow, 5)},
+    net: {a: sp(t, tThink + 1), fly: 0.13 * smooth((t - tThink) / 9) + 0.87 * clamp01((t - tThrow + 8) / 40) /* v5: net thrown over ~1.3 s, single ease (Net applies smooth) - was ~0.1 s (was ~0.1 s) */, drop, pulse: flash(t, tNet, 6) + flash(t, tFace, 8) + 0.6 * flash(t, tThrow, 5)},
     irView: irv,
     over: (
       <>

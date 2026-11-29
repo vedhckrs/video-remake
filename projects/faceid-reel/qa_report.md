@@ -15,10 +15,10 @@
 | No span > 1.5 s without visible change | PASS | longest 0.12 s at 22.9 s | <= 1.5 s |
 | Something moves on frame 0 | PASS | 1.95 | > 0.35 |
 | >= 3 visual states in the first 3 s | PASS | 23 big changes | >= 3 |
-| Visual beat rate (info) | PASS | 5.98 big changes / s | world mode: every word |
+| Visual beat rate (info) | PASS | 6.10 big changes / s | world mode: every word |
 | Visual change on every spoken word | PASS | 108/109 words (99 %) | >= 90 % |
 | Never still > 1.0 s (15 fps) | PASS | longest 0.33 s | <= 1.0 s |
-| Camera smooth: jiggle | FAIL | rms 1.158 (150.7 frames/min) | rms <= 0.9 |
+| Camera smooth: jiggle | FAIL | rms 1.334 (124.7 frames/min) | rms <= 0.9 |
 | Camera smooth: direction reversals | PASS | 5.5 / min | <= 6 / min (v2 was 43) |
 | Loudness -14 LUFS integrated | PASS | -14.6 LUFS | -14 +- 1 |
 | True peak <= -1 dBTP | PASS | -1.7 dBTP | <= -1 |

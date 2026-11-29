@@ -8,6 +8,7 @@ import {FONT, MONO} from '../../../src/kit/explainer/stage';
 import {sp} from '../../../src/kit/explainer/tokens';
 import {HeadArt, IRTONE, BUST, clamp01, lerp, smooth, eio, eout, hash, type V3} from './module_head';
 import {Plate, Leader, COL, dotsD} from './module_kit';
+import {Phone} from './face_phone';
 
 const F = 3.6, SPAN = Math.log10(F), MY = -300, PILL_Y = -250;
 const D2R = Math.PI / 180;
@@ -70,7 +71,13 @@ const Defs: React.FC = () => (
 const PhoneLevel: React.FC<NanoLevelProps> = ({t, beats}) => {
   const first = onWord(t, beats, 'first', 'settle');
   const ring = clamp01((t - wordAt(beats, 'first', 7)) / 22);
+  // v5 (Ved: real iPhone everywhere): the real iPhone 18 Pro front, its Dynamic Island on the portal (PILL_Y)
+  const pose = {x: 0, y: PILL_Y + 589.6 * 1.375, rx: 0, ry: 0, rz: 0, s: 1.375};
   return (
+    <>
+    <div style={{position: 'absolute', left: 0, top: 0}}>
+      <Phone uid="s04p" pose={pose} t={t} res={2} scr={{on: 1 - 0.2 * first, open: 0, slide: 0, green: 0, fire: 0.25 * first, glare: 0.3 + t / 60}} />
+    </div>
     <svg width={1400} height={2600} viewBox="-700 -1000 1400 2600" style={{position: 'absolute', left: -700, top: -1000}}>
       <Defs />
       <defs>
@@ -82,34 +89,6 @@ const PhoneLevel: React.FC<NanoLevelProps> = ({t, beats}) => {
         <clipPath id="s04-scr"><rect x={-416} y={-296} width={832} height={1900} rx={128} /></clipPath>
       </defs>
       <ellipse cx={0} cy={200} rx={700} ry={900} fill="url(#s04-pool)" />
-      {/* titanium body: top wall + rim + bezel + lit lock screen */}
-      <rect x={-446} y={-334} width={892} height={1900} rx={154} fill="#1A1B20" />
-      <rect x={-440} y={-320} width={880} height={1900} rx={150} fill="url(#s04-ti)" />
-      <rect x={-440} y={-320} width={880} height={1900} rx={150} fill="none" stroke="#fff" strokeOpacity={0.35} strokeWidth={1.5} />
-      <rect x={444} y={60} width={7} height={210} rx={3} fill="#6E7078" /><rect x={-451} y={-20} width={7} height={90} rx={3} fill="#6E7078" /><rect x={-451} y={110} width={7} height={150} rx={3} fill="#6E7078" />
-      <rect x={-428} y={-308} width={856} height={1900} rx={140} fill="#010102" />
-      <g clipPath="url(#s04-scr)">
-        <rect x={-416} y={-296} width={832} height={1900} fill="#070912" />
-        <rect x={-416} y={-296} width={832} height={1900} fill="url(#s04-wp1)" opacity={0.9 - 0.25 * first} />
-        <rect x={-416} y={-296} width={832} height={1900} fill="url(#s04-wp2)" opacity={0.8 - 0.2 * first} />
-        <rect x={-416} y={-296} width={832} height={1900} fill="url(#s04-wp3)" opacity={0.8} />
-        {/* padlock + lock-screen plates (no text, no clock) */}
-        <g transform="translate(0 -80)" fill="none" stroke="#fff" strokeWidth={7} strokeLinecap="round">
-          <path d="M-17 0 V-16 A17 17 0 0 1 17 -16 V0" opacity={0.92} />
-          <rect x={-27} y={0} width={54} height={42} rx={10} fill="#fff" stroke="none" opacity={0.92} />
-        </g>
-        <rect x={-150} y={10} width={300} height={16} rx={8} fill="#fff" opacity={0.3} />
-        <rect x={-90} y={44} width={180} height={12} rx={6} fill="#fff" opacity={0.16} />
-        {[0, 1, 2].map((i) => (
-          <g key={i} transform={`translate(0 ${250 + i * 150})`}>
-            <rect x={-370} y={0} width={740} height={128} rx={34} fill="rgba(255,255,255,0.09)" stroke="rgba(255,255,255,0.14)" />
-            <rect x={-344} y={26} width={76} height={76} rx={20} fill={['#3DF5FF', '#FFB020', '#34E89E'][i]} opacity={0.5} />
-            <rect x={-244} y={36} width={300 - i * 50} height={16} rx={8} fill="#fff" opacity={0.5} />
-            <rect x={-244} y={72} width={470 - i * 70} height={12} rx={6} fill="#fff" opacity={0.22} />
-          </g>
-        ))}
-        <rect x={-416} y={-296} width={832} height={1900} fill="url(#s04-gloss)" transform={`translate(${-120 + t * 5} 0)`} />
-      </g>
       {/* the pill cut-out with the module miniature (matches level 1 at the hand-off) */}
       <g transform={`translate(0 ${PILL_Y})`}>
         <rect x={-470 / F} y={-125 / F} width={940 / F} height={250 / F} rx={125 / F} fill="#000" stroke="rgba(255,255,255,0.10)" strokeWidth={1.2} />
@@ -118,6 +97,7 @@ const PhoneLevel: React.FC<NanoLevelProps> = ({t, beats}) => {
               transform={`scale(${1 + ring * 0.5})`} />
       </g>
     </svg>
+    </>
   );
 };
 
@@ -302,5 +282,5 @@ const LEVELS: NanoLevel[] = [
 export const S04: React.FC<SceneProps> = ({t, W, H, spec}) => {
   const beats: Beat[] = spec.beats ?? [];
   void pulseOn; void smooth;
-  return <NanoZoom levels={LEVELS} keys={[{t: 0, depth: 0}, {t: 48, depth: SPAN}, {t: 211, depth: SPAN + 0.03}]} t={t} beats={beats} W={W} H={H} top="#05060A" />;
+  return <NanoZoom levels={LEVELS} keys={[{t: 0, depth: 0}, {t: 62, depth: SPAN} /* v5: slower dive (was 48) */, {t: 211, depth: SPAN + 0.03}]} t={t} beats={beats} W={W} H={H} top="#05060A" />;
 };

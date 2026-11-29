@@ -27,13 +27,19 @@ const SafeBottom: React.FC = () => (
   <div style={{position: 'absolute', left: 0, right: 0, top: 0, bottom: 0, pointerEvents: 'none',
     background: 'linear-gradient(180deg, rgba(5,6,10,0) 0%, rgba(5,6,10,0) 77%, rgba(5,6,10,0.92) 81.5%, rgba(5,6,10,1) 84%, rgba(5,6,10,1) 100%)'}} />
 );
+// v5 (camera-jump review): cancel the World opening push in S03 (it read as a jump through the S02 -> S03 dissolve)
+const eio = (q: number) => (q < 0.5 ? 4 * q * q * q : 1 - Math.pow(-2 * q + 2, 3) / 2);
+const Hold: React.FC<React.PropsWithChildren<{t: number}>> = ({t, children}) => {
+  const q = eio(Math.min(1, Math.max(0, t / 60))), s = Math.exp(Math.log(0.9) * (1 - q));
+  return <div style={{position: 'absolute', inset: 0, transformOrigin: '50% 44%', transform: `scale(${1 / s})`}}>{children}</div>;
+};
 const wrap = (S: React.FC<SceneProps>): React.FC<SceneProps> => {
   const C: React.FC<SceneProps> = (p) => {
     const w = (WARP as unknown as Record<string, Warp>)[p.spec.id];
     const te = w ? warpT(w, p.t) : p.t;
     const spec = w ? ({...p.spec, beats: w.beats, cues: w.cues} as SceneProps['spec']) : p.spec;
     const q = {...p, t: te, dur: w ? w.durEn : p.dur, spec};
-    return <><ShotCam t={te} keys={keysFor(p.spec.id)} W={p.W} H={p.H}><S {...q} /></ShotCam><SafeTop /><SafeBottom /></>;
+    return <><ShotCam t={te} keys={keysFor(p.spec.id)} W={p.W} H={p.H}>{p.spec.id === 'S03' ? <Hold t={te}><S {...q} /></Hold> : <S {...q} />}</ShotCam><SafeTop /><SafeBottom /></>;
   };
   return C;
 };

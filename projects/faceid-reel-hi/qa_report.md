@@ -1,6 +1,6 @@
 # QA - faceid-reel-hi
 
-16/18 measured gates pass, 0 hard failures.
+15/18 measured gates pass, 1 hard failures.
 
 | Gate | Result | Value | Target |
 |---|---|---|---|
@@ -15,11 +15,11 @@
 | No span > 1.5 s without visible change | PASS | longest 0.12 s at 12.0 s | <= 1.5 s |
 | Something moves on frame 0 | PASS | 1.91 | > 0.35 |
 | >= 3 visual states in the first 3 s | PASS | 22 big changes | >= 3 |
-| Visual beat rate (info) | PASS | 5.11 big changes / s | world mode: every word |
+| Visual beat rate (info) | PASS | 5.22 big changes / s | world mode: every word |
 | Visual change on every spoken word | PASS | 205/206 words (100 %) | >= 90 % |
-| Never still > 1.0 s (15 fps) | PASS | longest 0.47 s | <= 1.0 s |
-| Camera smooth: jiggle | PASS | rms 0.817 (72.4 frames/min) | rms <= 0.9 |
-| Camera smooth: direction reversals | PASS | 5.7 / min | <= 6 / min (v2 was 43) |
+| Never still > 1.0 s (15 fps) | PASS | longest 0.40 s | <= 1.0 s |
+| Camera smooth: jiggle | PASS | rms 0.8 (88.6 frames/min) | rms <= 0.9 |
+| Camera smooth: direction reversals | FAIL | 7.6 / min | <= 6 / min (v2 was 43) |
 | Loudness -14 LUFS integrated | PASS | -15.2 LUFS | -14 +- 1 |
 | True peak <= -1 dBTP | PASS | -1.8 dBTP | <= -1 |
 
