@@ -1,0 +1,915 @@
+{
+  "text": "Right now, your phone is firing over thirty thousand invisible dots at your face. That's how Face ID knows it's you, even in total darkness. Think of it like throwing a net of light over your face. First, a flood illuminator washes your face in infrared light. Invisible to you. Bright as day to the sensor. Then the dot projector fires the pattern. Wherever your skin is closer, the dots land in a different spot. An infrared camera reads every shift and builds a 3D depth map. Inside a locked vault called the Secure Enclave, a neural network turns that map into math. It checks that math against the face you enrolled. The images are thrown away, and nothing leaves your phone. A printed photo has no depth, so it fails. And your phone's dot pattern is random, unique to that device. The odds a random stranger unlocks it? Less than one in a million. Your eyes even have to be open. So next time your phone unlocks in the dark, thirty thousand dots just said hello. Follow for the next one.",
+  "words": [
+    {
+      "w": "Right",
+      "start": 0.0,
+      "end": 0.221
+    },
+    {
+      "w": "now,",
+      "start": 0.255,
+      "end": 0.569
+    },
+    {
+      "w": "your",
+      "start": 0.673,
+      "end": 0.813
+    },
+    {
+      "w": "phone",
+      "start": 0.848,
+      "end": 1.045
+    },
+    {
+      "w": "is",
+      "start": 1.068,
+      "end": 1.138
+    },
+    {
+      "w": "firing",
+      "start": 1.184,
+      "end": 1.463
+    },
+    {
+      "w": "over",
+      "start": 1.521,
+      "end": 1.672
+    },
+    {
+      "w": "thirty",
+      "start": 1.741,
+      "end": 1.95
+    },
+    {
+      "w": "thousand",
+      "start": 1.997,
+      "end": 2.31
+    },
+    {
+      "w": "invisible",
+      "start": 2.357,
+      "end": 2.752
+    },
+    {
+      "w": "dots",
+      "start": 2.786,
+      "end": 3.019
+    },
+    {
+      "w": "at",
+      "start": 3.053,
+      "end": 3.111
+    },
+    {
+      "w": "your",
+      "start": 3.146,
+      "end": 3.251
+    },
+    {
+      "w": "face.",
+      "start": 3.286,
+      "end": 3.68
+    },
+    {
+      "w": "That's",
+      "start": 4.063,
+      "end": 4.272
+    },
+    {
+      "w": "how",
+      "start": 4.307,
+      "end": 4.4
+    },
+    {
+      "w": "Face",
+      "start": 4.458,
+      "end": 4.656
+    },
+    {
+      "w": "ID",
+      "start": 4.69,
+      "end": 4.853
+    },
+    {
+      "w": "knows",
+      "start": 4.957,
+      "end": 5.12
+    },
+    {
+      "w": "it's",
+      "start": 5.155,
+      "end": 5.271
+    },
+    {
+      "w": "you,",
+      "start": 5.306,
+      "end": 5.631
+    },
+    {
+      "w": "even",
+      "start": 5.875,
+      "end": 6.06
+    },
+    {
+      "w": "in",
+      "start": 6.095,
+      "end": 6.153
+    },
+    {
+      "w": "total",
+      "start": 6.2,
+      "end": 6.397
+    },
+    {
+      "w": "darkness.",
+      "start": 6.432,
+      "end": 6.954
+    },
+    {
+      "w": "Think",
+      "start": 7.558,
+      "end": 7.732
+    },
+    {
+      "w": "of",
+      "start": 7.767,
+      "end": 7.814
+    },
+    {
+      "w": "it",
+      "start": 7.848,
+      "end": 7.906
+    },
+    {
+      "w": "like",
+      "start": 7.941,
+      "end": 8.069
+    },
+    {
+      "w": "throwing",
+      "start": 8.104,
+      "end": 8.359
+    },
+    {
+      "w": "a",
+      "start": 8.394,
+      "end": 8.417
+    },
+    {
+      "w": "net",
+      "start": 8.522,
+      "end": 8.649
+    },
+    {
+      "w": "of",
+      "start": 8.684,
+      "end": 8.742
+    },
+    {
+      "w": "light",
+      "start": 8.824,
+      "end": 9.009
+    },
+    {
+      "w": "over",
+      "start": 9.033,
+      "end": 9.16
+    },
+    {
+      "w": "your",
+      "start": 9.195,
+      "end": 9.3
+    },
+    {
+      "w": "face.",
+      "start": 9.334,
+      "end": 9.764
+    },
+    {
+      "w": "First,",
+      "start": 10.286,
+      "end": 10.739
+    },
+    {
+      "w": "a",
+      "start": 10.983,
+      "end": 11.041
+    },
+    {
+      "w": "flood",
+      "start": 11.146,
+      "end": 11.355
+    },
+    {
+      "w": "illuminator",
+      "start": 11.389,
+      "end": 11.784
+    },
+    {
+      "w": "washes",
+      "start": 11.853,
+      "end": 12.155
+    },
+    {
+      "w": "your",
+      "start": 12.19,
+      "end": 12.306
+    },
+    {
+      "w": "face",
+      "start": 12.364,
+      "end": 12.597
+    },
+    {
+      "w": "in",
+      "start": 12.631,
+      "end": 12.713
+    },
+    {
+      "w": "infrared",
+      "start": 12.794,
+      "end": 13.165
+    },
+    {
+      "w": "light.",
+      "start": 13.212,
+      "end": 13.56
+    },
+    {
+      "w": "Invisible",
+      "start": 13.897,
+      "end": 14.361
+    },
+    {
+      "w": "to",
+      "start": 14.396,
+      "end": 14.443
+    },
+    {
+      "w": "you.",
+      "start": 14.512,
+      "end": 14.779
+    },
+    {
+      "w": "Bright",
+      "start": 15.383,
+      "end": 15.638
+    },
+    {
+      "w": "as",
+      "start": 15.673,
+      "end": 15.743
+    },
+    {
+      "w": "day",
+      "start": 15.812,
+      "end": 15.963
+    },
+    {
+      "w": "to",
+      "start": 16.01,
+      "end": 16.068
+    },
+    {
+      "w": "the",
+      "start": 16.103,
+      "end": 16.172
+    },
+    {
+      "w": "sensor.",
+      "start": 16.207,
+      "end": 16.683
+    },
+    {
+      "w": "Then",
+      "start": 17.391,
+      "end": 17.577
+    },
+    {
+      "w": "the",
+      "start": 17.624,
+      "end": 17.693
+    },
+    {
+      "w": "dot",
+      "start": 17.74,
+      "end": 17.914
+    },
+    {
+      "w": "projector",
+      "start": 17.949,
+      "end": 18.285
+    },
+    {
+      "w": "fires",
+      "start": 18.355,
+      "end": 18.692
+    },
+    {
+      "w": "the",
+      "start": 18.727,
+      "end": 18.796
+    },
+    {
+      "w": "pattern.",
+      "start": 18.831,
+      "end": 19.237
+    },
+    {
+      "w": "Wherever",
+      "start": 19.76,
+      "end": 20.131
+    },
+    {
+      "w": "your",
+      "start": 20.178,
+      "end": 20.306
+    },
+    {
+      "w": "skin",
+      "start": 20.34,
+      "end": 20.491
+    },
+    {
+      "w": "is",
+      "start": 20.526,
+      "end": 20.584
+    },
+    {
+      "w": "closer,",
+      "start": 20.631,
+      "end": 21.002
+    },
+    {
+      "w": "the",
+      "start": 21.037,
+      "end": 21.107
+    },
+    {
+      "w": "dots",
+      "start": 21.176,
+      "end": 21.443
+    },
+    {
+      "w": "land",
+      "start": 21.501,
+      "end": 21.71
+    },
+    {
+      "w": "in",
+      "start": 21.745,
+      "end": 21.803
+    },
+    {
+      "w": "a",
+      "start": 21.838,
+      "end": 21.861
+    },
+    {
+      "w": "different",
+      "start": 21.896,
+      "end": 22.163
+    },
+    {
+      "w": "spot.",
+      "start": 22.198,
+      "end": 22.628
+    },
+    {
+      "w": "An",
+      "start": 23.231,
+      "end": 23.359
+    },
+    {
+      "w": "infrared",
+      "start": 23.417,
+      "end": 23.789
+    },
+    {
+      "w": "camera",
+      "start": 23.835,
+      "end": 24.114
+    },
+    {
+      "w": "reads",
+      "start": 24.16,
+      "end": 24.346
+    },
+    {
+      "w": "every",
+      "start": 24.497,
+      "end": 24.787
+    },
+    {
+      "w": "shift",
+      "start": 24.845,
+      "end": 25.077
+    },
+    {
+      "w": "and",
+      "start": 25.112,
+      "end": 25.181
+    },
+    {
+      "w": "builds",
+      "start": 25.228,
+      "end": 25.437
+    },
+    {
+      "w": "a",
+      "start": 25.472,
+      "end": 25.507
+    },
+    {
+      "w": "3D",
+      "start": 25.611,
+      "end": 25.832
+    },
+    {
+      "w": "depth",
+      "start": 25.948,
+      "end": 26.145
+    },
+    {
+      "w": "map.",
+      "start": 26.18,
+      "end": 26.517
+    },
+    {
+      "w": "Inside",
+      "start": 27.12,
+      "end": 27.55
+    },
+    {
+      "w": "a",
+      "start": 27.585,
+      "end": 27.608
+    },
+    {
+      "w": "locked",
+      "start": 27.654,
+      "end": 27.875
+    },
+    {
+      "w": "vault",
+      "start": 27.91,
+      "end": 28.107
+    },
+    {
+      "w": "called",
+      "start": 28.142,
+      "end": 28.339
+    },
+    {
+      "w": "the",
+      "start": 28.363,
+      "end": 28.432
+    },
+    {
+      "w": "Secure",
+      "start": 28.467,
+      "end": 28.804
+    },
+    {
+      "w": "Enclave,",
+      "start": 28.862,
+      "end": 29.303
+    },
+    {
+      "w": "a",
+      "start": 29.489,
+      "end": 29.558
+    },
+    {
+      "w": "neural",
+      "start": 29.663,
+      "end": 29.895
+    },
+    {
+      "w": "network",
+      "start": 29.93,
+      "end": 30.185
+    },
+    {
+      "w": "turns",
+      "start": 30.22,
+      "end": 30.429
+    },
+    {
+      "w": "that",
+      "start": 30.464,
+      "end": 30.592
+    },
+    {
+      "w": "map",
+      "start": 30.638,
+      "end": 30.801
+    },
+    {
+      "w": "into",
+      "start": 30.859,
+      "end": 31.021
+    },
+    {
+      "w": "math.",
+      "start": 31.079,
+      "end": 31.486
+    },
+    {
+      "w": "It",
+      "start": 32.008,
+      "end": 32.124
+    },
+    {
+      "w": "checks",
+      "start": 32.159,
+      "end": 32.368
+    },
+    {
+      "w": "that",
+      "start": 32.391,
+      "end": 32.507
+    },
+    {
+      "w": "math",
+      "start": 32.577,
+      "end": 32.774
+    },
+    {
+      "w": "against",
+      "start": 32.809,
+      "end": 33.065
+    },
+    {
+      "w": "the",
+      "start": 33.099,
+      "end": 33.169
+    },
+    {
+      "w": "face",
+      "start": 33.239,
+      "end": 33.494
+    },
+    {
+      "w": "you",
+      "start": 33.529,
+      "end": 33.61
+    },
+    {
+      "w": "enrolled.",
+      "start": 33.657,
+      "end": 34.063
+    },
+    {
+      "w": "The",
+      "start": 34.586,
+      "end": 34.69
+    },
+    {
+      "w": "images",
+      "start": 34.737,
+      "end": 35.004
+    },
+    {
+      "w": "are",
+      "start": 35.038,
+      "end": 35.143
+    },
+    {
+      "w": "thrown",
+      "start": 35.178,
+      "end": 35.398
+    },
+    {
+      "w": "away,",
+      "start": 35.433,
+      "end": 35.712
+    },
+    {
+      "w": "and",
+      "start": 35.735,
+      "end": 35.816
+    },
+    {
+      "w": "nothing",
+      "start": 35.921,
+      "end": 36.199
+    },
+    {
+      "w": "leaves",
+      "start": 36.246,
+      "end": 36.443
+    },
+    {
+      "w": "your",
+      "start": 36.478,
+      "end": 36.582
+    },
+    {
+      "w": "phone.",
+      "start": 36.617,
+      "end": 37.0
+    },
+    {
+      "w": "A",
+      "start": 37.383,
+      "end": 37.453
+    },
+    {
+      "w": "printed",
+      "start": 37.522,
+      "end": 37.778
+    },
+    {
+      "w": "photo",
+      "start": 37.801,
+      "end": 37.999
+    },
+    {
+      "w": "has",
+      "start": 38.068,
+      "end": 38.196
+    },
+    {
+      "w": "no",
+      "start": 38.3,
+      "end": 38.44
+    },
+    {
+      "w": "depth,",
+      "start": 38.509,
+      "end": 38.823
+    },
+    {
+      "w": "so",
+      "start": 38.904,
+      "end": 38.997
+    },
+    {
+      "w": "it",
+      "start": 39.055,
+      "end": 39.125
+    },
+    {
+      "w": "fails.",
+      "start": 39.16,
+      "end": 39.566
+    },
+    {
+      "w": "And",
+      "start": 39.844,
+      "end": 39.961
+    },
+    {
+      "w": "your",
+      "start": 40.007,
+      "end": 40.146
+    },
+    {
+      "w": "phone's",
+      "start": 40.193,
+      "end": 40.437
+    },
+    {
+      "w": "dot",
+      "start": 40.483,
+      "end": 40.669
+    },
+    {
+      "w": "pattern",
+      "start": 40.715,
+      "end": 40.959
+    },
+    {
+      "w": "is",
+      "start": 40.994,
+      "end": 41.064
+    },
+    {
+      "w": "random,",
+      "start": 41.168,
+      "end": 41.644
+    },
+    {
+      "w": "unique",
+      "start": 41.76,
+      "end": 42.039
+    },
+    {
+      "w": "to",
+      "start": 42.062,
+      "end": 42.108
+    },
+    {
+      "w": "that",
+      "start": 42.155,
+      "end": 42.283
+    },
+    {
+      "w": "device.",
+      "start": 42.329,
+      "end": 42.817
+    },
+    {
+      "w": "The",
+      "start": 43.339,
+      "end": 43.432
+    },
+    {
+      "w": "odds",
+      "start": 43.478,
+      "end": 43.664
+    },
+    {
+      "w": "a",
+      "start": 43.687,
+      "end": 43.711
+    },
+    {
+      "w": "random",
+      "start": 43.78,
+      "end": 44.047
+    },
+    {
+      "w": "stranger",
+      "start": 44.094,
+      "end": 44.43
+    },
+    {
+      "w": "unlocks",
+      "start": 44.488,
+      "end": 44.848
+    },
+    {
+      "w": "it?",
+      "start": 44.895,
+      "end": 45.139
+    },
+    {
+      "w": "Less",
+      "start": 45.382,
+      "end": 45.557
+    },
+    {
+      "w": "than",
+      "start": 45.591,
+      "end": 45.708
+    },
+    {
+      "w": "one",
+      "start": 45.789,
+      "end": 45.986
+    },
+    {
+      "w": "in",
+      "start": 46.021,
+      "end": 46.079
+    },
+    {
+      "w": "a",
+      "start": 46.114,
+      "end": 46.149
+    },
+    {
+      "w": "million.",
+      "start": 46.218,
+      "end": 46.718
+    },
+    {
+      "w": "Your",
+      "start": 47.321,
+      "end": 47.484
+    },
+    {
+      "w": "eyes",
+      "start": 47.554,
+      "end": 47.704
+    },
+    {
+      "w": "even",
+      "start": 47.739,
+      "end": 47.879
+    },
+    {
+      "w": "have",
+      "start": 47.913,
+      "end": 48.041
+    },
+    {
+      "w": "to",
+      "start": 48.064,
+      "end": 48.111
+    },
+    {
+      "w": "be",
+      "start": 48.146,
+      "end": 48.227
+    },
+    {
+      "w": "open.",
+      "start": 48.273,
+      "end": 48.68
+    },
+    {
+      "w": "So",
+      "start": 49.202,
+      "end": 49.318
+    },
+    {
+      "w": "next",
+      "start": 49.376,
+      "end": 49.516
+    },
+    {
+      "w": "time",
+      "start": 49.539,
+      "end": 49.678
+    },
+    {
+      "w": "your",
+      "start": 49.713,
+      "end": 49.829
+    },
+    {
+      "w": "phone",
+      "start": 49.864,
+      "end": 50.05
+    },
+    {
+      "w": "unlocks",
+      "start": 50.085,
+      "end": 50.387
+    },
+    {
+      "w": "in",
+      "start": 50.421,
+      "end": 50.479
+    },
+    {
+      "w": "the",
+      "start": 50.514,
+      "end": 50.584
+    },
+    {
+      "w": "dark,",
+      "start": 50.63,
+      "end": 51.025
+    },
+    {
+      "w": "thirty",
+      "start": 51.304,
+      "end": 51.559
+    },
+    {
+      "w": "thousand",
+      "start": 51.594,
+      "end": 51.861
+    },
+    {
+      "w": "dots",
+      "start": 51.896,
+      "end": 52.093
+    },
+    {
+      "w": "just",
+      "start": 52.128,
+      "end": 52.256
+    },
+    {
+      "w": "said",
+      "start": 52.279,
+      "end": 52.418
+    },
+    {
+      "w": "hello.",
+      "start": 52.453,
+      "end": 52.859
+    },
+    {
+      "w": "Follow",
+      "start": 53.196,
+      "end": 53.428
+    },
+    {
+      "w": "for",
+      "start": 53.463,
+      "end": 53.544
+    },
+    {
+      "w": "the",
+      "start": 53.579,
+      "end": 53.649
+    },
+    {
+      "w": "next",
+      "start": 53.684,
+      "end": 53.823
+    },
+    {
+      "w": "one.",
+      "start": 53.87,
+      "end": 54.334
+    }
+  ]
+}

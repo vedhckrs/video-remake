@@ -1,0 +1,265 @@
+{
+ "fps": 60,
+ "events": [
+  {
+   "f": 13,
+   "kind": "success",
+   "id": "S01 6.6"
+  },
+  {
+   "f": 178,
+   "kind": "shutter",
+   "id": "S01 89.0"
+  },
+  {
+   "f": 194,
+   "kind": "hit",
+   "id": "S01 97.0"
+  },
+  {
+   "f": 194,
+   "kind": "sub",
+   "id": "sub under hit S01"
+  },
+  {
+   "f": 297,
+   "kind": "glint",
+   "id": "S01 148.5"
+  },
+  {
+   "f": 435,
+   "kind": "whoosh_in",
+   "id": "S01 217.5"
+  },
+  {
+   "f": 470,
+   "kind": "swish",
+   "id": "dissolve into S02"
+  },
+  {
+   "f": 470,
+   "kind": "accent",
+   "id": "cut accent S02"
+  },
+  {
+   "f": 518,
+   "kind": "notify",
+   "id": "S02 24.0"
+  },
+  {
+   "f": 672,
+   "kind": "hit",
+   "id": "S02 101.0"
+  },
+  {
+   "f": 672,
+   "kind": "sub",
+   "id": "sub under hit S02"
+  },
+  {
+   "f": 744,
+   "kind": "swish",
+   "id": "dissolve into S03"
+  },
+  {
+   "f": 744,
+   "kind": "accent",
+   "id": "cut accent S03"
+  },
+  {
+   "f": 860,
+   "kind": "whoosh_in",
+   "id": "S03 58.0"
+  },
+  {
+   "f": 932,
+   "kind": "zip",
+   "id": "S03 94.0"
+  },
+  {
+   "f": 1015,
+   "kind": "swish",
+   "id": "dissolve into S04"
+  },
+  {
+   "f": 1015,
+   "kind": "accent",
+   "id": "cut accent S04"
+  },
+  {
+   "f": 1500,
+   "kind": "glint",
+   "id": "S04 242.5"
+  },
+  {
+   "f": 1541,
+   "kind": "swish",
+   "id": "dissolve into S05"
+  },
+  {
+   "f": 1541,
+   "kind": "accent",
+   "id": "cut accent S05"
+  },
+  {
+   "f": 1606,
+   "kind": "shutter",
+   "id": "S05 32.5"
+  },
+  {
+   "f": 1777,
+   "kind": "pop",
+   "id": "S05 118.0"
+  },
+  {
+   "f": 1983,
+   "kind": "swish",
+   "id": "dissolve into S06"
+  },
+  {
+   "f": 1983,
+   "kind": "accent",
+   "id": "cut accent S06"
+  },
+  {
+   "f": 2055,
+   "kind": "type_run",
+   "id": "S06 35.8"
+  },
+  {
+   "f": 2192,
+   "kind": "success",
+   "id": "S06 104.5"
+  },
+  {
+   "f": 2278,
+   "kind": "swish",
+   "id": "dissolve into S07"
+  },
+  {
+   "f": 2278,
+   "kind": "accent",
+   "id": "cut accent S07"
+  },
+  {
+   "f": 2313,
+   "kind": "click",
+   "id": "S07 17.5"
+  },
+  {
+   "f": 2585,
+   "kind": "zip",
+   "id": "S07 153.5"
+  },
+  {
+   "f": 2649,
+   "kind": "swish",
+   "id": "dissolve into S08"
+  },
+  {
+   "f": 2649,
+   "kind": "accent",
+   "id": "cut accent S08"
+  },
+  {
+   "f": 2774,
+   "kind": "success",
+   "id": "S08 62.5"
+  },
+  {
+   "f": 2882,
+   "kind": "swish",
+   "id": "S08 116.5"
+  },
+  {
+   "f": 2962,
+   "kind": "hit",
+   "id": "S08 156.5"
+  },
+  {
+   "f": 2962,
+   "kind": "sub",
+   "id": "sub under hit S08"
+  },
+  {
+   "f": 3073,
+   "kind": "swish",
+   "id": "dissolve into S09"
+  },
+  {
+   "f": 3073,
+   "kind": "accent",
+   "id": "cut accent S09"
+  },
+  {
+   "f": 3238,
+   "kind": "hit",
+   "id": "S09 82.5"
+  },
+  {
+   "f": 3238,
+   "kind": "sub",
+   "id": "sub under hit S09"
+  },
+  {
+   "f": 3390,
+   "kind": "zip",
+   "id": "S09 158.5"
+  },
+  {
+   "f": 3530,
+   "kind": "swish",
+   "id": "dissolve into S10"
+  },
+  {
+   "f": 3530,
+   "kind": "accent",
+   "id": "cut accent S10"
+  },
+  {
+   "f": 3776,
+   "kind": "hit",
+   "id": "S10 123.0"
+  },
+  {
+   "f": 3776,
+   "kind": "sub",
+   "id": "sub under hit S10"
+  },
+  {
+   "f": 3913,
+   "kind": "success",
+   "id": "S10 191.5"
+  },
+  {
+   "f": 3973,
+   "kind": "swish",
+   "id": "dissolve into S11"
+  },
+  {
+   "f": 3973,
+   "kind": "accent",
+   "id": "cut accent S11"
+  },
+  {
+   "f": 4018,
+   "kind": "success",
+   "id": "S11 22.5"
+  },
+  {
+   "f": 4265,
+   "kind": "swish",
+   "id": "dissolve into S12"
+  },
+  {
+   "f": 4265,
+   "kind": "accent",
+   "id": "cut accent S12"
+  },
+  {
+   "f": 4367,
+   "kind": "notify",
+   "id": "S12 51.0"
+  }
+ ]
+}

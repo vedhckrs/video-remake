@@ -1,0 +1,265 @@
+{
+ "fps": 60,
+ "events": [
+  {
+   "f": 6,
+   "kind": "success",
+   "id": "S01 3"
+  },
+  {
+   "f": 71,
+   "kind": "shutter",
+   "id": "S01 firing"
+  },
+  {
+   "f": 104,
+   "kind": "hit",
+   "id": "S01 thirty"
+  },
+  {
+   "f": 104,
+   "kind": "sub",
+   "id": "sub under hit S01"
+  },
+  {
+   "f": 141,
+   "kind": "glint",
+   "id": "S01 invisible"
+  },
+  {
+   "f": 197,
+   "kind": "whoosh_in",
+   "id": "S01 face."
+  },
+  {
+   "f": 232,
+   "kind": "swish",
+   "id": "dissolve into S02"
+  },
+  {
+   "f": 232,
+   "kind": "accent",
+   "id": "cut accent S02"
+  },
+  {
+   "f": 267,
+   "kind": "notify",
+   "id": "S02 Face"
+  },
+  {
+   "f": 386,
+   "kind": "hit",
+   "id": "S02 darkness."
+  },
+  {
+   "f": 386,
+   "kind": "sub",
+   "id": "sub under hit S02"
+  },
+  {
+   "f": 435,
+   "kind": "swish",
+   "id": "dissolve into S03"
+  },
+  {
+   "f": 435,
+   "kind": "accent",
+   "id": "cut accent S03"
+  },
+  {
+   "f": 486,
+   "kind": "whoosh_in",
+   "id": "S03 throwing"
+  },
+  {
+   "f": 511,
+   "kind": "zip",
+   "id": "S03 net"
+  },
+  {
+   "f": 601,
+   "kind": "swish",
+   "id": "dissolve into S04"
+  },
+  {
+   "f": 601,
+   "kind": "accent",
+   "id": "cut accent S04"
+  },
+  {
+   "f": 949,
+   "kind": "glint",
+   "id": "S04 day"
+  },
+  {
+   "f": 1022,
+   "kind": "swish",
+   "id": "dissolve into S05"
+  },
+  {
+   "f": 1022,
+   "kind": "accent",
+   "id": "cut accent S05"
+  },
+  {
+   "f": 1101,
+   "kind": "shutter",
+   "id": "S05 fires"
+  },
+  {
+   "f": 1238,
+   "kind": "pop",
+   "id": "S05 closer,"
+  },
+  {
+   "f": 1376,
+   "kind": "swish",
+   "id": "dissolve into S06"
+  },
+  {
+   "f": 1376,
+   "kind": "accent",
+   "id": "cut accent S06"
+  },
+  {
+   "f": 1450,
+   "kind": "type_run",
+   "id": "S06 reads"
+  },
+  {
+   "f": 1557,
+   "kind": "success",
+   "id": "S06 depth"
+  },
+  {
+   "f": 1609,
+   "kind": "swish",
+   "id": "dissolve into S07"
+  },
+  {
+   "f": 1609,
+   "kind": "accent",
+   "id": "cut accent S07"
+  },
+  {
+   "f": 1659,
+   "kind": "click",
+   "id": "S07 locked"
+  },
+  {
+   "f": 1865,
+   "kind": "zip",
+   "id": "S07 math."
+  },
+  {
+   "f": 1905,
+   "kind": "swish",
+   "id": "dissolve into S08"
+  },
+  {
+   "f": 1905,
+   "kind": "accent",
+   "id": "cut accent S08"
+  },
+  {
+   "f": 2019,
+   "kind": "success",
+   "id": "S08 enrolled."
+  },
+  {
+   "f": 2126,
+   "kind": "swish",
+   "id": "S08 away,"
+  },
+  {
+   "f": 2155,
+   "kind": "hit",
+   "id": "S08 nothing"
+  },
+  {
+   "f": 2155,
+   "kind": "sub",
+   "id": "sub under hit S08"
+  },
+  {
+   "f": 2231,
+   "kind": "swish",
+   "id": "dissolve into S09"
+  },
+  {
+   "f": 2231,
+   "kind": "accent",
+   "id": "cut accent S09"
+  },
+  {
+   "f": 2350,
+   "kind": "hit",
+   "id": "S09 fails."
+  },
+  {
+   "f": 2350,
+   "kind": "sub",
+   "id": "sub under hit S09"
+  },
+  {
+   "f": 2470,
+   "kind": "zip",
+   "id": "S09 random,"
+  },
+  {
+   "f": 2585,
+   "kind": "swish",
+   "id": "dissolve into S10"
+  },
+  {
+   "f": 2585,
+   "kind": "accent",
+   "id": "cut accent S10"
+  },
+  {
+   "f": 2773,
+   "kind": "hit",
+   "id": "S10 million."
+  },
+  {
+   "f": 2773,
+   "kind": "sub",
+   "id": "sub under hit S10"
+  },
+  {
+   "f": 2896,
+   "kind": "success",
+   "id": "S10 open."
+  },
+  {
+   "f": 2936,
+   "kind": "swish",
+   "id": "dissolve into S11"
+  },
+  {
+   "f": 2936,
+   "kind": "accent",
+   "id": "cut accent S11"
+  },
+  {
+   "f": 3005,
+   "kind": "success",
+   "id": "S11 unlocks"
+  },
+  {
+   "f": 3182,
+   "kind": "swish",
+   "id": "dissolve into S12"
+  },
+  {
+   "f": 3182,
+   "kind": "accent",
+   "id": "cut accent S12"
+  },
+  {
+   "f": 3192,
+   "kind": "notify",
+   "id": "S12 Follow"
+  }
+ ]
+}

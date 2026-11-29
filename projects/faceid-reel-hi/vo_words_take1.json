@@ -1,0 +1,1055 @@
+{
+  "text": "Abhi is moment, aapka phone aapke face par thirty thousand se zyada invisible infrared dots fire kar raha hai. Isi tarah Face ID aapko recognise karta hai, total darkness mein bhi. Simple bolu toh, aapke face par light ka ek net throw hota hai. First, flood illuminator aapke face ko infrared light se wash karta hai. Aapki eyes ke liye invisible, but sensor ke liye full daylight. Phir dot projector pattern fire karta hai. Jahan skin closer hai, wahan dots different spot par land karte hain. Infrared camera har shift read karta hai, aur ek 3D depth map build karta hai. Ye data jaata hai Secure Enclave mein, ek locked vault, jahan neural network map ko math mein convert karta hai. Ye math aapke enrolled face se match hota hai. Images delete ho jaati hain, aur data kabhi phone se bahar nahi jaata. Printed photo mein depth hi nahi hoti, toh wo fail. Aur har phone ka dot pattern random hai, har device ke liye unique. Random stranger unlock kar le, iske chances? One in a million se bhi kam. Aur aapki eyes open honi chahiye. Toh next time phone dark mein unlock ho, samajh lena, thirty thousand dots ne hello bola. Aise hi tech breakdowns ke liye, follow karo.",
+  "words": [
+    {
+      "w": "Abhi",
+      "start": 0.0,
+      "end": 0.337
+    },
+    {
+      "w": "is",
+      "start": 0.395,
+      "end": 0.476
+    },
+    {
+      "w": "moment,",
+      "start": 0.557,
+      "end": 1.091
+    },
+    {
+      "w": "aapka",
+      "start": 1.509,
+      "end": 1.858
+    },
+    {
+      "w": "phone",
+      "start": 1.892,
+      "end": 2.218
+    },
+    {
+      "w": "aapke",
+      "start": 2.264,
+      "end": 2.577
+    },
+    {
+      "w": "face",
+      "start": 2.647,
+      "end": 2.926
+    },
+    {
+      "w": "par",
+      "start": 2.972,
+      "end": 3.135
+    },
+    {
+      "w": "thirty",
+      "start": 3.228,
+      "end": 3.483
+    },
+    {
+      "w": "thousand",
+      "start": 3.529,
+      "end": 3.855
+    },
+    {
+      "w": "se",
+      "start": 3.913,
+      "end": 4.122
+    },
+    {
+      "w": "zyada",
+      "start": 4.435,
+      "end": 4.888
+    },
+    {
+      "w": "invisible",
+      "start": 4.957,
+      "end": 5.445
+    },
+    {
+      "w": "infrared",
+      "start": 5.492,
+      "end": 6.014
+    },
+    {
+      "w": "dots",
+      "start": 6.095,
+      "end": 6.397
+    },
+    {
+      "w": "fire",
+      "start": 6.513,
+      "end": 6.769
+    },
+    {
+      "w": "kar",
+      "start": 6.803,
+      "end": 6.943
+    },
+    {
+      "w": "raha",
+      "start": 7.012,
+      "end": 7.163
+    },
+    {
+      "w": "hai.",
+      "start": 7.245,
+      "end": 7.593
+    },
+    {
+      "w": "Isi",
+      "start": 8.081,
+      "end": 8.313
+    },
+    {
+      "w": "tarah",
+      "start": 8.371,
+      "end": 8.591
+    },
+    {
+      "w": "Face",
+      "start": 8.638,
+      "end": 8.928
+    },
+    {
+      "w": "ID",
+      "start": 8.998,
+      "end": 9.23
+    },
+    {
+      "w": "aapko",
+      "start": 9.346,
+      "end": 9.567
+    },
+    {
+      "w": "recognise",
+      "start": 9.613,
+      "end": 10.043
+    },
+    {
+      "w": "karta",
+      "start": 10.077,
+      "end": 10.344
+    },
+    {
+      "w": "hai,",
+      "start": 10.368,
+      "end": 10.635
+    },
+    {
+      "w": "total",
+      "start": 10.797,
+      "end": 11.134
+    },
+    {
+      "w": "darkness",
+      "start": 11.192,
+      "end": 11.529
+    },
+    {
+      "w": "mein",
+      "start": 11.564,
+      "end": 11.668
+    },
+    {
+      "w": "bhi.",
+      "start": 11.703,
+      "end": 12.005
+    },
+    {
+      "w": "Simple",
+      "start": 12.783,
+      "end": 13.108
+    },
+    {
+      "w": "bolu",
+      "start": 13.131,
+      "end": 13.34
+    },
+    {
+      "w": "toh,",
+      "start": 13.375,
+      "end": 13.723
+    },
+    {
+      "w": "aapke",
+      "start": 13.99,
+      "end": 14.28
+    },
+    {
+      "w": "face",
+      "start": 14.338,
+      "end": 14.594
+    },
+    {
+      "w": "par",
+      "start": 14.629,
+      "end": 14.768
+    },
+    {
+      "w": "light",
+      "start": 14.861,
+      "end": 15.058
+    },
+    {
+      "w": "ka",
+      "start": 15.116,
+      "end": 15.244
+    },
+    {
+      "w": "ek",
+      "start": 15.325,
+      "end": 15.476
+    },
+    {
+      "w": "net",
+      "start": 15.534,
+      "end": 15.685
+    },
+    {
+      "w": "throw",
+      "start": 15.732,
+      "end": 15.952
+    },
+    {
+      "w": "hota",
+      "start": 15.975,
+      "end": 16.242
+    },
+    {
+      "w": "hai.",
+      "start": 16.277,
+      "end": 16.579
+    },
+    {
+      "w": "First,",
+      "start": 17.241,
+      "end": 17.821
+    },
+    {
+      "w": "flood",
+      "start": 17.961,
+      "end": 18.239
+    },
+    {
+      "w": "illuminator",
+      "start": 18.286,
+      "end": 18.831
+    },
+    {
+      "w": "aapke",
+      "start": 18.913,
+      "end": 19.168
+    },
+    {
+      "w": "face",
+      "start": 19.226,
+      "end": 19.493
+    },
+    {
+      "w": "ko",
+      "start": 19.528,
+      "end": 19.632
+    },
+    {
+      "w": "infrared",
+      "start": 19.702,
+      "end": 20.225
+    },
+    {
+      "w": "light",
+      "start": 20.306,
+      "end": 20.503
+    },
+    {
+      "w": "se",
+      "start": 20.538,
+      "end": 20.608
+    },
+    {
+      "w": "wash",
+      "start": 20.654,
+      "end": 20.852
+    },
+    {
+      "w": "karta",
+      "start": 20.886,
+      "end": 21.142
+    },
+    {
+      "w": "hai.",
+      "start": 21.177,
+      "end": 21.478
+    },
+    {
+      "w": "Aapki",
+      "start": 21.896,
+      "end": 22.233
+    },
+    {
+      "w": "eyes",
+      "start": 22.314,
+      "end": 22.523
+    },
+    {
+      "w": "ke",
+      "start": 22.581,
+      "end": 22.639
+    },
+    {
+      "w": "liye",
+      "start": 22.686,
+      "end": 22.825
+    },
+    {
+      "w": "invisible,",
+      "start": 22.872,
+      "end": 23.545
+    },
+    {
+      "w": "but",
+      "start": 23.777,
+      "end": 23.94
+    },
+    {
+      "w": "sensor",
+      "start": 24.009,
+      "end": 24.358
+    },
+    {
+      "w": "ke",
+      "start": 24.404,
+      "end": 24.474
+    },
+    {
+      "w": "liye",
+      "start": 24.52,
+      "end": 24.683
+    },
+    {
+      "w": "full",
+      "start": 24.741,
+      "end": 24.938
+    },
+    {
+      "w": "daylight.",
+      "start": 24.996,
+      "end": 25.565
+    },
+    {
+      "w": "Phir",
+      "start": 25.797,
+      "end": 25.995
+    },
+    {
+      "w": "dot",
+      "start": 26.064,
+      "end": 26.273
+    },
+    {
+      "w": "projector",
+      "start": 26.32,
+      "end": 26.715
+    },
+    {
+      "w": "pattern",
+      "start": 26.773,
+      "end": 27.04
+    },
+    {
+      "w": "fire",
+      "start": 27.098,
+      "end": 27.307
+    },
+    {
+      "w": "karta",
+      "start": 27.33,
+      "end": 27.597
+    },
+    {
+      "w": "hai.",
+      "start": 27.632,
+      "end": 27.957
+    },
+    {
+      "w": "Jahan",
+      "start": 29.013,
+      "end": 29.315
+    },
+    {
+      "w": "skin",
+      "start": 29.362,
+      "end": 29.571
+    },
+    {
+      "w": "closer",
+      "start": 29.617,
+      "end": 29.931
+    },
+    {
+      "w": "hai,",
+      "start": 30.0,
+      "end": 30.29
+    },
+    {
+      "w": "wahan",
+      "start": 30.407,
+      "end": 30.697
+    },
+    {
+      "w": "dots",
+      "start": 30.767,
+      "end": 31.034
+    },
+    {
+      "w": "different",
+      "start": 31.103,
+      "end": 31.417
+    },
+    {
+      "w": "spot",
+      "start": 31.44,
+      "end": 31.707
+    },
+    {
+      "w": "par",
+      "start": 31.754,
+      "end": 31.846
+    },
+    {
+      "w": "land",
+      "start": 31.904,
+      "end": 32.055
+    },
+    {
+      "w": "karte",
+      "start": 32.102,
+      "end": 32.311
+    },
+    {
+      "w": "hain.",
+      "start": 32.334,
+      "end": 32.589
+    },
+    {
+      "w": "Infrared",
+      "start": 33.495,
+      "end": 34.029
+    },
+    {
+      "w": "camera",
+      "start": 34.064,
+      "end": 34.377
+    },
+    {
+      "w": "har",
+      "start": 34.412,
+      "end": 34.528
+    },
+    {
+      "w": "shift",
+      "start": 34.586,
+      "end": 34.853
+    },
+    {
+      "w": "read",
+      "start": 34.9,
+      "end": 35.028
+    },
+    {
+      "w": "karta",
+      "start": 35.074,
+      "end": 35.329
+    },
+    {
+      "w": "hai,",
+      "start": 35.364,
+      "end": 35.62
+    },
+    {
+      "w": "aur",
+      "start": 35.782,
+      "end": 35.956
+    },
+    {
+      "w": "ek",
+      "start": 36.003,
+      "end": 36.072
+    },
+    {
+      "w": "3D",
+      "start": 36.154,
+      "end": 36.409
+    },
+    {
+      "w": "depth",
+      "start": 36.525,
+      "end": 36.746
+    },
+    {
+      "w": "map",
+      "start": 36.781,
+      "end": 36.978
+    },
+    {
+      "w": "build",
+      "start": 37.048,
+      "end": 37.21
+    },
+    {
+      "w": "karta",
+      "start": 37.233,
+      "end": 37.5
+    },
+    {
+      "w": "hai.",
+      "start": 37.535,
+      "end": 37.779
+    },
+    {
+      "w": "Ye",
+      "start": 38.139,
+      "end": 38.278
+    },
+    {
+      "w": "data",
+      "start": 38.325,
+      "end": 38.499
+    },
+    {
+      "w": "jaata",
+      "start": 38.545,
+      "end": 38.789
+    },
+    {
+      "w": "hai",
+      "start": 38.824,
+      "end": 38.894
+    },
+    {
+      "w": "Secure",
+      "start": 38.928,
+      "end": 39.265
+    },
+    {
+      "w": "Enclave",
+      "start": 39.288,
+      "end": 39.613
+    },
+    {
+      "w": "mein,",
+      "start": 39.637,
+      "end": 39.88
+    },
+    {
+      "w": "ek",
+      "start": 40.113,
+      "end": 40.287
+    },
+    {
+      "w": "locked",
+      "start": 40.403,
+      "end": 40.682
+    },
+    {
+      "w": "vault,",
+      "start": 40.728,
+      "end": 41.158
+    },
+    {
+      "w": "jahan",
+      "start": 41.274,
+      "end": 41.564
+    },
+    {
+      "w": "neural",
+      "start": 41.657,
+      "end": 41.901
+    },
+    {
+      "w": "network",
+      "start": 41.947,
+      "end": 42.284
+    },
+    {
+      "w": "map",
+      "start": 42.342,
+      "end": 42.493
+    },
+    {
+      "w": "ko",
+      "start": 42.551,
+      "end": 42.632
+    },
+    {
+      "w": "math",
+      "start": 42.702,
+      "end": 42.899
+    },
+    {
+      "w": "mein",
+      "start": 42.922,
+      "end": 43.038
+    },
+    {
+      "w": "convert",
+      "start": 43.085,
+      "end": 43.387
+    },
+    {
+      "w": "karta",
+      "start": 43.433,
+      "end": 43.654
+    },
+    {
+      "w": "hai.",
+      "start": 43.689,
+      "end": 43.933
+    },
+    {
+      "w": "Ye",
+      "start": 44.351,
+      "end": 44.548
+    },
+    {
+      "w": "math",
+      "start": 44.629,
+      "end": 44.896
+    },
+    {
+      "w": "aapke",
+      "start": 44.943,
+      "end": 45.268
+    },
+    {
+      "w": "enrolled",
+      "start": 45.337,
+      "end": 45.779
+    },
+    {
+      "w": "face",
+      "start": 45.837,
+      "end": 46.092
+    },
+    {
+      "w": "se",
+      "start": 46.115,
+      "end": 46.173
+    },
+    {
+      "w": "match",
+      "start": 46.231,
+      "end": 46.44
+    },
+    {
+      "w": "hota",
+      "start": 46.475,
+      "end": 46.696
+    },
+    {
+      "w": "hai.",
+      "start": 46.719,
+      "end": 46.998
+    },
+    {
+      "w": "Images",
+      "start": 47.23,
+      "end": 47.578
+    },
+    {
+      "w": "delete",
+      "start": 47.625,
+      "end": 47.88
+    },
+    {
+      "w": "ho",
+      "start": 47.903,
+      "end": 47.961
+    },
+    {
+      "w": "jaati",
+      "start": 48.031,
+      "end": 48.31
+    },
+    {
+      "w": "hain,",
+      "start": 48.356,
+      "end": 48.635
+    },
+    {
+      "w": "aur",
+      "start": 48.797,
+      "end": 48.96
+    },
+    {
+      "w": "data",
+      "start": 49.041,
+      "end": 49.308
+    },
+    {
+      "w": "kabhi",
+      "start": 49.366,
+      "end": 49.575
+    },
+    {
+      "w": "phone",
+      "start": 49.622,
+      "end": 49.842
+    },
+    {
+      "w": "se",
+      "start": 49.865,
+      "end": 49.935
+    },
+    {
+      "w": "bahar",
+      "start": 49.981,
+      "end": 50.225
+    },
+    {
+      "w": "nahi",
+      "start": 50.307,
+      "end": 50.399
+    },
+    {
+      "w": "jaata.",
+      "start": 50.457,
+      "end": 50.887
+    },
+    {
+      "w": "Printed",
+      "start": 51.549,
+      "end": 51.909
+    },
+    {
+      "w": "photo",
+      "start": 51.932,
+      "end": 52.152
+    },
+    {
+      "w": "mein",
+      "start": 52.199,
+      "end": 52.303
+    },
+    {
+      "w": "depth",
+      "start": 52.373,
+      "end": 52.617
+    },
+    {
+      "w": "hi",
+      "start": 52.64,
+      "end": 52.721
+    },
+    {
+      "w": "nahi",
+      "start": 52.779,
+      "end": 52.954
+    },
+    {
+      "w": "hoti,",
+      "start": 52.977,
+      "end": 53.383
+    },
+    {
+      "w": "toh",
+      "start": 53.499,
+      "end": 53.685
+    },
+    {
+      "w": "wo",
+      "start": 53.72,
+      "end": 53.894
+    },
+    {
+      "w": "fail.",
+      "start": 53.964,
+      "end": 54.37
+    },
+    {
+      "w": "Aur",
+      "start": 55.148,
+      "end": 55.334
+    },
+    {
+      "w": "har",
+      "start": 55.392,
+      "end": 55.519
+    },
+    {
+      "w": "phone",
+      "start": 55.566,
+      "end": 55.786
+    },
+    {
+      "w": "ka",
+      "start": 55.81,
+      "end": 55.891
+    },
+    {
+      "w": "dot",
+      "start": 55.937,
+      "end": 56.123
+    },
+    {
+      "w": "pattern",
+      "start": 56.17,
+      "end": 56.425
+    },
+    {
+      "w": "random",
+      "start": 56.506,
+      "end": 56.785
+    },
+    {
+      "w": "hai,",
+      "start": 56.855,
+      "end": 57.133
+    },
+    {
+      "w": "har",
+      "start": 57.365,
+      "end": 57.505
+    },
+    {
+      "w": "device",
+      "start": 57.574,
+      "end": 57.888
+    },
+    {
+      "w": "ke",
+      "start": 57.911,
+      "end": 57.981
+    },
+    {
+      "w": "liye",
+      "start": 58.027,
+      "end": 58.178
+    },
+    {
+      "w": "unique.",
+      "start": 58.294,
+      "end": 58.712
+    },
+    {
+      "w": "Random",
+      "start": 58.944,
+      "end": 59.269
+    },
+    {
+      "w": "stranger",
+      "start": 59.316,
+      "end": 59.676
+    },
+    {
+      "w": "unlock",
+      "start": 59.745,
+      "end": 60.036
+    },
+    {
+      "w": "kar",
+      "start": 60.059,
+      "end": 60.175
+    },
+    {
+      "w": "le,",
+      "start": 60.221,
+      "end": 60.512
+    },
+    {
+      "w": "iske",
+      "start": 60.628,
+      "end": 60.86
+    },
+    {
+      "w": "chances?",
+      "start": 60.906,
+      "end": 61.603
+    },
+    {
+      "w": "One",
+      "start": 62.509,
+      "end": 62.787
+    },
+    {
+      "w": "in",
+      "start": 62.834,
+      "end": 62.903
+    },
+    {
+      "w": "a",
+      "start": 62.938,
+      "end": 62.961
+    },
+    {
+      "w": "million",
+      "start": 63.008,
+      "end": 63.275
+    },
+    {
+      "w": "se",
+      "start": 63.321,
+      "end": 63.414
+    },
+    {
+      "w": "bhi",
+      "start": 63.461,
+      "end": 64.192
+    },
+    {
+      "w": "kam.",
+      "start": 64.238,
+      "end": 64.552
+    },
+    {
+      "w": "Aur",
+      "start": 65.33,
+      "end": 65.469
+    },
+    {
+      "w": "aapki",
+      "start": 65.504,
+      "end": 65.759
+    },
+    {
+      "w": "eyes",
+      "start": 65.829,
+      "end": 66.038
+    },
+    {
+      "w": "open",
+      "start": 66.119,
+      "end": 66.34
+    },
+    {
+      "w": "honi",
+      "start": 66.375,
+      "end": 66.537
+    },
+    {
+      "w": "chahiye.",
+      "start": 66.584,
+      "end": 67.025
+    },
+    {
+      "w": "Toh",
+      "start": 67.222,
+      "end": 67.373
+    },
+    {
+      "w": "next",
+      "start": 67.408,
+      "end": 67.605
+    },
+    {
+      "w": "time",
+      "start": 67.629,
+      "end": 67.826
+    },
+    {
+      "w": "phone",
+      "start": 67.849,
+      "end": 68.081
+    },
+    {
+      "w": "dark",
+      "start": 68.105,
+      "end": 68.302
+    },
+    {
+      "w": "mein",
+      "start": 68.36,
+      "end": 68.465
+    },
+    {
+      "w": "unlock",
+      "start": 68.511,
+      "end": 68.824
+    },
+    {
+      "w": "ho,",
+      "start": 68.859,
+      "end": 69.15
+    },
+    {
+      "w": "samajh",
+      "start": 69.289,
+      "end": 69.591
+    },
+    {
+      "w": "lena,",
+      "start": 69.637,
+      "end": 69.951
+    },
+    {
+      "w": "thirty",
+      "start": 70.067,
+      "end": 70.357
+    },
+    {
+      "w": "thousand",
+      "start": 70.392,
+      "end": 70.659
+    },
+    {
+      "w": "dots",
+      "start": 70.705,
+      "end": 70.914
+    },
+    {
+      "w": "ne",
+      "start": 70.972,
+      "end": 71.03
+    },
+    {
+      "w": "hello",
+      "start": 71.065,
+      "end": 71.228
+    },
+    {
+      "w": "bola.",
+      "start": 71.263,
+      "end": 71.692
+    },
+    {
+      "w": "Aise",
+      "start": 72.273,
+      "end": 72.563
+    },
+    {
+      "w": "hi",
+      "start": 72.586,
+      "end": 72.656
+    },
+    {
+      "w": "tech",
+      "start": 72.714,
+      "end": 72.876
+    },
+    {
+      "w": "breakdowns",
+      "start": 72.9,
+      "end": 73.352
+    },
+    {
+      "w": "ke",
+      "start": 73.399,
+      "end": 73.445
+    },
+    {
+      "w": "liye,",
+      "start": 73.492,
+      "end": 73.654
+    },
+    {
+      "w": "follow",
+      "start": 73.689,
+      "end": 73.91
+    },
+    {
+      "w": "karo.",
+      "start": 73.933,
+      "end": 74.444
+    }
+  ]
+}

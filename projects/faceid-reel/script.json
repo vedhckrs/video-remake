@@ -1,0 +1,295 @@
+{
+  "id": "faceid-reel",
+  "title": "How Face ID sees your face in the dark",
+  "style": "explainer",
+  "handle": null,
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60
+  },
+  "voice": {
+    "name": "Liam",
+    "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+    "model": "eleven_multilingual_v2",
+    "stability": 0.4,
+    "similarity": 0.8,
+    "style": 0.35,
+    "speed": 1.15
+  },
+  "music": {
+    "key": "D major"
+  },
+  "facts_checked_2026_11_29": {
+    "dots": "Apple newsroom, 12 Sep 2017 (iPhone X): 'Face ID projects more than 30,000 invisible IR dots'. Apple support 102381 today says 'thousands of invisible dots' - voice says 'over thirty thousand' as the iPhone X launch figure.",
+    "truedepth": "Same release: TrueDepth = dot projector + infrared camera + flood illuminator. Apple support 102381: captures an infrared image and a depth map; works 'even in total darkness' (security guide, facial matching).",
+    "random_pattern": "Apple Platform Security, biometric security: 'projects a device-specific random pattern' to counter digital and physical spoofs.",
+    "secure_enclave": "Support 102381: part of the neural engine, protected within the Secure Enclave, turns the depth map + IR image into a mathematical representation. Security guide: face images discarded after the representation is calculated; data never leaves the device, not sent to Apple, not in backups.",
+    "photos": "Support 102381: Face ID always requires depth information, which isn't found in print or 2D photos; anti-spoofing neural networks against masks.",
+    "odds": "Support 102381: less than 1 in 1,000,000 for a random person (single enrolled appearance); higher for twins, siblings and children under 13.",
+    "attention": "Support 102381: attention-aware, recognises if your eyes are open."
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "section": "hook",
+      "bg": "dark",
+      "text": "Right now, your phone is firing over thirty thousand invisible dots at your face.",
+      "keywords": {
+        "thirty": "select",
+        "invisible": "bold"
+      },
+      "hits": [
+        {
+          "frame": 3,
+          "sfx": "success"
+        },
+        {
+          "frame": 12,
+          "sfx": "riser"
+        },
+        {
+          "word": "firing",
+          "sfx": "shutter"
+        },
+        {
+          "word": "thirty",
+          "sfx": "hit"
+        },
+        {
+          "word": "invisible",
+          "sfx": "glint"
+        },
+        {
+          "word": "face.",
+          "sfx": "whoosh_in"
+        }
+      ],
+      "visual": "v2 hook (Ved 29 Nov: microscopic camera-module shot + rewind): opens on the payoff (phone unlocks on the dot-covered face), a VHS REWIND scrubs backward while one log-depth dive enters the camera cut-out, a microscopic macro of the dot projector fires on 'firing', counter to 30,000, then one pull-back to the dot-wrapped face (S02 framing)."
+    },
+    {
+      "id": "S02",
+      "section": "promise",
+      "bg": "dark",
+      "text": "That's how Face ID knows it's you, even in total darkness.",
+      "keywords": {
+        "Face ID": "select",
+        "darkness.": "bold"
+      },
+      "hits": [
+        {
+          "word": "Face",
+          "sfx": "notify"
+        },
+        {
+          "word": "darkness.",
+          "sfx": "hit"
+        }
+      ],
+      "visual": "Lock screen padlock springs open on 'knows it's you' (success tick); on 'darkness' every light in the room world switches off, the face stays lit only in the IR view."
+    },
+    {
+      "id": "S03",
+      "section": "analogy",
+      "bg": "dark",
+      "text": "Think of it like throwing a net of light over your face.",
+      "keywords": {
+        "net": "select"
+      },
+      "hits": [
+        {
+          "word": "throwing",
+          "sfx": "whoosh_in"
+        },
+        {
+          "word": "net",
+          "sfx": "zip"
+        }
+      ],
+      "visual": "A glowing grid net flies in flat, then drapes over the face and bends around nose, cheeks and eyes (the hook object returns as the net)."
+    },
+    {
+      "id": "S04",
+      "section": "mechanism",
+      "bg": "dark",
+      "text": "First, a flood illuminator washes your face in infrared light. Invisible to you. Bright as day to the sensor.",
+      "keywords": {
+        "flood": "select",
+        "infrared": "bold"
+      },
+      "hits": [
+        {
+          "word": "flood",
+          "sfx": "riser"
+        },
+        {
+          "word": "day",
+          "sfx": "glint"
+        }
+      ],
+      "visual": "NanoZoom into the notch: the TrueDepth module as a 2.5D cut-away with three labelled parts; the flood illuminator pulses a soft IR wash; split view 'your eye' (black) vs 'sensor' (bright IR portrait)."
+    },
+    {
+      "id": "S05",
+      "section": "mechanism",
+      "bg": "dark",
+      "text": "Then the dot projector fires the pattern. Wherever your skin is closer, the dots land in a different spot.",
+      "keywords": {
+        "dot projector": "select",
+        "closer,": "bold"
+      },
+      "hits": [
+        {
+          "word": "fires",
+          "sfx": "shutter"
+        },
+        {
+          "word": "closer,",
+          "sfx": "pop"
+        }
+      ],
+      "visual": "Side view: dots fly from the projector to a face profile; dots hitting the nose tip land shifted versus dots on the cheek; tiny arrows show each shift."
+    },
+    {
+      "id": "S06",
+      "section": "mechanism",
+      "bg": "dark",
+      "text": "An infrared camera reads every shift and builds a 3D depth map.",
+      "keywords": {
+        "depth map.": "select"
+      },
+      "hits": [
+        {
+          "word": "reads",
+          "sfx": "type_run"
+        },
+        {
+          "word": "depth",
+          "sfx": "success"
+        }
+      ],
+      "visual": "The dot cloud lifts into a rotating 3D height map of the face, coloured near-to-far; a scan line sweeps it."
+    },
+    {
+      "id": "S07",
+      "section": "mechanism",
+      "bg": "dark",
+      "text": "Inside a locked vault called the Secure Enclave, a neural network turns that map into math.",
+      "keywords": {
+        "Secure Enclave,": "select",
+        "math.": "bold"
+      },
+      "hits": [
+        {
+          "word": "locked",
+          "sfx": "click"
+        },
+        {
+          "word": "math.",
+          "sfx": "zip"
+        }
+      ],
+      "visual": "Portal zoom into the chip: a vault door labelled Secure Enclave closes; inside, a neural-net graph lights layer by layer and the depth map collapses into a column of numbers."
+    },
+    {
+      "id": "S08",
+      "section": "mechanism",
+      "bg": "dark",
+      "text": "It checks that math against the face you enrolled. The images are thrown away, and nothing leaves your phone.",
+      "keywords": {
+        "enrolled.": "select",
+        "nothing": "bold"
+      },
+      "hits": [
+        {
+          "word": "enrolled.",
+          "sfx": "success"
+        },
+        {
+          "word": "away,",
+          "sfx": "swish"
+        },
+        {
+          "word": "nothing",
+          "sfx": "hit"
+        }
+      ],
+      "visual": "Two number columns slide together and match line by line (green ticks); the IR photo crumples into a bin; a generic cloud icon is struck out - the data stays inside the phone outline."
+    },
+    {
+      "id": "S09",
+      "section": "caveat",
+      "bg": "dark",
+      "text": "A printed photo has no depth, so it fails. And your phone's dot pattern is random, unique to that device.",
+      "keywords": {
+        "no depth,": "select",
+        "random,": "bold"
+      },
+      "hits": [
+        {
+          "word": "fails.",
+          "sfx": "hit"
+        },
+        {
+          "word": "random,",
+          "sfx": "zip"
+        }
+      ],
+      "visual": "A flat printed photo held up: the dots land in a perfectly flat grid, red X stamp; then two phones side by side project two different random dot patterns."
+    },
+    {
+      "id": "S10",
+      "section": "proof",
+      "bg": "dark",
+      "text": "The odds a random stranger unlocks it? Less than one in a million. Your eyes even have to be open.",
+      "keywords": {
+        "million.": "select",
+        "open.": "bold"
+      },
+      "hits": [
+        {
+          "word": "million.",
+          "sfx": "hit"
+        },
+        {
+          "word": "open.",
+          "sfx": "success"
+        }
+      ],
+      "visual": "A crowd of tiny face icons ripples out to fill the frame (counter to 1,000,000), one lone icon glows red; then a close-up eye opens and the lock clicks open only when it does."
+    },
+    {
+      "id": "S11",
+      "section": "payoff",
+      "bg": "dark",
+      "text": "So next time your phone unlocks in the dark, thirty thousand dots just said hello.",
+      "keywords": {
+        "thirty thousand": "select",
+        "hello.": "bold"
+      },
+      "hits": [
+        {
+          "word": "unlocks",
+          "sfx": "success"
+        }
+      ],
+      "visual": "Pull back to the opening phone in a dark room; it unlocks, the dot cloud shimmers once across the face and fades - mirror of the hook frame for a seamless loop."
+    },
+    {
+      "id": "S12",
+      "section": "cta",
+      "bg": "dark",
+      "text": "Follow for the next one.",
+      "keywords": {
+        "Follow": "bold"
+      },
+      "hits": [
+        {
+          "word": "Follow",
+          "sfx": "notify"
+        }
+      ],
+      "visual": "Social CTA card (no handle) over the fading dot field."
+    }
+  ]
+}

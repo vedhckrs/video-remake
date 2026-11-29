@@ -1,0 +1,545 @@
+{
+  "fps": 60,
+  "cues": [
+    {
+      "t": 0.1,
+      "role": "success",
+      "file": "success_1.wav",
+      "at": "onset",
+      "why": "S01 3",
+      "db": -10.52,
+      "pan": 0.381,
+      "rate": 1.03
+    },
+    {
+      "t": 0.4,
+      "role": "riser",
+      "file": "riser_1.wav",
+      "at": "onset",
+      "why": "S01 12",
+      "db": -14.59,
+      "pan": -0.119,
+      "rate": 1.03
+    },
+    {
+      "t": 1.1833,
+      "role": "shutter",
+      "file": "shutter_1.wav",
+      "at": "onset",
+      "why": "S01 firing",
+      "db": -11.55,
+      "pan": -0.119,
+      "rate": 1.03
+    },
+    {
+      "t": 1.7333,
+      "role": "hit",
+      "file": "hit_1.wav",
+      "at": "onset",
+      "why": "S01 thirty",
+      "db": -5.81,
+      "pan": -0.119,
+      "rate": 1.03
+    },
+    {
+      "t": 1.7333,
+      "role": "sub",
+      "file": "sub_1.wav",
+      "at": "onset",
+      "why": "sub under hit S01",
+      "db": -13.58,
+      "pan": -0.119,
+      "rate": 1.03
+    },
+    {
+      "t": 2.35,
+      "role": "glint",
+      "file": "glint_1.wav",
+      "at": "onset",
+      "why": "S01 invisible",
+      "db": -15.91,
+      "pan": 0.381,
+      "rate": 1.03
+    },
+    {
+      "t": 3.2833,
+      "role": "whoosh_in",
+      "file": "whoosh_in_1.wav",
+      "at": "onset",
+      "why": "S01 face.",
+      "db": -8.28,
+      "pan": -0.119,
+      "rate": 1.03
+    },
+    {
+      "t": 3.8667,
+      "role": "swish",
+      "file": "swish_1.wav",
+      "at": "peak",
+      "why": "dissolve into S02",
+      "db": -9.37,
+      "pan": -0.119,
+      "rate": 1.03
+    },
+    {
+      "t": 3.8667,
+      "role": "accent",
+      "file": "accent_1.wav",
+      "at": "onset",
+      "why": "cut accent S02",
+      "db": -14.52,
+      "pan": 0.381,
+      "rate": 1.03
+    },
+    {
+      "t": 4.45,
+      "role": "notify",
+      "file": "notify_1.wav",
+      "at": "onset",
+      "why": "S02 Face",
+      "db": -7.33,
+      "pan": -0.119,
+      "rate": 1.03
+    },
+    {
+      "t": 6.4333,
+      "role": "hit",
+      "file": "hit_2.wav",
+      "at": "onset",
+      "why": "S02 darkness.",
+      "db": -5.34,
+      "pan": 0.073,
+      "rate": 0.962
+    },
+    {
+      "t": 6.4333,
+      "role": "sub",
+      "file": "sub_2.wav",
+      "at": "onset",
+      "why": "sub under hit S02",
+      "db": -13.75,
+      "pan": 0.073,
+      "rate": 0.962
+    },
+    {
+      "t": 7.25,
+      "role": "swish",
+      "file": "swish_2.wav",
+      "at": "peak",
+      "why": "dissolve into S03",
+      "db": -10.64,
+      "pan": 0.073,
+      "rate": 0.962
+    },
+    {
+      "t": 7.25,
+      "role": "accent",
+      "file": "accent_2.wav",
+      "at": "onset",
+      "why": "cut accent S03",
+      "db": -14.49,
+      "pan": -0.573,
+      "rate": 0.962
+    },
+    {
+      "t": 8.1,
+      "role": "whoosh_in",
+      "file": "whoosh_in_2.wav",
+      "at": "onset",
+      "why": "S03 throwing",
+      "db": -9.62,
+      "pan": 0.073,
+      "rate": 0.962
+    },
+    {
+      "t": 8.5167,
+      "role": "zip",
+      "file": "zip_1.wav",
+      "at": "onset",
+      "why": "S03 net",
+      "db": -14.5,
+      "pan": 0.381,
+      "rate": 1.03
+    },
+    {
+      "t": 10.0167,
+      "role": "swish",
+      "file": "swish_3.wav",
+      "at": "peak",
+      "why": "dissolve into S04",
+      "db": -9.41,
+      "pan": -0.107,
+      "rate": 0.987
+    },
+    {
+      "t": 10.0167,
+      "role": "accent",
+      "file": "accent_3.wav",
+      "at": "onset",
+      "why": "cut accent S04",
+      "db": -14.76,
+      "pan": 0.393,
+      "rate": 0.987
+    },
+    {
+      "t": 11.15,
+      "role": "riser",
+      "file": "riser_2.wav",
+      "at": "onset",
+      "why": "S04 flood",
+      "db": -14.65,
+      "pan": 0.073,
+      "rate": 0.962
+    },
+    {
+      "t": 15.8167,
+      "role": "glint",
+      "file": "glint_2.wav",
+      "at": "onset",
+      "why": "S04 day",
+      "db": -15.34,
+      "pan": -0.573,
+      "rate": 0.962
+    },
+    {
+      "t": 17.0333,
+      "role": "swish",
+      "file": "swish_4.wav",
+      "at": "peak",
+      "why": "dissolve into S05",
+      "db": -9.78,
+      "pan": -0.037,
+      "rate": 0.951
+    },
+    {
+      "t": 17.0333,
+      "role": "accent",
+      "file": "accent_1.wav",
+      "at": "onset",
+      "why": "cut accent S05",
+      "db": -14.33,
+      "pan": -0.463,
+      "rate": 0.951
+    },
+    {
+      "t": 18.35,
+      "role": "shutter",
+      "file": "shutter_1.wav",
+      "at": "onset",
+      "why": "S05 fires",
+      "db": -11.54,
+      "pan": 0.073,
+      "rate": 0.962
+    },
+    {
+      "t": 20.6333,
+      "role": "pop",
+      "file": "pop_1.wav",
+      "at": "onset",
+      "why": "S05 closer,",
+      "db": -9.47,
+      "pan": 0.381,
+      "rate": 1.03
+    },
+    {
+      "t": 22.9333,
+      "role": "swish",
+      "file": "swish_1.wav",
+      "at": "peak",
+      "why": "dissolve into S06",
+      "db": -10.64,
+      "pan": -0.044,
+      "rate": 1.016
+    },
+    {
+      "t": 22.9333,
+      "role": "accent",
+      "file": "accent_2.wav",
+      "at": "onset",
+      "why": "cut accent S06",
+      "db": -14.85,
+      "pan": 0.456,
+      "rate": 1.016
+    },
+    {
+      "t": 24.1667,
+      "role": "type_run",
+      "file": "type_run_1.wav",
+      "at": "onset",
+      "why": "S06 reads",
+      "db": -18.87,
+      "pan": -0.119,
+      "rate": 1.03
+    },
+    {
+      "t": 25.95,
+      "role": "success",
+      "file": "success_2.wav",
+      "at": "onset",
+      "why": "S06 depth",
+      "db": -10.94,
+      "pan": -0.573,
+      "rate": 0.962
+    },
+    {
+      "t": 26.8167,
+      "role": "swish",
+      "file": "swish_2.wav",
+      "at": "peak",
+      "why": "dissolve into S07",
+      "db": -10.58,
+      "pan": -0.053,
+      "rate": 1.023
+    },
+    {
+      "t": 26.8167,
+      "role": "accent",
+      "file": "accent_3.wav",
+      "at": "onset",
+      "why": "cut accent S07",
+      "db": -14.7,
+      "pan": -0.447,
+      "rate": 1.023
+    },
+    {
+      "t": 27.65,
+      "role": "click",
+      "file": "click_1.wav",
+      "at": "onset",
+      "why": "S07 locked",
+      "db": -12.31,
+      "pan": 0.381,
+      "rate": 1.03
+    },
+    {
+      "t": 31.0833,
+      "role": "zip",
+      "file": "zip_2.wav",
+      "at": "onset",
+      "why": "S07 math.",
+      "db": -15.09,
+      "pan": -0.573,
+      "rate": 0.962
+    },
+    {
+      "t": 31.75,
+      "role": "swish",
+      "file": "swish_3.wav",
+      "at": "peak",
+      "why": "dissolve into S08",
+      "db": -9.51,
+      "pan": 0.091,
+      "rate": 0.957
+    },
+    {
+      "t": 31.75,
+      "role": "accent",
+      "file": "accent_1.wav",
+      "at": "onset",
+      "why": "cut accent S08",
+      "db": -14.29,
+      "pan": 0.591,
+      "rate": 0.957
+    },
+    {
+      "t": 33.65,
+      "role": "success",
+      "file": "success_3.wav",
+      "at": "onset",
+      "why": "S08 enrolled.",
+      "db": -11.45,
+      "pan": 0.393,
+      "rate": 0.987
+    },
+    {
+      "t": 35.4333,
+      "role": "swish",
+      "file": "swish_4.wav",
+      "at": "onset",
+      "why": "S08 away,",
+      "db": -9.51,
+      "pan": 0.124,
+      "rate": 1.041
+    },
+    {
+      "t": 35.9167,
+      "role": "hit",
+      "file": "hit_1.wav",
+      "at": "onset",
+      "why": "S08 nothing",
+      "db": -5.39,
+      "pan": -0.107,
+      "rate": 0.987
+    },
+    {
+      "t": 35.9167,
+      "role": "sub",
+      "file": "sub_1.wav",
+      "at": "onset",
+      "why": "sub under hit S08",
+      "db": -13.88,
+      "pan": -0.107,
+      "rate": 0.987
+    },
+    {
+      "t": 37.1833,
+      "role": "swish",
+      "file": "swish_1.wav",
+      "at": "peak",
+      "why": "dissolve into S09",
+      "db": -10.72,
+      "pan": 0.125,
+      "rate": 1.013
+    },
+    {
+      "t": 37.1833,
+      "role": "accent",
+      "file": "accent_2.wav",
+      "at": "onset",
+      "why": "cut accent S09",
+      "db": -15.7,
+      "pan": -0.624,
+      "rate": 1.041
+    },
+    {
+      "t": 39.1667,
+      "role": "hit",
+      "file": "hit_2.wav",
+      "at": "onset",
+      "why": "S09 fails.",
+      "db": -6.65,
+      "pan": -0.037,
+      "rate": 0.951
+    },
+    {
+      "t": 39.1667,
+      "role": "sub",
+      "file": "sub_2.wav",
+      "at": "onset",
+      "why": "sub under hit S09",
+      "db": -14.41,
+      "pan": -0.037,
+      "rate": 0.951
+    },
+    {
+      "t": 41.1667,
+      "role": "zip",
+      "file": "zip_1.wav",
+      "at": "onset",
+      "why": "S09 random,",
+      "db": -14.61,
+      "pan": 0.393,
+      "rate": 0.987
+    },
+    {
+      "t": 43.0833,
+      "role": "swish",
+      "file": "swish_2.wav",
+      "at": "peak",
+      "why": "dissolve into S10",
+      "db": -9.69,
+      "pan": -0.06,
+      "rate": 0.986
+    },
+    {
+      "t": 43.0833,
+      "role": "accent",
+      "file": "accent_3.wav",
+      "at": "onset",
+      "why": "cut accent S10",
+      "db": -14.84,
+      "pan": 0.625,
+      "rate": 1.013
+    },
+    {
+      "t": 46.2167,
+      "role": "hit",
+      "file": "hit_1.wav",
+      "at": "onset",
+      "why": "S10 million.",
+      "db": -5.67,
+      "pan": -0.044,
+      "rate": 1.016
+    },
+    {
+      "t": 46.2167,
+      "role": "sub",
+      "file": "sub_1.wav",
+      "at": "onset",
+      "why": "sub under hit S10",
+      "db": -14.05,
+      "pan": -0.044,
+      "rate": 1.016
+    },
+    {
+      "t": 48.2667,
+      "role": "success",
+      "file": "success_1.wav",
+      "at": "onset",
+      "why": "S10 open.",
+      "db": -11.07,
+      "pan": -0.463,
+      "rate": 0.951
+    },
+    {
+      "t": 48.9333,
+      "role": "swish",
+      "file": "swish_3.wav",
+      "at": "peak",
+      "why": "dissolve into S11",
+      "db": -9.44,
+      "pan": 0.122,
+      "rate": 0.97
+    },
+    {
+      "t": 48.9333,
+      "role": "accent",
+      "file": "accent_1.wav",
+      "at": "onset",
+      "why": "cut accent S11",
+      "db": -14.26,
+      "pan": -0.44,
+      "rate": 0.986
+    },
+    {
+      "t": 50.0833,
+      "role": "success",
+      "file": "success_2.wav",
+      "at": "onset",
+      "why": "S11 unlocks",
+      "db": -11.32,
+      "pan": 0.456,
+      "rate": 1.016
+    },
+    {
+      "t": 53.0333,
+      "role": "swish",
+      "file": "swish_4.wav",
+      "at": "peak",
+      "why": "dissolve into S12",
+      "db": -9.61,
+      "pan": -0.024,
+      "rate": 1.029
+    },
+    {
+      "t": 53.0333,
+      "role": "accent",
+      "file": "accent_2.wav",
+      "at": "onset",
+      "why": "cut accent S12",
+      "db": -14.26,
+      "pan": 0.622,
+      "rate": 0.97
+    },
+    {
+      "t": 53.2,
+      "role": "notify",
+      "file": "notify_1.wav",
+      "at": "onset",
+      "why": "S12 Follow",
+      "db": -7.78,
+      "pan": 0.073,
+      "rate": 0.962
+    }
+  ]
+}

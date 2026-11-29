@@ -1,0 +1,288 @@
+{
+  "id": "faceid-reel-hi",
+  "title": "Face ID andhere mein bhi kaise kaam karta hai (Hinglish)",
+  "style": "explainer",
+  "handle": null,
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60
+  },
+  "voice": {
+    "name": "Viraj",
+    "voice_id": "FmBhnvP58BK0vz65OOj7",
+    "model": "eleven_multilingual_v2",
+    "stability": 0.45,
+    "similarity": 0.8,
+    "style": 0.3,
+    "speed": 1.05
+  },
+  "music": {
+    "key": "D major"
+  },
+  "facts_checked_2026_11_29": {
+    "dots": "Apple newsroom, 12 Sep 2017 (iPhone X): 'Face ID projects more than 30,000 invisible IR dots'. Apple support 102381 today says 'thousands of invisible dots' - voice says 'over thirty thousand' as the iPhone X launch figure.",
+    "truedepth": "Same release: TrueDepth = dot projector + infrared camera + flood illuminator. Apple support 102381: captures an infrared image and a depth map; works 'even in total darkness' (security guide, facial matching).",
+    "random_pattern": "Apple Platform Security, biometric security: 'projects a device-specific random pattern' to counter digital and physical spoofs.",
+    "secure_enclave": "Support 102381: part of the neural engine, protected within the Secure Enclave, turns the depth map + IR image into a mathematical representation. Security guide: face images discarded after the representation is calculated; data never leaves the device, not sent to Apple, not in backups.",
+    "photos": "Support 102381: Face ID always requires depth information, which isn't found in print or 2D photos; anti-spoofing neural networks against masks.",
+    "odds": "Support 102381: less than 1 in 1,000,000 for a random person (single enrolled appearance); higher for twins, siblings and children under 13.",
+    "attention": "Support 102381: attention-aware, recognises if your eyes are open."
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "section": "hook",
+      "bg": "dark",
+      "text": "Abhi is moment, aapka phone aapke face par thirty thousand se zyada invisible infrared dots fire kar raha hai.",
+      "keywords": {
+        "thirty": "select",
+        "invisible": "bold"
+      },
+      "hits": [
+        {
+          "frame": 6.6,
+          "sfx": "success"
+        },
+        {
+          "frame": 26.9,
+          "sfx": "riser"
+        },
+        {
+          "sfx": "shutter",
+          "frame": 89.0
+        },
+        {
+          "sfx": "hit",
+          "frame": 97.0
+        },
+        {
+          "sfx": "glint",
+          "frame": 148.5
+        },
+        {
+          "sfx": "whoosh_in",
+          "frame": 217.5
+        }
+      ],
+      "visual": "v2 hook (Ved 29 Nov: microscopic camera-module shot + rewind): opens on the payoff (phone unlocks on the dot-covered face), a VHS REWIND scrubs backward while one log-depth dive enters the camera cut-out, a microscopic macro of the dot projector fires on 'firing', counter to 30,000, then one pull-back to the dot-wrapped face (S02 framing)."
+    },
+    {
+      "id": "S02",
+      "section": "promise",
+      "bg": "dark",
+      "text": "Isi tarah Face ID aapko recognise karta hai, total darkness mein bhi.",
+      "keywords": {
+        "darkness.": "bold"
+      },
+      "hits": [
+        {
+          "sfx": "notify",
+          "frame": 24.0
+        },
+        {
+          "sfx": "hit",
+          "frame": 101.0
+        }
+      ],
+      "visual": "Lock screen padlock springs open on 'knows it's you' (success tick); on 'darkness' every light in the room world switches off, the face stays lit only in the IR view."
+    },
+    {
+      "id": "S03",
+      "section": "analogy",
+      "bg": "dark",
+      "text": "Simple bolu toh, aapke face par light ka ek net throw hota hai.",
+      "keywords": {
+        "net": "select"
+      },
+      "hits": [
+        {
+          "sfx": "whoosh_in",
+          "frame": 58.0
+        },
+        {
+          "sfx": "zip",
+          "frame": 94.0
+        }
+      ],
+      "visual": "A glowing grid net flies in flat, then drapes over the face and bends around nose, cheeks and eyes (the hook object returns as the net)."
+    },
+    {
+      "id": "S04",
+      "section": "mechanism",
+      "bg": "dark",
+      "text": "First, flood illuminator aapke face ko infrared light se wash karta hai. Aapki eyes ke liye invisible, but sensor ke liye full daylight.",
+      "keywords": {
+        "flood": "select",
+        "infrared": "bold"
+      },
+      "hits": [
+        {
+          "sfx": "riser",
+          "frame": 31.5
+        },
+        {
+          "sfx": "glint",
+          "frame": 242.5
+        }
+      ],
+      "visual": "NanoZoom into the notch: the TrueDepth module as a 2.5D cut-away with three labelled parts; the flood illuminator pulses a soft IR wash; split view 'your eye' (black) vs 'sensor' (bright IR portrait)."
+    },
+    {
+      "id": "S05",
+      "section": "mechanism",
+      "bg": "dark",
+      "text": "Phir dot projector pattern fire karta hai. Jahan skin closer hai, wahan dots different spot par land karte hain.",
+      "keywords": {
+        "closer,": "bold"
+      },
+      "hits": [
+        {
+          "sfx": "shutter",
+          "frame": 32.5
+        },
+        {
+          "sfx": "pop",
+          "frame": 118.0
+        }
+      ],
+      "visual": "Side view: dots fly from the projector to a face profile; dots hitting the nose tip land shifted versus dots on the cheek; tiny arrows show each shift."
+    },
+    {
+      "id": "S06",
+      "section": "mechanism",
+      "bg": "dark",
+      "text": "Infrared camera har shift read karta hai, aur ek 3D depth map build karta hai.",
+      "keywords": {},
+      "hits": [
+        {
+          "sfx": "type_run",
+          "frame": 35.8
+        },
+        {
+          "sfx": "success",
+          "frame": 104.5
+        }
+      ],
+      "visual": "The dot cloud lifts into a rotating 3D height map of the face, coloured near-to-far; a scan line sweeps it."
+    },
+    {
+      "id": "S07",
+      "section": "mechanism",
+      "bg": "dark",
+      "text": "Ye data jaata hai Secure Enclave mein, ek locked vault, jahan neural network map ko math mein convert karta hai.",
+      "keywords": {
+        "math.": "bold"
+      },
+      "hits": [
+        {
+          "sfx": "click",
+          "frame": 17.5
+        },
+        {
+          "sfx": "zip",
+          "frame": 153.5
+        }
+      ],
+      "visual": "Portal zoom into the chip: a vault door labelled Secure Enclave closes; inside, a neural-net graph lights layer by layer and the depth map collapses into a column of numbers."
+    },
+    {
+      "id": "S08",
+      "section": "mechanism",
+      "bg": "dark",
+      "text": "Ye math aapke enrolled face se match hota hai. Images delete ho jaati hain, aur data kabhi phone se bahar nahi jaata.",
+      "keywords": {
+        "enrolled.": "select"
+      },
+      "hits": [
+        {
+          "sfx": "success",
+          "frame": 62.5
+        },
+        {
+          "sfx": "swish",
+          "frame": 116.5
+        },
+        {
+          "sfx": "hit",
+          "frame": 156.5
+        }
+      ],
+      "visual": "Two number columns slide together and match line by line (green ticks); the IR photo crumples into a bin; a generic cloud icon is struck out - the data stays inside the phone outline."
+    },
+    {
+      "id": "S09",
+      "section": "caveat",
+      "bg": "dark",
+      "text": "Printed photo mein depth hi nahi hoti, toh wo fail. Aur har phone ka dot pattern random hai, har device ke liye unique.",
+      "keywords": {
+        "random,": "bold"
+      },
+      "hits": [
+        {
+          "sfx": "hit",
+          "frame": 82.5
+        },
+        {
+          "sfx": "zip",
+          "frame": 158.5
+        }
+      ],
+      "visual": "A flat printed photo held up: the dots land in a perfectly flat grid, red X stamp; then two phones side by side project two different random dot patterns."
+    },
+    {
+      "id": "S10",
+      "section": "proof",
+      "bg": "dark",
+      "text": "Random stranger unlock kar le, iske chances? One in a million se bhi kam. Aur aapki eyes open honi chahiye.",
+      "keywords": {
+        "million.": "select",
+        "open.": "bold"
+      },
+      "hits": [
+        {
+          "sfx": "hit",
+          "frame": 123.0
+        },
+        {
+          "sfx": "success",
+          "frame": 191.5
+        }
+      ],
+      "visual": "A crowd of tiny face icons ripples out to fill the frame (counter to 1,000,000), one lone icon glows red; then a close-up eye opens and the lock clicks open only when it does."
+    },
+    {
+      "id": "S11",
+      "section": "payoff",
+      "bg": "dark",
+      "text": "Toh next time phone dark mein unlock ho, samajh lena, thirty thousand dots ne hello bola.",
+      "keywords": {
+        "hello.": "bold"
+      },
+      "hits": [
+        {
+          "sfx": "success",
+          "frame": 22.5
+        }
+      ],
+      "visual": "Pull back to the opening phone in a dark room; it unlocks, the dot cloud shimmers once across the face and fades - mirror of the hook frame for a seamless loop."
+    },
+    {
+      "id": "S12",
+      "section": "cta",
+      "bg": "dark",
+      "text": "Aise hi tech breakdowns ke liye, follow karo.",
+      "keywords": {
+        "Follow": "bold"
+      },
+      "hits": [
+        {
+          "sfx": "notify",
+          "frame": 51.0
+        }
+      ],
+      "visual": "Social CTA card (no handle) over the fading dot field."
+    }
+  ],
+  "language": "hinglish"
+}

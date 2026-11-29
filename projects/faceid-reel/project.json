@@ -1,0 +1,3194 @@
+{
+  "id": "faceid-reel",
+  "title": "How Face ID sees your face in the dark",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60
+  },
+  "baseFps": 30,
+  "output": {
+    "width": 1080,
+    "height": 1920
+  },
+  "durationInFrames": 3332,
+  "theme": {
+    "dark": {
+      "bg": "#0E0F11",
+      "fg": "#FFFFFF",
+      "mute": "#8E9196",
+      "grid": "rgba(255,255,255,0.045)",
+      "card": "#1A1C21",
+      "cardBorder": "rgba(255,255,255,0.08)"
+    },
+    "light": {
+      "bg": "#F6F7F9",
+      "fg": "#0E0F11",
+      "mute": "#6B6E73",
+      "grid": "rgba(14,15,17,0.06)",
+      "card": "#FFFFFF",
+      "cardBorder": "rgba(14,15,17,0.08)"
+    },
+    "accent": "#3B8CFF",
+    "accent2": "#DC1E30",
+    "select": {
+      "fill": "rgba(59,140,255,0.16)",
+      "border": "#3B8CFF"
+    },
+    "fontSans": "Poppins",
+    "fontSerif": "Instrument Serif",
+    "fontMono": "JetBrains Mono"
+  },
+  "audio": {
+    "vo": "faceid-reel/vo.mp3",
+    "voVolume": 1.0,
+    "music": {
+      "src": "faceid-reel/music.wav",
+      "volume": 0.104,
+      "fadeOutFrames": 60
+    },
+    "sfx": [
+      {
+        "src": "faceid-reel/sfx/shutter_1.wav",
+        "frame": 71,
+        "volume": 0.4,
+        "type": "shutter"
+      },
+      {
+        "src": "faceid-reel/sfx/hit_1.wav",
+        "frame": 104,
+        "volume": 0.4,
+        "type": "hit"
+      },
+      {
+        "src": "faceid-reel/sfx/glint_1.wav",
+        "frame": 141,
+        "volume": 0.4,
+        "type": "glint"
+      },
+      {
+        "src": "faceid-reel/sfx/whoosh_in_1.wav",
+        "frame": 197,
+        "volume": 0.4,
+        "type": "whoosh_in"
+      },
+      {
+        "src": "faceid-reel/sfx/swish_1.wav",
+        "frame": 221,
+        "volume": 0.22,
+        "type": "swish"
+      },
+      {
+        "src": "faceid-reel/sfx/notify_1.wav",
+        "frame": 267,
+        "volume": 0.4,
+        "type": "notify"
+      },
+      {
+        "src": "faceid-reel/sfx/hit_1.wav",
+        "frame": 386,
+        "volume": 0.4,
+        "type": "hit"
+      },
+      {
+        "src": "faceid-reel/sfx/swish_1.wav",
+        "frame": 424,
+        "volume": 0.22,
+        "type": "swish"
+      },
+      {
+        "src": "faceid-reel/sfx/whoosh_in_1.wav",
+        "frame": 486,
+        "volume": 0.4,
+        "type": "whoosh_in"
+      },
+      {
+        "src": "faceid-reel/sfx/zip_1.wav",
+        "frame": 511,
+        "volume": 0.4,
+        "type": "zip"
+      },
+      {
+        "src": "faceid-reel/sfx/swish_1.wav",
+        "frame": 590,
+        "volume": 0.22,
+        "type": "swish"
+      },
+      {
+        "src": "faceid-reel/sfx/riser_1.wav",
+        "frame": 669,
+        "volume": 0.4,
+        "type": "riser"
+      },
+      {
+        "src": "faceid-reel/sfx/glint_1.wav",
+        "frame": 949,
+        "volume": 0.4,
+        "type": "glint"
+      },
+      {
+        "src": "faceid-reel/sfx/swish_1.wav",
+        "frame": 1011,
+        "volume": 0.22,
+        "type": "swish"
+      },
+      {
+        "src": "faceid-reel/sfx/shutter_1.wav",
+        "frame": 1101,
+        "volume": 0.4,
+        "type": "shutter"
+      },
+      {
+        "src": "faceid-reel/sfx/pop_1.wav",
+        "frame": 1238,
+        "volume": 0.4,
+        "type": "pop"
+      },
+      {
+        "src": "faceid-reel/sfx/swish_1.wav",
+        "frame": 1365,
+        "volume": 0.22,
+        "type": "swish"
+      },
+      {
+        "src": "faceid-reel/sfx/type_run_1.wav",
+        "frame": 1450,
+        "volume": 0.4,
+        "type": "type_run"
+      },
+      {
+        "src": "faceid-reel/sfx/success_1.wav",
+        "frame": 1557,
+        "volume": 0.4,
+        "type": "success"
+      },
+      {
+        "src": "faceid-reel/sfx/swish_1.wav",
+        "frame": 1598,
+        "volume": 0.22,
+        "type": "swish"
+      },
+      {
+        "src": "faceid-reel/sfx/click_1.wav",
+        "frame": 1659,
+        "volume": 0.4,
+        "type": "click"
+      },
+      {
+        "src": "faceid-reel/sfx/zip_1.wav",
+        "frame": 1865,
+        "volume": 0.4,
+        "type": "zip"
+      },
+      {
+        "src": "faceid-reel/sfx/swish_1.wav",
+        "frame": 1894,
+        "volume": 0.22,
+        "type": "swish"
+      },
+      {
+        "src": "faceid-reel/sfx/success_1.wav",
+        "frame": 2019,
+        "volume": 0.4,
+        "type": "success"
+      },
+      {
+        "src": "faceid-reel/sfx/swish_1.wav",
+        "frame": 2126,
+        "volume": 0.4,
+        "type": "swish"
+      },
+      {
+        "src": "faceid-reel/sfx/hit_1.wav",
+        "frame": 2155,
+        "volume": 0.4,
+        "type": "hit"
+      },
+      {
+        "src": "faceid-reel/sfx/swish_1.wav",
+        "frame": 2220,
+        "volume": 0.22,
+        "type": "swish"
+      },
+      {
+        "src": "faceid-reel/sfx/hit_1.wav",
+        "frame": 2350,
+        "volume": 0.4,
+        "type": "hit"
+      },
+      {
+        "src": "faceid-reel/sfx/zip_1.wav",
+        "frame": 2470,
+        "volume": 0.4,
+        "type": "zip"
+      },
+      {
+        "src": "faceid-reel/sfx/swish_1.wav",
+        "frame": 2574,
+        "volume": 0.22,
+        "type": "swish"
+      },
+      {
+        "src": "faceid-reel/sfx/hit_1.wav",
+        "frame": 2773,
+        "volume": 0.4,
+        "type": "hit"
+      },
+      {
+        "src": "faceid-reel/sfx/success_1.wav",
+        "frame": 2896,
+        "volume": 0.4,
+        "type": "success"
+      },
+      {
+        "src": "faceid-reel/sfx/swish_1.wav",
+        "frame": 2925,
+        "volume": 0.22,
+        "type": "swish"
+      },
+      {
+        "src": "faceid-reel/sfx/success_1.wav",
+        "frame": 3005,
+        "volume": 0.4,
+        "type": "success"
+      },
+      {
+        "src": "faceid-reel/sfx/swish_1.wav",
+        "frame": 3171,
+        "volume": 0.22,
+        "type": "swish"
+      },
+      {
+        "src": "faceid-reel/sfx/notify_1.wav",
+        "frame": 3192,
+        "volume": 0.4,
+        "type": "notify"
+      }
+    ]
+  },
+  "captions": {
+    "y": 0.115,
+    "size": 54,
+    "pages": [
+      {
+        "from": -1,
+        "to": 36,
+        "words": [
+          {
+            "w": "Right",
+            "frame": -1,
+            "style": "normal"
+          },
+          {
+            "w": "now,",
+            "frame": 12,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 37,
+        "to": 87,
+        "words": [
+          {
+            "w": "your",
+            "frame": 37,
+            "style": "normal"
+          },
+          {
+            "w": "phone",
+            "frame": 48,
+            "style": "normal"
+          },
+          {
+            "w": "is",
+            "frame": 61,
+            "style": "normal"
+          },
+          {
+            "w": "firing",
+            "frame": 68,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 88,
+        "to": 163,
+        "words": [
+          {
+            "w": "over",
+            "frame": 88,
+            "style": "normal"
+          },
+          {
+            "w": "thirty",
+            "frame": 101,
+            "style": "select"
+          },
+          {
+            "w": "thousand",
+            "frame": 117,
+            "style": "normal"
+          },
+          {
+            "w": "invisible",
+            "frame": 138,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 164,
+        "to": 231,
+        "words": [
+          {
+            "w": "dots",
+            "frame": 164,
+            "style": "normal"
+          },
+          {
+            "w": "at",
+            "frame": 180,
+            "style": "normal"
+          },
+          {
+            "w": "your",
+            "frame": 186,
+            "style": "normal"
+          },
+          {
+            "w": "face.",
+            "frame": 194,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 241,
+        "to": 293,
+        "words": [
+          {
+            "w": "That's",
+            "frame": 241,
+            "style": "normal"
+          },
+          {
+            "w": "how",
+            "frame": 255,
+            "style": "normal"
+          },
+          {
+            "w": "Face",
+            "frame": 264,
+            "style": "normal"
+          },
+          {
+            "w": "ID",
+            "frame": 278,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 294,
+        "to": 349,
+        "words": [
+          {
+            "w": "knows",
+            "frame": 294,
+            "style": "normal"
+          },
+          {
+            "w": "it's",
+            "frame": 306,
+            "style": "normal"
+          },
+          {
+            "w": "you,",
+            "frame": 315,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 350,
+        "to": 434,
+        "words": [
+          {
+            "w": "even",
+            "frame": 350,
+            "style": "normal"
+          },
+          {
+            "w": "in",
+            "frame": 363,
+            "style": "normal"
+          },
+          {
+            "w": "total",
+            "frame": 369,
+            "style": "normal"
+          },
+          {
+            "w": "darkness.",
+            "frame": 383,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "from": 450,
+        "to": 482,
+        "words": [
+          {
+            "w": "Think",
+            "frame": 450,
+            "style": "normal"
+          },
+          {
+            "w": "of",
+            "frame": 463,
+            "style": "normal"
+          },
+          {
+            "w": "it",
+            "frame": 468,
+            "style": "normal"
+          },
+          {
+            "w": "like",
+            "frame": 473,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 483,
+        "to": 525,
+        "words": [
+          {
+            "w": "throwing",
+            "frame": 483,
+            "style": "normal"
+          },
+          {
+            "w": "a",
+            "frame": 501,
+            "style": "normal"
+          },
+          {
+            "w": "net",
+            "frame": 508,
+            "style": "select"
+          },
+          {
+            "w": "of",
+            "frame": 518,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 526,
+        "to": 600,
+        "words": [
+          {
+            "w": "light",
+            "frame": 526,
+            "style": "normal"
+          },
+          {
+            "w": "over",
+            "frame": 539,
+            "style": "normal"
+          },
+          {
+            "w": "your",
+            "frame": 549,
+            "style": "normal"
+          },
+          {
+            "w": "face.",
+            "frame": 557,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 614,
+        "to": 655,
+        "words": [
+          {
+            "w": "First,",
+            "frame": 614,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 656,
+        "to": 727,
+        "words": [
+          {
+            "w": "a",
+            "frame": 656,
+            "style": "normal"
+          },
+          {
+            "w": "flood",
+            "frame": 666,
+            "style": "select"
+          },
+          {
+            "w": "illuminator",
+            "frame": 680,
+            "style": "normal"
+          },
+          {
+            "w": "washes",
+            "frame": 708,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 728,
+        "to": 789,
+        "words": [
+          {
+            "w": "your",
+            "frame": 728,
+            "style": "normal"
+          },
+          {
+            "w": "face",
+            "frame": 739,
+            "style": "normal"
+          },
+          {
+            "w": "in",
+            "frame": 755,
+            "style": "normal"
+          },
+          {
+            "w": "infrared",
+            "frame": 765,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "from": 790,
+        "to": 830,
+        "words": [
+          {
+            "w": "light.",
+            "frame": 790,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 831,
+        "to": 919,
+        "words": [
+          {
+            "w": "Invisible",
+            "frame": 831,
+            "style": "normal"
+          },
+          {
+            "w": "to",
+            "frame": 861,
+            "style": "normal"
+          },
+          {
+            "w": "you.",
+            "frame": 868,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 920,
+        "to": 962,
+        "words": [
+          {
+            "w": "Bright",
+            "frame": 920,
+            "style": "normal"
+          },
+          {
+            "w": "as",
+            "frame": 937,
+            "style": "normal"
+          },
+          {
+            "w": "day",
+            "frame": 946,
+            "style": "normal"
+          },
+          {
+            "w": "to",
+            "frame": 958,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 963,
+        "to": 1021,
+        "words": [
+          {
+            "w": "the",
+            "frame": 963,
+            "style": "normal"
+          },
+          {
+            "w": "sensor.",
+            "frame": 969,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1040,
+        "to": 1097,
+        "words": [
+          {
+            "w": "Then",
+            "frame": 1040,
+            "style": "normal"
+          },
+          {
+            "w": "the",
+            "frame": 1054,
+            "style": "normal"
+          },
+          {
+            "w": "dot",
+            "frame": 1061,
+            "style": "normal"
+          },
+          {
+            "w": "projector",
+            "frame": 1074,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1098,
+        "to": 1182,
+        "words": [
+          {
+            "w": "fires",
+            "frame": 1098,
+            "style": "normal"
+          },
+          {
+            "w": "the",
+            "frame": 1121,
+            "style": "normal"
+          },
+          {
+            "w": "pattern.",
+            "frame": 1127,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1183,
+        "to": 1234,
+        "words": [
+          {
+            "w": "Wherever",
+            "frame": 1183,
+            "style": "normal"
+          },
+          {
+            "w": "your",
+            "frame": 1208,
+            "style": "normal"
+          },
+          {
+            "w": "skin",
+            "frame": 1217,
+            "style": "normal"
+          },
+          {
+            "w": "is",
+            "frame": 1229,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1235,
+        "to": 1258,
+        "words": [
+          {
+            "w": "closer,",
+            "frame": 1235,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "from": 1259,
+        "to": 1306,
+        "words": [
+          {
+            "w": "the",
+            "frame": 1259,
+            "style": "normal"
+          },
+          {
+            "w": "dots",
+            "frame": 1268,
+            "style": "normal"
+          },
+          {
+            "w": "land",
+            "frame": 1287,
+            "style": "normal"
+          },
+          {
+            "w": "in",
+            "frame": 1302,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1307,
+        "to": 1375,
+        "words": [
+          {
+            "w": "a",
+            "frame": 1307,
+            "style": "normal"
+          },
+          {
+            "w": "different",
+            "frame": 1311,
+            "style": "normal"
+          },
+          {
+            "w": "spot.",
+            "frame": 1329,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1391,
+        "to": 1466,
+        "words": [
+          {
+            "w": "An",
+            "frame": 1391,
+            "style": "normal"
+          },
+          {
+            "w": "infrared",
+            "frame": 1402,
+            "style": "normal"
+          },
+          {
+            "w": "camera",
+            "frame": 1427,
+            "style": "normal"
+          },
+          {
+            "w": "reads",
+            "frame": 1447,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1467,
+        "to": 1524,
+        "words": [
+          {
+            "w": "every",
+            "frame": 1467,
+            "style": "normal"
+          },
+          {
+            "w": "shift",
+            "frame": 1488,
+            "style": "normal"
+          },
+          {
+            "w": "and",
+            "frame": 1504,
+            "style": "normal"
+          },
+          {
+            "w": "builds",
+            "frame": 1511,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1525,
+        "to": 1608,
+        "words": [
+          {
+            "w": "a",
+            "frame": 1525,
+            "style": "normal"
+          },
+          {
+            "w": "3D",
+            "frame": 1534,
+            "style": "normal"
+          },
+          {
+            "w": "depth",
+            "frame": 1554,
+            "style": "normal"
+          },
+          {
+            "w": "map.",
+            "frame": 1568,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1624,
+        "to": 1685,
+        "words": [
+          {
+            "w": "Inside",
+            "frame": 1624,
+            "style": "normal"
+          },
+          {
+            "w": "a",
+            "frame": 1652,
+            "style": "normal"
+          },
+          {
+            "w": "locked",
+            "frame": 1656,
+            "style": "normal"
+          },
+          {
+            "w": "vault",
+            "frame": 1672,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1686,
+        "to": 1765,
+        "words": [
+          {
+            "w": "called",
+            "frame": 1686,
+            "style": "normal"
+          },
+          {
+            "w": "the",
+            "frame": 1699,
+            "style": "normal"
+          },
+          {
+            "w": "Secure",
+            "frame": 1705,
+            "style": "normal"
+          },
+          {
+            "w": "Enclave,",
+            "frame": 1729,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1766,
+        "to": 1824,
+        "words": [
+          {
+            "w": "a",
+            "frame": 1766,
+            "style": "normal"
+          },
+          {
+            "w": "neural",
+            "frame": 1777,
+            "style": "normal"
+          },
+          {
+            "w": "network",
+            "frame": 1793,
+            "style": "normal"
+          },
+          {
+            "w": "turns",
+            "frame": 1810,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1825,
+        "to": 1904,
+        "words": [
+          {
+            "w": "that",
+            "frame": 1825,
+            "style": "normal"
+          },
+          {
+            "w": "map",
+            "frame": 1835,
+            "style": "normal"
+          },
+          {
+            "w": "into",
+            "frame": 1849,
+            "style": "normal"
+          },
+          {
+            "w": "math.",
+            "frame": 1862,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "from": 1917,
+        "to": 1965,
+        "words": [
+          {
+            "w": "It",
+            "frame": 1917,
+            "style": "normal"
+          },
+          {
+            "w": "checks",
+            "frame": 1927,
+            "style": "normal"
+          },
+          {
+            "w": "that",
+            "frame": 1940,
+            "style": "normal"
+          },
+          {
+            "w": "math",
+            "frame": 1952,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1966,
+        "to": 2015,
+        "words": [
+          {
+            "w": "against",
+            "frame": 1966,
+            "style": "normal"
+          },
+          {
+            "w": "the",
+            "frame": 1983,
+            "style": "normal"
+          },
+          {
+            "w": "face",
+            "frame": 1991,
+            "style": "normal"
+          },
+          {
+            "w": "you",
+            "frame": 2009,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2016,
+        "to": 2071,
+        "words": [
+          {
+            "w": "enrolled.",
+            "frame": 2016,
+            "style": "select"
+          }
+        ]
+      },
+      {
+        "from": 2072,
+        "to": 2122,
+        "words": [
+          {
+            "w": "The",
+            "frame": 2072,
+            "style": "normal"
+          },
+          {
+            "w": "images",
+            "frame": 2081,
+            "style": "normal"
+          },
+          {
+            "w": "are",
+            "frame": 2099,
+            "style": "normal"
+          },
+          {
+            "w": "thrown",
+            "frame": 2108,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2123,
+        "to": 2140,
+        "words": [
+          {
+            "w": "away,",
+            "frame": 2123,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2141,
+        "to": 2193,
+        "words": [
+          {
+            "w": "and",
+            "frame": 2141,
+            "style": "normal"
+          },
+          {
+            "w": "nothing",
+            "frame": 2152,
+            "style": "bold"
+          },
+          {
+            "w": "leaves",
+            "frame": 2172,
+            "style": "normal"
+          },
+          {
+            "w": "your",
+            "frame": 2186,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2194,
+        "to": 2230,
+        "words": [
+          {
+            "w": "phone.",
+            "frame": 2194,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2240,
+        "to": 2294,
+        "words": [
+          {
+            "w": "A",
+            "frame": 2240,
+            "style": "normal"
+          },
+          {
+            "w": "printed",
+            "frame": 2248,
+            "style": "normal"
+          },
+          {
+            "w": "photo",
+            "frame": 2265,
+            "style": "normal"
+          },
+          {
+            "w": "has",
+            "frame": 2281,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2295,
+        "to": 2330,
+        "words": [
+          {
+            "w": "no",
+            "frame": 2295,
+            "style": "normal"
+          },
+          {
+            "w": "depth,",
+            "frame": 2308,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2331,
+        "to": 2387,
+        "words": [
+          {
+            "w": "so",
+            "frame": 2331,
+            "style": "normal"
+          },
+          {
+            "w": "it",
+            "frame": 2340,
+            "style": "normal"
+          },
+          {
+            "w": "fails.",
+            "frame": 2347,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2388,
+        "to": 2439,
+        "words": [
+          {
+            "w": "And",
+            "frame": 2388,
+            "style": "normal"
+          },
+          {
+            "w": "your",
+            "frame": 2397,
+            "style": "normal"
+          },
+          {
+            "w": "phone's",
+            "frame": 2409,
+            "style": "normal"
+          },
+          {
+            "w": "dot",
+            "frame": 2426,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2440,
+        "to": 2502,
+        "words": [
+          {
+            "w": "pattern",
+            "frame": 2440,
+            "style": "normal"
+          },
+          {
+            "w": "is",
+            "frame": 2457,
+            "style": "normal"
+          },
+          {
+            "w": "random,",
+            "frame": 2467,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "from": 2503,
+        "to": 2584,
+        "words": [
+          {
+            "w": "unique",
+            "frame": 2503,
+            "style": "normal"
+          },
+          {
+            "w": "to",
+            "frame": 2521,
+            "style": "normal"
+          },
+          {
+            "w": "that",
+            "frame": 2526,
+            "style": "normal"
+          },
+          {
+            "w": "device.",
+            "frame": 2537,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2597,
+        "to": 2642,
+        "words": [
+          {
+            "w": "The",
+            "frame": 2597,
+            "style": "normal"
+          },
+          {
+            "w": "odds",
+            "frame": 2606,
+            "style": "normal"
+          },
+          {
+            "w": "a",
+            "frame": 2618,
+            "style": "normal"
+          },
+          {
+            "w": "random",
+            "frame": 2624,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2643,
+        "to": 2719,
+        "words": [
+          {
+            "w": "stranger",
+            "frame": 2643,
+            "style": "normal"
+          },
+          {
+            "w": "unlocks",
+            "frame": 2666,
+            "style": "normal"
+          },
+          {
+            "w": "it?",
+            "frame": 2691,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2720,
+        "to": 2763,
+        "words": [
+          {
+            "w": "Less",
+            "frame": 2720,
+            "style": "normal"
+          },
+          {
+            "w": "than",
+            "frame": 2732,
+            "style": "normal"
+          },
+          {
+            "w": "one",
+            "frame": 2744,
+            "style": "normal"
+          },
+          {
+            "w": "in",
+            "frame": 2758,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2764,
+        "to": 2835,
+        "words": [
+          {
+            "w": "a",
+            "frame": 2764,
+            "style": "normal"
+          },
+          {
+            "w": "million.",
+            "frame": 2770,
+            "style": "select"
+          }
+        ]
+      },
+      {
+        "from": 2836,
+        "to": 2880,
+        "words": [
+          {
+            "w": "Your",
+            "frame": 2836,
+            "style": "normal"
+          },
+          {
+            "w": "eyes",
+            "frame": 2850,
+            "style": "normal"
+          },
+          {
+            "w": "even",
+            "frame": 2861,
+            "style": "normal"
+          },
+          {
+            "w": "have",
+            "frame": 2872,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2881,
+        "to": 2935,
+        "words": [
+          {
+            "w": "to",
+            "frame": 2881,
+            "style": "normal"
+          },
+          {
+            "w": "be",
+            "frame": 2886,
+            "style": "normal"
+          },
+          {
+            "w": "open.",
+            "frame": 2893,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "from": 2949,
+        "to": 2988,
+        "words": [
+          {
+            "w": "So",
+            "frame": 2949,
+            "style": "normal"
+          },
+          {
+            "w": "next",
+            "frame": 2960,
+            "style": "normal"
+          },
+          {
+            "w": "time",
+            "frame": 2969,
+            "style": "normal"
+          },
+          {
+            "w": "your",
+            "frame": 2980,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2989,
+        "to": 3034,
+        "words": [
+          {
+            "w": "phone",
+            "frame": 2989,
+            "style": "normal"
+          },
+          {
+            "w": "unlocks",
+            "frame": 3002,
+            "style": "normal"
+          },
+          {
+            "w": "in",
+            "frame": 3022,
+            "style": "normal"
+          },
+          {
+            "w": "the",
+            "frame": 3028,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3035,
+        "to": 3074,
+        "words": [
+          {
+            "w": "dark,",
+            "frame": 3035,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3075,
+        "to": 3133,
+        "words": [
+          {
+            "w": "thirty",
+            "frame": 3075,
+            "style": "normal"
+          },
+          {
+            "w": "thousand",
+            "frame": 3093,
+            "style": "normal"
+          },
+          {
+            "w": "dots",
+            "frame": 3111,
+            "style": "normal"
+          },
+          {
+            "w": "just",
+            "frame": 3125,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3134,
+        "to": 3181,
+        "words": [
+          {
+            "w": "said",
+            "frame": 3134,
+            "style": "normal"
+          },
+          {
+            "w": "hello.",
+            "frame": 3144,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "from": 3189,
+        "to": 3228,
+        "words": [
+          {
+            "w": "Follow",
+            "frame": 3189,
+            "style": "bold"
+          },
+          {
+            "w": "for",
+            "frame": 3205,
+            "style": "normal"
+          },
+          {
+            "w": "the",
+            "frame": 3212,
+            "style": "normal"
+          },
+          {
+            "w": "next",
+            "frame": 3218,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3229,
+        "to": 3331,
+        "words": [
+          {
+            "w": "one.",
+            "frame": 3229,
+            "style": "normal"
+          }
+        ]
+      }
+    ],
+    "mode": "explainer"
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "from": 0,
+      "to": 232,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 0.0,
+        "w:right": 0.0,
+        "i:1": 7.5,
+        "w:now": 7.5,
+        "i:2": 20.0,
+        "w:your": 20.0,
+        "i:3": 25.5,
+        "w:phone": 25.5,
+        "i:4": 32.0,
+        "w:is": 32.0,
+        "i:5": 35.5,
+        "w:firing": 35.5,
+        "i:6": 45.5,
+        "w:over": 45.5,
+        "i:7": 52.0,
+        "w:thirty": 52.0,
+        "i:8": 60.0,
+        "w:thousand": 60.0,
+        "i:9": 70.5,
+        "w:invisible": 70.5,
+        "i:10": 83.5,
+        "w:dots": 83.5,
+        "i:11": 91.5,
+        "w:at": 91.5,
+        "i:12": 94.5,
+        "i:13": 98.5,
+        "w:face": 98.5
+      },
+      "beats": [
+        {
+          "t": -1.0,
+          "w": "Right",
+          "word": "right",
+          "kind": "object",
+          "s": 1,
+          "i": 0
+        },
+        {
+          "t": 6.5,
+          "w": "now,",
+          "word": "now",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 24.5,
+          "w": "phone",
+          "word": "phone",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 34.5,
+          "w": "firing",
+          "word": "firing",
+          "kind": "object",
+          "s": 1,
+          "i": 5
+        },
+        {
+          "t": 51.0,
+          "w": "thirty",
+          "word": "thirty",
+          "kind": "number",
+          "s": 3,
+          "i": 7
+        },
+        {
+          "t": 59.0,
+          "w": "thousand",
+          "word": "thousand",
+          "kind": "number",
+          "s": 3,
+          "i": 8
+        },
+        {
+          "t": 69.5,
+          "w": "invisible",
+          "word": "invisible",
+          "kind": "object",
+          "s": 2,
+          "i": 9
+        },
+        {
+          "t": 82.5,
+          "w": "dots",
+          "word": "dots",
+          "kind": "object",
+          "s": 1,
+          "i": 10
+        },
+        {
+          "t": 97.5,
+          "w": "face.",
+          "word": "face",
+          "kind": "object",
+          "s": 3,
+          "i": 13
+        },
+        {
+          "t": 111.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "from": 232,
+      "to": 435,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "dissolve",
+        "frames": 8,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 6.0,
+        "w:thats": 6.0,
+        "i:1": 13.0,
+        "w:how": 13.0,
+        "i:2": 17.5,
+        "w:face": 17.5,
+        "i:3": 24.5,
+        "w:id": 24.5,
+        "i:4": 32.5,
+        "w:knows": 32.5,
+        "i:5": 38.5,
+        "w:its": 38.5,
+        "i:6": 43.0,
+        "w:you": 43.0,
+        "i:7": 60.0,
+        "w:even": 60.0,
+        "i:8": 67.0,
+        "w:in": 67.0,
+        "i:9": 70.0,
+        "w:total": 70.0,
+        "i:10": 77.0,
+        "w:darkness": 77.0
+      },
+      "beats": [
+        {
+          "t": 12.0,
+          "w": "how",
+          "word": "how",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 16.5,
+          "w": "Face",
+          "word": "face",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 23.5,
+          "w": "ID",
+          "word": "id",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 31.5,
+          "w": "knows",
+          "word": "knows",
+          "kind": "object",
+          "s": 1,
+          "i": 4
+        },
+        {
+          "t": 45.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 59.0,
+          "w": "even",
+          "word": "even",
+          "kind": "object",
+          "s": 1,
+          "i": 7
+        },
+        {
+          "t": 69.0,
+          "w": "total",
+          "word": "total",
+          "kind": "object",
+          "s": 1,
+          "i": 9
+        },
+        {
+          "t": 76.0,
+          "w": "darkness.",
+          "word": "darkness",
+          "kind": "object",
+          "s": 3,
+          "i": 10
+        },
+        {
+          "t": 90.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "from": 435,
+      "to": 601,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "dissolve",
+        "frames": 8,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 9.0,
+        "w:think": 9.0,
+        "i:1": 15.5,
+        "w:of": 15.5,
+        "i:2": 18.0,
+        "w:it": 18.0,
+        "i:3": 20.5,
+        "w:like": 20.5,
+        "i:4": 25.5,
+        "w:throwing": 25.5,
+        "i:5": 34.5,
+        "w:a": 34.5,
+        "i:6": 38.0,
+        "w:net": 38.0,
+        "i:7": 43.0,
+        "i:8": 47.0,
+        "w:light": 47.0,
+        "i:9": 53.5,
+        "w:over": 53.5,
+        "i:10": 58.5,
+        "w:your": 58.5,
+        "i:11": 62.5,
+        "w:face": 62.5
+      },
+      "beats": [
+        {
+          "t": 8.0,
+          "w": "Think",
+          "word": "think",
+          "kind": "object",
+          "s": 1,
+          "i": 0
+        },
+        {
+          "t": 19.5,
+          "w": "like",
+          "word": "like",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 24.5,
+          "w": "throwing",
+          "word": "throwing",
+          "kind": "object",
+          "s": 2,
+          "i": 4
+        },
+        {
+          "t": 37.0,
+          "w": "net",
+          "word": "net",
+          "kind": "object",
+          "s": 3,
+          "i": 6
+        },
+        {
+          "t": 46.0,
+          "w": "light",
+          "word": "light",
+          "kind": "object",
+          "s": 1,
+          "i": 8
+        },
+        {
+          "t": 61.5,
+          "w": "face.",
+          "word": "face",
+          "kind": "object",
+          "s": 3,
+          "i": 11
+        },
+        {
+          "t": 75.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "from": 601,
+      "to": 1022,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "dissolve",
+        "frames": 8,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 8.0,
+        "w:first": 8.0,
+        "i:1": 29.0,
+        "w:a": 29.0,
+        "i:2": 34.0,
+        "w:flood": 34.0,
+        "i:3": 41.0,
+        "w:illuminator": 41.0,
+        "i:4": 55.0,
+        "w:washes": 55.0,
+        "i:5": 65.0,
+        "w:your": 65.0,
+        "i:6": 70.5,
+        "w:face": 70.5,
+        "i:7": 78.5,
+        "w:in": 78.5,
+        "i:8": 83.5,
+        "w:infrared": 83.5,
+        "i:9": 96.0,
+        "w:light": 96.0,
+        "i:10": 116.5,
+        "w:invisible": 116.5,
+        "i:11": 131.5,
+        "w:to": 131.5,
+        "i:12": 135.0,
+        "w:you": 135.0,
+        "i:13": 161.0,
+        "w:bright": 161.0,
+        "i:14": 169.5,
+        "w:as": 169.5,
+        "i:15": 174.0,
+        "w:day": 174.0,
+        "i:16": 180.0,
+        "i:17": 182.5,
+        "w:the": 182.5,
+        "i:18": 185.5,
+        "w:sensor": 185.5
+      },
+      "beats": [
+        {
+          "t": 7.0,
+          "w": "First,",
+          "word": "first",
+          "kind": "object",
+          "s": 1,
+          "i": 0
+        },
+        {
+          "t": 21.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 33.0,
+          "w": "flood",
+          "word": "flood",
+          "kind": "object",
+          "s": 3,
+          "i": 2
+        },
+        {
+          "t": 40.0,
+          "w": "illuminator",
+          "word": "illuminator",
+          "kind": "object",
+          "s": 2,
+          "i": 3
+        },
+        {
+          "t": 54.0,
+          "w": "washes",
+          "word": "washes",
+          "kind": "object",
+          "s": 1,
+          "i": 4
+        },
+        {
+          "t": 69.5,
+          "w": "face",
+          "word": "face",
+          "kind": "object",
+          "s": 1,
+          "i": 6
+        },
+        {
+          "t": 82.5,
+          "w": "infrared",
+          "word": "infrared",
+          "kind": "object",
+          "s": 2,
+          "i": 8
+        },
+        {
+          "t": 95.0,
+          "w": "light.",
+          "word": "light",
+          "kind": "object",
+          "s": 3,
+          "i": 9
+        },
+        {
+          "t": 109.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 115.5,
+          "w": "Invisible",
+          "word": "invisible",
+          "kind": "object",
+          "s": 2,
+          "i": 10
+        },
+        {
+          "t": 129.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 143.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 160.0,
+          "w": "Bright",
+          "word": "bright",
+          "kind": "state",
+          "s": 1,
+          "i": 13
+        },
+        {
+          "t": 173.0,
+          "w": "day",
+          "word": "day",
+          "kind": "object",
+          "s": 1,
+          "i": 15
+        },
+        {
+          "t": 184.5,
+          "w": "sensor.",
+          "word": "sensor",
+          "kind": "object",
+          "s": 3,
+          "i": 18
+        },
+        {
+          "t": 198.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "from": 1022,
+      "to": 1376,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "dissolve",
+        "frames": 8,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 10.5,
+        "w:then": 10.5,
+        "i:1": 17.5,
+        "w:the": 17.5,
+        "i:2": 21.0,
+        "w:dot": 21.0,
+        "i:3": 27.5,
+        "w:projector": 27.5,
+        "i:4": 39.5,
+        "w:fires": 39.5,
+        "i:5": 51.0,
+        "i:6": 54.0,
+        "w:pattern": 54.0,
+        "i:7": 82.0,
+        "w:wherever": 82.0,
+        "i:8": 94.5,
+        "w:your": 94.5,
+        "i:9": 99.0,
+        "w:skin": 99.0,
+        "i:10": 105.0,
+        "w:is": 105.0,
+        "i:11": 108.0,
+        "w:closer": 108.0,
+        "i:12": 120.0,
+        "i:13": 124.5,
+        "w:dots": 124.5,
+        "i:14": 134.0,
+        "w:land": 134.0,
+        "i:15": 141.5,
+        "w:in": 141.5,
+        "i:16": 144.0,
+        "w:a": 144.0,
+        "i:17": 146.0,
+        "w:different": 146.0,
+        "i:18": 155.0,
+        "w:spot": 155.0
+      },
+      "beats": [
+        {
+          "t": 14.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 20.0,
+          "w": "dot",
+          "word": "dot",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 26.5,
+          "w": "projector",
+          "word": "projector",
+          "kind": "object",
+          "s": 2,
+          "i": 3
+        },
+        {
+          "t": 38.5,
+          "w": "fires",
+          "word": "fires",
+          "kind": "object",
+          "s": 1,
+          "i": 4
+        },
+        {
+          "t": 53.0,
+          "w": "pattern.",
+          "word": "pattern",
+          "kind": "object",
+          "s": 3,
+          "i": 6
+        },
+        {
+          "t": 67.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 81.0,
+          "w": "Wherever",
+          "word": "wherever",
+          "kind": "object",
+          "s": 2,
+          "i": 7
+        },
+        {
+          "t": 98.0,
+          "w": "skin",
+          "word": "skin",
+          "kind": "object",
+          "s": 1,
+          "i": 9
+        },
+        {
+          "t": 107.0,
+          "w": "closer,",
+          "word": "closer",
+          "kind": "object",
+          "s": 1,
+          "i": 11
+        },
+        {
+          "t": 123.5,
+          "w": "dots",
+          "word": "dots",
+          "kind": "object",
+          "s": 1,
+          "i": 13
+        },
+        {
+          "t": 133.0,
+          "w": "land",
+          "word": "land",
+          "kind": "object",
+          "s": 1,
+          "i": 14
+        },
+        {
+          "t": 145.0,
+          "w": "different",
+          "word": "different",
+          "kind": "state",
+          "s": 2,
+          "i": 17
+        },
+        {
+          "t": 154.0,
+          "w": "spot.",
+          "word": "spot",
+          "kind": "object",
+          "s": 3,
+          "i": 18
+        },
+        {
+          "t": 168.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "from": 1376,
+      "to": 1609,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "dissolve",
+        "frames": 8,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 9.0,
+        "w:an": 9.0,
+        "i:1": 14.5,
+        "w:infrared": 14.5,
+        "i:2": 27.0,
+        "w:camera": 27.0,
+        "i:3": 37.0,
+        "w:reads": 37.0,
+        "i:4": 47.0,
+        "w:every": 47.0,
+        "i:5": 57.5,
+        "w:shift": 57.5,
+        "i:6": 65.5,
+        "w:and": 65.5,
+        "i:7": 69.0,
+        "w:builds": 69.0,
+        "i:8": 76.0,
+        "w:a": 76.0,
+        "i:9": 80.5,
+        "w:3d": 80.5,
+        "i:10": 90.5,
+        "w:depth": 90.5,
+        "i:11": 97.5,
+        "w:map": 97.5
+      },
+      "beats": [
+        {
+          "t": 13.5,
+          "w": "infrared",
+          "word": "infrared",
+          "kind": "object",
+          "s": 2,
+          "i": 1
+        },
+        {
+          "t": 26.0,
+          "w": "camera",
+          "word": "camera",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 36.0,
+          "w": "reads",
+          "word": "reads",
+          "kind": "action",
+          "s": 2,
+          "i": 3
+        },
+        {
+          "t": 46.0,
+          "w": "every",
+          "word": "every",
+          "kind": "state",
+          "s": 1,
+          "i": 4
+        },
+        {
+          "t": 56.5,
+          "w": "shift",
+          "word": "shift",
+          "kind": "object",
+          "s": 1,
+          "i": 5
+        },
+        {
+          "t": 68.0,
+          "w": "builds",
+          "word": "builds",
+          "kind": "action",
+          "s": 2,
+          "i": 7
+        },
+        {
+          "t": 79.5,
+          "w": "3D",
+          "word": "3d",
+          "kind": "number",
+          "s": 3,
+          "i": 9
+        },
+        {
+          "t": 89.5,
+          "w": "depth",
+          "word": "depth",
+          "kind": "object",
+          "s": 1,
+          "i": 10
+        },
+        {
+          "t": 96.5,
+          "w": "map.",
+          "word": "map",
+          "kind": "object",
+          "s": 3,
+          "i": 11
+        },
+        {
+          "t": 110.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "from": 1609,
+      "to": 1905,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "dissolve",
+        "frames": 8,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 9.0,
+        "w:inside": 9.0,
+        "i:1": 23.0,
+        "w:a": 23.0,
+        "i:2": 25.0,
+        "w:locked": 25.0,
+        "i:3": 33.0,
+        "w:vault": 33.0,
+        "i:4": 40.0,
+        "w:called": 40.0,
+        "i:5": 46.5,
+        "w:the": 46.5,
+        "i:6": 49.5,
+        "w:secure": 49.5,
+        "i:7": 61.5,
+        "w:enclave": 61.5,
+        "i:8": 80.0,
+        "i:9": 85.5,
+        "w:neural": 85.5,
+        "i:10": 93.5,
+        "w:network": 93.5,
+        "i:11": 102.0,
+        "w:turns": 102.0,
+        "i:12": 109.5,
+        "w:that": 109.5,
+        "i:13": 114.5,
+        "w:map": 114.5,
+        "i:14": 121.5,
+        "w:into": 121.5,
+        "i:15": 128.0,
+        "w:math": 128.0
+      },
+      "beats": [
+        {
+          "t": 8.0,
+          "w": "Inside",
+          "word": "inside",
+          "kind": "object",
+          "s": 1,
+          "i": 0
+        },
+        {
+          "t": 24.0,
+          "w": "locked",
+          "word": "locked",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 32.0,
+          "w": "vault",
+          "word": "vault",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 39.0,
+          "w": "called",
+          "word": "called",
+          "kind": "object",
+          "s": 1,
+          "i": 4
+        },
+        {
+          "t": 48.5,
+          "w": "Secure",
+          "word": "secure",
+          "kind": "object",
+          "s": 1,
+          "i": 6
+        },
+        {
+          "t": 60.5,
+          "w": "Enclave,",
+          "word": "enclave",
+          "kind": "object",
+          "s": 2,
+          "i": 7
+        },
+        {
+          "t": 74.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 84.5,
+          "w": "neural",
+          "word": "neural",
+          "kind": "object",
+          "s": 1,
+          "i": 9
+        },
+        {
+          "t": 92.5,
+          "w": "network",
+          "word": "network",
+          "kind": "object",
+          "s": 2,
+          "i": 10
+        },
+        {
+          "t": 101.0,
+          "w": "turns",
+          "word": "turns",
+          "kind": "action",
+          "s": 2,
+          "i": 11
+        },
+        {
+          "t": 113.5,
+          "w": "map",
+          "word": "map",
+          "kind": "object",
+          "s": 1,
+          "i": 13
+        },
+        {
+          "t": 127.0,
+          "w": "math.",
+          "word": "math",
+          "kind": "object",
+          "s": 3,
+          "i": 15
+        },
+        {
+          "t": 141.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "from": 1905,
+      "to": 2231,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "dissolve",
+        "frames": 8,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 7.5,
+        "w:it": 7.5,
+        "i:1": 12.5,
+        "w:checks": 12.5,
+        "i:2": 19.0,
+        "w:that": 19.0,
+        "i:3": 25.0,
+        "w:math": 25.0,
+        "i:4": 32.0,
+        "w:against": 32.0,
+        "i:5": 40.5,
+        "w:the": 40.5,
+        "i:6": 44.5,
+        "w:face": 44.5,
+        "i:7": 53.5,
+        "w:you": 53.5,
+        "i:8": 57.0,
+        "w:enrolled": 57.0,
+        "i:9": 85.0,
+        "i:10": 89.5,
+        "w:images": 89.5,
+        "i:11": 98.5,
+        "w:are": 98.5,
+        "i:12": 103.0,
+        "w:thrown": 103.0,
+        "i:13": 110.5,
+        "w:away": 110.5,
+        "i:14": 119.5,
+        "w:and": 119.5,
+        "i:15": 125.0,
+        "w:nothing": 125.0,
+        "i:16": 135.0,
+        "w:leaves": 135.0,
+        "i:17": 142.0,
+        "w:your": 142.0,
+        "i:18": 146.0,
+        "w:phone": 146.0
+      },
+      "beats": [
+        {
+          "t": 11.5,
+          "w": "checks",
+          "word": "checks",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 24.0,
+          "w": "math",
+          "word": "math",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 31.0,
+          "w": "against",
+          "word": "against",
+          "kind": "object",
+          "s": 2,
+          "i": 4
+        },
+        {
+          "t": 43.5,
+          "w": "face",
+          "word": "face",
+          "kind": "object",
+          "s": 1,
+          "i": 6
+        },
+        {
+          "t": 56.0,
+          "w": "enrolled.",
+          "word": "enrolled",
+          "kind": "object",
+          "s": 3,
+          "i": 8
+        },
+        {
+          "t": 70.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 84.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 88.5,
+          "w": "images",
+          "word": "images",
+          "kind": "object",
+          "s": 1,
+          "i": 10
+        },
+        {
+          "t": 102.0,
+          "w": "thrown",
+          "word": "thrown",
+          "kind": "object",
+          "s": 1,
+          "i": 12
+        },
+        {
+          "t": 109.5,
+          "w": "away,",
+          "word": "away",
+          "kind": "object",
+          "s": 1,
+          "i": 13
+        },
+        {
+          "t": 124.0,
+          "w": "nothing",
+          "word": "nothing",
+          "kind": "object",
+          "s": 2,
+          "i": 15
+        },
+        {
+          "t": 134.0,
+          "w": "leaves",
+          "word": "leaves",
+          "kind": "object",
+          "s": 1,
+          "i": 16
+        },
+        {
+          "t": 145.0,
+          "w": "phone.",
+          "word": "phone",
+          "kind": "object",
+          "s": 3,
+          "i": 18
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "from": 2231,
+      "to": 2585,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "dissolve",
+        "frames": 8,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 6.0,
+        "w:a": 6.0,
+        "i:1": 10.0,
+        "w:printed": 10.0,
+        "i:2": 18.5,
+        "w:photo": 18.5,
+        "i:3": 26.5,
+        "w:has": 26.5,
+        "i:4": 33.5,
+        "w:no": 33.5,
+        "i:5": 40.0,
+        "w:depth": 40.0,
+        "i:6": 51.5,
+        "w:so": 51.5,
+        "i:7": 56.0,
+        "w:it": 56.0,
+        "i:8": 59.5,
+        "w:fails": 59.5,
+        "i:9": 80.0,
+        "w:and": 80.0,
+        "i:10": 84.5,
+        "w:your": 84.5,
+        "i:11": 90.5,
+        "w:phones": 90.5,
+        "i:12": 99.0,
+        "w:dot": 99.0,
+        "i:13": 106.0,
+        "w:pattern": 106.0,
+        "i:14": 114.5,
+        "w:is": 114.5,
+        "i:15": 119.5,
+        "w:random": 119.5,
+        "i:16": 137.5,
+        "w:unique": 137.5,
+        "i:17": 146.5,
+        "w:to": 146.5,
+        "i:18": 149.0,
+        "w:that": 149.0,
+        "i:19": 154.5,
+        "w:device": 154.5
+      },
+      "beats": [
+        {
+          "t": 9.0,
+          "w": "printed",
+          "word": "printed",
+          "kind": "object",
+          "s": 2,
+          "i": 1
+        },
+        {
+          "t": 17.5,
+          "w": "photo",
+          "word": "photo",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 32.5,
+          "w": "no",
+          "word": "no",
+          "kind": "object",
+          "s": 1,
+          "i": 4
+        },
+        {
+          "t": 39.0,
+          "w": "depth,",
+          "word": "depth",
+          "kind": "object",
+          "s": 1,
+          "i": 5
+        },
+        {
+          "t": 53.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 58.5,
+          "w": "fails.",
+          "word": "fails",
+          "kind": "object",
+          "s": 3,
+          "i": 8
+        },
+        {
+          "t": 72.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 89.5,
+          "w": "phone's",
+          "word": "phone's",
+          "kind": "object",
+          "s": 2,
+          "i": 11
+        },
+        {
+          "t": 98.0,
+          "w": "dot",
+          "word": "dot",
+          "kind": "object",
+          "s": 1,
+          "i": 12
+        },
+        {
+          "t": 105.0,
+          "w": "pattern",
+          "word": "pattern",
+          "kind": "object",
+          "s": 2,
+          "i": 13
+        },
+        {
+          "t": 118.5,
+          "w": "random,",
+          "word": "random",
+          "kind": "object",
+          "s": 1,
+          "i": 15
+        },
+        {
+          "t": 136.5,
+          "w": "unique",
+          "word": "unique",
+          "kind": "object",
+          "s": 1,
+          "i": 16
+        },
+        {
+          "t": 153.5,
+          "w": "device.",
+          "word": "device",
+          "kind": "object",
+          "s": 3,
+          "i": 19
+        },
+        {
+          "t": 167.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "from": 2585,
+      "to": 2936,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "dissolve",
+        "frames": 8,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 7.5,
+        "w:the": 7.5,
+        "i:1": 12.0,
+        "w:odds": 12.0,
+        "i:2": 18.0,
+        "w:a": 18.0,
+        "i:3": 21.0,
+        "w:random": 21.0,
+        "i:4": 30.5,
+        "w:stranger": 30.5,
+        "i:5": 42.0,
+        "w:unlocks": 42.0,
+        "i:6": 54.5,
+        "w:it": 54.5,
+        "i:7": 69.0,
+        "w:less": 69.0,
+        "i:8": 75.0,
+        "w:than": 75.0,
+        "i:9": 81.0,
+        "w:one": 81.0,
+        "i:10": 88.0,
+        "w:in": 88.0,
+        "i:11": 91.0,
+        "i:12": 94.0,
+        "w:million": 94.0,
+        "i:13": 127.0,
+        "w:your": 127.0,
+        "i:14": 134.0,
+        "w:eyes": 134.0,
+        "i:15": 139.5,
+        "w:even": 139.5,
+        "i:16": 145.0,
+        "w:have": 145.0,
+        "i:17": 149.5,
+        "w:to": 149.5,
+        "i:18": 152.0,
+        "w:be": 152.0,
+        "i:19": 155.5,
+        "w:open": 155.5
+      },
+      "beats": [
+        {
+          "t": 11.0,
+          "w": "odds",
+          "word": "odds",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 20.0,
+          "w": "random",
+          "word": "random",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 29.5,
+          "w": "stranger",
+          "word": "stranger",
+          "kind": "object",
+          "s": 2,
+          "i": 4
+        },
+        {
+          "t": 41.0,
+          "w": "unlocks",
+          "word": "unlocks",
+          "kind": "object",
+          "s": 2,
+          "i": 5
+        },
+        {
+          "t": 55.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 68.0,
+          "w": "Less",
+          "word": "less",
+          "kind": "state",
+          "s": 1,
+          "i": 7
+        },
+        {
+          "t": 80.0,
+          "w": "one",
+          "word": "one",
+          "kind": "number",
+          "s": 3,
+          "i": 9
+        },
+        {
+          "t": 93.0,
+          "w": "million.",
+          "word": "million",
+          "kind": "number",
+          "s": 3,
+          "i": 12
+        },
+        {
+          "t": 107.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 121.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 133.0,
+          "w": "eyes",
+          "word": "eyes",
+          "kind": "object",
+          "s": 1,
+          "i": 14
+        },
+        {
+          "t": 138.5,
+          "w": "even",
+          "word": "even",
+          "kind": "object",
+          "s": 1,
+          "i": 15
+        },
+        {
+          "t": 154.5,
+          "w": "open.",
+          "word": "open",
+          "kind": "action",
+          "s": 3,
+          "i": 19
+        },
+        {
+          "t": 168.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "from": 2936,
+      "to": 3182,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "dissolve",
+        "frames": 8,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 8.0,
+        "w:so": 8.0,
+        "i:1": 13.5,
+        "w:next": 13.5,
+        "i:2": 18.0,
+        "w:time": 18.0,
+        "i:3": 23.5,
+        "w:your": 23.5,
+        "i:4": 28.0,
+        "w:phone": 28.0,
+        "i:5": 34.5,
+        "w:unlocks": 34.5,
+        "i:6": 44.5,
+        "w:in": 44.5,
+        "i:7": 47.5,
+        "w:the": 47.5,
+        "i:8": 51.0,
+        "w:dark": 51.0,
+        "i:9": 71.0,
+        "w:thirty": 71.0,
+        "i:10": 80.0,
+        "w:thousand": 80.0,
+        "i:11": 89.0,
+        "w:dots": 89.0,
+        "i:12": 96.0,
+        "w:just": 96.0,
+        "i:13": 100.5,
+        "w:said": 100.5,
+        "i:14": 105.5,
+        "w:hello": 105.5
+      },
+      "beats": [
+        {
+          "t": 12.5,
+          "w": "next",
+          "word": "next",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 17.0,
+          "w": "time",
+          "word": "time",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 27.0,
+          "w": "phone",
+          "word": "phone",
+          "kind": "object",
+          "s": 1,
+          "i": 4
+        },
+        {
+          "t": 33.5,
+          "w": "unlocks",
+          "word": "unlocks",
+          "kind": "object",
+          "s": 2,
+          "i": 5
+        },
+        {
+          "t": 50.0,
+          "w": "dark,",
+          "word": "dark",
+          "kind": "state",
+          "s": 1,
+          "i": 8
+        },
+        {
+          "t": 64.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 70.0,
+          "w": "thirty",
+          "word": "thirty",
+          "kind": "number",
+          "s": 3,
+          "i": 9
+        },
+        {
+          "t": 79.0,
+          "w": "thousand",
+          "word": "thousand",
+          "kind": "number",
+          "s": 3,
+          "i": 10
+        },
+        {
+          "t": 88.0,
+          "w": "dots",
+          "word": "dots",
+          "kind": "object",
+          "s": 1,
+          "i": 11
+        },
+        {
+          "t": 99.5,
+          "w": "said",
+          "word": "said",
+          "kind": "object",
+          "s": 1,
+          "i": 13
+        },
+        {
+          "t": 104.5,
+          "w": "hello.",
+          "word": "hello",
+          "kind": "object",
+          "s": 3,
+          "i": 14
+        },
+        {
+          "t": 118.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "from": 3182,
+      "to": 3332,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "dissolve",
+        "frames": 8,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 5.0,
+        "w:follow": 5.0,
+        "i:1": 13.0,
+        "w:for": 13.0,
+        "i:2": 16.5,
+        "w:the": 16.5,
+        "i:3": 19.5,
+        "w:next": 19.5,
+        "i:4": 25.0,
+        "w:one": 25.0
+      },
+      "beats": [
+        {
+          "t": 4.0,
+          "w": "Follow",
+          "word": "follow",
+          "kind": "action",
+          "s": 2,
+          "i": 0
+        },
+        {
+          "t": 18.5,
+          "w": "next",
+          "word": "next",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 24.0,
+          "w": "one.",
+          "word": "one",
+          "kind": "number",
+          "s": 3,
+          "i": 4
+        },
+        {
+          "t": 38.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 52.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 66.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    }
+  ],
+  "style": "explainer",
+  "safe": {
+    "focusY": 0.44,
+    "zoom": 0.86,
+    "fadeTo": 0.21
+  },
+  "beats": {
+    "count": 138,
+    "words": 109,
+    "per_s": 2.48
+  }
+}
