@@ -34,8 +34,14 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
 MODEL = "claude-fable-5-2"
-# $ per token - Claude Fable 5.2: $8 in / $40 out per MTok, cache write (5 min) 1.25x, cache read $0.20
-P_IN, P_OUT, P_CW, P_CR = 8e-6, 40e-6, 10e-6, 0.2e-6
+# $ per token: (input, output, cache write 5 min = 1.25x input, cache read). Ved, 1 Dec 2026: Act 2 splits the work
+# between Fable 5.2 (hard drawing) and Opus 5.5 (research, writing, simpler scenes, reviews) - one ledger, one cap.
+PRICES = {
+    "claude-fable-5-2": (8e-6, 40e-6, 10e-6, 0.2e-6),
+    "claude-opus-5-5": (4e-6, 20e-6, 5e-6, 0.2e-6),
+}
+P_IN, P_OUT, P_CW, P_CR = PRICES[MODEL]
+KEY_FILE = Path.home() / ".config" / "anthropic" / "api_key"   # read at use, never printed
 MAX_TOKENS = 32000
 BASH_TIMEOUT = 240          # s - under the 5 min cache lifetime, so a long command never costs a full cache re-write
 OUT_LIMIT = 16000           # characters of command output returned to the model
@@ -118,7 +124,7 @@ class Ledger:
     def record(self, name, usage, usd):
         def fn(d):
             d["reserved"].pop(name, None)
-            d["rows"].append({"agent": name, "t": time.strftime("%Y-%m-%d %H:%M:%S"), **usage, "usd": round(usd, 5)})
+            d["rows"].append({"agent": name, "model": MODEL, "t": time.strftime("%Y-%m-%d %H:%M:%S"), **usage, "usd": round(usd, 5)})
             return self.spent(d)
         return self._locked(fn)
 
@@ -132,6 +138,23 @@ class Ledger:
             a = per.setdefault(r["agent"], {"usd": 0.0, "calls": 0, "out": 0})
             a["usd"] += r["usd"]; a["calls"] += 1; a["out"] += r.get("output_tokens", 0)
         return self.spent(d), per, d["reserved"]
+
+
+def set_model(model):
+    global MODEL, P_IN, P_OUT, P_CW, P_CR
+    MODEL = model
+    P_IN, P_OUT, P_CW, P_CR = PRICES[model]
+
+
+def make_client(auth="keyfile"):
+    """Ved's API key file if present (the org's promotional credit pays only plain Messages API calls - this runner is
+    one), else the SDK's default chain (`ant auth login` profile / ANTHROPIC_API_KEY). The key is never printed."""
+    import anthropic
+    if auth == "keyfile" and KEY_FILE.exists():
+        key = KEY_FILE.read_text(encoding="utf-8").strip()
+        if key:
+            return anthropic.Anthropic(api_key=key, max_retries=4)
+    return anthropic.Anthropic(max_retries=4)
 
 
 def cost_of(u):
@@ -283,7 +306,8 @@ def run(a):
     log = (logd / f"{a.name}.jsonl").open("a", encoding="utf-8")
     led = Ledger(a.act)
     tools = Tools(root, a.read or [])
-    client = anthropic.Anthropic(max_retries=4)
+    set_model(a.model)
+    client = make_client(a.auth)
     brief = Path(a.brief).read_text(encoding="utf-8")
     first = (f"Your work folder (bash cwd, the only place you may write): {root}\n"
              f"Folders you may also read: {', '.join(str(p) for p in tools.read[1:]) or '(none)'}\n\n# Brief\n\n{brief}")
@@ -297,11 +321,14 @@ def run(a):
     for turn in range(1, a.max_turns + 1):
         # worst realistic price of the next request: the whole context re-read from cache (or its new tail written)
         # plus a full answer; never less than twice the previous request
-        need = max(2 * last_cost, last_in * P_CR + 30000 * P_CW + 8000 * P_OUT, 0.30)
+        # typical next request (for the agent's own soft cap) and worst case (reserved against the act's HARD cap):
+        # the agent no longer stops early because one big file-writing request preceded (Act 1 lesson)
+        need = max(last_in * P_CR + 30000 * P_CW + 8000 * P_OUT, 0.30)
+        worst = max(need, last_in * P_CR + 30000 * P_CW + MAX_TOKENS * P_OUT)
         if a.agent_cap and mine + need > a.agent_cap:
             stop_note = f"agent cap ${a.agent_cap:.2f} reached (spent ${mine:.2f})"
             break
-        if not led.reserve(a.name, need, a.cap):
+        if not led.reserve(a.name, worst, a.cap):
             stop_note = f"ACT CAP ${a.cap:.2f} reached - stopping before the next request"
             break
         try:
@@ -334,7 +361,7 @@ def run(a):
         log.write(json.dumps({"turn": turn, "stop": msg.stop_reason, "usage": usage, "usd": round(last_cost, 4), "text": text,
                               "tools": [{"name": b.name, "input": b.input} for b in calls]}, ensure_ascii=False) + "\n")
         log.flush()
-        say(f"turn {turn}: ${last_cost:.3f} (agent ${mine:.2f}, act ${total:.2f}/{a.cap:.0f}) ctx {last_in // 1000}k "
+        say(f"turn {turn} [{MODEL}]: ${last_cost:.3f} (agent ${mine:.2f}, act ${total:.2f}/{a.cap:.0f}) ctx {last_in // 1000}k "
             f"{msg.stop_reason} {[b.name + ':' + str(b.input.get('command', b.input.get('paths', '')))[:70] for b in calls]}")
         if text:
             final = text
@@ -389,7 +416,10 @@ def main():
     r.add_argument("--read", action="append"); r.add_argument("--cap", type=float, default=25.0)
     r.add_argument("--agent-cap", type=float, default=0.0)
     r.add_argument("--effort", default="high", choices=["low", "medium", "high", "xhigh", "max"])
+    r.add_argument("--model", default=MODEL, choices=sorted(PRICES), help="claude-fable-5-2 (default) or claude-opus-5-5")
     r.add_argument("--max-turns", type=int, default=160)
+    r.add_argument("--auth", default="keyfile", choices=["keyfile", "profile"],
+                   help="keyfile: ~/.config/anthropic/api_key; profile: the `ant auth login` sign-in (Ved, 1 Dec 2026: key file rejected, use the old sign-in)")
     s = sub.add_parser("status")
     s.add_argument("--act", required=True); s.add_argument("--cap", type=float, default=25.0)
     a = ap.parse_args()

@@ -1,0 +1,915 @@
+{
+ "id": "ios-smooth-act2",
+ "title": "Why iOS feels so smooth - Act 2: Open the phone",
+ "style": "explainer",
+ "handle": null,
+ "output": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 60
+ },
+ "voice": {
+  "name": "Liam",
+  "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "stability": 0.4,
+  "similarity": 0.8,
+  "style": 0.35,
+  "speed": 1.1
+ },
+ "music": {
+  "style": "tech_film",
+  "key": "E",
+  "bpm": 93,
+  "note": "Act 1's score language (E Dorian, ~93 BPM, felt piano / muted guitar / marimba / upright bass); blocks from the scene sections"
+ },
+ "facts_checked_2026_12_01": {
+  "layout": "iFixit teardown 20 Sep 2026 (ifixit.com/News/119329): wireless charging coil embedded in the back glass panel (the only serviceable part behind it); metal battery tray held by 13 screws; front-entry design. Apple specs (apple.com/iphone-18-pro/specs): aluminum unibody, Ceramic Shield back, Ceramic Shield 2 front, MagSafe and Qi2 up to 25W. Battery capacity deliberately not voiced (Apple publishes none; iFixit label 4288 mAh eSIM model only).",
+  "modules": "Apple specs: three 48MP rear cameras (Fusion Main with variable aperture, Fusion Ultra Wide, Fusion Telephoto), built-in stereo speaker, Taptic Engine (100% recycled tungsten), Face ID enabled by TrueDepth. Layout of the modules drawn from iFixit photos = illustration.",
+  "board": "iFixit 20 Sep 2026: 'The A20 Pro has moved to the outside of the board sandwich'; NAND storage 'now sits inside the logic board sandwich'; reaching it means 'separating the board layers'. Single source (teardown with photos); TechInsights' separate 'RF board' for the Pro Max is consistent.",
+  "a20pro": "Apple Newsroom (apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/) + specs: 6-core CPU (2 super cores, 4 efficiency cores), 7-core GPU with Neural Accelerators, Dual 16-core Neural Engine 'includes 32 total cores'; packaging 'places the silicon die side by side with the memory', attaches 'directly to a next-generation vapor chamber' with 'three times more surface area' than iPhone 17 Pro's; up to 40% higher sustained performance. Memory type LPDDR5X: TechInsights.",
+  "c2": "Apple Newsroom: 'iPhone 18 Pro introduces C2'; 'meaningfully faster uploads when compared to C1X while consuming 15 percent less energy'; mmWave in the U.S. Qualcomm exception: iFixit 20 Sep 2026 (all 18 Pro / Pro Max carry C2 except the US 18 Pro Max), TechInsights (US-model A3473 Pro Max: Qualcomm Snapdragon X80, SDX80M + SDR875), MacRumors iPhone 18 Pro roundup; Apple's US specs page lists 'Apple C2 cellular modem' for iPhone 18 Pro only.",
+  "n1": "Apple Newsroom + specs: N1, an Apple-designed wireless networking chip that enables Wi-Fi 7 (802.11be, 2x2 MIMO), Bluetooth 6 and Thread (both models).",
+  "support": "Power management: TechInsights Pro Max teardown (PMICs 'manage the multiple power domains required by the processor, memory, and supporting circuitry'; part numbers not voiced). Storage: iFixit (NAND inside the sandwich); capacities 256GB / 512GB / 1TB on iPhone 18 Pro (Apple specs). Secure Enclave: Apple Platform Security guide - 'a dedicated secure subsystem integrated into Apple systems on chip (SoC)', isolated from the main processor; keys rooted in a separate Secure Storage Component.",
+  "faceid": "Apple support 102381 (published 18 Sep 2026): TrueDepth 'projecting and analyzing thousands of invisible dots to create a depth map of your face and also captures an infrared image'; 'A portion of your device's neural engine - protected within the Secure Enclave - transforms the depth map and infrared image into a mathematical representation'; 'Face ID data doesn't leave your device'. Apple Platform Security: 'projects and reads thousands of infrared dots'. IR camera now under the display: iFixit 20 Sep 2026 + MacRumors roundup. Apple no longer says '30,000 dots' - not used."
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "section": "turn",
+   "bg": "dark",
+   "text": "We're in. At first, it's dark and packed tight. Then the parts wake up, one by one. Nothing in here is wasted. Every part has a job.",
+   "keywords": {
+    "in.": "select",
+    "wake": "select",
+    "wasted.": "select",
+    "job.": "select"
+   },
+   "visual": "World 'Inside'. Continuous with Act 1's last frame: the push into the real iPhone 18 Pro 3D model (burgundy) carries straight on, so frame 0 is already inside the code-built internals kit, seen from the back at a low three-quarter angle, almost black. 'We're in': the camera settles (one eased move, done by 1.2 s) while a soft key light fades up from the top left and the parts read as silhouettes. 'dark and packed tight': a slow grazing dolly along the parts, the gaps between them only a hair wide. 'wake up, one by one': the parts catch light in a fast stagger, one per beat - battery can, logic board, three camera rings, Taptic Engine, speaker, Face ID module - each a clean specular edge sweeping across its own surface (no bloom). 'Nothing in here is wasted': hard cut to top-down, every part fitted edge to edge like a puzzle; a fill meter top-left rolls to FULL. 'Every part has a job': each part gets a small white tag in turn, placed in clear space so no tag overlaps another; the tags stay blank, waiting for the next scenes. Small 'illustration - layout after iFixit teardown' tag bottom-left, above the caption band.",
+   "hits": [
+    {
+     "frame": 112,
+     "sfx": "hum_on",
+     "pan": 0.0,
+     "db": -3,
+     "take": 1,
+     "note": "the interior powers up: key light and rim light come up on the parts"
+    },
+    {
+     "frame": 116,
+     "sfx": "switch",
+     "pan": -0.25,
+     "db": -3,
+     "note": "battery catches light (wakes)"
+    },
+    {
+     "frame": 124,
+     "sfx": "switch",
+     "pan": 0.05,
+     "db": -4,
+     "rate": 1.05,
+     "note": "logic board wakes"
+    },
+    {
+     "frame": 138,
+     "sfx": "switch",
+     "pan": 0.3,
+     "db": -5,
+     "rate": 1.1,
+     "note": "camera rings wake"
+    },
+    {
+     "frame": 150,
+     "sfx": "switch",
+     "pan": -0.45,
+     "db": -6,
+     "rate": 1.0,
+     "note": "Taptic Engine wakes"
+    },
+    {
+     "frame": 161,
+     "sfx": "switch",
+     "pan": -0.55,
+     "db": -7,
+     "rate": 1.12,
+     "note": "speaker wakes"
+    },
+    {
+     "frame": 171,
+     "sfx": "switch",
+     "pan": 0.45,
+     "db": -7,
+     "rate": 1.2,
+     "note": "Face ID module wakes"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "section": "promise",
+   "bg": "dark",
+   "text": "Let's take it apart, layer by layer. First, the back glass, with a coil for wireless charging built in. Then the battery, the biggest part inside. Then the logic board. The cameras sit at the top. And at the front, the display you touch every day.",
+   "keywords": {
+    "layer.": "select",
+    "coil": "select",
+    "battery,": "select",
+    "board.": "select",
+    "display": "select"
+   },
+   "visual": "World 'Exploded stack'. Opens on a three-quarter side view of the real phone model closed again; the code kit takes over on the first move. 'layer by layer': the phone separates into a vertical exploded stack in one eased move (1.5 s, no spring overshoot), layers evenly spaced, the whole stack inside y 8-74 %. Each named layer slides a little further out and gets its label card in one clean column on the right, one card per word, never overlapping. 'back glass': the burgundy glass panel tilts toward camera, Apple logo catching the light. 'coil': a flat copper spiral inside the glass warms to copper colour, its turns filling in from the edge. 'battery, the biggest part': the L-shaped steel battery can slides out and a size bar shows it covering most of the body (no capacity number). 'logic board': the black board with the gold-toned A20 Pro lid; its copper edge catches light. 'cameras sit at the top': the three-lens block rises out of its bracket, lenses glint in sequence. 'display you touch every day': the stack turns (one eased move) to show the display face, which lights with a scrolling feed - the callback to Act 1's scroll. A plain steel vapor-chamber plate sits in the stack unlabelled (it pays off in S05). Tag 'illustration - layers simplified'.",
+   "transition": "cut",
+   "hits": [
+    {
+     "frame": 30,
+     "sfx": "slide",
+     "pan": -0.2,
+     "rate": 0.8,
+     "db": -1,
+     "at": "onset",
+     "note": "the phone separates into the exploded stack (one eased move)"
+    },
+    {
+     "frame": 95,
+     "sfx": "glass_lift",
+     "pan": -0.25,
+     "note": "back glass lifts off the stack"
+    },
+    {
+     "frame": 198,
+     "sfx": "slide",
+     "pan": -0.2,
+     "rate": 0.72,
+     "db": -1,
+     "take": 2,
+     "note": "battery slides out, the biggest part"
+    },
+    {
+     "frame": 261,
+     "sfx": "slide",
+     "pan": -0.15,
+     "rate": 0.95,
+     "db": -3,
+     "take": 3,
+     "note": "logic board slides out"
+    },
+    {
+     "frame": 381,
+     "sfx": "set",
+     "pan": -0.2,
+     "rate": 0.9,
+     "note": "the stack closes and the phone stands up"
+    },
+    {
+     "frame": 393,
+     "sfx": "glass_swipe",
+     "pan": -0.3,
+     "db": -1,
+     "note": "thumb flicks the live feed on the display (Act 1's scroll)"
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "section": "mechanism",
+   "bg": "dark",
+   "text": "Each module does one job. The battery stores the power. The Taptic Engine makes the taps and clicks you feel. The speakers play in stereo. Three cameras look out the back, each 48 megapixels. And the Face ID module waits for your face.",
+   "keywords": {
+    "one": "select",
+    "Taptic": "select",
+    "stereo.": "select",
+    "48": "select",
+    "Face": "select"
+   },
+   "visual": "World 'Module shelf'. The exploded stack slides away left and the modules line up on a dark shelf, one hero at a time centred at y ~44 %, the others dimmed beside it; the camera slow-dollies along the shelf between heroes. 'one job': a '1 job' badge pops on the first module. 'battery stores the power': the battery turns face-on and a charge level fills inside it, bottom to top, in green. 'Taptic Engine': the black bar labelled TAPTIC ENGINE; a cut-away window shows its mass sliding, and on 'taps and clicks' the module jolts twice with two short ripples on the shelf surface. 'speakers play in stereo': the bottom speaker and the earpiece light as a pair with L and R badges, their grille holes pulsing in turn. 'Three 48 megapixel cameras': the camera block turns and the three lenses step forward one per beat, a 48 MP readout rolling on each (Main, Ultra Wide, Telephoto). 'Face ID module waits for your face': the slim front module with the dot projector turns toward camera and a soft test pattern of dots blinks once on the shelf. Every label is a short card under its own module; never two cards in the same spot.",
+   "transition": "cut",
+   "hits": [
+    {
+     "frame": 152,
+     "sfx": "taptic",
+     "pan": -0.1,
+     "take": 1,
+     "note": "Taptic Engine jolts: 'taps'"
+    },
+    {
+     "frame": 169,
+     "sfx": "taptic",
+     "pan": -0.1,
+     "take": 2,
+     "db": -1,
+     "note": "jolt: 'clicks'"
+    },
+    {
+     "frame": 182,
+     "sfx": "taptic",
+     "pan": -0.1,
+     "take": 3,
+     "db": -4,
+     "note": "a smaller jolt: 'feel'"
+    },
+    {
+     "frame": 222,
+     "sfx": "pulse",
+     "pan": -0.6,
+     "db": -5,
+     "rate": 1.25,
+     "note": "bottom speaker (L) cone pulses"
+    },
+    {
+     "frame": 232,
+     "sfx": "pulse",
+     "pan": 0.6,
+     "db": -5,
+     "rate": 1.3,
+     "note": "earpiece speaker (R) pulses"
+    },
+    {
+     "frame": 266,
+     "sfx": "lock",
+     "pan": -0.15,
+     "db": -6,
+     "rate": 1.3,
+     "take": 1,
+     "note": "main lens steps forward"
+    },
+    {
+     "frame": 278,
+     "sfx": "lock",
+     "pan": 0.05,
+     "db": -7,
+     "rate": 1.38,
+     "take": 2,
+     "note": "ultra wide lens steps forward"
+    },
+    {
+     "frame": 290,
+     "sfx": "lock",
+     "pan": 0.25,
+     "db": -8,
+     "rate": 1.46,
+     "take": 3,
+     "note": "telephoto lens steps forward"
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "section": "mechanism",
+   "bg": "dark",
+   "text": "Now the logic board. Lift it out, and it opens like a sandwich. Two boards, stacked, joined around the edge. Stacking saves space. And this year, the main chip moved to the outside of the sandwich. Right against the cooling.",
+   "keywords": {
+    "sandwich.": "select",
+    "Two": "select",
+    "space.": "select",
+    "outside": "select"
+   },
+   "visual": "World 'The board' (silicon kit, 2.5D). 'logic board': hard cut to the L/T-shaped black board, copper edges, silk-screen marks, centred at y ~44 %. 'Lift it out': it rises straight up off a dim phone outline (one eased move). 'opens like a sandwich': the board hinges open into two halves in one eased move; a ring of tiny solder contacts around the edge of the lower half lights in a running sequence. 'Two boards, stacked': badges 1 and 2 land on the halves. 'Stacking saves space': the halves close and a footprint diagram shrinks from two boards side by side to one stacked board (shapes only, no mm numbers). 'this year, the main chip': a gold-toned square lid with an outlined Apple logo rises on the outer face. 'outside of the sandwich': cut to a side cross-section - lid on the outside, a steel vapor-chamber plate lowering above it; 'Right against the cooling': contact, and a cool-blue colour wash spreads through the plate (a fill, not a glow). Tag 'illustration - after iFixit teardown photos'.",
+   "transition": "cut",
+   "hits": [
+    {
+     "frame": 54,
+     "sfx": "glass_lift",
+     "pan": 0.0,
+     "db": -2,
+     "rate": 0.85,
+     "take": 2,
+     "note": "the logic board lifts out of the phone"
+    },
+    {
+     "frame": 86,
+     "sfx": "hinge",
+     "pan": 0.1,
+     "take": 1,
+     "note": "the board hinges open like a sandwich"
+    },
+    {
+     "frame": 188,
+     "sfx": "node_ticks",
+     "pan": 0.1,
+     "db": -1,
+     "rate": 1.08,
+     "note": "the contact ring round the edge lights in a running sequence"
+    },
+    {
+     "frame": 262,
+     "sfx": "set",
+     "pan": 0.0,
+     "rate": 1.05,
+     "db": -1,
+     "take": 2,
+     "note": "the two halves close: stacked"
+    },
+    {
+     "frame": 452,
+     "sfx": "plate_seat",
+     "pan": 0.1,
+     "take": 1,
+     "note": "the vapor chamber lowers onto the A20 Pro: contact"
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "section": "mechanism",
+   "bg": "dark",
+   "text": "That chip is the A20 Pro. It has a 6-core CPU and a 7-core GPU. Then two 16-core Neural Engines: 32 cores just for AI. Its memory now sits beside the processor, not on top. So the chip presses straight onto a vapor chamber. That chamber has three times the area of last year's. That keeps it fast for longer.",
+   "keywords": {
+    "A20": "select",
+    "6-core": "select",
+    "7-core": "select",
+    "32": "select",
+    "beside": "select"
+   },
+   "visual": "World 'A20 Pro'. One eased log zoom into the lid; the lid turns to glass and shows the package from above. 'A20 Pro': name plate types on above the package. '6-core CPU': six core tiles light as a 2 + 4 group (two larger super cores, four efficiency cores), a 6 readout rolls. '7-core GPU': seven tiles light one by one, 7 readout. 'two 16-core Neural Engines': two blocks of 16 small cells fill in a quick wave, left block then right. '32 cores just for AI': the two counters merge into 32. Tiles are abstract blocks - tag 'illustration - not the real die layout'. 'memory now sits beside': side cross-section - last year's stack (memory on top of the processor, ghosted, label A19 Pro) slides away and the new package slides in, die and memory side by side. 'presses straight onto a vapor chamber': the plate lowers and makes contact. 'three times the area': the plate's outline grows to 3x with a '3x area' readout. 'keeps it fast for longer': a sustained-performance line holds high while a ghost 'previous generation' line sags (shape only, no axis numbers). Source credit: Apple Newsroom.",
+   "transition": "cut",
+   "hits": [
+    {
+     "frame": 72,
+     "sfx": "switch",
+     "pan": 0.15,
+     "db": -3,
+     "run": {
+      "n": 6,
+      "dur": 0.42,
+      "ease": "lin",
+      "db_end": -3,
+      "rate_end": 0.1
+     },
+     "note": "6-core CPU: the tiles light 2 + 4"
+    },
+    {
+     "frame": 108,
+     "sfx": "switch",
+     "pan": -0.25,
+     "db": -4,
+     "rate": 1.15,
+     "run": {
+      "n": 7,
+      "dur": 0.4,
+      "ease": "lin",
+      "db_end": -3,
+      "rate_end": 0.1
+     },
+     "note": "7-core GPU: seven tiles light one by one"
+    },
+    {
+     "frame": 168,
+     "sfx": "node_ticks",
+     "pan": 0.35,
+     "take": 2,
+     "note": "two 16-core Neural Engines fill in a quick wave"
+    },
+    {
+     "frame": 229,
+     "sfx": "ratchet",
+     "pan": 0.4,
+     "run": {
+      "n": 10,
+      "dur": 0.7,
+      "ease": "out",
+      "db_end": -3,
+      "rate_end": -0.06
+     },
+     "note": "16 -> 32 drum counter rolls"
+    },
+    {
+     "frame": 251,
+     "sfx": "lock",
+     "pan": 0.4,
+     "db": -2,
+     "note": "32 locks"
+    },
+    {
+     "frame": 305,
+     "sfx": "slide",
+     "pan": 0.1,
+     "rate": 0.95,
+     "db": -2,
+     "take": 4,
+     "note": "the memory slides off the die to sit beside it"
+    },
+    {
+     "frame": 450,
+     "sfx": "plate_seat",
+     "pan": 0.0,
+     "db": 1,
+     "take": 2,
+     "note": "the chip presses straight onto the vapor chamber: contact (hero)"
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "section": "history",
+   "bg": "dark",
+   "text": "Next, the C2, Apple's own 5G modem. Compared with last year's C1X, it uploads faster and uses 15 percent less energy. One exception: in the United States, the Pro Max still uses a Qualcomm modem.",
+   "keywords": {
+    "C2,": "select",
+    "5G": "select",
+    "15": "select",
+    "Qualcomm": "select"
+   },
+   "visual": "World 'Radio'. One eased pan across the board to a black square package with a faint Apple logo and no part number. 'C2': the package lifts slightly and a C2 name plate types on. '5G modem': ONE signal at a time - a single wave packet leaves the board edge toward a tower icon top right. 'last year's C1X': a ghosted C1X package appears on the left at the same size. 'uploads faster': two upload bars race up, C2 ahead (no number). '15 percent less energy': two energy bars, C2's settles at 85 % of C1X's, a -15 % readout rolls and locks. 'One exception': hard cut to a US map silhouette with an iPhone 18 Pro Max outline. 'Qualcomm modem': on its board the package swaps for a plain package with a 'Qualcomm' text plate (brand artwork only if the logo's licence allows), plus a small footnote card 'US iPhone 18 Pro Max only'. Packages are generic - tag 'illustration'. Source credit: Apple Newsroom; iFixit, TechInsights.",
+   "transition": "cut",
+   "hits": [
+    {
+     "frame": 90,
+     "sfx": "switch",
+     "pan": 0.6,
+     "db": -4,
+     "note": "the packet reaches the cell tower; its light comes on"
+    },
+    {
+     "frame": 236,
+     "sfx": "lock",
+     "pan": 0.4,
+     "db": -4,
+     "rate": 1.1,
+     "note": "-15 % readout settles"
+    },
+    {
+     "frame": 350,
+     "sfx": "slide",
+     "pan": 0.3,
+     "rate": 1.1,
+     "db": -3,
+     "take": 2,
+     "note": "the C2 slides out of the US Pro Max board"
+    },
+    {
+     "frame": 373,
+     "sfx": "set",
+     "pan": 0.0,
+     "rate": 1.15,
+     "db": -2,
+     "take": 3,
+     "note": "the Qualcomm package drops into its place"
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "section": "history",
+   "bg": "dark",
+   "text": "Then the N1, Apple's own wireless chip. Wi-Fi 7 for your router. Bluetooth 6 for your earbuds. And Thread, for your smart home.",
+   "keywords": {
+    "N1,": "select",
+    "7": "select",
+    "6": "select",
+    "Thread,": "select"
+   },
+   "visual": "World 'Radio', continued. 'N1': one eased move to a silver rectangular shielded module (a 2:1 can with a small data-matrix square); N1 name plate. Then three radio beats, strictly ONE signal at a time, each with its own colour and a big number. 'Wi-Fi 7': a router icon on the left, a single packet travels to it, a 7 badge drops in. 'Bluetooth 6': the router dims, an earbuds case with two earbuds appears on the right, one packet, a 6 badge. 'Thread, for your smart home': the earbuds dim, a small house icon with a bulb, a lock and a thermostat; one packet hops bulb -> lock -> thermostat as a mesh, each device lighting as it arrives. The three badges end in one row along the top (Wi-Fi 7 / Bluetooth 6 / Thread), spaced so nothing overlaps. Source credit: Apple.",
+   "transition": "cut",
+   "hits": [
+    {
+     "frame": 20,
+     "sfx": "switch",
+     "pan": -0.3,
+     "db": -4,
+     "rate": 0.95,
+     "note": "N1 lights"
+    },
+    {
+     "frame": 147,
+     "sfx": "lock",
+     "pan": 0.5,
+     "db": -6,
+     "rate": 1.3,
+     "take": 1,
+     "note": "Wi-Fi 7: the packet reaches the router"
+    },
+    {
+     "frame": 206,
+     "sfx": "lock",
+     "pan": 0.5,
+     "db": -7,
+     "rate": 1.38,
+     "take": 2,
+     "note": "Bluetooth 6: reaches the earbuds"
+    },
+    {
+     "frame": 289,
+     "sfx": "lock",
+     "pan": 0.5,
+     "db": -8,
+     "rate": 1.46,
+     "take": 3,
+     "note": "Thread: reaches the smart-home hub"
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "section": "basics",
+   "bg": "dark",
+   "text": "Around them sit the quiet helpers. Power chips turn one battery into the exact voltages each part needs. The storage chip, now tucked inside the sandwich, holds your photos and apps. And your most private keys? They're guarded by the Secure Enclave, a vault inside the A20 Pro itself.",
+   "keywords": {
+    "helpers.": "select",
+    "voltages": "select",
+    "storage": "select",
+    "keys?": "select",
+    "Secure": "select"
+   },
+   "visual": "World 'The board', top-down, the named chips dimmed. 'quiet helpers': the small packages around the processor light in a quick stagger. 'Power chips': two small power-management packages light (no part numbers). 'one battery into the exact voltages': a battery icon on the left feeds them and they split it into four bars of different heights (no values) that run to CPU, GPU, memory and radios, one after another. 'storage chip': the board opens like the sandwich again and a silver package inside lights; 'photos and apps': photo and app tiles stream into it and stack up. 'most private keys?': the board closes and the camera pushes onto the A20 Pro lid (one eased move). 'Secure Enclave': the lid turns to glass; a small region of the die rises as a separate walled block, a vault door outline closes around it with a lock, a key icon settles inside. 'inside the A20 Pro itself': a short pull-back shows the vault sitting inside the chip, not on the board. Tag 'illustration - positions not to scale'. Source credit: Apple Platform Security; TechInsights.",
+   "hits": [
+    {
+     "frame": 112,
+     "sfx": "hum_on",
+     "pan": 0.4,
+     "db": -4,
+     "take": 2,
+     "note": "one battery feeds the power chips (charge fills)"
+    },
+    {
+     "frame": 236,
+     "sfx": "hinge",
+     "pan": -0.1,
+     "take": 2,
+     "db": -1,
+     "note": "the board opens like the sandwich again"
+    },
+    {
+     "frame": 310,
+     "sfx": "node_ticks",
+     "pan": -0.5,
+     "db": -2,
+     "rate": 0.95,
+     "note": "photo and app tiles stream into the storage chip"
+    },
+    {
+     "frame": 400,
+     "sfx": "set",
+     "pan": -0.1,
+     "rate": 1.08,
+     "db": -2,
+     "take": 1,
+     "note": "the sandwich closes"
+    },
+    {
+     "frame": 490,
+     "sfx": "lock",
+     "pan": 0.1,
+     "db": -1,
+     "rate": 0.95,
+     "note": "Secure Enclave: the padlock snaps shut"
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "section": "mechanism",
+   "bg": "dark",
+   "text": "Watch it work with Face ID. The dot projector throws thousands of invisible dots onto your face. An infrared camera, now hidden under the screen, reads them. Together they build a depth map, the 3D shape of your face. Inside the Secure Enclave, a walled-off part of the Neural Engine turns it into math. Then it checks the match. Your face data never leaves the phone.",
+   "keywords": {
+    "dot": "select",
+    "thousands": "select",
+    "under": "select",
+    "depth": "select",
+    "never": "select"
+   },
+   "visual": "World 'Face ID'. Hard cut to the front of the real iPhone 18 Pro 3D model, screen dark, Dynamic Island visible. 'dot projector': a cut-away of the island shows the dot projector module. 'thousands of invisible dots': a field of dots fans out (drawn in soft red-violet so we can see them, small label 'infrared - invisible to you') and lands on a smooth, featureless head form in three-quarter profile - a sculptor's blank, with no eyes, mouth or hair drawn. 'infrared camera, now hidden under the screen': the display turns translucent at its upper left and shows the camera beneath; 'reads them': the dots on the head brighten row by row. 'depth map': the head becomes a colour depth relief (near = warm, far = cool). '3D shape': it turns 30 degrees once (one eased move). 'Secure Enclave': the relief flies (one move) into the vault block from S08. 'Neural Engine turns it into math': inside the vault the relief collapses into a grid of numbers; 'checks the match': the grid slides over the enrolled grid and a MATCH stamp lands; the lock icon on the phone opens. 'never leaves the phone': a dashed boundary closes around the phone and a cloud icon outside it stays empty and greys out. Tag 'illustration - real dot pattern differs'. Source credit: Apple Platform Security.",
+   "transition": "cut",
+   "hits": [
+    {
+     "frame": 68,
+     "sfx": "switch",
+     "pan": 0.1,
+     "db": -4,
+     "note": "dot projector switches on in the ghosted phone"
+    },
+    {
+     "frame": 94,
+     "sfx": "dot_spray",
+     "pan": 0.2,
+     "note": "thousands of dots fan out onto the relief"
+    },
+    {
+     "frame": 254,
+     "sfx": "node_ticks",
+     "pan": -0.2,
+     "db": -2,
+     "rate": 0.9,
+     "note": "the infrared camera reads them: dots brighten row by row"
+    },
+    {
+     "frame": 360,
+     "sfx": "air_short",
+     "pan": 0.0,
+     "at": "peak",
+     "db": -2,
+     "rate": 0.85,
+     "take": 2,
+     "note": "the depth map turns once: 3D shape"
+    },
+    {
+     "frame": 452,
+     "sfx": "lock",
+     "pan": 0.0,
+     "db": -2,
+     "take": 2,
+     "note": "the padlock in the vault closes"
+    },
+    {
+     "frame": 520,
+     "sfx": "slide",
+     "pan": -0.2,
+     "rate": 1.1,
+     "db": -3,
+     "take": 3,
+     "note": "the depth map flies into the vault"
+    },
+    {
+     "frame": 545,
+     "sfx": "node_ticks",
+     "pan": 0.0,
+     "db": -2,
+     "rate": 1.1,
+     "take": 2,
+     "note": "it turns into math: the numbers fill in"
+    },
+    {
+     "frame": 600,
+     "sfx": "seat",
+     "pan": 0.0,
+     "db": -3,
+     "rate": 1.2,
+     "note": "MATCH: the grids lock together, the padlock goes green"
+    },
+    {
+     "frame": 636,
+     "sfx": "lock",
+     "pan": 0.0,
+     "db": -3,
+     "rate": 0.85,
+     "take": 3,
+     "note": "the phone unlocks"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "section": "handoff",
+   "bg": "dark",
+   "text": "Battery, modem, radios, cameras, vault. Every part on this board serves one chip. The one that decides if your next frame is on time. So how do you design and build a chip like that? Let's go inside the A20 Pro.",
+   "keywords": {
+    "Battery,": "select",
+    "one": "select",
+    "frame": "select",
+    "inside": "select"
+   },
+   "visual": "World 'The board', wide top-down, everything lit. 'Battery, modem, radios, cameras, vault': a fast roll call, one part lifts and flashes per word (battery, C2, N1, camera block, the vault on the chip). 'Every part on this board serves one chip': everything dims except the A20 Pro; short pulses travel along solid copper traces from each part into the chip, one route after another (wide copper paths on the board, not thin glowing lines). 'decides if your next frame is on time': Act 1's frame card and VSYNC gate appear above the chip, the card lands, ON TIME stamp. 'how do you design and build a chip like that?': the gold lid fades to reveal a faint die. 'Let's go inside the A20 Pro': one continuous eased dive into the die (NanoZoom) that ends on dense silicon structure as the act ends - Act 3 opens on this frame.",
+   "transition": "cut",
+   "hits": [
+    {
+     "frame": 7,
+     "sfx": "set",
+     "pan": -0.1,
+     "rate": 0.85,
+     "db": -2,
+     "take": 1,
+     "note": "roll call: the battery rises to camera"
+    },
+    {
+     "frame": 24,
+     "sfx": "set",
+     "pan": 0.2,
+     "rate": 1.0,
+     "db": -4,
+     "take": 2,
+     "note": "the C2 rises"
+    },
+    {
+     "frame": 39,
+     "sfx": "set",
+     "pan": 0.3,
+     "rate": 1.1,
+     "db": -5,
+     "take": 3,
+     "note": "the N1 rises"
+    },
+    {
+     "frame": 56,
+     "sfx": "set",
+     "pan": 0.4,
+     "rate": 0.95,
+     "db": -5,
+     "take": 1,
+     "note": "the camera block rises"
+    },
+    {
+     "frame": 73,
+     "sfx": "set",
+     "pan": 0.0,
+     "rate": 1.15,
+     "db": -4,
+     "take": 2,
+     "note": "the vault on the chip rises"
+    },
+    {
+     "frame": 140,
+     "sfx": "hum_on",
+     "pan": 0.0,
+     "db": -5,
+     "take": 1,
+     "note": "everything dims but the A20 Pro: every part serves one chip"
+    },
+    {
+     "frame": 228,
+     "sfx": "clock_tick",
+     "pan": 0.4,
+     "db": 1,
+     "note": "ON TIME: Act 1's frame card lands on time"
+    },
+    {
+     "frame": 331,
+     "sfx": "air_long",
+     "pan": 0.0,
+     "at": "peak",
+     "db": -2,
+     "take": 2,
+     "note": "one continuous push into the die (Act 3 opens here)"
+    }
+   ]
+  }
+ ],
+ "gl": "angle",
+ "sound": {
+  "palette": "sfx_palette.json",
+  "auto_transitions": false,
+  "hit_sub": false,
+  "jitter_db": 0.8,
+  "jitter_rate": 0.04,
+  "mix": {
+   "music_db": -15.5,
+   "duck_voice_db": 6.5,
+   "duck_fx_db": 2.0,
+   "duck_window_s": 0.3,
+   "duck_smooth_s": 0.35,
+   "music_width": 1.7,
+   "music_eq": "equalizer=f=2600:t=q:w=1.0:g=-3,highshelf=f=9000:g=1.5",
+   "fx_room": 0.22,
+   "fx_eq": "highshelf=f=7000:g=-2",
+   "master_af": "highpass=f=28,equalizer=f=2200:t=q:w=1.2:g=-1.5",
+   "lufs": -14.0,
+   "tp_db": -1.0,
+   "stems": true
+  }
+ },
+ "sound_silent_beats": [
+  {
+   "t": 0.0,
+   "note": "the first frames: Act 1's push carries straight on - the score's low piano, no air"
+  },
+  {
+   "t": 2.0,
+   "note": "'dark and packed tight': the grazing dolly and the glints on the parts' edges"
+  },
+  {
+   "t": 6.13,
+   "note": "hard cut to top-down (the cut stays quiet)"
+  },
+  {
+   "t": 7.0,
+   "note": "'nothing in here is wasted': the highlight runs across the parts"
+  },
+  {
+   "t": 8.23,
+   "note": "the six label plates land two at a time"
+  },
+  {
+   "t": 13.73,
+   "note": "the charging coil warms to copper"
+  },
+  {
+   "t": 19.8,
+   "note": "the camera block rises out of its bracket (the board slide just before covers the gesture)"
+  },
+  {
+   "t": 21.9,
+   "note": "the display lights with the feed"
+  },
+  {
+   "t": 24.78,
+   "note": "'One job' plate; the camera opens on the modules"
+  },
+  {
+   "t": 26.32,
+   "note": "the battery's charge fills green (Act 1's battery fill was silent too)"
+  },
+  {
+   "t": 31.78,
+   "note": "the second pair of speaker pulses (two are enough to say stereo)"
+  },
+  {
+   "t": 34.02,
+   "note": "the 48 MP plates on each lens"
+  },
+  {
+   "t": 36.68,
+   "note": "the Face ID module turns to camera; dot projector and IR camera light"
+  },
+  {
+   "t": 38.55,
+   "note": "hard cut to the logic board"
+  },
+  {
+   "t": 43.32,
+   "note": "Board 1 / Board 2 plates"
+  },
+  {
+   "t": 46.88,
+   "note": "the footprint hatch: space saved"
+  },
+  {
+   "t": 49.95,
+   "note": "the A20 Pro lid rises on the outer face, camera turns to the cross-section"
+  },
+  {
+   "t": 54.95,
+   "note": "log zoom into the lid; the lid turns to glass"
+  },
+  {
+   "t": 66.15,
+   "note": "last year's dashed memory outline lifts away"
+  },
+  {
+   "t": 70.95,
+   "note": "the chamber outline grows to 3x (the voice carries the number)"
+  },
+  {
+   "t": 73.28,
+   "note": "sustained-performance bar fills"
+  },
+  {
+   "t": 77.12,
+   "note": "the radio packet travels to the tower (Act 1: a radio 'ping' read as a cheap synth beep - waves stay silent)"
+  },
+  {
+   "t": 78.38,
+   "note": "the compare panel slides in; C1X / C2 tiles"
+  },
+  {
+   "t": 80.45,
+   "note": "upload and energy bars race up"
+  },
+  {
+   "t": 83.98,
+   "note": "hard cut to the US Pro Max board"
+  },
+  {
+   "t": 92.07,
+   "note": "each radio packet's flight (silent; only its arrival is heard)"
+  },
+  {
+   "t": 100.22,
+   "note": "the quiet helpers light in a stagger - kept quiet, as the voice says"
+  },
+  {
+   "t": 104.28,
+   "note": "the four voltage bars rise"
+  },
+  {
+   "t": 113.22,
+   "note": "push onto the A20 Pro lid, lid turns to glass"
+  },
+  {
+   "t": 113.88,
+   "note": "hard cut to the die"
+  },
+  {
+   "t": 117.43,
+   "note": "hard cut to the real phone front"
+  },
+  {
+   "t": 123.43,
+   "note": "hard cut to the infrared camera under the screen"
+  },
+  {
+   "t": 126.9,
+   "note": "hard cut to the depth map; it builds in colour"
+  },
+  {
+   "t": 133.23,
+   "note": "the vault walls draw round the Secure Enclave"
+  },
+  {
+   "t": 138.37,
+   "note": "hard cut back to the phone"
+  },
+  {
+   "t": 139.33,
+   "note": "the ring closes round the face data: it stays on this iPhone"
+  },
+  {
+   "t": 143.65,
+   "note": "hard cut to the board; C2 / N1 / PMIC highlight"
+  },
+  {
+   "t": 147.35,
+   "note": "the frame card slides in"
+  },
+  {
+   "t": 149.35,
+   "note": "the gold lid turns to glass over the die"
+  }
+ ]
+}

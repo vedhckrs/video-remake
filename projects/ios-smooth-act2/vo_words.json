@@ -1,0 +1,2155 @@
+{
+  "text": "We're in. At first, it's dark and packed tight. Then the parts wake up, one by one. Nothing in here is wasted. Every part has a job. Let's take it apart, layer by layer. First, the back glass, with a coil for wireless charging built in. Then the battery, the biggest part inside. Then the logic board. The cameras sit at the top. And at the front, the display you touch every day. Each module does one job. The battery stores the power. The Taptic Engine makes the taps and clicks you feel. The speakers play in stereo. Three cameras look out the back, each 48 megapixels. And the Face ID module waits for your face. Now the logic board. Lift it out, and it opens like a sandwich. Two boards, stacked, joined around the edge. Stacking saves space. And this year, the main chip moved to the outside of the sandwich. Right against the cooling. That chip is the A20 Pro. It has a 6-core CPU and a 7-core GPU. Then two 16-core Neural Engines: 32 cores just for AI. Its memory now sits beside the processor, not on top. So the chip presses straight onto a vapor chamber. That chamber has three times the area of last year's. That keeps it fast for longer. Next, the C2, Apple's own 5G modem. Compared with last year's C1X, it uploads faster and uses 15 percent less energy. One exception: in the United States, the Pro Max still uses a Qualcomm modem. Then the N1, Apple's own wireless chip. Wi-Fi 7 for your router. Bluetooth 6 for your earbuds. And Thread, for your smart home. Around them sit the quiet helpers. Power chips turn one battery into the exact voltages each part needs. The storage chip, now tucked inside the sandwich, holds your photos and apps. And your most private keys? They're guarded by the Secure Enclave, a vault inside the A20 Pro itself. Watch it work with Face ID. The dot projector throws thousands of invisible dots onto your face. An infrared camera, now hidden under the screen, reads them. Together they build a depth map, the 3D shape of your face. Inside the Secure Enclave, a walled-off part of the Neural Engine turns it into math. Then it checks the match. Your face data never leaves the phone. Battery, modem, radios, cameras, vault. Every part on this board serves one chip. The one that decides if your next frame is on time. So how do you design and build a chip like that? Let's go inside the A20 Pro.",
+  "words": [
+    {
+      "w": "We're",
+      "start": 0.0,
+      "end": 0.29
+    },
+    {
+      "w": "in.",
+      "start": 0.337,
+      "end": 0.662
+    },
+    {
+      "w": "At",
+      "start": 1.3,
+      "end": 1.416
+    },
+    {
+      "w": "first,",
+      "start": 1.474,
+      "end": 1.741
+    },
+    {
+      "w": "it's",
+      "start": 1.765,
+      "end": 1.904
+    },
+    {
+      "w": "dark",
+      "start": 1.962,
+      "end": 2.194
+    },
+    {
+      "w": "and",
+      "start": 2.252,
+      "end": 2.322
+    },
+    {
+      "w": "packed",
+      "start": 2.38,
+      "end": 2.647
+    },
+    {
+      "w": "tight.",
+      "start": 2.694,
+      "end": 3.135
+    },
+    {
+      "w": "Then",
+      "start": 3.541,
+      "end": 3.727
+    },
+    {
+      "w": "the",
+      "start": 3.773,
+      "end": 3.843
+    },
+    {
+      "w": "parts",
+      "start": 3.878,
+      "end": 4.11
+    },
+    {
+      "w": "wake",
+      "start": 4.168,
+      "end": 4.365
+    },
+    {
+      "w": "up,",
+      "start": 4.412,
+      "end": 4.598
+    },
+    {
+      "w": "one",
+      "start": 4.656,
+      "end": 4.841
+    },
+    {
+      "w": "by",
+      "start": 4.876,
+      "end": 4.981
+    },
+    {
+      "w": "one.",
+      "start": 5.05,
+      "end": 5.375
+    },
+    {
+      "w": "Nothing",
+      "start": 6.246,
+      "end": 6.525
+    },
+    {
+      "w": "in",
+      "start": 6.583,
+      "end": 6.641
+    },
+    {
+      "w": "here",
+      "start": 6.699,
+      "end": 6.861
+    },
+    {
+      "w": "is",
+      "start": 6.896,
+      "end": 6.966
+    },
+    {
+      "w": "wasted.",
+      "start": 7.024,
+      "end": 7.523
+    },
+    {
+      "w": "Every",
+      "start": 8.266,
+      "end": 8.533
+    },
+    {
+      "w": "part",
+      "start": 8.58,
+      "end": 8.777
+    },
+    {
+      "w": "has",
+      "start": 8.824,
+      "end": 8.94
+    },
+    {
+      "w": "a",
+      "start": 8.986,
+      "end": 9.021
+    },
+    {
+      "w": "job.",
+      "start": 9.079,
+      "end": 9.567
+    },
+    {
+      "w": "Let's",
+      "start": 9.822,
+      "end": 10.019
+    },
+    {
+      "w": "take",
+      "start": 10.054,
+      "end": 10.228
+    },
+    {
+      "w": "it",
+      "start": 10.263,
+      "end": 10.321
+    },
+    {
+      "w": "apart,",
+      "start": 10.344,
+      "end": 10.809
+    },
+    {
+      "w": "layer",
+      "start": 10.971,
+      "end": 11.227
+    },
+    {
+      "w": "by",
+      "start": 11.285,
+      "end": 11.378
+    },
+    {
+      "w": "layer.",
+      "start": 11.436,
+      "end": 11.877
+    },
+    {
+      "w": "First,",
+      "start": 12.516,
+      "end": 12.852
+    },
+    {
+      "w": "the",
+      "start": 12.875,
+      "end": 12.957
+    },
+    {
+      "w": "back",
+      "start": 12.992,
+      "end": 13.189
+    },
+    {
+      "w": "glass,",
+      "start": 13.259,
+      "end": 13.618
+    },
+    {
+      "w": "with",
+      "start": 13.642,
+      "end": 13.758
+    },
+    {
+      "w": "a",
+      "start": 13.793,
+      "end": 13.816
+    },
+    {
+      "w": "coil",
+      "start": 13.874,
+      "end": 14.106
+    },
+    {
+      "w": "for",
+      "start": 14.164,
+      "end": 14.292
+    },
+    {
+      "w": "wireless",
+      "start": 14.362,
+      "end": 14.756
+    },
+    {
+      "w": "charging",
+      "start": 14.803,
+      "end": 15.139
+    },
+    {
+      "w": "built",
+      "start": 15.197,
+      "end": 15.406
+    },
+    {
+      "w": "in.",
+      "start": 15.464,
+      "end": 15.766
+    },
+    {
+      "w": "Then",
+      "start": 16.114,
+      "end": 16.277
+    },
+    {
+      "w": "the",
+      "start": 16.323,
+      "end": 16.393
+    },
+    {
+      "w": "battery,",
+      "start": 16.428,
+      "end": 16.846
+    },
+    {
+      "w": "the",
+      "start": 16.88,
+      "end": 16.95
+    },
+    {
+      "w": "biggest",
+      "start": 16.997,
+      "end": 17.229
+    },
+    {
+      "w": "part",
+      "start": 17.275,
+      "end": 17.415
+    },
+    {
+      "w": "inside.",
+      "start": 17.449,
+      "end": 17.937
+    },
+    {
+      "w": "Then",
+      "start": 18.192,
+      "end": 18.355
+    },
+    {
+      "w": "the",
+      "start": 18.401,
+      "end": 18.471
+    },
+    {
+      "w": "logic",
+      "start": 18.518,
+      "end": 18.796
+    },
+    {
+      "w": "board.",
+      "start": 18.843,
+      "end": 19.202
+    },
+    {
+      "w": "The",
+      "start": 19.748,
+      "end": 19.864
+    },
+    {
+      "w": "cameras",
+      "start": 19.922,
+      "end": 20.294
+    },
+    {
+      "w": "sit",
+      "start": 20.317,
+      "end": 20.445
+    },
+    {
+      "w": "at",
+      "start": 20.48,
+      "end": 20.538
+    },
+    {
+      "w": "the",
+      "start": 20.572,
+      "end": 20.642
+    },
+    {
+      "w": "top.",
+      "start": 20.689,
+      "end": 21.025
+    },
+    {
+      "w": "And",
+      "start": 21.048,
+      "end": 21.153
+    },
+    {
+      "w": "at",
+      "start": 21.199,
+      "end": 21.269
+    },
+    {
+      "w": "the",
+      "start": 21.304,
+      "end": 21.374
+    },
+    {
+      "w": "front,",
+      "start": 21.432,
+      "end": 21.85
+    },
+    {
+      "w": "the",
+      "start": 22.012,
+      "end": 22.128
+    },
+    {
+      "w": "display",
+      "start": 22.186,
+      "end": 22.569
+    },
+    {
+      "w": "you",
+      "start": 22.627,
+      "end": 22.709
+    },
+    {
+      "w": "touch",
+      "start": 22.767,
+      "end": 22.953
+    },
+    {
+      "w": "every",
+      "start": 22.999,
+      "end": 23.173
+    },
+    {
+      "w": "day.",
+      "start": 23.22,
+      "end": 23.603
+    },
+    {
+      "w": "Each",
+      "start": 23.951,
+      "end": 24.137
+    },
+    {
+      "w": "module",
+      "start": 24.195,
+      "end": 24.52
+    },
+    {
+      "w": "does",
+      "start": 24.555,
+      "end": 24.752
+    },
+    {
+      "w": "one",
+      "start": 24.868,
+      "end": 25.124
+    },
+    {
+      "w": "job.",
+      "start": 25.17,
+      "end": 25.6
+    },
+    {
+      "w": "The",
+      "start": 25.948,
+      "end": 26.052
+    },
+    {
+      "w": "battery",
+      "start": 26.099,
+      "end": 26.377
+    },
+    {
+      "w": "stores",
+      "start": 26.436,
+      "end": 26.726
+    },
+    {
+      "w": "the",
+      "start": 26.772,
+      "end": 26.842
+    },
+    {
+      "w": "power.",
+      "start": 26.888,
+      "end": 27.353
+    },
+    {
+      "w": "The",
+      "start": 27.643,
+      "end": 27.747
+    },
+    {
+      "w": "Taptic",
+      "start": 27.794,
+      "end": 28.142
+    },
+    {
+      "w": "Engine",
+      "start": 28.2,
+      "end": 28.479
+    },
+    {
+      "w": "makes",
+      "start": 28.525,
+      "end": 28.757
+    },
+    {
+      "w": "the",
+      "start": 28.804,
+      "end": 28.874
+    },
+    {
+      "w": "taps",
+      "start": 28.908,
+      "end": 29.257
+    },
+    {
+      "w": "and",
+      "start": 29.292,
+      "end": 29.384
+    },
+    {
+      "w": "clicks",
+      "start": 29.454,
+      "end": 29.733
+    },
+    {
+      "w": "you",
+      "start": 29.768,
+      "end": 29.849
+    },
+    {
+      "w": "feel.",
+      "start": 29.907,
+      "end": 30.348
+    },
+    {
+      "w": "The",
+      "start": 30.638,
+      "end": 30.743
+    },
+    {
+      "w": "speakers",
+      "start": 30.778,
+      "end": 31.138
+    },
+    {
+      "w": "play",
+      "start": 31.196,
+      "end": 31.405
+    },
+    {
+      "w": "in",
+      "start": 31.439,
+      "end": 31.497
+    },
+    {
+      "w": "stereo.",
+      "start": 31.555,
+      "end": 32.229
+    },
+    {
+      "w": "Three",
+      "start": 32.415,
+      "end": 32.659
+    },
+    {
+      "w": "cameras",
+      "start": 32.705,
+      "end": 33.065
+    },
+    {
+      "w": "look",
+      "start": 33.1,
+      "end": 33.216
+    },
+    {
+      "w": "out",
+      "start": 33.251,
+      "end": 33.344
+    },
+    {
+      "w": "the",
+      "start": 33.379,
+      "end": 33.448
+    },
+    {
+      "w": "back,",
+      "start": 33.483,
+      "end": 33.866
+    },
+    {
+      "w": "each",
+      "start": 34.052,
+      "end": 34.249
+    },
+    {
+      "w": "48",
+      "start": 34.354,
+      "end": 34.76
+    },
+    {
+      "w": "megapixels.",
+      "start": 34.818,
+      "end": 35.495
+    },
+    {
+      "w": "And",
+      "start": 35.901,
+      "end": 36.041
+    },
+    {
+      "w": "the",
+      "start": 36.087,
+      "end": 36.157
+    },
+    {
+      "w": "Face",
+      "start": 36.203,
+      "end": 36.47
+    },
+    {
+      "w": "ID",
+      "start": 36.517,
+      "end": 36.679
+    },
+    {
+      "w": "module",
+      "start": 36.784,
+      "end": 37.144
+    },
+    {
+      "w": "waits",
+      "start": 37.19,
+      "end": 37.422
+    },
+    {
+      "w": "for",
+      "start": 37.457,
+      "end": 37.562
+    },
+    {
+      "w": "your",
+      "start": 37.608,
+      "end": 37.724
+    },
+    {
+      "w": "face.",
+      "start": 37.782,
+      "end": 38.27
+    },
+    {
+      "w": "Now",
+      "start": 38.816,
+      "end": 38.978
+    },
+    {
+      "w": "the",
+      "start": 39.036,
+      "end": 39.106
+    },
+    {
+      "w": "logic",
+      "start": 39.164,
+      "end": 39.477
+    },
+    {
+      "w": "board.",
+      "start": 39.524,
+      "end": 39.953
+    },
+    {
+      "w": "Lift",
+      "start": 40.36,
+      "end": 40.58
+    },
+    {
+      "w": "it",
+      "start": 40.627,
+      "end": 40.696
+    },
+    {
+      "w": "out,",
+      "start": 40.743,
+      "end": 41.045
+    },
+    {
+      "w": "and",
+      "start": 41.184,
+      "end": 41.323
+    },
+    {
+      "w": "it",
+      "start": 41.381,
+      "end": 41.451
+    },
+    {
+      "w": "opens",
+      "start": 41.497,
+      "end": 41.788
+    },
+    {
+      "w": "like",
+      "start": 41.834,
+      "end": 41.973
+    },
+    {
+      "w": "a",
+      "start": 41.997,
+      "end": 42.02
+    },
+    {
+      "w": "sandwich.",
+      "start": 42.078,
+      "end": 42.705
+    },
+    {
+      "w": "Two",
+      "start": 43.251,
+      "end": 43.436
+    },
+    {
+      "w": "boards,",
+      "start": 43.494,
+      "end": 43.947
+    },
+    {
+      "w": "stacked,",
+      "start": 44.063,
+      "end": 44.655
+    },
+    {
+      "w": "joined",
+      "start": 44.946,
+      "end": 45.282
+    },
+    {
+      "w": "around",
+      "start": 45.317,
+      "end": 45.561
+    },
+    {
+      "w": "the",
+      "start": 45.596,
+      "end": 45.666
+    },
+    {
+      "w": "edge.",
+      "start": 45.724,
+      "end": 46.095
+    },
+    {
+      "w": "Stacking",
+      "start": 46.966,
+      "end": 47.361
+    },
+    {
+      "w": "saves",
+      "start": 47.419,
+      "end": 47.755
+    },
+    {
+      "w": "space.",
+      "start": 47.837,
+      "end": 48.347
+    },
+    {
+      "w": "And",
+      "start": 48.986,
+      "end": 49.125
+    },
+    {
+      "w": "this",
+      "start": 49.183,
+      "end": 49.334
+    },
+    {
+      "w": "year,",
+      "start": 49.392,
+      "end": 49.775
+    },
+    {
+      "w": "the",
+      "start": 50.124,
+      "end": 50.24
+    },
+    {
+      "w": "main",
+      "start": 50.298,
+      "end": 50.472
+    },
+    {
+      "w": "chip",
+      "start": 50.53,
+      "end": 50.716
+    },
+    {
+      "w": "moved",
+      "start": 50.774,
+      "end": 50.971
+    },
+    {
+      "w": "to",
+      "start": 51.029,
+      "end": 51.099
+    },
+    {
+      "w": "the",
+      "start": 51.157,
+      "end": 51.227
+    },
+    {
+      "w": "outside",
+      "start": 51.273,
+      "end": 51.621
+    },
+    {
+      "w": "of",
+      "start": 51.645,
+      "end": 51.691
+    },
+    {
+      "w": "the",
+      "start": 51.726,
+      "end": 51.796
+    },
+    {
+      "w": "sandwich.",
+      "start": 51.83,
+      "end": 52.376
+    },
+    {
+      "w": "Right",
+      "start": 52.922,
+      "end": 53.119
+    },
+    {
+      "w": "against",
+      "start": 53.154,
+      "end": 53.409
+    },
+    {
+      "w": "the",
+      "start": 53.444,
+      "end": 53.514
+    },
+    {
+      "w": "cooling.",
+      "start": 53.549,
+      "end": 54.013
+    },
+    {
+      "w": "That",
+      "start": 54.559,
+      "end": 54.745
+    },
+    {
+      "w": "chip",
+      "start": 54.791,
+      "end": 54.977
+    },
+    {
+      "w": "is",
+      "start": 55.023,
+      "end": 55.093
+    },
+    {
+      "w": "the",
+      "start": 55.128,
+      "end": 55.197
+    },
+    {
+      "w": "A20",
+      "start": 55.255,
+      "end": 55.569
+    },
+    {
+      "w": "Pro.",
+      "start": 55.627,
+      "end": 56.022
+    },
+    {
+      "w": "It",
+      "start": 56.312,
+      "end": 56.416
+    },
+    {
+      "w": "has",
+      "start": 56.451,
+      "end": 56.567
+    },
+    {
+      "w": "a",
+      "start": 56.614,
+      "end": 56.637
+    },
+    {
+      "w": "6-core",
+      "start": 56.707,
+      "end": 57.171
+    },
+    {
+      "w": "CPU",
+      "start": 57.194,
+      "end": 57.635
+    },
+    {
+      "w": "and",
+      "start": 57.705,
+      "end": 57.786
+    },
+    {
+      "w": "a",
+      "start": 57.833,
+      "end": 57.856
+    },
+    {
+      "w": "7-core",
+      "start": 57.937,
+      "end": 58.355
+    },
+    {
+      "w": "GPU.",
+      "start": 58.39,
+      "end": 59.04
+    },
+    {
+      "w": "Then",
+      "start": 59.261,
+      "end": 59.505
+    },
+    {
+      "w": "two",
+      "start": 59.667,
+      "end": 59.853
+    },
+    {
+      "w": "16-core",
+      "start": 59.923,
+      "end": 60.596
+    },
+    {
+      "w": "Neural",
+      "start": 60.654,
+      "end": 60.886
+    },
+    {
+      "w": "Engines:",
+      "start": 60.944,
+      "end": 61.385
+    },
+    {
+      "w": "32",
+      "start": 62.024,
+      "end": 62.384
+    },
+    {
+      "w": "cores",
+      "start": 62.454,
+      "end": 62.686
+    },
+    {
+      "w": "just",
+      "start": 62.744,
+      "end": 62.918
+    },
+    {
+      "w": "for",
+      "start": 62.953,
+      "end": 63.046
+    },
+    {
+      "w": "AI.",
+      "start": 63.104,
+      "end": 63.533
+    },
+    {
+      "w": "Its",
+      "start": 63.998,
+      "end": 64.149
+    },
+    {
+      "w": "memory",
+      "start": 64.207,
+      "end": 64.485
+    },
+    {
+      "w": "now",
+      "start": 64.543,
+      "end": 64.694
+    },
+    {
+      "w": "sits",
+      "start": 64.764,
+      "end": 64.961
+    },
+    {
+      "w": "beside",
+      "start": 65.008,
+      "end": 65.31
+    },
+    {
+      "w": "the",
+      "start": 65.333,
+      "end": 65.403
+    },
+    {
+      "w": "processor,",
+      "start": 65.449,
+      "end": 66.134
+    },
+    {
+      "w": "not",
+      "start": 66.238,
+      "end": 66.401
+    },
+    {
+      "w": "on",
+      "start": 66.447,
+      "end": 66.505
+    },
+    {
+      "w": "top.",
+      "start": 66.552,
+      "end": 66.947
+    },
+    {
+      "w": "So",
+      "start": 67.237,
+      "end": 67.446
+    },
+    {
+      "w": "the",
+      "start": 67.504,
+      "end": 67.574
+    },
+    {
+      "w": "chip",
+      "start": 67.632,
+      "end": 67.841
+    },
+    {
+      "w": "presses",
+      "start": 67.899,
+      "end": 68.224
+    },
+    {
+      "w": "straight",
+      "start": 68.27,
+      "end": 68.607
+    },
+    {
+      "w": "onto",
+      "start": 68.653,
+      "end": 68.816
+    },
+    {
+      "w": "a",
+      "start": 68.874,
+      "end": 68.909
+    },
+    {
+      "w": "vapor",
+      "start": 68.967,
+      "end": 69.234
+    },
+    {
+      "w": "chamber.",
+      "start": 69.292,
+      "end": 69.768
+    },
+    {
+      "w": "That",
+      "start": 70.314,
+      "end": 70.499
+    },
+    {
+      "w": "chamber",
+      "start": 70.546,
+      "end": 70.813
+    },
+    {
+      "w": "has",
+      "start": 70.871,
+      "end": 70.987
+    },
+    {
+      "w": "three",
+      "start": 71.045,
+      "end": 71.266
+    },
+    {
+      "w": "times",
+      "start": 71.312,
+      "end": 71.544
+    },
+    {
+      "w": "the",
+      "start": 71.579,
+      "end": 71.649
+    },
+    {
+      "w": "area",
+      "start": 71.707,
+      "end": 71.951
+    },
+    {
+      "w": "of",
+      "start": 72.009,
+      "end": 72.078
+    },
+    {
+      "w": "last",
+      "start": 72.183,
+      "end": 72.403
+    },
+    {
+      "w": "year's.",
+      "start": 72.45,
+      "end": 72.81
+    },
+    {
+      "w": "That",
+      "start": 73.1,
+      "end": 73.262
+    },
+    {
+      "w": "keeps",
+      "start": 73.309,
+      "end": 73.518
+    },
+    {
+      "w": "it",
+      "start": 73.564,
+      "end": 73.634
+    },
+    {
+      "w": "fast",
+      "start": 73.68,
+      "end": 73.924
+    },
+    {
+      "w": "for",
+      "start": 73.982,
+      "end": 74.086
+    },
+    {
+      "w": "longer.",
+      "start": 74.144,
+      "end": 74.597
+    },
+    {
+      "w": "Next,",
+      "start": 75.236,
+      "end": 75.514
+    },
+    {
+      "w": "the",
+      "start": 75.549,
+      "end": 75.642
+    },
+    {
+      "w": "C2,",
+      "start": 75.677,
+      "end": 76.211
+    },
+    {
+      "w": "Apple's",
+      "start": 76.374,
+      "end": 76.71
+    },
+    {
+      "w": "own",
+      "start": 76.768,
+      "end": 76.942
+    },
+    {
+      "w": "5G",
+      "start": 77.047,
+      "end": 77.337
+    },
+    {
+      "w": "modem.",
+      "start": 77.442,
+      "end": 77.813
+    },
+    {
+      "w": "Compared",
+      "start": 78.452,
+      "end": 78.835
+    },
+    {
+      "w": "with",
+      "start": 78.858,
+      "end": 78.974
+    },
+    {
+      "w": "last",
+      "start": 79.032,
+      "end": 79.241
+    },
+    {
+      "w": "year's",
+      "start": 79.288,
+      "end": 79.485
+    },
+    {
+      "w": "C1X,",
+      "start": 79.52,
+      "end": 80.286
+    },
+    {
+      "w": "it",
+      "start": 80.425,
+      "end": 80.542
+    },
+    {
+      "w": "uploads",
+      "start": 80.588,
+      "end": 80.913
+    },
+    {
+      "w": "faster",
+      "start": 80.959,
+      "end": 81.377
+    },
+    {
+      "w": "and",
+      "start": 81.494,
+      "end": 81.633
+    },
+    {
+      "w": "uses",
+      "start": 81.691,
+      "end": 81.958
+    },
+    {
+      "w": "15",
+      "start": 82.016,
+      "end": 82.364
+    },
+    {
+      "w": "percent",
+      "start": 82.422,
+      "end": 82.747
+    },
+    {
+      "w": "less",
+      "start": 82.805,
+      "end": 83.014
+    },
+    {
+      "w": "energy.",
+      "start": 83.072,
+      "end": 83.537
+    },
+    {
+      "w": "One",
+      "start": 84.083,
+      "end": 84.233
+    },
+    {
+      "w": "exception:",
+      "start": 84.257,
+      "end": 84.814
+    },
+    {
+      "w": "in",
+      "start": 85.162,
+      "end": 85.267
+    },
+    {
+      "w": "the",
+      "start": 85.302,
+      "end": 85.371
+    },
+    {
+      "w": "United",
+      "start": 85.429,
+      "end": 85.708
+    },
+    {
+      "w": "States,",
+      "start": 85.754,
+      "end": 86.068
+    },
+    {
+      "w": "the",
+      "start": 86.091,
+      "end": 86.161
+    },
+    {
+      "w": "Pro",
+      "start": 86.196,
+      "end": 86.358
+    },
+    {
+      "w": "Max",
+      "start": 86.428,
+      "end": 86.66
+    },
+    {
+      "w": "still",
+      "start": 86.718,
+      "end": 86.927
+    },
+    {
+      "w": "uses",
+      "start": 86.985,
+      "end": 87.217
+    },
+    {
+      "w": "a",
+      "start": 87.287,
+      "end": 87.322
+    },
+    {
+      "w": "Qualcomm",
+      "start": 87.403,
+      "end": 87.856
+    },
+    {
+      "w": "modem.",
+      "start": 87.902,
+      "end": 88.274
+    },
+    {
+      "w": "Then",
+      "start": 88.912,
+      "end": 89.098
+    },
+    {
+      "w": "the",
+      "start": 89.144,
+      "end": 89.249
+    },
+    {
+      "w": "N1,",
+      "start": 89.307,
+      "end": 89.829
+    },
+    {
+      "w": "Apple's",
+      "start": 90.05,
+      "end": 90.387
+    },
+    {
+      "w": "own",
+      "start": 90.445,
+      "end": 90.619
+    },
+    {
+      "w": "wireless",
+      "start": 90.677,
+      "end": 91.072
+    },
+    {
+      "w": "chip.",
+      "start": 91.118,
+      "end": 91.443
+    },
+    {
+      "w": "Wi-Fi",
+      "start": 92.082,
+      "end": 92.604
+    },
+    {
+      "w": "7",
+      "start": 92.767,
+      "end": 93.022
+    },
+    {
+      "w": "for",
+      "start": 93.104,
+      "end": 93.22
+    },
+    {
+      "w": "your",
+      "start": 93.278,
+      "end": 93.475
+    },
+    {
+      "w": "router.",
+      "start": 93.533,
+      "end": 93.963
+    },
+    {
+      "w": "Bluetooth",
+      "start": 94.427,
+      "end": 94.892
+    },
+    {
+      "w": "6",
+      "start": 94.95,
+      "end": 95.17
+    },
+    {
+      "w": "for",
+      "start": 95.228,
+      "end": 95.321
+    },
+    {
+      "w": "your",
+      "start": 95.368,
+      "end": 95.472
+    },
+    {
+      "w": "earbuds.",
+      "start": 95.518,
+      "end": 96.076
+    },
+    {
+      "w": "And",
+      "start": 96.714,
+      "end": 96.923
+    },
+    {
+      "w": "Thread,",
+      "start": 96.993,
+      "end": 97.457
+    },
+    {
+      "w": "for",
+      "start": 97.62,
+      "end": 97.748
+    },
+    {
+      "w": "your",
+      "start": 97.794,
+      "end": 97.91
+    },
+    {
+      "w": "smart",
+      "start": 97.957,
+      "end": 98.224
+    },
+    {
+      "w": "home.",
+      "start": 98.27,
+      "end": 98.572
+    },
+    {
+      "w": "Around",
+      "start": 99.21,
+      "end": 99.57
+    },
+    {
+      "w": "them",
+      "start": 99.628,
+      "end": 99.803
+    },
+    {
+      "w": "sit",
+      "start": 99.907,
+      "end": 100.081
+    },
+    {
+      "w": "the",
+      "start": 100.116,
+      "end": 100.186
+    },
+    {
+      "w": "quiet",
+      "start": 100.232,
+      "end": 100.534
+    },
+    {
+      "w": "helpers.",
+      "start": 100.592,
+      "end": 101.149
+    },
+    {
+      "w": "Power",
+      "start": 101.788,
+      "end": 102.055
+    },
+    {
+      "w": "chips",
+      "start": 102.101,
+      "end": 102.345
+    },
+    {
+      "w": "turn",
+      "start": 102.38,
+      "end": 102.589
+    },
+    {
+      "w": "one",
+      "start": 102.67,
+      "end": 102.844
+    },
+    {
+      "w": "battery",
+      "start": 102.891,
+      "end": 103.251
+    },
+    {
+      "w": "into",
+      "start": 103.471,
+      "end": 103.669
+    },
+    {
+      "w": "the",
+      "start": 103.727,
+      "end": 103.796
+    },
+    {
+      "w": "exact",
+      "start": 103.866,
+      "end": 104.238
+    },
+    {
+      "w": "voltages",
+      "start": 104.296,
+      "end": 104.737
+    },
+    {
+      "w": "each",
+      "start": 104.806,
+      "end": 104.992
+    },
+    {
+      "w": "part",
+      "start": 105.05,
+      "end": 105.271
+    },
+    {
+      "w": "needs.",
+      "start": 105.317,
+      "end": 105.758
+    },
+    {
+      "w": "The",
+      "start": 106.397,
+      "end": 106.525
+    },
+    {
+      "w": "storage",
+      "start": 106.583,
+      "end": 106.965
+    },
+    {
+      "w": "chip,",
+      "start": 107.012,
+      "end": 107.349
+    },
+    {
+      "w": "now",
+      "start": 107.511,
+      "end": 107.674
+    },
+    {
+      "w": "tucked",
+      "start": 107.732,
+      "end": 107.987
+    },
+    {
+      "w": "inside",
+      "start": 108.057,
+      "end": 108.428
+    },
+    {
+      "w": "the",
+      "start": 108.463,
+      "end": 108.533
+    },
+    {
+      "w": "sandwich,",
+      "start": 108.568,
+      "end": 109.055
+    },
+    {
+      "w": "holds",
+      "start": 109.16,
+      "end": 109.38
+    },
+    {
+      "w": "your",
+      "start": 109.404,
+      "end": 109.508
+    },
+    {
+      "w": "photos",
+      "start": 109.531,
+      "end": 109.81
+    },
+    {
+      "w": "and",
+      "start": 109.845,
+      "end": 109.914
+    },
+    {
+      "w": "apps.",
+      "start": 109.961,
+      "end": 110.379
+    },
+    {
+      "w": "And",
+      "start": 111.25,
+      "end": 111.424
+    },
+    {
+      "w": "your",
+      "start": 111.47,
+      "end": 111.575
+    },
+    {
+      "w": "most",
+      "start": 111.621,
+      "end": 111.772
+    },
+    {
+      "w": "private",
+      "start": 111.83,
+      "end": 112.132
+    },
+    {
+      "w": "keys?",
+      "start": 112.167,
+      "end": 112.585
+    },
+    {
+      "w": "They're",
+      "start": 113.223,
+      "end": 113.432
+    },
+    {
+      "w": "guarded",
+      "start": 113.455,
+      "end": 113.699
+    },
+    {
+      "w": "by",
+      "start": 113.734,
+      "end": 113.815
+    },
+    {
+      "w": "the",
+      "start": 113.862,
+      "end": 113.931
+    },
+    {
+      "w": "Secure",
+      "start": 113.989,
+      "end": 114.315
+    },
+    {
+      "w": "Enclave,",
+      "start": 114.373,
+      "end": 114.86
+    },
+    {
+      "w": "a",
+      "start": 114.965,
+      "end": 115.023
+    },
+    {
+      "w": "vault",
+      "start": 115.092,
+      "end": 115.325
+    },
+    {
+      "w": "inside",
+      "start": 115.383,
+      "end": 115.754
+    },
+    {
+      "w": "the",
+      "start": 115.777,
+      "end": 115.847
+    },
+    {
+      "w": "A20",
+      "start": 115.905,
+      "end": 116.242
+    },
+    {
+      "w": "Pro",
+      "start": 116.3,
+      "end": 116.451
+    },
+    {
+      "w": "itself.",
+      "start": 116.509,
+      "end": 117.055
+    },
+    {
+      "w": "Watch",
+      "start": 117.798,
+      "end": 118.041
+    },
+    {
+      "w": "it",
+      "start": 118.088,
+      "end": 118.157
+    },
+    {
+      "w": "work",
+      "start": 118.204,
+      "end": 118.378
+    },
+    {
+      "w": "with",
+      "start": 118.424,
+      "end": 118.552
+    },
+    {
+      "w": "Face",
+      "start": 118.622,
+      "end": 118.889
+    },
+    {
+      "w": "ID.",
+      "start": 118.935,
+      "end": 119.365
+    },
+    {
+      "w": "The",
+      "start": 119.551,
+      "end": 119.667
+    },
+    {
+      "w": "dot",
+      "start": 119.725,
+      "end": 119.922
+    },
+    {
+      "w": "projector",
+      "start": 119.969,
+      "end": 120.41
+    },
+    {
+      "w": "throws",
+      "start": 120.514,
+      "end": 120.816
+    },
+    {
+      "w": "thousands",
+      "start": 120.874,
+      "end": 121.269
+    },
+    {
+      "w": "of",
+      "start": 121.304,
+      "end": 121.35
+    },
+    {
+      "w": "invisible",
+      "start": 121.408,
+      "end": 121.814
+    },
+    {
+      "w": "dots",
+      "start": 121.861,
+      "end": 122.105
+    },
+    {
+      "w": "onto",
+      "start": 122.151,
+      "end": 122.302
+    },
+    {
+      "w": "your",
+      "start": 122.349,
+      "end": 122.453
+    },
+    {
+      "w": "face.",
+      "start": 122.499,
+      "end": 122.906
+    },
+    {
+      "w": "An",
+      "start": 123.544,
+      "end": 123.66
+    },
+    {
+      "w": "infrared",
+      "start": 123.718,
+      "end": 124.067
+    },
+    {
+      "w": "camera,",
+      "start": 124.102,
+      "end": 124.578
+    },
+    {
+      "w": "now",
+      "start": 124.717,
+      "end": 124.879
+    },
+    {
+      "w": "hidden",
+      "start": 124.938,
+      "end": 125.147
+    },
+    {
+      "w": "under",
+      "start": 125.181,
+      "end": 125.332
+    },
+    {
+      "w": "the",
+      "start": 125.367,
+      "end": 125.437
+    },
+    {
+      "w": "screen,",
+      "start": 125.46,
+      "end": 125.843
+    },
+    {
+      "w": "reads",
+      "start": 125.924,
+      "end": 126.18
+    },
+    {
+      "w": "them.",
+      "start": 126.215,
+      "end": 126.516
+    },
+    {
+      "w": "Together",
+      "start": 127.155,
+      "end": 127.538
+    },
+    {
+      "w": "they",
+      "start": 127.596,
+      "end": 127.724
+    },
+    {
+      "w": "build",
+      "start": 127.782,
+      "end": 128.003
+    },
+    {
+      "w": "a",
+      "start": 128.061,
+      "end": 128.095
+    },
+    {
+      "w": "depth",
+      "start": 128.2,
+      "end": 128.455
+    },
+    {
+      "w": "map,",
+      "start": 128.502,
+      "end": 128.838
+    },
+    {
+      "w": "the",
+      "start": 129.024,
+      "end": 129.129
+    },
+    {
+      "w": "3D",
+      "start": 129.233,
+      "end": 129.477
+    },
+    {
+      "w": "shape",
+      "start": 129.582,
+      "end": 129.837
+    },
+    {
+      "w": "of",
+      "start": 129.872,
+      "end": 129.918
+    },
+    {
+      "w": "your",
+      "start": 129.965,
+      "end": 130.069
+    },
+    {
+      "w": "face.",
+      "start": 130.127,
+      "end": 130.568
+    },
+    {
+      "w": "Inside",
+      "start": 131.439,
+      "end": 131.88
+    },
+    {
+      "w": "the",
+      "start": 131.915,
+      "end": 131.985
+    },
+    {
+      "w": "Secure",
+      "start": 132.031,
+      "end": 132.345
+    },
+    {
+      "w": "Enclave,",
+      "start": 132.403,
+      "end": 132.983
+    },
+    {
+      "w": "a",
+      "start": 133.204,
+      "end": 133.274
+    },
+    {
+      "w": "walled-off",
+      "start": 133.355,
+      "end": 133.808
+    },
+    {
+      "w": "part",
+      "start": 133.866,
+      "end": 134.028
+    },
+    {
+      "w": "of",
+      "start": 134.063,
+      "end": 134.109
+    },
+    {
+      "w": "the",
+      "start": 134.156,
+      "end": 134.226
+    },
+    {
+      "w": "Neural",
+      "start": 134.284,
+      "end": 134.539
+    },
+    {
+      "w": "Engine",
+      "start": 134.609,
+      "end": 134.888
+    },
+    {
+      "w": "turns",
+      "start": 134.922,
+      "end": 135.189
+    },
+    {
+      "w": "it",
+      "start": 135.224,
+      "end": 135.294
+    },
+    {
+      "w": "into",
+      "start": 135.329,
+      "end": 135.491
+    },
+    {
+      "w": "math.",
+      "start": 135.573,
+      "end": 136.002
+    },
+    {
+      "w": "Then",
+      "start": 136.641,
+      "end": 136.826
+    },
+    {
+      "w": "it",
+      "start": 136.873,
+      "end": 136.942
+    },
+    {
+      "w": "checks",
+      "start": 136.977,
+      "end": 137.256
+    },
+    {
+      "w": "the",
+      "start": 137.302,
+      "end": 137.372
+    },
+    {
+      "w": "match.",
+      "start": 137.43,
+      "end": 137.883
+    },
+    {
+      "w": "Your",
+      "start": 138.626,
+      "end": 138.788
+    },
+    {
+      "w": "face",
+      "start": 138.847,
+      "end": 139.102
+    },
+    {
+      "w": "data",
+      "start": 139.148,
+      "end": 139.369
+    },
+    {
+      "w": "never",
+      "start": 139.427,
+      "end": 139.624
+    },
+    {
+      "w": "leaves",
+      "start": 139.682,
+      "end": 139.903
+    },
+    {
+      "w": "the",
+      "start": 139.938,
+      "end": 140.008
+    },
+    {
+      "w": "phone.",
+      "start": 140.042,
+      "end": 140.437
+    },
+    {
+      "w": "Battery,",
+      "start": 140.727,
+      "end": 141.261
+    },
+    {
+      "w": "modem,",
+      "start": 141.319,
+      "end": 141.726
+    },
+    {
+      "w": "radios,",
+      "start": 141.795,
+      "end": 142.341
+    },
+    {
+      "w": "cameras,",
+      "start": 142.388,
+      "end": 142.864
+    },
+    {
+      "w": "vault.",
+      "start": 142.933,
+      "end": 143.351
+    },
+    {
+      "w": "Every",
+      "start": 143.816,
+      "end": 144.094
+    },
+    {
+      "w": "part",
+      "start": 144.152,
+      "end": 144.35
+    },
+    {
+      "w": "on",
+      "start": 144.384,
+      "end": 144.443
+    },
+    {
+      "w": "this",
+      "start": 144.477,
+      "end": 144.593
+    },
+    {
+      "w": "board",
+      "start": 144.652,
+      "end": 144.907
+    },
+    {
+      "w": "serves",
+      "start": 144.953,
+      "end": 145.209
+    },
+    {
+      "w": "one",
+      "start": 145.313,
+      "end": 145.522
+    },
+    {
+      "w": "chip.",
+      "start": 145.557,
+      "end": 145.94
+    },
+    {
+      "w": "The",
+      "start": 146.161,
+      "end": 146.277
+    },
+    {
+      "w": "one",
+      "start": 146.335,
+      "end": 146.451
+    },
+    {
+      "w": "that",
+      "start": 146.474,
+      "end": 146.567
+    },
+    {
+      "w": "decides",
+      "start": 146.614,
+      "end": 147.008
+    },
+    {
+      "w": "if",
+      "start": 147.043,
+      "end": 147.113
+    },
+    {
+      "w": "your",
+      "start": 147.159,
+      "end": 147.299
+    },
+    {
+      "w": "next",
+      "start": 147.38,
+      "end": 147.6
+    },
+    {
+      "w": "frame",
+      "start": 147.658,
+      "end": 147.937
+    },
+    {
+      "w": "is",
+      "start": 147.972,
+      "end": 148.053
+    },
+    {
+      "w": "on",
+      "start": 148.111,
+      "end": 148.204
+    },
+    {
+      "w": "time.",
+      "start": 148.251,
+      "end": 148.669
+    },
+    {
+      "w": "So",
+      "start": 149.214,
+      "end": 149.33
+    },
+    {
+      "w": "how",
+      "start": 149.388,
+      "end": 149.481
+    },
+    {
+      "w": "do",
+      "start": 149.516,
+      "end": 149.562
+    },
+    {
+      "w": "you",
+      "start": 149.62,
+      "end": 149.69
+    },
+    {
+      "w": "design",
+      "start": 149.748,
+      "end": 150.038
+    },
+    {
+      "w": "and",
+      "start": 150.073,
+      "end": 150.143
+    },
+    {
+      "w": "build",
+      "start": 150.189,
+      "end": 150.41
+    },
+    {
+      "w": "a",
+      "start": 150.445,
+      "end": 150.468
+    },
+    {
+      "w": "chip",
+      "start": 150.514,
+      "end": 150.688
+    },
+    {
+      "w": "like",
+      "start": 150.735,
+      "end": 150.874
+    },
+    {
+      "w": "that?",
+      "start": 150.897,
+      "end": 151.222
+    },
+    {
+      "w": "Let's",
+      "start": 151.965,
+      "end": 152.174
+    },
+    {
+      "w": "go",
+      "start": 152.209,
+      "end": 152.302
+    },
+    {
+      "w": "inside",
+      "start": 152.36,
+      "end": 152.627
+    },
+    {
+      "w": "the",
+      "start": 152.662,
+      "end": 152.732
+    },
+    {
+      "w": "A20",
+      "start": 152.79,
+      "end": 153.173
+    },
+    {
+      "w": "Pro.",
+      "start": 153.231,
+      "end": 153.788
+    }
+  ]
+}
