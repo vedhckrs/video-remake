@@ -187,3 +187,9 @@ Quotes are Ved's words. Apply them every time without asking again.
 - 26 Nov 2026: Ved asked for a code-built 3D MacBook Air M1 from his six reference images ("as per this image create 3d
   model of macbook air m1 ... and replace"; no purchased model) - built as cine3d `MacShot`. 3D now covers the phone,
   the transistor and this laptop only.
+
+## Speed rule for scene agents - decided 1 Dec 2026
+- Ved ("why taking long" -> "yes make faster but smartly"): scene agents check camera motion on quick strips (every 6th
+  output frame at 0.25 scale) and fix obvious snaps; the every-frame camera measurement (`camera_motion.py`) runs ONCE,
+  on the act's full render, per scene with `jig.py`. Agents never run more than one stills render at a time (one GPU).
+  Only a scene that fails the gate on the full render is fixed and re-rendered on its own.
