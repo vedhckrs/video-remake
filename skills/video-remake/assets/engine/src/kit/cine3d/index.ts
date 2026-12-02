@@ -7,3 +7,4 @@ export * from './transistor';
 export * from './macbook';
 export * from './macinnards';
 export * from './internals';
+export * from './wafer';

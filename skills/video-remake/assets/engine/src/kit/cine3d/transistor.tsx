@@ -175,6 +175,25 @@ const epiGeometry = (sheets: number, seed = 5) => {
   return bakeAO(g, FIN - 0.1, FIN + 0.8, 0.45);
 };
 
+/** The epi crystal's cross-section (its loft profile without the seeded jitter) as a flat shape in (z, y), for the
+ *  end-on section; scale it by the loft's width factor at the cut. */
+const EPI_S = [0, 0.12, 0.36, 0.64, 0.88, 1], EPI_K = [0.9, 1, 1.05, 1.04, 1, 0.8];
+const epiCy = (sheets: number) => (FIN + sheetY(sheets - 1) + 0.44) / 2;
+const epiCapGeometry = (sheets: number) => {
+  const half: [number, number][] = [[WS * 0.36, FIN - 0.04], [WS / 2 + 0.02, FIN + 0.14]];
+  for (let i = 0; i < sheets; i++) {
+    if (i > 0) half.push([WS / 2 + 0.16, sheetY(i) - PITCH / 2]);
+    half.push([WS / 2 + 0.34, sheetY(i)]);
+  }
+  const yt = sheetY(sheets - 1);
+  half.push([WS / 2 + 0.1, yt + 0.24], [WS * 0.2, yt + 0.44]);
+  const ring = [...half, ...half.slice().reverse().map(([z, y]) => [-z, y] as [number, number])];
+  const sh = new THREE.Shape();
+  ring.forEach(([z, y], i) => (i ? sh.lineTo(z, y) : sh.moveTo(z, y)));
+  sh.closePath();
+  return new THREE.ShapeGeometry(sh);
+};
+
 /** A tapered trench contact (wider at the top), running along z; `grow` makes the slightly larger liner shell. */
 const contactGeometry = (h: number, len: number, grow = 0) => {
   const wt = 0.66 + grow * 2, wb = 0.4 + grow * 2;
@@ -320,6 +339,11 @@ const useFetLook = (lite: boolean, sheets: number) =>
       csSpacer: new P({color: '#B4C4D8', metalness: 0, roughness: 0.5, clearcoat: 0.5, envMapIntensity: 1, emissive: new THREE.Color('#5E6C80'), emissiveIntensity: 0.3}),
       csInner: new P({color: '#6F86A6', metalness: 0.05, roughness: 0.5, clearcoat: 0.4, emissive: new THREE.Color('#33445C'), emissiveIntensity: 0.3}),
       csEdge: new THREE.MeshBasicMaterial({color: new THREE.Color(1.5, 1.75, 2.1), toneMapped: false}),
+      // end-on section (crossCut): silicon and epi faces, and the glowing band of a gate side as it wraps
+      csSi: new P({color: '#5B6C88', metalness: 0.5, roughness: 0.32, clearcoat: 0.5, envMapIntensity: 1.1, emissive: new THREE.Color('#4FA3FF'), emissiveIntensity: 0}),
+      csEpi: new P({color: '#127F70', metalness: 0.5, roughness: 0.38, clearcoat: 0.4, envMapIntensity: 1, emissive: new THREE.Color('#0B4A42'), emissiveIntensity: 0.3}),
+      csWrap: new THREE.MeshBasicMaterial({color: new THREE.Color(1.3, 0.84, 0.3), toneMapped: false}),
+      csGx: new P({color: '#6E655B', metalness: 0.35, roughness: 0.55, envMapIntensity: 0.6, emissive: new THREE.Color('#2B2621'), emissiveIntensity: 0.4}),
       carrier: keepAlpha(new THREE.MeshBasicMaterial({color: new THREE.Color(2.4, 4.4, 8), map: glow, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false, side: THREE.DoubleSide})),
       halo: keepAlpha(new THREE.MeshBasicMaterial({color: new THREE.Color(0.6, 1.4, 2.4), map: halo, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false, side: THREE.DoubleSide})),
       ao: keepAlpha(new THREE.MeshBasicMaterial({color: '#000000', alphaMap: aoStrip, transparent: true, opacity: 0.8, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2})),
@@ -355,6 +379,7 @@ const useFetLook = (lite: boolean, sheets: number) =>
       gate: dark(m.gate, 0.6), cap: dark(m.cap, 0.8), silicon: dark(m.silicon, 0.7),
       spacer: new P({color: '#3A4658', metalness: 0.05, roughness: 0.42, clearcoat: 0.5, envMapIntensity: 0.9, ...bump}),
       csW: dim(m.csW, 0.55), csWF: dim(m.csWF, 0.5), csHK: dim(m.csHK, 0.4), csCap: dim(m.csCap), csSpacer: dim(m.csSpacer), csInner: dim(m.csInner), csEdge: dim(m.csEdge, 0.35),
+      csSi: dim(m.csSi, 0.6), csEpi: dim(m.csEpi, 0.6), csWrap: dim(m.csWrap, 0.5), csGx: dim(m.csGx, 0.6), epi: dark(m.epi),
     };
 
     const seg = lite ? 2 : 4;
@@ -385,6 +410,7 @@ const useFetLook = (lite: boolean, sheets: number) =>
       plain: new RoundedBoxGeometry(1, 1, 1, 1, 0.004) as THREE.BufferGeometry,
       plane: new THREE.PlaneGeometry(1, 1),
       pill: rbox(0.5, 0.1, 0.5, 0.05, 2),
+      epiCap: epiCapGeometry(sheets),
     };
     return {m, n, r, g, micro, epiTop, gateH};
   }, [lite, sheets]);
@@ -471,10 +497,20 @@ export type TransistorProps = {
   haze?: number;
   /** cheaper, simpler build for a small inset: no neighbours, one metal level, fewer carriers */
   lite?: boolean;
+  /** 0..1 end-on section ACROSS the channel (default 0 = off): a cut plane x = const sweeps in from the +x end of the
+   *  row and stops at the middle of the hero's gate (1), removing everything on the +x side of the row and drawing
+   *  the section on the cut face (gate fill, cap, the sheets end-on with the gate stack round each). Film it from +x
+   *  (yaw 90). Use with `cut` 0 and `metal` 0. */
+  crossCut?: number;
+  /** end-on section only: 0..4 how far the gate has wrapped round the MIDDLE sheet, side by side (top, right, bottom,
+   *  left as seen from +x); setting it (or `wrapAll`) shows the gate's lining as a glowing band that fills in */
+  wrapSides?: number;
+  /** end-on section only: 0..1 the gate wraps all four sides of every sheet at once */
+  wrapAll?: number;
 };
 
 /** The transistor as three.js nodes (use inside your own Stage3D with `clipping`), or use <Transistor3D>. */
-export const TransistorModel: React.FC<TransistorProps> = ({t, gate = 0, cut = 0.5, sheets = 3, metal = 1, context, field, haze = 0.5, lite = false}) => {
+export const TransistorModel: React.FC<TransistorProps> = ({t, gate = 0, cut = 0.5, sheets = 3, metal = 1, context, field, haze = 0.5, lite = false, crossCut = 0, wrapSides, wrapAll}) => {
   const L = useFetLook(lite, sheets);
   const {m, n, r, g} = L;
   const on = clamp(gate), glowK = clamp(gate, 0, 1.3);
@@ -488,12 +524,21 @@ export const TransistorModel: React.FC<TransistorProps> = ({t, gate = 0, cut = 0
   plane.constant = zc;
   const heroMats: THREE.Material[] = [m.gate, m.cap, m.spacerGlass, m.spacerInner];
   const rowMats: THREE.Material[] = [r.gate, r.cap, r.spacer];
-  for (const mat of [...heroMats, ...rowMats]) {
+  // the end-on cut (crossCut): one plane x = xc through the whole row, off unless crossCut > 0
+  const xOn = crossCut > 0.001;
+  const xPlane = useMemo(() => new THREE.Plane(new THREE.Vector3(-1, 0, 0), 0), []);
+  const xMats: THREE.Material[] = [m.silicon, m.gate, m.cap, m.spacerGlass, m.spacerInner, m.epi, m.carrier, m.tungsten, m.liner, m.copper, m.barrier, m.subFin, m.ao,
+    r.gate, r.cap, r.spacer, r.silicon, r.epi,
+    m.csW, m.csWF, m.csHK, m.csCap, m.csSpacer, m.csInner, m.csEdge, m.csSi, m.csEpi, m.csWrap, m.csGx,
+    r.csW, r.csWF, r.csHK, r.csCap, r.csSpacer, r.csInner, r.csEdge, r.csSi, r.csEpi, r.csWrap, r.csGx];
+  for (const mat of new Set([...heroMats, ...rowMats, ...xMats])) {
+    const zMat = heroMats.includes(mat) || rowMats.includes(mat);
     // in a field only the hero is cut (the slice through its whole row would be thousands of tiny faces)
-    const want = cutOn && !(field && rowMats.includes(mat)) ? 1 : 0;
-    if ((mat.clippingPlanes?.length ?? 0) !== want) mat.needsUpdate = true;
-    mat.clippingPlanes = want ? [plane] : null;
-    mat.clipShadows = true;
+    const zWant = zMat && cutOn && !(field && rowMats.includes(mat));
+    const planes = [...(zWant ? [plane] : []), ...(xOn && xMats.includes(mat) ? [xPlane] : [])];
+    if ((mat.clippingPlanes?.length ?? 0) !== planes.length) mat.needsUpdate = true;
+    mat.clippingPlanes = planes.length ? planes : null;
+    if (zMat || planes.length) mat.clipShadows = true;
   }
   // the on state: glow in the sheets, the gate metal warm from within, the high-k lining brighter
   m.silicon.emissiveIntensity = 3.4 * glowK;
@@ -504,6 +549,9 @@ export const TransistorModel: React.FC<TransistorProps> = ({t, gate = 0, cut = 0
   m.csWF.emissiveIntensity = 0.35 + 0.8 * glowK;
   m.csHK.color.setRGB(0.35 + 1.0 * glowK, 0.8 + 1.6 * glowK, 0.95 + 2.3 * glowK);
   m.halo.opacity = 0.75 * on;
+  m.csSi.emissiveIntensity = 1.6 * glowK;
+  m.csGx.emissive.set('#2B2621').lerp(new THREE.Color('#FF8A2C'), 0.35 * clamp(glowK));
+  m.csGx.emissiveIntensity = 0.4 + 0.35 * glowK;
   (m.beam.uniforms.uI as {value: number}).value = 0.05 * haze;
 
   const section = useMemo(() => cutSection(m, sheets, through), [m, sheets, through]);
@@ -618,12 +666,15 @@ export const TransistorModel: React.FC<TransistorProps> = ({t, gate = 0, cut = 0
       set(gContacts, i, x, yT + (yC - yT + 0.54) / 2 - 0.02, z + M1Z[2]);
       set(pulse, i, x, yT + 0.03, z + GZ * 0.45);
     });
-    const epiI = mk(g.epi, n.epi, epis.length);
+    const epiRow = epis.filter(([, z]) => z === 0), epiOff = epis.filter(([, z]) => z !== 0);
+    const epiI = mk(g.epi, n.epi, epiOff.length);
+    const epiR = mk(g.epi, r.epi, epiRow.length);
+    epiOff.forEach(([x, z], i) => set(epiI, i, x - LE / 2, 0, z));
+    epiRow.forEach(([x, z], i) => set(epiR, i, x - LE / 2, 0, z));
     const contacts = mk(g.contact, n.tungsten, epis.length);
     const liners = mk(g.contactLiner, n.liner, epis.length);
     const vias = mk(g.via, n.tungsten, epis.length);
     epis.forEach(([x, z], i) => {
-      set(epiI, i, x - LE / 2, 0, z);
       set(contacts, i, x, L.epiTop - 0.14, z - 0.3);
       set(liners, i, x, L.epiTop - 0.14, z - 0.3);
       set(vias, i, x, (yC + yM1) / 2, z + M1Z[Math.abs(Math.round(x / FET_CPP - 0.5)) % 2]);
@@ -631,7 +682,7 @@ export const TransistorModel: React.FC<TransistorProps> = ({t, gate = 0, cut = 0
     const phases = cells.map((_, i) => seeded(seedF + i * 7919)());
     const xEnd = (c1 + 0.5) * FET_CPP + LE / 2 + 0.5;
     return {
-      cells, rowX, gates, caps, spacers, gatesR, capsR, spacersR, sheetsR, gContacts, pulse, epiI, contacts, liners, vias, phases, xEnd,
+      cells, rowX, gates, caps, spacers, gatesR, capsR, spacersR, sheetsR, gContacts, pulse, epiI, epiR, contacts, liners, vias, phases, xEnd,
       rows: Array.from({length: r1 - r0 + 1}, (_, k) => (r0 + k) * FET_ROW),
       cols: Array.from({length: c1 - c0 + 2}, (_, k) => (c0 - 0.5 + k) * FET_CPP),
     };
@@ -646,6 +697,76 @@ export const TransistorModel: React.FC<TransistorProps> = ({t, gate = 0, cut = 0
       F.pulse.setColorAt(i, col);
     });
     if (F.pulse.instanceColor) F.pulse.instanceColor.needsUpdate = true;
+  }
+
+  // ---- the end-on section on the x cut ----
+  const xc = mixN(F.xEnd + 0.2, 0, clamp(crossCut));
+  xPlane.constant = xc;
+  type Cap = {a0: number; a1: number; y0: number; y1: number; mat: THREE.Material; o: number};
+  const caps: Cap[] = [];
+  let epiCap: null | {k: number; mat: THREE.Material} = null;
+  if (xOn) {
+    const add = (a0: number, a1: number, y0: number, y1: number, mat: THREE.Material, o: number) => {
+      if (a1 - a0 > 0.002 && y1 - y0 > 0.002) caps.push({a0, a1, y0, y1, mat, o});
+    };
+    const c0 = range.c0, c1 = range.c1;
+    const yCap = yT - CAPH, hw = WS / 2, ht = TS / 2, T = TK + TWF;
+    const wrapMode = wrapSides !== undefined || wrapAll !== undefined;
+    const mid = Math.floor(sheets / 2);
+    const sheetsAt = (M: typeof m | typeof r) => {
+      for (let i = 0; i < sheets; i++) add(-hw, hw, sheetY(i) - ht, sheetY(i) + ht, M.csSi, 3);
+    };
+    // the gate cell or its spacers
+    const kc = Math.round(xc / FET_CPP), v = xc - kc * FET_CPP;
+    if (kc >= c0 && kc <= c1 && Math.abs(v) < XS) {
+      const M = kc === 0 ? m : r;
+      if (Math.abs(v) < LG / 2) {
+        add(-GZ, GZ, STI, yCap, M.csGx, 0);
+        add(-GZ - 0.01, GZ + 0.01, yCap, yT, M.csCap, 0);
+        add(-GZ, GZ, STI, STI + T, M.csWF, 1);
+        add(-GZ, GZ, STI, STI + TK, M.csHK, 2);
+        for (let i = 0; i < sheets; i++) {
+          const cy = sheetY(i);
+          const p = [0, 1, 2, 3].map((j) => !wrapMode ? 1 : Math.max(clamp(wrapAll ?? 0), i === mid ? clamp((wrapSides ?? 0) - j) : 0));
+          const band = wrapMode ? M.csWrap : M.csWF;
+          const Lb = 2 * hw + 2 * T, Hs = 2 * ht;
+          // top: left -> right; right: top -> bottom; bottom: right -> left; left: bottom -> top (as seen from +x)
+          add(-hw - T, -hw - T + p[0] * Lb, cy + ht, cy + ht + T, band, 1);
+          add(-hw - T, -hw - T + p[0] * Lb, cy + ht, cy + ht + TK, M.csHK, 2);
+          add(hw, hw + T, cy + ht - p[1] * Hs, cy + ht, band, 1);
+          add(hw, hw + TK, cy + ht - p[1] * Hs, cy + ht, M.csHK, 2);
+          add(hw + T - p[2] * Lb, hw + T, cy - ht - T, cy - ht, band, 1);
+          add(hw + T - p[2] * Lb, hw + T, cy - ht - TK, cy - ht, M.csHK, 2);
+          add(-hw - T, -hw, cy - ht, cy - ht + p[3] * Hs, band, 1);
+          add(-hw - TK, -hw, cy - ht, cy - ht + p[3] * Hs, M.csHK, 2);
+        }
+        const e = 0.016;
+        add(-GZ - 0.01, GZ + 0.01, yT - e, yT, M.csEdge, 4);
+        add(-GZ - 0.01, -GZ - 0.01 + e, STI, yT, M.csEdge, 4);
+        add(GZ + 0.01 - e, GZ + 0.01, STI, yT, M.csEdge, 4);
+      } else {
+        add(-GZ + 0.06, GZ - 0.06, STI, yT - 0.05, M.csSpacer, 0);
+        let y = STI;
+        for (let i = 0; i < sheets; i++) {
+          add(-hw - 0.03, hw + 0.03, y, sheetY(i) - ht, M.csInner, 1);
+          y = sheetY(i) + ht;
+        }
+      }
+      sheetsAt(M);
+    }
+    // a source / drain crystal (and the sheet ends that reach into it)
+    const x0 = Math.floor((xc - XS) / FET_CPP) * FET_CPP + XS, s = (xc - x0) / LE, b = (x0 + LE / 2) / FET_CPP;
+    if (s >= 0 && s <= 1 && b >= c0 - 0.5 - 1e-6 && b <= c1 + 0.5 + 1e-6) {
+      const heroEpi = Math.abs(Math.abs(b) - 0.5) < 1e-6;
+      const M = heroEpi ? m : r;
+      let k = EPI_K[EPI_K.length - 1];
+      for (let j = 0; j < EPI_S.length - 1; j++) if (s <= EPI_S[j + 1]) { k = mixN(EPI_K[j], EPI_K[j + 1], (s - EPI_S[j]) / (EPI_S[j + 1] - EPI_S[j])); break; }
+      epiCap = {k, mat: M.csEpi};
+      // a sheet end reaches 0.3 into the crystal from the gate on either side
+      const kL = Math.round((x0 - XS) / FET_CPP), kR = kL + 1;
+      if (s * LE < 0.3 && kL >= c0 && kL <= c1) sheetsAt(kL === 0 ? m : r);
+      else if ((1 - s) * LE < 0.3 && kR >= c0 && kR <= c1) sheetsAt(kR === 0 ? m : r);
+    }
   }
 
   // the block of wafer everything stands on
@@ -740,6 +861,7 @@ export const TransistorModel: React.FC<TransistorProps> = ({t, gate = 0, cut = 0
         </group>
       )) : null}
       <primitive object={F.epiI} />
+      <primitive object={F.epiR} />
       {mk > 0.01 ? (
         <group position={[0, (1 - mk) * 2.4, 0]}>
           <primitive object={F.liners} />
@@ -749,6 +871,18 @@ export const TransistorModel: React.FC<TransistorProps> = ({t, gate = 0, cut = 0
         </group>
       ) : null}
       {field ? <primitive object={F.pulse} /> : null}
+      {/* the end-on section: drawn just inside the x cut, facing +x (local x = -z) */}
+      {xOn ? (
+        <group position={[xc, 0, 0]} rotation={[0, Math.PI / 2, 0]}>
+          {caps.map((q, i) => (
+            <mesh key={i} position={[(q.a0 + q.a1) / 2, (q.y0 + q.y1) / 2, -0.006 + q.o * 0.0012]} scale={[q.a1 - q.a0, q.y1 - q.y0, 1]} geometry={g.plane} material={q.mat} />
+          ))}
+          {epiCap ? (
+            <mesh position={[0, epiCy(sheets) * (0.06 - 0.06 * epiCap.k), -0.0065]} scale={[epiCap.k, 0.94 + 0.06 * epiCap.k, 1]} geometry={g.epiCap} material={epiCap.mat} />
+          ) : null}
+        </group>
+      ) : null}
+      {xOn ? <directionalLight position={[14, 6, -2]} intensity={0.7 * clamp(crossCut * 4)} color="#FFF1E0" /> : null}
       {/* a faint cone of light from the key side */}
       {haze > 0.01 && !lite && !field ? (
         <mesh position={[-3.2, 6.2, 2.4]} rotation={[0.32, 0, -0.42]} material={m.beam} renderOrder={6}>
