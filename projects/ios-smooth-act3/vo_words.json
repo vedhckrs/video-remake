@@ -1,0 +1,2225 @@
+{
+  "text": "The lid turns to glass. Inside, the die sits beside its memory. It's about 8 by 12 millimeters. The size of a nano-SIM card. Every frame you see is made here. Up close, the die is a city. Each district has one job. The CPU: two super cores for heavy work, four efficiency cores for the rest. The GPU draws what you see. The Neural Engines run AI. Cache keeps data close. Smaller blocks drive the display and video. Remember the 8.3 millisecond deadline? Here it is on silicon. Your finger moves. A CPU core works out what changes. Data streams in from the memory next door. The GPU paints the frame. The display engine sends it to the screen. On time. Then again. Zoom into one GPU core. It's built from logic: tiny circuits that add, compare and choose. Zoom again. Each circuit is made of switches called transistors. Apple doesn't say how many. But it's billions. Here's one: a switch. Voltage on the gate turns the current on or off. The channel is a stack of thin silicon sheets. The gate wraps all four sides of each one. That's called gate-all-around. Older FinFET transistors gripped only three sides. A tighter grip leaks less. At the same speed, TSMC says it uses 25 to 30 percent less power. Compared with its own 3 nanometer process. Less heat, so the chip stays fast. And frames stay on time. How small? A human hair is about 80,000 nanometers wide. A red blood cell, about 7,000. A flu virus, about 100. These switches sit just tens of nanometers apart. And 2 nanometer? That's the generation's name, not a length you can measure. So how do you design a chip like this? Apple's silicon team plans it long before any chip exists. Engineers describe every block in code. They simulate and check it, again and again, while mistakes are cheap. Then the design goes to the factory: tape-out. TSMC builds it, in Taiwan. It starts as a polished silicon wafer, 300 millimeters across. Patterns are printed on it, layer by layer. The finest use extreme ultraviolet light, EUV, just 13.5 nanometers in wavelength. Only ASML makes those machines. Hundreds of steps, over months. A diamond saw cuts the wafer into hundreds of dies. Each one is tested. The good ones are packaged with their memory, side by side. Then onto a logic board, inside an iPhone 18 Pro. But a fast chip alone doesn't make a phone smooth. Apple designs the chip and iOS together, for each other. One goal: the next frame, on time. So if the recipe is no secret, why can't anyone copy it?",
+  "words": [
+    {
+      "w": "The",
+      "start": 0.0,
+      "end": 0.151
+    },
+    {
+      "w": "lid",
+      "start": 0.209,
+      "end": 0.36
+    },
+    {
+      "w": "turns",
+      "start": 0.395,
+      "end": 0.615
+    },
+    {
+      "w": "to",
+      "start": 0.662,
+      "end": 0.731
+    },
+    {
+      "w": "glass.",
+      "start": 0.778,
+      "end": 1.277
+    },
+    {
+      "w": "Inside,",
+      "start": 1.916,
+      "end": 2.496
+    },
+    {
+      "w": "the",
+      "start": 2.531,
+      "end": 2.601
+    },
+    {
+      "w": "die",
+      "start": 2.659,
+      "end": 2.879
+    },
+    {
+      "w": "sits",
+      "start": 2.937,
+      "end": 3.146
+    },
+    {
+      "w": "beside",
+      "start": 3.193,
+      "end": 3.495
+    },
+    {
+      "w": "its",
+      "start": 3.529,
+      "end": 3.634
+    },
+    {
+      "w": "memory.",
+      "start": 3.692,
+      "end": 4.168
+    },
+    {
+      "w": "It's",
+      "start": 4.807,
+      "end": 4.969
+    },
+    {
+      "w": "about",
+      "start": 4.992,
+      "end": 5.19
+    },
+    {
+      "w": "8",
+      "start": 5.259,
+      "end": 5.422
+    },
+    {
+      "w": "by",
+      "start": 5.468,
+      "end": 5.596
+    },
+    {
+      "w": "12",
+      "start": 5.654,
+      "end": 5.875
+    },
+    {
+      "w": "millimeters.",
+      "start": 5.933,
+      "end": 6.583
+    },
+    {
+      "w": "The",
+      "start": 6.873,
+      "end": 6.978
+    },
+    {
+      "w": "size",
+      "start": 7.024,
+      "end": 7.268
+    },
+    {
+      "w": "of",
+      "start": 7.303,
+      "end": 7.349
+    },
+    {
+      "w": "a",
+      "start": 7.384,
+      "end": 7.407
+    },
+    {
+      "w": "nano-SIM",
+      "start": 7.454,
+      "end": 7.906
+    },
+    {
+      "w": "card.",
+      "start": 7.976,
+      "end": 8.359
+    },
+    {
+      "w": "Every",
+      "start": 8.824,
+      "end": 9.067
+    },
+    {
+      "w": "frame",
+      "start": 9.125,
+      "end": 9.369
+    },
+    {
+      "w": "you",
+      "start": 9.404,
+      "end": 9.485
+    },
+    {
+      "w": "see",
+      "start": 9.555,
+      "end": 9.729
+    },
+    {
+      "w": "is",
+      "start": 9.776,
+      "end": 9.857
+    },
+    {
+      "w": "made",
+      "start": 9.915,
+      "end": 10.112
+    },
+    {
+      "w": "here.",
+      "start": 10.147,
+      "end": 10.426
+    },
+    {
+      "w": "Up",
+      "start": 10.971,
+      "end": 11.088
+    },
+    {
+      "w": "close,",
+      "start": 11.146,
+      "end": 11.436
+    },
+    {
+      "w": "the",
+      "start": 11.459,
+      "end": 11.529
+    },
+    {
+      "w": "die",
+      "start": 11.587,
+      "end": 11.865
+    },
+    {
+      "w": "is",
+      "start": 11.923,
+      "end": 12.016
+    },
+    {
+      "w": "a",
+      "start": 12.063,
+      "end": 12.098
+    },
+    {
+      "w": "city.",
+      "start": 12.156,
+      "end": 12.562
+    },
+    {
+      "w": "Each",
+      "start": 13.026,
+      "end": 13.224
+    },
+    {
+      "w": "district",
+      "start": 13.282,
+      "end": 13.63
+    },
+    {
+      "w": "has",
+      "start": 13.677,
+      "end": 13.804
+    },
+    {
+      "w": "one",
+      "start": 13.886,
+      "end": 14.083
+    },
+    {
+      "w": "job.",
+      "start": 14.141,
+      "end": 14.559
+    },
+    {
+      "w": "The",
+      "start": 15.023,
+      "end": 15.151
+    },
+    {
+      "w": "CPU:",
+      "start": 15.209,
+      "end": 15.882
+    },
+    {
+      "w": "two",
+      "start": 16.068,
+      "end": 16.242
+    },
+    {
+      "w": "super",
+      "start": 16.312,
+      "end": 16.59
+    },
+    {
+      "w": "cores",
+      "start": 16.637,
+      "end": 16.939
+    },
+    {
+      "w": "for",
+      "start": 16.997,
+      "end": 17.136
+    },
+    {
+      "w": "heavy",
+      "start": 17.194,
+      "end": 17.38
+    },
+    {
+      "w": "work,",
+      "start": 17.438,
+      "end": 17.786
+    },
+    {
+      "w": "four",
+      "start": 18.332,
+      "end": 18.552
+    },
+    {
+      "w": "efficiency",
+      "start": 18.61,
+      "end": 19.086
+    },
+    {
+      "w": "cores",
+      "start": 19.145,
+      "end": 19.4
+    },
+    {
+      "w": "for",
+      "start": 19.446,
+      "end": 19.528
+    },
+    {
+      "w": "the",
+      "start": 19.574,
+      "end": 19.644
+    },
+    {
+      "w": "rest.",
+      "start": 19.69,
+      "end": 20.073
+    },
+    {
+      "w": "The",
+      "start": 20.712,
+      "end": 20.828
+    },
+    {
+      "w": "GPU",
+      "start": 20.886,
+      "end": 21.258
+    },
+    {
+      "w": "draws",
+      "start": 21.316,
+      "end": 21.583
+    },
+    {
+      "w": "what",
+      "start": 21.629,
+      "end": 21.734
+    },
+    {
+      "w": "you",
+      "start": 21.78,
+      "end": 21.861
+    },
+    {
+      "w": "see.",
+      "start": 21.943,
+      "end": 22.326
+    },
+    {
+      "w": "The",
+      "start": 22.732,
+      "end": 22.848
+    },
+    {
+      "w": "Neural",
+      "start": 22.906,
+      "end": 23.162
+    },
+    {
+      "w": "Engines",
+      "start": 23.22,
+      "end": 23.498
+    },
+    {
+      "w": "run",
+      "start": 23.556,
+      "end": 23.73
+    },
+    {
+      "w": "AI.",
+      "start": 23.812,
+      "end": 24.276
+    },
+    {
+      "w": "Cache",
+      "start": 24.497,
+      "end": 24.81
+    },
+    {
+      "w": "keeps",
+      "start": 24.868,
+      "end": 25.1
+    },
+    {
+      "w": "data",
+      "start": 25.147,
+      "end": 25.344
+    },
+    {
+      "w": "close.",
+      "start": 25.391,
+      "end": 25.82
+    },
+    {
+      "w": "Smaller",
+      "start": 26.366,
+      "end": 26.714
+    },
+    {
+      "w": "blocks",
+      "start": 26.749,
+      "end": 27.039
+    },
+    {
+      "w": "drive",
+      "start": 27.097,
+      "end": 27.388
+    },
+    {
+      "w": "the",
+      "start": 27.422,
+      "end": 27.492
+    },
+    {
+      "w": "display",
+      "start": 27.527,
+      "end": 27.91
+    },
+    {
+      "w": "and",
+      "start": 27.968,
+      "end": 28.142
+    },
+    {
+      "w": "video.",
+      "start": 28.2,
+      "end": 28.665
+    },
+    {
+      "w": "Remember",
+      "start": 29.129,
+      "end": 29.443
+    },
+    {
+      "w": "the",
+      "start": 29.501,
+      "end": 29.582
+    },
+    {
+      "w": "8.3",
+      "start": 29.663,
+      "end": 30.278
+    },
+    {
+      "w": "millisecond",
+      "start": 30.36,
+      "end": 30.836
+    },
+    {
+      "w": "deadline?",
+      "start": 30.894,
+      "end": 31.405
+    },
+    {
+      "w": "Here",
+      "start": 31.695,
+      "end": 31.869
+    },
+    {
+      "w": "it",
+      "start": 31.904,
+      "end": 31.95
+    },
+    {
+      "w": "is",
+      "start": 31.997,
+      "end": 32.09
+    },
+    {
+      "w": "on",
+      "start": 32.148,
+      "end": 32.229
+    },
+    {
+      "w": "silicon.",
+      "start": 32.287,
+      "end": 32.833
+    },
+    {
+      "w": "Your",
+      "start": 33.019,
+      "end": 33.181
+    },
+    {
+      "w": "finger",
+      "start": 33.239,
+      "end": 33.483
+    },
+    {
+      "w": "moves.",
+      "start": 33.541,
+      "end": 33.994
+    },
+    {
+      "w": "A",
+      "start": 34.632,
+      "end": 34.69
+    },
+    {
+      "w": "CPU",
+      "start": 34.772,
+      "end": 35.201
+    },
+    {
+      "w": "core",
+      "start": 35.271,
+      "end": 35.515
+    },
+    {
+      "w": "works",
+      "start": 35.538,
+      "end": 35.77
+    },
+    {
+      "w": "out",
+      "start": 35.817,
+      "end": 35.933
+    },
+    {
+      "w": "what",
+      "start": 35.968,
+      "end": 36.095
+    },
+    {
+      "w": "changes.",
+      "start": 36.142,
+      "end": 36.734
+    },
+    {
+      "w": "Data",
+      "start": 37.372,
+      "end": 37.616
+    },
+    {
+      "w": "streams",
+      "start": 37.674,
+      "end": 37.964
+    },
+    {
+      "w": "in",
+      "start": 38.011,
+      "end": 38.081
+    },
+    {
+      "w": "from",
+      "start": 38.139,
+      "end": 38.255
+    },
+    {
+      "w": "the",
+      "start": 38.29,
+      "end": 38.359
+    },
+    {
+      "w": "memory",
+      "start": 38.406,
+      "end": 38.661
+    },
+    {
+      "w": "next",
+      "start": 38.719,
+      "end": 38.916
+    },
+    {
+      "w": "door.",
+      "start": 38.951,
+      "end": 39.346
+    },
+    {
+      "w": "The",
+      "start": 39.892,
+      "end": 39.996
+    },
+    {
+      "w": "GPU",
+      "start": 40.054,
+      "end": 40.437
+    },
+    {
+      "w": "paints",
+      "start": 40.495,
+      "end": 40.728
+    },
+    {
+      "w": "the",
+      "start": 40.762,
+      "end": 40.832
+    },
+    {
+      "w": "frame.",
+      "start": 40.867,
+      "end": 41.262
+    },
+    {
+      "w": "The",
+      "start": 41.726,
+      "end": 41.842
+    },
+    {
+      "w": "display",
+      "start": 41.889,
+      "end": 42.283
+    },
+    {
+      "w": "engine",
+      "start": 42.341,
+      "end": 42.643
+    },
+    {
+      "w": "sends",
+      "start": 42.701,
+      "end": 42.957
+    },
+    {
+      "w": "it",
+      "start": 43.003,
+      "end": 43.073
+    },
+    {
+      "w": "to",
+      "start": 43.096,
+      "end": 43.143
+    },
+    {
+      "w": "the",
+      "start": 43.201,
+      "end": 43.27
+    },
+    {
+      "w": "screen.",
+      "start": 43.317,
+      "end": 43.781
+    },
+    {
+      "w": "On",
+      "start": 44.42,
+      "end": 44.64
+    },
+    {
+      "w": "time.",
+      "start": 44.698,
+      "end": 45.081
+    },
+    {
+      "w": "Then",
+      "start": 45.163,
+      "end": 45.348
+    },
+    {
+      "w": "again.",
+      "start": 45.395,
+      "end": 45.813
+    },
+    {
+      "w": "Zoom",
+      "start": 46.358,
+      "end": 46.614
+    },
+    {
+      "w": "into",
+      "start": 46.672,
+      "end": 46.834
+    },
+    {
+      "w": "one",
+      "start": 46.939,
+      "end": 47.125
+    },
+    {
+      "w": "GPU",
+      "start": 47.183,
+      "end": 47.589
+    },
+    {
+      "w": "core.",
+      "start": 47.658,
+      "end": 48.053
+    },
+    {
+      "w": "It's",
+      "start": 48.46,
+      "end": 48.634
+    },
+    {
+      "w": "built",
+      "start": 48.68,
+      "end": 48.889
+    },
+    {
+      "w": "from",
+      "start": 48.936,
+      "end": 49.063
+    },
+    {
+      "w": "logic:",
+      "start": 49.133,
+      "end": 49.644
+    },
+    {
+      "w": "tiny",
+      "start": 49.829,
+      "end": 50.108
+    },
+    {
+      "w": "circuits",
+      "start": 50.166,
+      "end": 50.503
+    },
+    {
+      "w": "that",
+      "start": 50.526,
+      "end": 50.665
+    },
+    {
+      "w": "add,",
+      "start": 50.723,
+      "end": 51.118
+    },
+    {
+      "w": "compare",
+      "start": 51.281,
+      "end": 51.792
+    },
+    {
+      "w": "and",
+      "start": 51.861,
+      "end": 52.059
+    },
+    {
+      "w": "choose.",
+      "start": 52.128,
+      "end": 52.616
+    },
+    {
+      "w": "Zoom",
+      "start": 53.022,
+      "end": 53.22
+    },
+    {
+      "w": "again.",
+      "start": 53.266,
+      "end": 53.707
+    },
+    {
+      "w": "Each",
+      "start": 53.997,
+      "end": 54.183
+    },
+    {
+      "w": "circuit",
+      "start": 54.218,
+      "end": 54.52
+    },
+    {
+      "w": "is",
+      "start": 54.566,
+      "end": 54.648
+    },
+    {
+      "w": "made",
+      "start": 54.706,
+      "end": 54.857
+    },
+    {
+      "w": "of",
+      "start": 54.891,
+      "end": 54.938
+    },
+    {
+      "w": "switches",
+      "start": 54.996,
+      "end": 55.333
+    },
+    {
+      "w": "called",
+      "start": 55.391,
+      "end": 55.6
+    },
+    {
+      "w": "transistors.",
+      "start": 55.623,
+      "end": 56.47
+    },
+    {
+      "w": "Apple",
+      "start": 57.213,
+      "end": 57.492
+    },
+    {
+      "w": "doesn't",
+      "start": 57.515,
+      "end": 57.747
+    },
+    {
+      "w": "say",
+      "start": 57.782,
+      "end": 57.922
+    },
+    {
+      "w": "how",
+      "start": 57.98,
+      "end": 58.084
+    },
+    {
+      "w": "many.",
+      "start": 58.142,
+      "end": 58.351
+    },
+    {
+      "w": "But",
+      "start": 58.398,
+      "end": 58.491
+    },
+    {
+      "w": "it's",
+      "start": 58.525,
+      "end": 58.641
+    },
+    {
+      "w": "billions.",
+      "start": 58.711,
+      "end": 59.326
+    },
+    {
+      "w": "Here's",
+      "start": 59.512,
+      "end": 59.733
+    },
+    {
+      "w": "one:",
+      "start": 59.791,
+      "end": 60.023
+    },
+    {
+      "w": "a",
+      "start": 60.186,
+      "end": 60.244
+    },
+    {
+      "w": "switch.",
+      "start": 60.313,
+      "end": 60.754
+    },
+    {
+      "w": "Voltage",
+      "start": 61.393,
+      "end": 61.811
+    },
+    {
+      "w": "on",
+      "start": 61.857,
+      "end": 61.962
+    },
+    {
+      "w": "the",
+      "start": 61.997,
+      "end": 62.066
+    },
+    {
+      "w": "gate",
+      "start": 62.113,
+      "end": 62.333
+    },
+    {
+      "w": "turns",
+      "start": 62.38,
+      "end": 62.624
+    },
+    {
+      "w": "the",
+      "start": 62.659,
+      "end": 62.728
+    },
+    {
+      "w": "current",
+      "start": 62.763,
+      "end": 63.03
+    },
+    {
+      "w": "on",
+      "start": 63.088,
+      "end": 63.309
+    },
+    {
+      "w": "or",
+      "start": 63.413,
+      "end": 63.599
+    },
+    {
+      "w": "off.",
+      "start": 63.68,
+      "end": 64.075
+    },
+    {
+      "w": "The",
+      "start": 64.481,
+      "end": 64.609
+    },
+    {
+      "w": "channel",
+      "start": 64.667,
+      "end": 65.039
+    },
+    {
+      "w": "is",
+      "start": 65.224,
+      "end": 65.364
+    },
+    {
+      "w": "a",
+      "start": 65.41,
+      "end": 65.433
+    },
+    {
+      "w": "stack",
+      "start": 65.48,
+      "end": 65.735
+    },
+    {
+      "w": "of",
+      "start": 65.793,
+      "end": 65.851
+    },
+    {
+      "w": "thin",
+      "start": 65.921,
+      "end": 66.142
+    },
+    {
+      "w": "silicon",
+      "start": 66.246,
+      "end": 66.687
+    },
+    {
+      "w": "sheets.",
+      "start": 66.745,
+      "end": 67.244
+    },
+    {
+      "w": "The",
+      "start": 67.883,
+      "end": 67.999
+    },
+    {
+      "w": "gate",
+      "start": 68.046,
+      "end": 68.243
+    },
+    {
+      "w": "wraps",
+      "start": 68.266,
+      "end": 68.533
+    },
+    {
+      "w": "all",
+      "start": 68.591,
+      "end": 68.789
+    },
+    {
+      "w": "four",
+      "start": 68.858,
+      "end": 69.067
+    },
+    {
+      "w": "sides",
+      "start": 69.125,
+      "end": 69.416
+    },
+    {
+      "w": "of",
+      "start": 69.45,
+      "end": 69.497
+    },
+    {
+      "w": "each",
+      "start": 69.532,
+      "end": 69.671
+    },
+    {
+      "w": "one.",
+      "start": 69.729,
+      "end": 69.996
+    },
+    {
+      "w": "That's",
+      "start": 70.46,
+      "end": 70.681
+    },
+    {
+      "w": "called",
+      "start": 70.727,
+      "end": 70.936
+    },
+    {
+      "w": "gate-all-around.",
+      "start": 70.994,
+      "end": 71.935
+    },
+    {
+      "w": "Older",
+      "start": 72.481,
+      "end": 72.782
+    },
+    {
+      "w": "FinFET",
+      "start": 72.84,
+      "end": 73.258
+    },
+    {
+      "w": "transistors",
+      "start": 73.293,
+      "end": 73.885
+    },
+    {
+      "w": "gripped",
+      "start": 73.932,
+      "end": 74.176
+    },
+    {
+      "w": "only",
+      "start": 74.222,
+      "end": 74.443
+    },
+    {
+      "w": "three",
+      "start": 74.501,
+      "end": 74.744
+    },
+    {
+      "w": "sides.",
+      "start": 74.791,
+      "end": 75.337
+    },
+    {
+      "w": "A",
+      "start": 75.882,
+      "end": 75.952
+    },
+    {
+      "w": "tighter",
+      "start": 76.022,
+      "end": 76.277
+    },
+    {
+      "w": "grip",
+      "start": 76.323,
+      "end": 76.509
+    },
+    {
+      "w": "leaks",
+      "start": 76.567,
+      "end": 76.799
+    },
+    {
+      "w": "less.",
+      "start": 76.858,
+      "end": 77.311
+    },
+    {
+      "w": "At",
+      "start": 77.949,
+      "end": 78.065
+    },
+    {
+      "w": "the",
+      "start": 78.1,
+      "end": 78.17
+    },
+    {
+      "w": "same",
+      "start": 78.228,
+      "end": 78.472
+    },
+    {
+      "w": "speed,",
+      "start": 78.506,
+      "end": 78.924
+    },
+    {
+      "w": "TSMC",
+      "start": 79.029,
+      "end": 79.563
+    },
+    {
+      "w": "says",
+      "start": 79.725,
+      "end": 79.911
+    },
+    {
+      "w": "it",
+      "start": 79.969,
+      "end": 80.027
+    },
+    {
+      "w": "uses",
+      "start": 80.085,
+      "end": 80.318
+    },
+    {
+      "w": "25",
+      "start": 80.376,
+      "end": 80.724
+    },
+    {
+      "w": "to",
+      "start": 80.782,
+      "end": 80.828
+    },
+    {
+      "w": "30",
+      "start": 80.886,
+      "end": 81.095
+    },
+    {
+      "w": "percent",
+      "start": 81.153,
+      "end": 81.432
+    },
+    {
+      "w": "less",
+      "start": 81.479,
+      "end": 81.629
+    },
+    {
+      "w": "power.",
+      "start": 81.664,
+      "end": 82.059
+    },
+    {
+      "w": "Compared",
+      "start": 82.245,
+      "end": 82.64
+    },
+    {
+      "w": "with",
+      "start": 82.674,
+      "end": 82.79
+    },
+    {
+      "w": "its",
+      "start": 82.848,
+      "end": 82.976
+    },
+    {
+      "w": "own",
+      "start": 83.034,
+      "end": 83.208
+    },
+    {
+      "w": "3",
+      "start": 83.313,
+      "end": 83.475
+    },
+    {
+      "w": "nanometer",
+      "start": 83.557,
+      "end": 83.951
+    },
+    {
+      "w": "process.",
+      "start": 83.986,
+      "end": 84.544
+    },
+    {
+      "w": "Less",
+      "start": 84.95,
+      "end": 85.159
+    },
+    {
+      "w": "heat,",
+      "start": 85.217,
+      "end": 85.496
+    },
+    {
+      "w": "so",
+      "start": 85.554,
+      "end": 85.67
+    },
+    {
+      "w": "the",
+      "start": 85.728,
+      "end": 85.797
+    },
+    {
+      "w": "chip",
+      "start": 85.832,
+      "end": 86.006
+    },
+    {
+      "w": "stays",
+      "start": 86.053,
+      "end": 86.273
+    },
+    {
+      "w": "fast.",
+      "start": 86.331,
+      "end": 86.773
+    },
+    {
+      "w": "And",
+      "start": 86.958,
+      "end": 87.133
+    },
+    {
+      "w": "frames",
+      "start": 87.214,
+      "end": 87.585
+    },
+    {
+      "w": "stay",
+      "start": 87.69,
+      "end": 87.899
+    },
+    {
+      "w": "on",
+      "start": 87.957,
+      "end": 88.038
+    },
+    {
+      "w": "time.",
+      "start": 88.085,
+      "end": 88.468
+    },
+    {
+      "w": "How",
+      "start": 89.106,
+      "end": 89.257
+    },
+    {
+      "w": "small?",
+      "start": 89.327,
+      "end": 89.768
+    },
+    {
+      "w": "A",
+      "start": 90.232,
+      "end": 90.302
+    },
+    {
+      "w": "human",
+      "start": 90.372,
+      "end": 90.639
+    },
+    {
+      "w": "hair",
+      "start": 90.697,
+      "end": 90.871
+    },
+    {
+      "w": "is",
+      "start": 90.929,
+      "end": 91.01
+    },
+    {
+      "w": "about",
+      "start": 91.057,
+      "end": 91.312
+    },
+    {
+      "w": "80,000",
+      "start": 91.417,
+      "end": 92.067
+    },
+    {
+      "w": "nanometers",
+      "start": 92.125,
+      "end": 92.624
+    },
+    {
+      "w": "wide.",
+      "start": 92.682,
+      "end": 93.123
+    },
+    {
+      "w": "A",
+      "start": 93.53,
+      "end": 93.6
+    },
+    {
+      "w": "red",
+      "start": 93.704,
+      "end": 93.867
+    },
+    {
+      "w": "blood",
+      "start": 93.925,
+      "end": 94.169
+    },
+    {
+      "w": "cell,",
+      "start": 94.215,
+      "end": 94.61
+    },
+    {
+      "w": "about",
+      "start": 94.714,
+      "end": 94.981
+    },
+    {
+      "w": "7,000.",
+      "start": 95.051,
+      "end": 95.806
+    },
+    {
+      "w": "A",
+      "start": 96.096,
+      "end": 96.165
+    },
+    {
+      "w": "flu",
+      "start": 96.235,
+      "end": 96.421
+    },
+    {
+      "w": "virus,",
+      "start": 96.479,
+      "end": 96.839
+    },
+    {
+      "w": "about",
+      "start": 96.862,
+      "end": 97.083
+    },
+    {
+      "w": "100.",
+      "start": 97.141,
+      "end": 97.512
+    },
+    {
+      "w": "These",
+      "start": 97.802,
+      "end": 98.035
+    },
+    {
+      "w": "switches",
+      "start": 98.058,
+      "end": 98.406
+    },
+    {
+      "w": "sit",
+      "start": 98.453,
+      "end": 98.604
+    },
+    {
+      "w": "just",
+      "start": 98.662,
+      "end": 98.859
+    },
+    {
+      "w": "tens",
+      "start": 98.905,
+      "end": 99.161
+    },
+    {
+      "w": "of",
+      "start": 99.207,
+      "end": 99.254
+    },
+    {
+      "w": "nanometers",
+      "start": 99.312,
+      "end": 99.788
+    },
+    {
+      "w": "apart.",
+      "start": 99.834,
+      "end": 100.264
+    },
+    {
+      "w": "And",
+      "start": 100.809,
+      "end": 101.007
+    },
+    {
+      "w": "2",
+      "start": 101.065,
+      "end": 101.204
+    },
+    {
+      "w": "nanometer?",
+      "start": 101.262,
+      "end": 101.831
+    },
+    {
+      "w": "That's",
+      "start": 102.052,
+      "end": 102.272
+    },
+    {
+      "w": "the",
+      "start": 102.307,
+      "end": 102.377
+    },
+    {
+      "w": "generation's",
+      "start": 102.423,
+      "end": 102.992
+    },
+    {
+      "w": "name,",
+      "start": 103.05,
+      "end": 103.329
+    },
+    {
+      "w": "not",
+      "start": 103.387,
+      "end": 103.538
+    },
+    {
+      "w": "a",
+      "start": 103.584,
+      "end": 103.607
+    },
+    {
+      "w": "length",
+      "start": 103.666,
+      "end": 103.851
+    },
+    {
+      "w": "you",
+      "start": 103.886,
+      "end": 103.956
+    },
+    {
+      "w": "can",
+      "start": 104.002,
+      "end": 104.118
+    },
+    {
+      "w": "measure.",
+      "start": 104.165,
+      "end": 104.594
+    },
+    {
+      "w": "So",
+      "start": 104.815,
+      "end": 104.943
+    },
+    {
+      "w": "how",
+      "start": 105.001,
+      "end": 105.094
+    },
+    {
+      "w": "do",
+      "start": 105.117,
+      "end": 105.163
+    },
+    {
+      "w": "you",
+      "start": 105.221,
+      "end": 105.291
+    },
+    {
+      "w": "design",
+      "start": 105.349,
+      "end": 105.651
+    },
+    {
+      "w": "a",
+      "start": 105.686,
+      "end": 105.72
+    },
+    {
+      "w": "chip",
+      "start": 105.767,
+      "end": 105.976
+    },
+    {
+      "w": "like",
+      "start": 106.034,
+      "end": 106.173
+    },
+    {
+      "w": "this?",
+      "start": 106.208,
+      "end": 106.638
+    },
+    {
+      "w": "Apple's",
+      "start": 107.276,
+      "end": 107.648
+    },
+    {
+      "w": "silicon",
+      "start": 107.752,
+      "end": 108.159
+    },
+    {
+      "w": "team",
+      "start": 108.205,
+      "end": 108.403
+    },
+    {
+      "w": "plans",
+      "start": 108.461,
+      "end": 108.716
+    },
+    {
+      "w": "it",
+      "start": 108.763,
+      "end": 108.832
+    },
+    {
+      "w": "long",
+      "start": 108.89,
+      "end": 109.111
+    },
+    {
+      "w": "before",
+      "start": 109.169,
+      "end": 109.436
+    },
+    {
+      "w": "any",
+      "start": 109.482,
+      "end": 109.622
+    },
+    {
+      "w": "chip",
+      "start": 109.68,
+      "end": 109.889
+    },
+    {
+      "w": "exists.",
+      "start": 109.935,
+      "end": 110.516
+    },
+    {
+      "w": "Engineers",
+      "start": 111.061,
+      "end": 111.561
+    },
+    {
+      "w": "describe",
+      "start": 111.607,
+      "end": 112.037
+    },
+    {
+      "w": "every",
+      "start": 112.095,
+      "end": 112.327
+    },
+    {
+      "w": "block",
+      "start": 112.385,
+      "end": 112.629
+    },
+    {
+      "w": "in",
+      "start": 112.687,
+      "end": 112.745
+    },
+    {
+      "w": "code.",
+      "start": 112.803,
+      "end": 113.198
+    },
+    {
+      "w": "They",
+      "start": 113.662,
+      "end": 113.813
+    },
+    {
+      "w": "simulate",
+      "start": 113.883,
+      "end": 114.312
+    },
+    {
+      "w": "and",
+      "start": 114.335,
+      "end": 114.405
+    },
+    {
+      "w": "check",
+      "start": 114.451,
+      "end": 114.684
+    },
+    {
+      "w": "it,",
+      "start": 114.73,
+      "end": 114.858
+    },
+    {
+      "w": "again",
+      "start": 114.893,
+      "end": 115.206
+    },
+    {
+      "w": "and",
+      "start": 115.253,
+      "end": 115.334
+    },
+    {
+      "w": "again,",
+      "start": 115.38,
+      "end": 115.798
+    },
+    {
+      "w": "while",
+      "start": 115.984,
+      "end": 116.205
+    },
+    {
+      "w": "mistakes",
+      "start": 116.228,
+      "end": 116.611
+    },
+    {
+      "w": "are",
+      "start": 116.646,
+      "end": 116.739
+    },
+    {
+      "w": "cheap.",
+      "start": 116.773,
+      "end": 117.157
+    },
+    {
+      "w": "Then",
+      "start": 117.702,
+      "end": 117.876
+    },
+    {
+      "w": "the",
+      "start": 117.923,
+      "end": 117.992
+    },
+    {
+      "w": "design",
+      "start": 118.039,
+      "end": 118.364
+    },
+    {
+      "w": "goes",
+      "start": 118.422,
+      "end": 118.619
+    },
+    {
+      "w": "to",
+      "start": 118.654,
+      "end": 118.712
+    },
+    {
+      "w": "the",
+      "start": 118.759,
+      "end": 118.828
+    },
+    {
+      "w": "factory:",
+      "start": 118.875,
+      "end": 119.386
+    },
+    {
+      "w": "tape-out.",
+      "start": 119.525,
+      "end": 120.036
+    },
+    {
+      "w": "TSMC",
+      "start": 120.582,
+      "end": 121.208
+    },
+    {
+      "w": "builds",
+      "start": 121.371,
+      "end": 121.65
+    },
+    {
+      "w": "it,",
+      "start": 121.696,
+      "end": 121.87
+    },
+    {
+      "w": "in",
+      "start": 121.928,
+      "end": 122.044
+    },
+    {
+      "w": "Taiwan.",
+      "start": 122.102,
+      "end": 122.741
+    },
+    {
+      "w": "It",
+      "start": 123.286,
+      "end": 123.414
+    },
+    {
+      "w": "starts",
+      "start": 123.46,
+      "end": 123.785
+    },
+    {
+      "w": "as",
+      "start": 123.82,
+      "end": 123.902
+    },
+    {
+      "w": "a",
+      "start": 123.948,
+      "end": 123.983
+    },
+    {
+      "w": "polished",
+      "start": 124.053,
+      "end": 124.436
+    },
+    {
+      "w": "silicon",
+      "start": 124.482,
+      "end": 124.807
+    },
+    {
+      "w": "wafer,",
+      "start": 124.865,
+      "end": 125.295
+    },
+    {
+      "w": "300",
+      "start": 125.434,
+      "end": 125.817
+    },
+    {
+      "w": "millimeters",
+      "start": 125.875,
+      "end": 126.282
+    },
+    {
+      "w": "across.",
+      "start": 126.328,
+      "end": 126.816
+    },
+    {
+      "w": "Patterns",
+      "start": 127.454,
+      "end": 127.837
+    },
+    {
+      "w": "are",
+      "start": 127.861,
+      "end": 127.953
+    },
+    {
+      "w": "printed",
+      "start": 127.977,
+      "end": 128.267
+    },
+    {
+      "w": "on",
+      "start": 128.313,
+      "end": 128.383
+    },
+    {
+      "w": "it,",
+      "start": 128.418,
+      "end": 128.58
+    },
+    {
+      "w": "layer",
+      "start": 128.72,
+      "end": 128.975
+    },
+    {
+      "w": "by",
+      "start": 129.033,
+      "end": 129.126
+    },
+    {
+      "w": "layer.",
+      "start": 129.184,
+      "end": 129.637
+    },
+    {
+      "w": "The",
+      "start": 130.275,
+      "end": 130.392
+    },
+    {
+      "w": "finest",
+      "start": 130.45,
+      "end": 130.763
+    },
+    {
+      "w": "use",
+      "start": 130.821,
+      "end": 130.984
+    },
+    {
+      "w": "extreme",
+      "start": 131.007,
+      "end": 131.344
+    },
+    {
+      "w": "ultraviolet",
+      "start": 131.402,
+      "end": 131.947
+    },
+    {
+      "w": "light,",
+      "start": 131.982,
+      "end": 132.249
+    },
+    {
+      "w": "EUV,",
+      "start": 132.307,
+      "end": 133.039
+    },
+    {
+      "w": "just",
+      "start": 133.294,
+      "end": 133.48
+    },
+    {
+      "w": "13.5",
+      "start": 133.503,
+      "end": 134.269
+    },
+    {
+      "w": "nanometers",
+      "start": 134.339,
+      "end": 134.861
+    },
+    {
+      "w": "in",
+      "start": 134.919,
+      "end": 135.001
+    },
+    {
+      "w": "wavelength.",
+      "start": 135.07,
+      "end": 135.662
+    },
+    {
+      "w": "Only",
+      "start": 136.301,
+      "end": 136.556
+    },
+    {
+      "w": "ASML",
+      "start": 136.615,
+      "end": 137.172
+    },
+    {
+      "w": "makes",
+      "start": 137.23,
+      "end": 137.416
+    },
+    {
+      "w": "those",
+      "start": 137.462,
+      "end": 137.694
+    },
+    {
+      "w": "machines.",
+      "start": 137.729,
+      "end": 138.286
+    },
+    {
+      "w": "Hundreds",
+      "start": 139.029,
+      "end": 139.377
+    },
+    {
+      "w": "of",
+      "start": 139.412,
+      "end": 139.47
+    },
+    {
+      "w": "steps,",
+      "start": 139.517,
+      "end": 139.935
+    },
+    {
+      "w": "over",
+      "start": 139.993,
+      "end": 140.19
+    },
+    {
+      "w": "months.",
+      "start": 140.237,
+      "end": 140.701
+    },
+    {
+      "w": "A",
+      "start": 141.444,
+      "end": 141.514
+    },
+    {
+      "w": "diamond",
+      "start": 141.583,
+      "end": 141.885
+    },
+    {
+      "w": "saw",
+      "start": 141.943,
+      "end": 142.199
+    },
+    {
+      "w": "cuts",
+      "start": 142.28,
+      "end": 142.512
+    },
+    {
+      "w": "the",
+      "start": 142.547,
+      "end": 142.617
+    },
+    {
+      "w": "wafer",
+      "start": 142.663,
+      "end": 142.965
+    },
+    {
+      "w": "into",
+      "start": 143.023,
+      "end": 143.197
+    },
+    {
+      "w": "hundreds",
+      "start": 143.278,
+      "end": 143.627
+    },
+    {
+      "w": "of",
+      "start": 143.662,
+      "end": 143.72
+    },
+    {
+      "w": "dies.",
+      "start": 143.778,
+      "end": 144.312
+    },
+    {
+      "w": "Each",
+      "start": 144.95,
+      "end": 145.136
+    },
+    {
+      "w": "one",
+      "start": 145.194,
+      "end": 145.322
+    },
+    {
+      "w": "is",
+      "start": 145.357,
+      "end": 145.426
+    },
+    {
+      "w": "tested.",
+      "start": 145.473,
+      "end": 145.972
+    },
+    {
+      "w": "The",
+      "start": 146.843,
+      "end": 146.97
+    },
+    {
+      "w": "good",
+      "start": 147.028,
+      "end": 147.203
+    },
+    {
+      "w": "ones",
+      "start": 147.261,
+      "end": 147.458
+    },
+    {
+      "w": "are",
+      "start": 147.516,
+      "end": 147.632
+    },
+    {
+      "w": "packaged",
+      "start": 147.667,
+      "end": 148.062
+    },
+    {
+      "w": "with",
+      "start": 148.085,
+      "end": 148.201
+    },
+    {
+      "w": "their",
+      "start": 148.236,
+      "end": 148.387
+    },
+    {
+      "w": "memory,",
+      "start": 148.433,
+      "end": 148.805
+    },
+    {
+      "w": "side",
+      "start": 148.84,
+      "end": 149.095
+    },
+    {
+      "w": "by",
+      "start": 149.13,
+      "end": 149.234
+    },
+    {
+      "w": "side.",
+      "start": 149.304,
+      "end": 149.745
+    },
+    {
+      "w": "Then",
+      "start": 150.035,
+      "end": 150.268
+    },
+    {
+      "w": "onto",
+      "start": 150.326,
+      "end": 150.535
+    },
+    {
+      "w": "a",
+      "start": 150.593,
+      "end": 150.628
+    },
+    {
+      "w": "logic",
+      "start": 150.686,
+      "end": 151.011
+    },
+    {
+      "w": "board,",
+      "start": 151.057,
+      "end": 151.405
+    },
+    {
+      "w": "inside",
+      "start": 151.591,
+      "end": 151.939
+    },
+    {
+      "w": "an",
+      "start": 151.963,
+      "end": 152.021
+    },
+    {
+      "w": "iPhone",
+      "start": 152.079,
+      "end": 152.473
+    },
+    {
+      "w": "18",
+      "start": 152.52,
+      "end": 152.868
+    },
+    {
+      "w": "Pro.",
+      "start": 152.926,
+      "end": 153.344
+    },
+    {
+      "w": "But",
+      "start": 154.087,
+      "end": 154.227
+    },
+    {
+      "w": "a",
+      "start": 154.262,
+      "end": 154.285
+    },
+    {
+      "w": "fast",
+      "start": 154.355,
+      "end": 154.633
+    },
+    {
+      "w": "chip",
+      "start": 154.68,
+      "end": 154.866
+    },
+    {
+      "w": "alone",
+      "start": 154.924,
+      "end": 155.167
+    },
+    {
+      "w": "doesn't",
+      "start": 155.214,
+      "end": 155.469
+    },
+    {
+      "w": "make",
+      "start": 155.504,
+      "end": 155.632
+    },
+    {
+      "w": "a",
+      "start": 155.667,
+      "end": 155.69
+    },
+    {
+      "w": "phone",
+      "start": 155.736,
+      "end": 155.992
+    },
+    {
+      "w": "smooth.",
+      "start": 156.027,
+      "end": 156.503
+    },
+    {
+      "w": "Apple",
+      "start": 157.048,
+      "end": 157.362
+    },
+    {
+      "w": "designs",
+      "start": 157.408,
+      "end": 157.768
+    },
+    {
+      "w": "the",
+      "start": 157.814,
+      "end": 157.884
+    },
+    {
+      "w": "chip",
+      "start": 157.931,
+      "end": 158.14
+    },
+    {
+      "w": "and",
+      "start": 158.186,
+      "end": 158.256
+    },
+    {
+      "w": "iOS",
+      "start": 158.325,
+      "end": 158.732
+    },
+    {
+      "w": "together,",
+      "start": 158.79,
+      "end": 159.277
+    },
+    {
+      "w": "for",
+      "start": 159.393,
+      "end": 159.533
+    },
+    {
+      "w": "each",
+      "start": 159.579,
+      "end": 159.707
+    },
+    {
+      "w": "other.",
+      "start": 159.753,
+      "end": 160.113
+    },
+    {
+      "w": "One",
+      "start": 160.659,
+      "end": 160.868
+    },
+    {
+      "w": "goal:",
+      "start": 160.903,
+      "end": 161.263
+    },
+    {
+      "w": "the",
+      "start": 161.518,
+      "end": 161.611
+    },
+    {
+      "w": "next",
+      "start": 161.669,
+      "end": 161.878
+    },
+    {
+      "w": "frame,",
+      "start": 161.936,
+      "end": 162.319
+    },
+    {
+      "w": "on",
+      "start": 162.458,
+      "end": 162.656
+    },
+    {
+      "w": "time.",
+      "start": 162.714,
+      "end": 163.12
+    },
+    {
+      "w": "So",
+      "start": 163.666,
+      "end": 163.875
+    },
+    {
+      "w": "if",
+      "start": 163.945,
+      "end": 164.061
+    },
+    {
+      "w": "the",
+      "start": 164.119,
+      "end": 164.188
+    },
+    {
+      "w": "recipe",
+      "start": 164.246,
+      "end": 164.641
+    },
+    {
+      "w": "is",
+      "start": 164.699,
+      "end": 164.804
+    },
+    {
+      "w": "no",
+      "start": 164.885,
+      "end": 165.047
+    },
+    {
+      "w": "secret,",
+      "start": 165.152,
+      "end": 165.64
+    },
+    {
+      "w": "why",
+      "start": 166.046,
+      "end": 166.232
+    },
+    {
+      "w": "can't",
+      "start": 166.29,
+      "end": 166.499
+    },
+    {
+      "w": "anyone",
+      "start": 166.545,
+      "end": 166.859
+    },
+    {
+      "w": "copy",
+      "start": 166.905,
+      "end": 167.184
+    },
+    {
+      "w": "it?",
+      "start": 167.242,
+      "end": 167.602
+    }
+  ]
+}

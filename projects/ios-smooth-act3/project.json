@@ -1,0 +1,7521 @@
+{
+ "id": "ios-smooth-act3",
+ "title": "Why iOS feels so smooth - Act 3: Into the chip",
+ "canvas": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 60
+ },
+ "baseFps": 30,
+ "output": {
+  "width": 1920,
+  "height": 1080
+ },
+ "durationInFrames": 10128,
+ "theme": {
+  "dark": {
+   "bg": "#0E0F11",
+   "fg": "#FFFFFF",
+   "mute": "#8E9196",
+   "grid": "rgba(255,255,255,0.045)",
+   "card": "#1A1C21",
+   "cardBorder": "rgba(255,255,255,0.08)"
+  },
+  "light": {
+   "bg": "#F6F7F9",
+   "fg": "#0E0F11",
+   "mute": "#6B6E73",
+   "grid": "rgba(14,15,17,0.06)",
+   "card": "#FFFFFF",
+   "cardBorder": "rgba(14,15,17,0.08)"
+  },
+  "accent": "#3B8CFF",
+  "accent2": "#DC1E30",
+  "select": {
+   "fill": "rgba(59,140,255,0.16)",
+   "border": "#3B8CFF"
+  },
+  "fontSans": "Poppins",
+  "fontSerif": "Instrument Serif",
+  "fontMono": "JetBrains Mono"
+ },
+ "audio": {
+  "vo": "ios-smooth-act3/vo.mp3",
+  "voVolume": 1.0,
+  "sfx": []
+ },
+ "captions": {
+  "y": 0.84,
+  "size": 36,
+  "pages": [
+   {
+    "from": -1,
+    "to": 43,
+    "words": [
+     {
+      "w": "The",
+      "frame": -1,
+      "style": "normal"
+     },
+     {
+      "w": "lid",
+      "frame": 10,
+      "style": "normal"
+     },
+     {
+      "w": "turns",
+      "frame": 21,
+      "style": "normal"
+     },
+     {
+      "w": "to",
+      "frame": 37,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 44,
+    "to": 111,
+    "words": [
+     {
+      "w": "glass.",
+      "frame": 44,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 112,
+    "to": 148,
+    "words": [
+     {
+      "w": "Inside,",
+      "frame": 112,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 149,
+    "to": 208,
+    "words": [
+     {
+      "w": "the",
+      "frame": 149,
+      "style": "normal"
+     },
+     {
+      "w": "die",
+      "frame": 157,
+      "style": "normal"
+     },
+     {
+      "w": "sits",
+      "frame": 173,
+      "style": "normal"
+     },
+     {
+      "w": "beside",
+      "frame": 189,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 209,
+    "to": 284,
+    "words": [
+     {
+      "w": "its",
+      "frame": 209,
+      "style": "normal"
+     },
+     {
+      "w": "memory.",
+      "frame": 219,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 285,
+    "to": 335,
+    "words": [
+     {
+      "w": "It's",
+      "frame": 285,
+      "style": "normal"
+     },
+     {
+      "w": "about",
+      "frame": 297,
+      "style": "normal"
+     },
+     {
+      "w": "8",
+      "frame": 313,
+      "style": "select"
+     },
+     {
+      "w": "by",
+      "frame": 325,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 336,
+    "to": 408,
+    "words": [
+     {
+      "w": "12",
+      "frame": 336,
+      "style": "normal"
+     },
+     {
+      "w": "millimeters.",
+      "frame": 353,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 409,
+    "to": 443,
+    "words": [
+     {
+      "w": "The",
+      "frame": 409,
+      "style": "normal"
+     },
+     {
+      "w": "size",
+      "frame": 418,
+      "style": "normal"
+     },
+     {
+      "w": "of",
+      "frame": 435,
+      "style": "normal"
+     },
+     {
+      "w": "a",
+      "frame": 440,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 444,
+    "to": 525,
+    "words": [
+     {
+      "w": "nano-SIM",
+      "frame": 444,
+      "style": "select"
+     },
+     {
+      "w": "card.",
+      "frame": 476,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 526,
+    "to": 583,
+    "words": [
+     {
+      "w": "Every",
+      "frame": 526,
+      "style": "normal"
+     },
+     {
+      "w": "frame",
+      "frame": 544,
+      "style": "select"
+     },
+     {
+      "w": "you",
+      "frame": 561,
+      "style": "normal"
+     },
+     {
+      "w": "see",
+      "frame": 570,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 584,
+    "to": 641,
+    "words": [
+     {
+      "w": "is",
+      "frame": 584,
+      "style": "normal"
+     },
+     {
+      "w": "made",
+      "frame": 592,
+      "style": "normal"
+     },
+     {
+      "w": "here.",
+      "frame": 606,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 655,
+    "to": 684,
+    "words": [
+     {
+      "w": "Up",
+      "frame": 655,
+      "style": "normal"
+     },
+     {
+      "w": "close,",
+      "frame": 666,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 685,
+    "to": 725,
+    "words": [
+     {
+      "w": "the",
+      "frame": 685,
+      "style": "normal"
+     },
+     {
+      "w": "die",
+      "frame": 692,
+      "style": "normal"
+     },
+     {
+      "w": "is",
+      "frame": 712,
+      "style": "normal"
+     },
+     {
+      "w": "a",
+      "frame": 721,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 726,
+    "to": 778,
+    "words": [
+     {
+      "w": "city.",
+      "frame": 726,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 779,
+    "to": 844,
+    "words": [
+     {
+      "w": "Each",
+      "frame": 779,
+      "style": "normal"
+     },
+     {
+      "w": "district",
+      "frame": 794,
+      "style": "normal"
+     },
+     {
+      "w": "has",
+      "frame": 818,
+      "style": "normal"
+     },
+     {
+      "w": "one",
+      "frame": 830,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 845,
+    "to": 897,
+    "words": [
+     {
+      "w": "job.",
+      "frame": 845,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 898,
+    "to": 960,
+    "words": [
+     {
+      "w": "The",
+      "frame": 898,
+      "style": "normal"
+     },
+     {
+      "w": "CPU:",
+      "frame": 910,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 961,
+    "to": 1028,
+    "words": [
+     {
+      "w": "two",
+      "frame": 961,
+      "style": "normal"
+     },
+     {
+      "w": "super",
+      "frame": 976,
+      "style": "select"
+     },
+     {
+      "w": "cores",
+      "frame": 995,
+      "style": "normal"
+     },
+     {
+      "w": "for",
+      "frame": 1017,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 1029,
+    "to": 1096,
+    "words": [
+     {
+      "w": "heavy",
+      "frame": 1029,
+      "style": "normal"
+     },
+     {
+      "w": "work,",
+      "frame": 1043,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 1097,
+    "to": 1170,
+    "words": [
+     {
+      "w": "four",
+      "frame": 1097,
+      "style": "select"
+     },
+     {
+      "w": "efficiency",
+      "frame": 1114,
+      "style": "normal"
+     },
+     {
+      "w": "cores",
+      "frame": 1146,
+      "style": "normal"
+     },
+     {
+      "w": "for",
+      "frame": 1164,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 1171,
+    "to": 1239,
+    "words": [
+     {
+      "w": "the",
+      "frame": 1171,
+      "style": "normal"
+     },
+     {
+      "w": "rest.",
+      "frame": 1178,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 1240,
+    "to": 1303,
+    "words": [
+     {
+      "w": "The",
+      "frame": 1240,
+      "style": "normal"
+     },
+     {
+      "w": "GPU",
+      "frame": 1250,
+      "style": "select"
+     },
+     {
+      "w": "draws",
+      "frame": 1276,
+      "style": "normal"
+     },
+     {
+      "w": "what",
+      "frame": 1295,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 1304,
+    "to": 1360,
+    "words": [
+     {
+      "w": "you",
+      "frame": 1304,
+      "style": "normal"
+     },
+     {
+      "w": "see.",
+      "frame": 1314,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 1361,
+    "to": 1425,
+    "words": [
+     {
+      "w": "The",
+      "frame": 1361,
+      "style": "normal"
+     },
+     {
+      "w": "Neural",
+      "frame": 1371,
+      "style": "normal"
+     },
+     {
+      "w": "Engines",
+      "frame": 1390,
+      "style": "normal"
+     },
+     {
+      "w": "run",
+      "frame": 1410,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 1426,
+    "to": 1466,
+    "words": [
+     {
+      "w": "AI.",
+      "frame": 1426,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 1467,
+    "to": 1578,
+    "words": [
+     {
+      "w": "Cache",
+      "frame": 1467,
+      "style": "select"
+     },
+     {
+      "w": "keeps",
+      "frame": 1489,
+      "style": "normal"
+     },
+     {
+      "w": "data",
+      "frame": 1506,
+      "style": "normal"
+     },
+     {
+      "w": "close.",
+      "frame": 1520,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 1579,
+    "to": 1648,
+    "words": [
+     {
+      "w": "Smaller",
+      "frame": 1579,
+      "style": "normal"
+     },
+     {
+      "w": "blocks",
+      "frame": 1602,
+      "style": "normal"
+     },
+     {
+      "w": "drive",
+      "frame": 1623,
+      "style": "normal"
+     },
+     {
+      "w": "the",
+      "frame": 1642,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 1649,
+    "to": 1733,
+    "words": [
+     {
+      "w": "display",
+      "frame": 1649,
+      "style": "normal"
+     },
+     {
+      "w": "and",
+      "frame": 1675,
+      "style": "normal"
+     },
+     {
+      "w": "video.",
+      "frame": 1689,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 1745,
+    "to": 1850,
+    "words": [
+     {
+      "w": "Remember",
+      "frame": 1745,
+      "style": "normal"
+     },
+     {
+      "w": "the",
+      "frame": 1767,
+      "style": "normal"
+     },
+     {
+      "w": "8.3",
+      "frame": 1777,
+      "style": "select"
+     },
+     {
+      "w": "millisecond",
+      "frame": 1819,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 1851,
+    "to": 1898,
+    "words": [
+     {
+      "w": "deadline?",
+      "frame": 1851,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 1899,
+    "to": 1933,
+    "words": [
+     {
+      "w": "Here",
+      "frame": 1899,
+      "style": "normal"
+     },
+     {
+      "w": "it",
+      "frame": 1911,
+      "style": "normal"
+     },
+     {
+      "w": "is",
+      "frame": 1917,
+      "style": "normal"
+     },
+     {
+      "w": "on",
+      "frame": 1926,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 1934,
+    "to": 1977,
+    "words": [
+     {
+      "w": "silicon.",
+      "frame": 1934,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 1978,
+    "to": 2074,
+    "words": [
+     {
+      "w": "Your",
+      "frame": 1978,
+      "style": "normal"
+     },
+     {
+      "w": "finger",
+      "frame": 1991,
+      "style": "normal"
+     },
+     {
+      "w": "moves.",
+      "frame": 2009,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 2075,
+    "to": 2145,
+    "words": [
+     {
+      "w": "A",
+      "frame": 2075,
+      "style": "normal"
+     },
+     {
+      "w": "CPU",
+      "frame": 2083,
+      "style": "select"
+     },
+     {
+      "w": "core",
+      "frame": 2113,
+      "style": "normal"
+     },
+     {
+      "w": "works",
+      "frame": 2129,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 2146,
+    "to": 2238,
+    "words": [
+     {
+      "w": "out",
+      "frame": 2146,
+      "style": "normal"
+     },
+     {
+      "w": "what",
+      "frame": 2155,
+      "style": "normal"
+     },
+     {
+      "w": "changes.",
+      "frame": 2166,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 2239,
+    "to": 2293,
+    "words": [
+     {
+      "w": "Data",
+      "frame": 2239,
+      "style": "normal"
+     },
+     {
+      "w": "streams",
+      "frame": 2257,
+      "style": "normal"
+     },
+     {
+      "w": "in",
+      "frame": 2278,
+      "style": "normal"
+     },
+     {
+      "w": "from",
+      "frame": 2285,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 2294,
+    "to": 2390,
+    "words": [
+     {
+      "w": "the",
+      "frame": 2294,
+      "style": "normal"
+     },
+     {
+      "w": "memory",
+      "frame": 2301,
+      "style": "normal"
+     },
+     {
+      "w": "next",
+      "frame": 2320,
+      "style": "normal"
+     },
+     {
+      "w": "door.",
+      "frame": 2334,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 2391,
+    "to": 2448,
+    "words": [
+     {
+      "w": "The",
+      "frame": 2391,
+      "style": "normal"
+     },
+     {
+      "w": "GPU",
+      "frame": 2400,
+      "style": "select"
+     },
+     {
+      "w": "paints",
+      "frame": 2427,
+      "style": "normal"
+     },
+     {
+      "w": "the",
+      "frame": 2443,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 2449,
+    "to": 2500,
+    "words": [
+     {
+      "w": "frame.",
+      "frame": 2449,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 2501,
+    "to": 2576,
+    "words": [
+     {
+      "w": "The",
+      "frame": 2501,
+      "style": "normal"
+     },
+     {
+      "w": "display",
+      "frame": 2510,
+      "style": "select"
+     },
+     {
+      "w": "engine",
+      "frame": 2537,
+      "style": "normal"
+     },
+     {
+      "w": "sends",
+      "frame": 2559,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 2577,
+    "to": 2661,
+    "words": [
+     {
+      "w": "it",
+      "frame": 2577,
+      "style": "normal"
+     },
+     {
+      "w": "to",
+      "frame": 2583,
+      "style": "normal"
+     },
+     {
+      "w": "the",
+      "frame": 2589,
+      "style": "normal"
+     },
+     {
+      "w": "screen.",
+      "frame": 2596,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 2662,
+    "to": 2706,
+    "words": [
+     {
+      "w": "On",
+      "frame": 2662,
+      "style": "normal"
+     },
+     {
+      "w": "time.",
+      "frame": 2679,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 2707,
+    "to": 2764,
+    "words": [
+     {
+      "w": "Then",
+      "frame": 2707,
+      "style": "normal"
+     },
+     {
+      "w": "again.",
+      "frame": 2721,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 2778,
+    "to": 2855,
+    "words": [
+     {
+      "w": "Zoom",
+      "frame": 2778,
+      "style": "normal"
+     },
+     {
+      "w": "into",
+      "frame": 2797,
+      "style": "normal"
+     },
+     {
+      "w": "one",
+      "frame": 2813,
+      "style": "normal"
+     },
+     {
+      "w": "GPU",
+      "frame": 2828,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 2856,
+    "to": 2904,
+    "words": [
+     {
+      "w": "core.",
+      "frame": 2856,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 2905,
+    "to": 2986,
+    "words": [
+     {
+      "w": "It's",
+      "frame": 2905,
+      "style": "normal"
+     },
+     {
+      "w": "built",
+      "frame": 2918,
+      "style": "normal"
+     },
+     {
+      "w": "from",
+      "frame": 2933,
+      "style": "normal"
+     },
+     {
+      "w": "logic:",
+      "frame": 2945,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 2987,
+    "to": 3073,
+    "words": [
+     {
+      "w": "tiny",
+      "frame": 2987,
+      "style": "normal"
+     },
+     {
+      "w": "circuits",
+      "frame": 3007,
+      "style": "normal"
+     },
+     {
+      "w": "that",
+      "frame": 3029,
+      "style": "normal"
+     },
+     {
+      "w": "add,",
+      "frame": 3040,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 3074,
+    "to": 3177,
+    "words": [
+     {
+      "w": "compare",
+      "frame": 3074,
+      "style": "normal"
+     },
+     {
+      "w": "and",
+      "frame": 3109,
+      "style": "normal"
+     },
+     {
+      "w": "choose.",
+      "frame": 3125,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 3178,
+    "to": 3236,
+    "words": [
+     {
+      "w": "Zoom",
+      "frame": 3178,
+      "style": "normal"
+     },
+     {
+      "w": "again.",
+      "frame": 3193,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 3237,
+    "to": 3289,
+    "words": [
+     {
+      "w": "Each",
+      "frame": 3237,
+      "style": "normal"
+     },
+     {
+      "w": "circuit",
+      "frame": 3250,
+      "style": "normal"
+     },
+     {
+      "w": "is",
+      "frame": 3271,
+      "style": "normal"
+     },
+     {
+      "w": "made",
+      "frame": 3279,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 3290,
+    "to": 3429,
+    "words": [
+     {
+      "w": "of",
+      "frame": 3290,
+      "style": "normal"
+     },
+     {
+      "w": "switches",
+      "frame": 3297,
+      "style": "normal"
+     },
+     {
+      "w": "called",
+      "frame": 3320,
+      "style": "normal"
+     },
+     {
+      "w": "transistors.",
+      "frame": 3334,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 3430,
+    "to": 3485,
+    "words": [
+     {
+      "w": "Apple",
+      "frame": 3430,
+      "style": "normal"
+     },
+     {
+      "w": "doesn't",
+      "frame": 3448,
+      "style": "normal"
+     },
+     {
+      "w": "say",
+      "frame": 3464,
+      "style": "normal"
+     },
+     {
+      "w": "how",
+      "frame": 3476,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 3486,
+    "to": 3500,
+    "words": [
+     {
+      "w": "many.",
+      "frame": 3486,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 3501,
+    "to": 3564,
+    "words": [
+     {
+      "w": "But",
+      "frame": 3501,
+      "style": "normal"
+     },
+     {
+      "w": "it's",
+      "frame": 3508,
+      "style": "normal"
+     },
+     {
+      "w": "billions.",
+      "frame": 3520,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 3568,
+    "to": 3607,
+    "words": [
+     {
+      "w": "Here's",
+      "frame": 3568,
+      "style": "normal"
+     },
+     {
+      "w": "one:",
+      "frame": 3584,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 3608,
+    "to": 3680,
+    "words": [
+     {
+      "w": "a",
+      "frame": 3608,
+      "style": "normal"
+     },
+     {
+      "w": "switch.",
+      "frame": 3616,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 3681,
+    "to": 3739,
+    "words": [
+     {
+      "w": "Voltage",
+      "frame": 3681,
+      "style": "normal"
+     },
+     {
+      "w": "on",
+      "frame": 3708,
+      "style": "normal"
+     },
+     {
+      "w": "the",
+      "frame": 3717,
+      "style": "normal"
+     },
+     {
+      "w": "gate",
+      "frame": 3724,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 3740,
+    "to": 3801,
+    "words": [
+     {
+      "w": "turns",
+      "frame": 3740,
+      "style": "normal"
+     },
+     {
+      "w": "the",
+      "frame": 3757,
+      "style": "normal"
+     },
+     {
+      "w": "current",
+      "frame": 3763,
+      "style": "normal"
+     },
+     {
+      "w": "on",
+      "frame": 3782,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 3802,
+    "to": 3865,
+    "words": [
+     {
+      "w": "or",
+      "frame": 3802,
+      "style": "normal"
+     },
+     {
+      "w": "off.",
+      "frame": 3818,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 3866,
+    "to": 3925,
+    "words": [
+     {
+      "w": "The",
+      "frame": 3866,
+      "style": "normal"
+     },
+     {
+      "w": "channel",
+      "frame": 3877,
+      "style": "normal"
+     },
+     {
+      "w": "is",
+      "frame": 3910,
+      "style": "normal"
+     },
+     {
+      "w": "a",
+      "frame": 3922,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 3926,
+    "to": 4001,
+    "words": [
+     {
+      "w": "stack",
+      "frame": 3926,
+      "style": "normal"
+     },
+     {
+      "w": "of",
+      "frame": 3945,
+      "style": "normal"
+     },
+     {
+      "w": "thin",
+      "frame": 3952,
+      "style": "normal"
+     },
+     {
+      "w": "silicon",
+      "frame": 3972,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 4002,
+    "to": 4069,
+    "words": [
+     {
+      "w": "sheets.",
+      "frame": 4002,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 4070,
+    "to": 4127,
+    "words": [
+     {
+      "w": "The",
+      "frame": 4070,
+      "style": "normal"
+     },
+     {
+      "w": "gate",
+      "frame": 4080,
+      "style": "normal"
+     },
+     {
+      "w": "wraps",
+      "frame": 4093,
+      "style": "normal"
+     },
+     {
+      "w": "all",
+      "frame": 4112,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 4128,
+    "to": 4180,
+    "words": [
+     {
+      "w": "four",
+      "frame": 4128,
+      "style": "select"
+     },
+     {
+      "w": "sides",
+      "frame": 4144,
+      "style": "normal"
+     },
+     {
+      "w": "of",
+      "frame": 4164,
+      "style": "normal"
+     },
+     {
+      "w": "each",
+      "frame": 4169,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 4181,
+    "to": 4224,
+    "words": [
+     {
+      "w": "one.",
+      "frame": 4181,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 4225,
+    "to": 4331,
+    "words": [
+     {
+      "w": "That's",
+      "frame": 4225,
+      "style": "normal"
+     },
+     {
+      "w": "called",
+      "frame": 4241,
+      "style": "normal"
+     },
+     {
+      "w": "gate-all-around.",
+      "frame": 4257,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 4346,
+    "to": 4449,
+    "words": [
+     {
+      "w": "Older",
+      "frame": 4346,
+      "style": "normal"
+     },
+     {
+      "w": "FinFET",
+      "frame": 4367,
+      "style": "select"
+     },
+     {
+      "w": "transistors",
+      "frame": 4395,
+      "style": "normal"
+     },
+     {
+      "w": "gripped",
+      "frame": 4433,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 4450,
+    "to": 4549,
+    "words": [
+     {
+      "w": "only",
+      "frame": 4450,
+      "style": "normal"
+     },
+     {
+      "w": "three",
+      "frame": 4467,
+      "style": "select"
+     },
+     {
+      "w": "sides.",
+      "frame": 4484,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 4550,
+    "to": 4607,
+    "words": [
+     {
+      "w": "A",
+      "frame": 4550,
+      "style": "normal"
+     },
+     {
+      "w": "tighter",
+      "frame": 4558,
+      "style": "normal"
+     },
+     {
+      "w": "grip",
+      "frame": 4576,
+      "style": "normal"
+     },
+     {
+      "w": "leaks",
+      "frame": 4591,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 4608,
+    "to": 4673,
+    "words": [
+     {
+      "w": "less.",
+      "frame": 4608,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 4674,
+    "to": 4738,
+    "words": [
+     {
+      "w": "At",
+      "frame": 4674,
+      "style": "normal"
+     },
+     {
+      "w": "the",
+      "frame": 4683,
+      "style": "normal"
+     },
+     {
+      "w": "same",
+      "frame": 4691,
+      "style": "normal"
+     },
+     {
+      "w": "speed,",
+      "frame": 4707,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 4739,
+    "to": 4819,
+    "words": [
+     {
+      "w": "TSMC",
+      "frame": 4739,
+      "style": "normal"
+     },
+     {
+      "w": "says",
+      "frame": 4780,
+      "style": "normal"
+     },
+     {
+      "w": "it",
+      "frame": 4795,
+      "style": "normal"
+     },
+     {
+      "w": "uses",
+      "frame": 4802,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 4820,
+    "to": 4885,
+    "words": [
+     {
+      "w": "25",
+      "frame": 4820,
+      "style": "select"
+     },
+     {
+      "w": "to",
+      "frame": 4844,
+      "style": "normal"
+     },
+     {
+      "w": "30",
+      "frame": 4850,
+      "style": "normal"
+     },
+     {
+      "w": "percent",
+      "frame": 4866,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 4886,
+    "to": 4931,
+    "words": [
+     {
+      "w": "less",
+      "frame": 4886,
+      "style": "select"
+     },
+     {
+      "w": "power.",
+      "frame": 4897,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 4932,
+    "to": 4995,
+    "words": [
+     {
+      "w": "Compared",
+      "frame": 4932,
+      "style": "normal"
+     },
+     {
+      "w": "with",
+      "frame": 4957,
+      "style": "normal"
+     },
+     {
+      "w": "its",
+      "frame": 4968,
+      "style": "normal"
+     },
+     {
+      "w": "own",
+      "frame": 4979,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 4996,
+    "to": 5093,
+    "words": [
+     {
+      "w": "3",
+      "frame": 4996,
+      "style": "normal"
+     },
+     {
+      "w": "nanometer",
+      "frame": 5010,
+      "style": "normal"
+     },
+     {
+      "w": "process.",
+      "frame": 5036,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 5094,
+    "to": 5129,
+    "words": [
+     {
+      "w": "Less",
+      "frame": 5094,
+      "style": "select"
+     },
+     {
+      "w": "heat,",
+      "frame": 5110,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 5130,
+    "to": 5176,
+    "words": [
+     {
+      "w": "so",
+      "frame": 5130,
+      "style": "normal"
+     },
+     {
+      "w": "the",
+      "frame": 5141,
+      "style": "normal"
+     },
+     {
+      "w": "chip",
+      "frame": 5147,
+      "style": "normal"
+     },
+     {
+      "w": "stays",
+      "frame": 5160,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 5177,
+    "to": 5213,
+    "words": [
+     {
+      "w": "fast.",
+      "frame": 5177,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 5214,
+    "to": 5281,
+    "words": [
+     {
+      "w": "And",
+      "frame": 5214,
+      "style": "normal"
+     },
+     {
+      "w": "frames",
+      "frame": 5230,
+      "style": "normal"
+     },
+     {
+      "w": "stay",
+      "frame": 5258,
+      "style": "normal"
+     },
+     {
+      "w": "on",
+      "frame": 5274,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 5282,
+    "to": 5326,
+    "words": [
+     {
+      "w": "time.",
+      "frame": 5282,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 5343,
+    "to": 5410,
+    "words": [
+     {
+      "w": "How",
+      "frame": 5343,
+      "style": "normal"
+     },
+     {
+      "w": "small?",
+      "frame": 5357,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 5411,
+    "to": 5459,
+    "words": [
+     {
+      "w": "A",
+      "frame": 5411,
+      "style": "normal"
+     },
+     {
+      "w": "human",
+      "frame": 5419,
+      "style": "normal"
+     },
+     {
+      "w": "hair",
+      "frame": 5439,
+      "style": "normal"
+     },
+     {
+      "w": "is",
+      "frame": 5453,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 5460,
+    "to": 5608,
+    "words": [
+     {
+      "w": "about",
+      "frame": 5460,
+      "style": "normal"
+     },
+     {
+      "w": "80,000",
+      "frame": 5482,
+      "style": "select"
+     },
+     {
+      "w": "nanometers",
+      "frame": 5524,
+      "style": "normal"
+     },
+     {
+      "w": "wide.",
+      "frame": 5558,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 5609,
+    "to": 5679,
+    "words": [
+     {
+      "w": "A",
+      "frame": 5609,
+      "style": "normal"
+     },
+     {
+      "w": "red",
+      "frame": 5619,
+      "style": "normal"
+     },
+     {
+      "w": "blood",
+      "frame": 5632,
+      "style": "normal"
+     },
+     {
+      "w": "cell,",
+      "frame": 5650,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 5680,
+    "to": 5762,
+    "words": [
+     {
+      "w": "about",
+      "frame": 5680,
+      "style": "normal"
+     },
+     {
+      "w": "7,000.",
+      "frame": 5700,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 5763,
+    "to": 5808,
+    "words": [
+     {
+      "w": "A",
+      "frame": 5763,
+      "style": "normal"
+     },
+     {
+      "w": "flu",
+      "frame": 5771,
+      "style": "normal"
+     },
+     {
+      "w": "virus,",
+      "frame": 5786,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 5809,
+    "to": 5864,
+    "words": [
+     {
+      "w": "about",
+      "frame": 5809,
+      "style": "normal"
+     },
+     {
+      "w": "100.",
+      "frame": 5825,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 5865,
+    "to": 5930,
+    "words": [
+     {
+      "w": "These",
+      "frame": 5865,
+      "style": "normal"
+     },
+     {
+      "w": "switches",
+      "frame": 5880,
+      "style": "normal"
+     },
+     {
+      "w": "sit",
+      "frame": 5904,
+      "style": "normal"
+     },
+     {
+      "w": "just",
+      "frame": 5917,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 5931,
+    "to": 6045,
+    "words": [
+     {
+      "w": "tens",
+      "frame": 5931,
+      "style": "select"
+     },
+     {
+      "w": "of",
+      "frame": 5949,
+      "style": "normal"
+     },
+     {
+      "w": "nanometers",
+      "frame": 5956,
+      "style": "normal"
+     },
+     {
+      "w": "apart.",
+      "frame": 5987,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 6046,
+    "to": 6119,
+    "words": [
+     {
+      "w": "And",
+      "frame": 6046,
+      "style": "normal"
+     },
+     {
+      "w": "2",
+      "frame": 6061,
+      "style": "normal"
+     },
+     {
+      "w": "nanometer?",
+      "frame": 6073,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 6120,
+    "to": 6199,
+    "words": [
+     {
+      "w": "That's",
+      "frame": 6120,
+      "style": "normal"
+     },
+     {
+      "w": "the",
+      "frame": 6135,
+      "style": "normal"
+     },
+     {
+      "w": "generation's",
+      "frame": 6142,
+      "style": "normal"
+     },
+     {
+      "w": "name,",
+      "frame": 6180,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 6200,
+    "to": 6236,
+    "words": [
+     {
+      "w": "not",
+      "frame": 6200,
+      "style": "normal"
+     },
+     {
+      "w": "a",
+      "frame": 6212,
+      "style": "normal"
+     },
+     {
+      "w": "length",
+      "frame": 6217,
+      "style": "normal"
+     },
+     {
+      "w": "you",
+      "frame": 6230,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 6237,
+    "to": 6281,
+    "words": [
+     {
+      "w": "can",
+      "frame": 6237,
+      "style": "normal"
+     },
+     {
+      "w": "measure.",
+      "frame": 6247,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 6286,
+    "to": 6317,
+    "words": [
+     {
+      "w": "So",
+      "frame": 6286,
+      "style": "normal"
+     },
+     {
+      "w": "how",
+      "frame": 6297,
+      "style": "normal"
+     },
+     {
+      "w": "do",
+      "frame": 6304,
+      "style": "normal"
+     },
+     {
+      "w": "you",
+      "frame": 6310,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 6318,
+    "to": 6368,
+    "words": [
+     {
+      "w": "design",
+      "frame": 6318,
+      "style": "select"
+     },
+     {
+      "w": "a",
+      "frame": 6338,
+      "style": "normal"
+     },
+     {
+      "w": "chip",
+      "frame": 6343,
+      "style": "normal"
+     },
+     {
+      "w": "like",
+      "frame": 6359,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 6369,
+    "to": 6433,
+    "words": [
+     {
+      "w": "this?",
+      "frame": 6369,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 6434,
+    "to": 6522,
+    "words": [
+     {
+      "w": "Apple's",
+      "frame": 6434,
+      "style": "normal"
+     },
+     {
+      "w": "silicon",
+      "frame": 6462,
+      "style": "normal"
+     },
+     {
+      "w": "team",
+      "frame": 6489,
+      "style": "normal"
+     },
+     {
+      "w": "plans",
+      "frame": 6505,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 6523,
+    "to": 6577,
+    "words": [
+     {
+      "w": "it",
+      "frame": 6523,
+      "style": "normal"
+     },
+     {
+      "w": "long",
+      "frame": 6530,
+      "style": "normal"
+     },
+     {
+      "w": "before",
+      "frame": 6547,
+      "style": "normal"
+     },
+     {
+      "w": "any",
+      "frame": 6566,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 6578,
+    "to": 6660,
+    "words": [
+     {
+      "w": "chip",
+      "frame": 6578,
+      "style": "normal"
+     },
+     {
+      "w": "exists.",
+      "frame": 6593,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 6661,
+    "to": 6757,
+    "words": [
+     {
+      "w": "Engineers",
+      "frame": 6661,
+      "style": "normal"
+     },
+     {
+      "w": "describe",
+      "frame": 6693,
+      "style": "normal"
+     },
+     {
+      "w": "every",
+      "frame": 6723,
+      "style": "normal"
+     },
+     {
+      "w": "block",
+      "frame": 6740,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 6758,
+    "to": 6816,
+    "words": [
+     {
+      "w": "in",
+      "frame": 6758,
+      "style": "normal"
+     },
+     {
+      "w": "code.",
+      "frame": 6765,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 6817,
+    "to": 6880,
+    "words": [
+     {
+      "w": "They",
+      "frame": 6817,
+      "style": "normal"
+     },
+     {
+      "w": "simulate",
+      "frame": 6830,
+      "style": "select"
+     },
+     {
+      "w": "and",
+      "frame": 6857,
+      "style": "normal"
+     },
+     {
+      "w": "check",
+      "frame": 6864,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 6881,
+    "to": 6890,
+    "words": [
+     {
+      "w": "it,",
+      "frame": 6881,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 6891,
+    "to": 6955,
+    "words": [
+     {
+      "w": "again",
+      "frame": 6891,
+      "style": "normal"
+     },
+     {
+      "w": "and",
+      "frame": 6912,
+      "style": "normal"
+     },
+     {
+      "w": "again,",
+      "frame": 6920,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 6956,
+    "to": 7058,
+    "words": [
+     {
+      "w": "while",
+      "frame": 6956,
+      "style": "normal"
+     },
+     {
+      "w": "mistakes",
+      "frame": 6971,
+      "style": "normal"
+     },
+     {
+      "w": "are",
+      "frame": 6996,
+      "style": "normal"
+     },
+     {
+      "w": "cheap.",
+      "frame": 7003,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 7059,
+    "to": 7115,
+    "words": [
+     {
+      "w": "Then",
+      "frame": 7059,
+      "style": "normal"
+     },
+     {
+      "w": "the",
+      "frame": 7072,
+      "style": "normal"
+     },
+     {
+      "w": "design",
+      "frame": 7079,
+      "style": "select"
+     },
+     {
+      "w": "goes",
+      "frame": 7102,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 7116,
+    "to": 7168,
+    "words": [
+     {
+      "w": "to",
+      "frame": 7116,
+      "style": "normal"
+     },
+     {
+      "w": "the",
+      "frame": 7123,
+      "style": "normal"
+     },
+     {
+      "w": "factory:",
+      "frame": 7130,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 7169,
+    "to": 7218,
+    "words": [
+     {
+      "w": "tape-out.",
+      "frame": 7169,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 7232,
+    "to": 7312,
+    "words": [
+     {
+      "w": "TSMC",
+      "frame": 7232,
+      "style": "select"
+     },
+     {
+      "w": "builds",
+      "frame": 7279,
+      "style": "normal"
+     },
+     {
+      "w": "it,",
+      "frame": 7299,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 7313,
+    "to": 7393,
+    "words": [
+     {
+      "w": "in",
+      "frame": 7313,
+      "style": "normal"
+     },
+     {
+      "w": "Taiwan.",
+      "frame": 7323,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 7394,
+    "to": 7439,
+    "words": [
+     {
+      "w": "It",
+      "frame": 7394,
+      "style": "normal"
+     },
+     {
+      "w": "starts",
+      "frame": 7405,
+      "style": "normal"
+     },
+     {
+      "w": "as",
+      "frame": 7426,
+      "style": "normal"
+     },
+     {
+      "w": "a",
+      "frame": 7434,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 7440,
+    "to": 7522,
+    "words": [
+     {
+      "w": "polished",
+      "frame": 7440,
+      "style": "normal"
+     },
+     {
+      "w": "silicon",
+      "frame": 7466,
+      "style": "normal"
+     },
+     {
+      "w": "wafer,",
+      "frame": 7489,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 7523,
+    "to": 7643,
+    "words": [
+     {
+      "w": "300",
+      "frame": 7523,
+      "style": "select"
+     },
+     {
+      "w": "millimeters",
+      "frame": 7550,
+      "style": "normal"
+     },
+     {
+      "w": "across.",
+      "frame": 7577,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 7644,
+    "to": 7701,
+    "words": [
+     {
+      "w": "Patterns",
+      "frame": 7644,
+      "style": "normal"
+     },
+     {
+      "w": "are",
+      "frame": 7669,
+      "style": "normal"
+     },
+     {
+      "w": "printed",
+      "frame": 7676,
+      "style": "normal"
+     },
+     {
+      "w": "on",
+      "frame": 7696,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 7702,
+    "to": 7719,
+    "words": [
+     {
+      "w": "it,",
+      "frame": 7702,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 7720,
+    "to": 7813,
+    "words": [
+     {
+      "w": "layer",
+      "frame": 7720,
+      "style": "normal"
+     },
+     {
+      "w": "by",
+      "frame": 7739,
+      "style": "normal"
+     },
+     {
+      "w": "layer.",
+      "frame": 7748,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 7814,
+    "to": 7880,
+    "words": [
+     {
+      "w": "The",
+      "frame": 7814,
+      "style": "normal"
+     },
+     {
+      "w": "finest",
+      "frame": 7824,
+      "style": "normal"
+     },
+     {
+      "w": "use",
+      "frame": 7846,
+      "style": "normal"
+     },
+     {
+      "w": "extreme",
+      "frame": 7857,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 7881,
+    "to": 7934,
+    "words": [
+     {
+      "w": "ultraviolet",
+      "frame": 7881,
+      "style": "normal"
+     },
+     {
+      "w": "light,",
+      "frame": 7916,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 7935,
+    "to": 7994,
+    "words": [
+     {
+      "w": "EUV,",
+      "frame": 7935,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 7995,
+    "to": 8100,
+    "words": [
+     {
+      "w": "just",
+      "frame": 7995,
+      "style": "normal"
+     },
+     {
+      "w": "13.5",
+      "frame": 8007,
+      "style": "select"
+     },
+     {
+      "w": "nanometers",
+      "frame": 8057,
+      "style": "normal"
+     },
+     {
+      "w": "in",
+      "frame": 8092,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 8101,
+    "to": 8174,
+    "words": [
+     {
+      "w": "wavelength.",
+      "frame": 8101,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 8175,
+    "to": 8260,
+    "words": [
+     {
+      "w": "Only",
+      "frame": 8175,
+      "style": "normal"
+     },
+     {
+      "w": "ASML",
+      "frame": 8194,
+      "style": "select"
+     },
+     {
+      "w": "makes",
+      "frame": 8231,
+      "style": "normal"
+     },
+     {
+      "w": "those",
+      "frame": 8245,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 8261,
+    "to": 8338,
+    "words": [
+     {
+      "w": "machines.",
+      "frame": 8261,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 8339,
+    "to": 8396,
+    "words": [
+     {
+      "w": "Hundreds",
+      "frame": 8339,
+      "style": "normal"
+     },
+     {
+      "w": "of",
+      "frame": 8362,
+      "style": "normal"
+     },
+     {
+      "w": "steps,",
+      "frame": 8368,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 8397,
+    "to": 8463,
+    "words": [
+     {
+      "w": "over",
+      "frame": 8397,
+      "style": "normal"
+     },
+     {
+      "w": "months.",
+      "frame": 8411,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 8484,
+    "to": 8549,
+    "words": [
+     {
+      "w": "A",
+      "frame": 8484,
+      "style": "normal"
+     },
+     {
+      "w": "diamond",
+      "frame": 8492,
+      "style": "select"
+     },
+     {
+      "w": "saw",
+      "frame": 8514,
+      "style": "normal"
+     },
+     {
+      "w": "cuts",
+      "frame": 8534,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 8550,
+    "to": 8616,
+    "words": [
+     {
+      "w": "the",
+      "frame": 8550,
+      "style": "normal"
+     },
+     {
+      "w": "wafer",
+      "frame": 8557,
+      "style": "normal"
+     },
+     {
+      "w": "into",
+      "frame": 8578,
+      "style": "normal"
+     },
+     {
+      "w": "hundreds",
+      "frame": 8594,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 8617,
+    "to": 8693,
+    "words": [
+     {
+      "w": "of",
+      "frame": 8617,
+      "style": "normal"
+     },
+     {
+      "w": "dies.",
+      "frame": 8624,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 8694,
+    "to": 8807,
+    "words": [
+     {
+      "w": "Each",
+      "frame": 8694,
+      "style": "normal"
+     },
+     {
+      "w": "one",
+      "frame": 8709,
+      "style": "normal"
+     },
+     {
+      "w": "is",
+      "frame": 8718,
+      "style": "normal"
+     },
+     {
+      "w": "tested.",
+      "frame": 8725,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 8808,
+    "to": 8856,
+    "words": [
+     {
+      "w": "The",
+      "frame": 8808,
+      "style": "normal"
+     },
+     {
+      "w": "good",
+      "frame": 8819,
+      "style": "normal"
+     },
+     {
+      "w": "ones",
+      "frame": 8833,
+      "style": "normal"
+     },
+     {
+      "w": "are",
+      "frame": 8848,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 8857,
+    "to": 8926,
+    "words": [
+     {
+      "w": "packaged",
+      "frame": 8857,
+      "style": "normal"
+     },
+     {
+      "w": "with",
+      "frame": 8882,
+      "style": "normal"
+     },
+     {
+      "w": "their",
+      "frame": 8891,
+      "style": "normal"
+     },
+     {
+      "w": "memory,",
+      "frame": 8903,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 8927,
+    "to": 8998,
+    "words": [
+     {
+      "w": "side",
+      "frame": 8927,
+      "style": "select"
+     },
+     {
+      "w": "by",
+      "frame": 8945,
+      "style": "normal"
+     },
+     {
+      "w": "side.",
+      "frame": 8955,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 8999,
+    "to": 9059,
+    "words": [
+     {
+      "w": "Then",
+      "frame": 8999,
+      "style": "normal"
+     },
+     {
+      "w": "onto",
+      "frame": 9017,
+      "style": "normal"
+     },
+     {
+      "w": "a",
+      "frame": 9033,
+      "style": "normal"
+     },
+     {
+      "w": "logic",
+      "frame": 9038,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 9060,
+    "to": 9091,
+    "words": [
+     {
+      "w": "board,",
+      "frame": 9060,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 9092,
+    "to": 9172,
+    "words": [
+     {
+      "w": "inside",
+      "frame": 9092,
+      "style": "normal"
+     },
+     {
+      "w": "an",
+      "frame": 9115,
+      "style": "normal"
+     },
+     {
+      "w": "iPhone",
+      "frame": 9122,
+      "style": "select"
+     },
+     {
+      "w": "18",
+      "frame": 9148,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 9173,
+    "to": 9222,
+    "words": [
+     {
+      "w": "Pro.",
+      "frame": 9173,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 9242,
+    "to": 9291,
+    "words": [
+     {
+      "w": "But",
+      "frame": 9242,
+      "style": "normal"
+     },
+     {
+      "w": "a",
+      "frame": 9253,
+      "style": "normal"
+     },
+     {
+      "w": "fast",
+      "frame": 9258,
+      "style": "normal"
+     },
+     {
+      "w": "chip",
+      "frame": 9278,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 9292,
+    "to": 9340,
+    "words": [
+     {
+      "w": "alone",
+      "frame": 9292,
+      "style": "select"
+     },
+     {
+      "w": "doesn't",
+      "frame": 9310,
+      "style": "normal"
+     },
+     {
+      "w": "make",
+      "frame": 9327,
+      "style": "normal"
+     },
+     {
+      "w": "a",
+      "frame": 9337,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 9341,
+    "to": 9419,
+    "words": [
+     {
+      "w": "phone",
+      "frame": 9341,
+      "style": "normal"
+     },
+     {
+      "w": "smooth.",
+      "frame": 9359,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 9420,
+    "to": 9487,
+    "words": [
+     {
+      "w": "Apple",
+      "frame": 9420,
+      "style": "normal"
+     },
+     {
+      "w": "designs",
+      "frame": 9441,
+      "style": "normal"
+     },
+     {
+      "w": "the",
+      "frame": 9466,
+      "style": "normal"
+     },
+     {
+      "w": "chip",
+      "frame": 9473,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 9488,
+    "to": 9560,
+    "words": [
+     {
+      "w": "and",
+      "frame": 9488,
+      "style": "normal"
+     },
+     {
+      "w": "iOS",
+      "frame": 9496,
+      "style": "normal"
+     },
+     {
+      "w": "together,",
+      "frame": 9524,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 9561,
+    "to": 9636,
+    "words": [
+     {
+      "w": "for",
+      "frame": 9561,
+      "style": "normal"
+     },
+     {
+      "w": "each",
+      "frame": 9572,
+      "style": "normal"
+     },
+     {
+      "w": "other.",
+      "frame": 9582,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 9637,
+    "to": 9687,
+    "words": [
+     {
+      "w": "One",
+      "frame": 9637,
+      "style": "normal"
+     },
+     {
+      "w": "goal:",
+      "frame": 9651,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 9688,
+    "to": 9743,
+    "words": [
+     {
+      "w": "the",
+      "frame": 9688,
+      "style": "normal"
+     },
+     {
+      "w": "next",
+      "frame": 9697,
+      "style": "normal"
+     },
+     {
+      "w": "frame,",
+      "frame": 9713,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 9744,
+    "to": 9816,
+    "words": [
+     {
+      "w": "on",
+      "frame": 9744,
+      "style": "normal"
+     },
+     {
+      "w": "time.",
+      "frame": 9760,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 9817,
+    "to": 9878,
+    "words": [
+     {
+      "w": "So",
+      "frame": 9817,
+      "style": "normal"
+     },
+     {
+      "w": "if",
+      "frame": 9834,
+      "style": "normal"
+     },
+     {
+      "w": "the",
+      "frame": 9844,
+      "style": "normal"
+     },
+     {
+      "w": "recipe",
+      "frame": 9852,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 9879,
+    "to": 9959,
+    "words": [
+     {
+      "w": "is",
+      "frame": 9879,
+      "style": "normal"
+     },
+     {
+      "w": "no",
+      "frame": 9890,
+      "style": "normal"
+     },
+     {
+      "w": "secret,",
+      "frame": 9906,
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "from": 9960,
+    "to": 10031,
+    "words": [
+     {
+      "w": "why",
+      "frame": 9960,
+      "style": "normal"
+     },
+     {
+      "w": "can't",
+      "frame": 9974,
+      "style": "normal"
+     },
+     {
+      "w": "anyone",
+      "frame": 9990,
+      "style": "normal"
+     },
+     {
+      "w": "copy",
+      "frame": 10011,
+      "style": "select"
+     }
+    ]
+   },
+   {
+    "from": 10032,
+    "to": 10127,
+    "words": [
+     {
+      "w": "it?",
+      "frame": 10032,
+      "style": "normal"
+     }
+    ]
+   }
+  ],
+  "mode": "explainer",
+  "anchor": "bottom"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "from": 0,
+   "to": 642,
+   "bg": "dark",
+   "transitionIn": {
+    "type": "cut",
+    "frames": 0,
+    "origin": [
+     0.5,
+     0.5
+    ]
+   },
+   "props": {},
+   "cues": {
+    "i:0": 0.0,
+    "w:the": 0.0,
+    "i:1": 6.5,
+    "w:lid": 6.5,
+    "i:2": 12.0,
+    "w:turns": 12.0,
+    "i:3": 20.0,
+    "w:to": 20.0,
+    "i:4": 23.5,
+    "w:glass": 23.5,
+    "i:5": 57.5,
+    "w:inside": 57.5,
+    "i:6": 76.0,
+    "i:7": 80.0,
+    "w:die": 80.0,
+    "i:8": 88.0,
+    "w:sits": 88.0,
+    "i:9": 96.0,
+    "w:beside": 96.0,
+    "i:10": 106.0,
+    "w:its": 106.0,
+    "i:11": 111.0,
+    "w:memory": 111.0,
+    "i:12": 144.0,
+    "i:13": 150.0,
+    "w:about": 150.0,
+    "i:14": 158.0,
+    "w:8": 158.0,
+    "i:15": 164.0,
+    "w:by": 164.0,
+    "i:16": 169.5,
+    "w:12": 169.5,
+    "i:17": 178.0,
+    "w:millimeters": 178.0,
+    "i:18": 206.0,
+    "i:19": 210.5,
+    "w:size": 210.5,
+    "i:20": 219.0,
+    "w:of": 219.0,
+    "i:21": 221.5,
+    "w:a": 221.5,
+    "i:22": 223.5,
+    "w:nano-sim": 223.5,
+    "i:23": 239.5,
+    "w:card": 239.5,
+    "i:24": 264.5,
+    "w:every": 264.5,
+    "i:25": 274.0,
+    "w:frame": 274.0,
+    "i:26": 282.0,
+    "w:you": 282.0,
+    "i:27": 286.5,
+    "w:see": 286.5,
+    "i:28": 293.5,
+    "w:is": 293.5,
+    "i:29": 297.5,
+    "w:made": 297.5,
+    "i:30": 304.5,
+    "w:here": 304.5
+   },
+   "beats": [
+    {
+     "t": 5.5,
+     "w": "lid",
+     "word": "lid",
+     "kind": "object",
+     "s": 1,
+     "i": 1
+    },
+    {
+     "t": 11.0,
+     "w": "turns",
+     "word": "turns",
+     "kind": "action",
+     "s": 2,
+     "i": 2
+    },
+    {
+     "t": 22.5,
+     "w": "glass.",
+     "word": "glass",
+     "kind": "object",
+     "s": 3,
+     "i": 4
+    },
+    {
+     "t": 36.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 50.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 56.5,
+     "w": "Inside,",
+     "word": "inside",
+     "kind": "object",
+     "s": 1,
+     "i": 5
+    },
+    {
+     "t": 70.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 79.0,
+     "w": "die",
+     "word": "die",
+     "kind": "object",
+     "s": 1,
+     "i": 7
+    },
+    {
+     "t": 87.0,
+     "w": "sits",
+     "word": "sits",
+     "kind": "object",
+     "s": 1,
+     "i": 8
+    },
+    {
+     "t": 95.0,
+     "w": "beside",
+     "word": "beside",
+     "kind": "object",
+     "s": 3,
+     "i": 9
+    },
+    {
+     "t": 110.0,
+     "w": "memory.",
+     "word": "memory",
+     "kind": "object",
+     "s": 3,
+     "i": 11
+    },
+    {
+     "t": 124.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 138.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 152.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 157.0,
+     "w": "8",
+     "word": "8",
+     "kind": "number",
+     "s": 3,
+     "i": 14
+    },
+    {
+     "t": 168.5,
+     "w": "12",
+     "word": "12",
+     "kind": "number",
+     "s": 3,
+     "i": 16
+    },
+    {
+     "t": 177.0,
+     "w": "millimeters.",
+     "word": "millimeters",
+     "kind": "object",
+     "s": 3,
+     "i": 17
+    },
+    {
+     "t": 191.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 205.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 209.5,
+     "w": "size",
+     "word": "size",
+     "kind": "object",
+     "s": 1,
+     "i": 19
+    },
+    {
+     "t": 222.5,
+     "w": "nano-SIM",
+     "word": "nanosim",
+     "kind": "object",
+     "s": 3,
+     "i": 22
+    },
+    {
+     "t": 238.5,
+     "w": "card.",
+     "word": "card",
+     "kind": "object",
+     "s": 3,
+     "i": 23
+    },
+    {
+     "t": 252.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 263.5,
+     "w": "Every",
+     "word": "every",
+     "kind": "state",
+     "s": 1,
+     "i": 24
+    },
+    {
+     "t": 273.0,
+     "w": "frame",
+     "word": "frame",
+     "kind": "object",
+     "s": 3,
+     "i": 25
+    },
+    {
+     "t": 285.5,
+     "w": "see",
+     "word": "see",
+     "kind": "object",
+     "s": 1,
+     "i": 27
+    },
+    {
+     "t": 296.5,
+     "w": "made",
+     "word": "made",
+     "kind": "object",
+     "s": 1,
+     "i": 29
+    },
+    {
+     "t": 310.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "from": 642,
+   "to": 1734,
+   "bg": "dark",
+   "transitionIn": {
+    "type": "cut",
+    "frames": 0,
+    "origin": [
+     0.5,
+     0.5
+    ]
+   },
+   "props": {},
+   "cues": {
+    "i:0": 8.0,
+    "w:up": 8.0,
+    "i:1": 13.5,
+    "w:close": 13.5,
+    "i:2": 23.0,
+    "w:the": 23.0,
+    "i:3": 26.5,
+    "w:die": 26.5,
+    "i:4": 36.5,
+    "w:is": 36.5,
+    "i:5": 41.0,
+    "w:a": 41.0,
+    "i:6": 43.5,
+    "w:city": 43.5,
+    "i:7": 70.0,
+    "w:each": 70.0,
+    "i:8": 77.5,
+    "w:district": 77.5,
+    "i:9": 89.5,
+    "w:has": 89.5,
+    "i:10": 95.5,
+    "w:one": 95.5,
+    "i:11": 103.0,
+    "w:job": 103.0,
+    "i:12": 129.5,
+    "i:13": 135.5,
+    "w:cpu": 135.5,
+    "i:14": 161.0,
+    "w:two": 161.0,
+    "i:15": 168.5,
+    "w:super": 168.5,
+    "i:16": 178.0,
+    "w:cores": 178.0,
+    "i:17": 189.0,
+    "w:for": 189.0,
+    "i:18": 195.0,
+    "w:heavy": 195.0,
+    "i:19": 202.0,
+    "w:work": 202.0,
+    "i:20": 229.0,
+    "w:four": 229.0,
+    "i:21": 237.5,
+    "w:efficiency": 237.5,
+    "i:22": 253.5,
+    "i:23": 262.5,
+    "i:24": 266.0,
+    "i:25": 269.5,
+    "w:rest": 269.5,
+    "i:26": 300.5,
+    "i:27": 305.5,
+    "w:gpu": 305.5,
+    "i:28": 318.5,
+    "w:draws": 318.5,
+    "i:29": 328.0,
+    "w:what": 328.0,
+    "i:30": 332.5,
+    "w:you": 332.5,
+    "i:31": 337.5,
+    "w:see": 337.5,
+    "i:32": 361.0,
+    "i:33": 366.0,
+    "w:neural": 366.0,
+    "i:34": 375.5,
+    "w:engines": 375.5,
+    "i:35": 385.5,
+    "w:run": 385.5,
+    "i:36": 393.5,
+    "w:ai": 393.5,
+    "i:37": 414.0,
+    "w:cache": 414.0,
+    "i:38": 425.0,
+    "w:keeps": 425.0,
+    "i:39": 433.5,
+    "w:data": 433.5,
+    "i:40": 440.5,
+    "i:41": 470.0,
+    "w:smaller": 470.0,
+    "i:42": 481.5,
+    "w:blocks": 481.5,
+    "i:43": 492.0,
+    "w:drive": 492.0,
+    "i:44": 501.5,
+    "i:45": 505.0,
+    "w:display": 505.0,
+    "i:46": 518.0,
+    "w:and": 518.0,
+    "i:47": 525.0,
+    "w:video": 525.0
+   },
+   "beats": [
+    {
+     "t": 12.5,
+     "w": "close,",
+     "word": "close",
+     "kind": "object",
+     "s": 1,
+     "i": 1
+    },
+    {
+     "t": 25.5,
+     "w": "die",
+     "word": "die",
+     "kind": "object",
+     "s": 1,
+     "i": 3
+    },
+    {
+     "t": 42.5,
+     "w": "city.",
+     "word": "city",
+     "kind": "object",
+     "s": 3,
+     "i": 6
+    },
+    {
+     "t": 56.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 69.0,
+     "w": "Each",
+     "word": "each",
+     "kind": "object",
+     "s": 1,
+     "i": 7
+    },
+    {
+     "t": 76.5,
+     "w": "district",
+     "word": "district",
+     "kind": "object",
+     "s": 2,
+     "i": 8
+    },
+    {
+     "t": 94.5,
+     "w": "one",
+     "word": "one",
+     "kind": "number",
+     "s": 3,
+     "i": 10
+    },
+    {
+     "t": 102.0,
+     "w": "job.",
+     "word": "job",
+     "kind": "object",
+     "s": 3,
+     "i": 11
+    },
+    {
+     "t": 116.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 130.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 134.5,
+     "w": "CPU:",
+     "word": "cpu",
+     "kind": "object",
+     "s": 1,
+     "i": 13
+    },
+    {
+     "t": 148.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 160.0,
+     "w": "two",
+     "word": "two",
+     "kind": "number",
+     "s": 3,
+     "i": 14
+    },
+    {
+     "t": 167.5,
+     "w": "super",
+     "word": "super",
+     "kind": "object",
+     "s": 3,
+     "i": 15
+    },
+    {
+     "t": 177.0,
+     "w": "cores",
+     "word": "cores",
+     "kind": "object",
+     "s": 1,
+     "i": 16
+    },
+    {
+     "t": 194.0,
+     "w": "heavy",
+     "word": "heavy",
+     "kind": "object",
+     "s": 1,
+     "i": 18
+    },
+    {
+     "t": 201.0,
+     "w": "work,",
+     "word": "work",
+     "kind": "object",
+     "s": 1,
+     "i": 19
+    },
+    {
+     "t": 215.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 228.0,
+     "w": "four",
+     "word": "four",
+     "kind": "number",
+     "s": 3,
+     "i": 20
+    },
+    {
+     "t": 236.5,
+     "w": "efficiency",
+     "word": "efficiency",
+     "kind": "object",
+     "s": 2,
+     "i": 21
+    },
+    {
+     "t": 252.5,
+     "w": "cores",
+     "word": "cores",
+     "kind": "object",
+     "s": 1,
+     "i": 22
+    },
+    {
+     "t": 268.5,
+     "w": "rest.",
+     "word": "rest",
+     "kind": "object",
+     "s": 3,
+     "i": 25
+    },
+    {
+     "t": 282.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 296.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 304.5,
+     "w": "GPU",
+     "word": "gpu",
+     "kind": "object",
+     "s": 3,
+     "i": 27
+    },
+    {
+     "t": 317.5,
+     "w": "draws",
+     "word": "draws",
+     "kind": "object",
+     "s": 1,
+     "i": 28
+    },
+    {
+     "t": 327.0,
+     "w": "what",
+     "word": "what",
+     "kind": "object",
+     "s": 1,
+     "i": 29
+    },
+    {
+     "t": 336.5,
+     "w": "see.",
+     "word": "see",
+     "kind": "object",
+     "s": 3,
+     "i": 31
+    },
+    {
+     "t": 350.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 365.0,
+     "w": "Neural",
+     "word": "neural",
+     "kind": "object",
+     "s": 1,
+     "i": 33
+    },
+    {
+     "t": 374.5,
+     "w": "Engines",
+     "word": "engines",
+     "kind": "object",
+     "s": 2,
+     "i": 34
+    },
+    {
+     "t": 384.5,
+     "w": "run",
+     "word": "run",
+     "kind": "action",
+     "s": 2,
+     "i": 35
+    },
+    {
+     "t": 392.5,
+     "w": "AI.",
+     "word": "ai",
+     "kind": "object",
+     "s": 3,
+     "i": 36
+    },
+    {
+     "t": 406.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 413.0,
+     "w": "Cache",
+     "word": "cache",
+     "kind": "object",
+     "s": 3,
+     "i": 37
+    },
+    {
+     "t": 424.0,
+     "w": "keeps",
+     "word": "keeps",
+     "kind": "object",
+     "s": 1,
+     "i": 38
+    },
+    {
+     "t": 432.5,
+     "w": "data",
+     "word": "data",
+     "kind": "object",
+     "s": 1,
+     "i": 39
+    },
+    {
+     "t": 439.5,
+     "w": "close.",
+     "word": "close",
+     "kind": "object",
+     "s": 3,
+     "i": 40
+    },
+    {
+     "t": 453.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 469.0,
+     "w": "Smaller",
+     "word": "smaller",
+     "kind": "state",
+     "s": 2,
+     "i": 41
+    },
+    {
+     "t": 480.5,
+     "w": "blocks",
+     "word": "blocks",
+     "kind": "object",
+     "s": 1,
+     "i": 42
+    },
+    {
+     "t": 491.0,
+     "w": "drive",
+     "word": "drive",
+     "kind": "object",
+     "s": 1,
+     "i": 43
+    },
+    {
+     "t": 504.0,
+     "w": "display",
+     "word": "display",
+     "kind": "object",
+     "s": 2,
+     "i": 45
+    },
+    {
+     "t": 518.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 524.0,
+     "w": "video.",
+     "word": "video",
+     "kind": "object",
+     "s": 3,
+     "i": 47
+    },
+    {
+     "t": 538.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "from": 1734,
+   "to": 2765,
+   "bg": "dark",
+   "transitionIn": {
+    "type": "cut",
+    "frames": 0,
+    "origin": [
+     0.5,
+     0.5
+    ]
+   },
+   "props": {},
+   "cues": {
+    "i:0": 7.0,
+    "w:remember": 7.0,
+    "i:1": 18.0,
+    "w:the": 18.0,
+    "i:2": 23.0,
+    "w:8.3": 23.0,
+    "i:3": 44.0,
+    "w:millisecond": 44.0,
+    "i:4": 60.0,
+    "w:deadline": 60.0,
+    "i:5": 84.0,
+    "w:here": 84.0,
+    "i:6": 90.0,
+    "w:it": 90.0,
+    "i:7": 93.0,
+    "w:is": 93.0,
+    "i:8": 97.5,
+    "w:on": 97.5,
+    "i:9": 101.5,
+    "w:silicon": 101.5,
+    "i:10": 123.5,
+    "w:your": 123.5,
+    "i:11": 130.0,
+    "w:finger": 130.0,
+    "i:12": 139.0,
+    "w:moves": 139.0,
+    "i:13": 172.0,
+    "w:a": 172.0,
+    "i:14": 176.0,
+    "w:cpu": 176.0,
+    "i:15": 191.0,
+    "w:core": 191.0,
+    "i:16": 199.0,
+    "w:works": 199.0,
+    "i:17": 207.5,
+    "w:out": 207.5,
+    "i:18": 212.0,
+    "w:what": 212.0,
+    "i:19": 217.5,
+    "w:changes": 217.5,
+    "i:20": 254.0,
+    "w:data": 254.0,
+    "i:21": 263.0,
+    "w:streams": 263.0,
+    "i:22": 273.5,
+    "w:in": 273.5,
+    "i:23": 277.0,
+    "w:from": 277.0,
+    "i:24": 281.5,
+    "i:25": 285.0,
+    "w:memory": 285.0,
+    "i:26": 294.5,
+    "w:next": 294.5,
+    "i:27": 301.5,
+    "w:door": 301.5,
+    "i:28": 330.0,
+    "i:29": 334.5,
+    "w:gpu": 334.5,
+    "i:30": 348.0,
+    "w:paints": 348.0,
+    "i:31": 356.0,
+    "i:32": 359.0,
+    "w:frame": 359.0,
+    "i:33": 385.0,
+    "i:34": 389.5,
+    "w:display": 389.5,
+    "i:35": 403.0,
+    "w:engine": 403.0,
+    "i:36": 414.0,
+    "w:sends": 414.0,
+    "i:37": 423.0,
+    "i:38": 426.0,
+    "w:to": 426.0,
+    "i:39": 429.0,
+    "i:40": 432.5,
+    "w:screen": 432.5,
+    "i:41": 465.5,
+    "i:42": 474.0,
+    "w:time": 474.0,
+    "i:43": 488.0,
+    "w:then": 488.0,
+    "i:44": 495.0,
+    "w:again": 495.0
+   },
+   "beats": [
+    {
+     "t": 6.0,
+     "w": "Remember",
+     "word": "remember",
+     "kind": "object",
+     "s": 2,
+     "i": 0
+    },
+    {
+     "t": 22.0,
+     "w": "8.3",
+     "word": "83",
+     "kind": "number",
+     "s": 3,
+     "i": 2
+    },
+    {
+     "t": 36.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 43.0,
+     "w": "millisecond",
+     "word": "millisecond",
+     "kind": "object",
+     "s": 2,
+     "i": 3
+    },
+    {
+     "t": 59.0,
+     "w": "deadline?",
+     "word": "deadline",
+     "kind": "object",
+     "s": 3,
+     "i": 4
+    },
+    {
+     "t": 73.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 87.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 100.5,
+     "w": "silicon.",
+     "word": "silicon",
+     "kind": "object",
+     "s": 3,
+     "i": 9
+    },
+    {
+     "t": 114.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 129.0,
+     "w": "finger",
+     "word": "finger",
+     "kind": "object",
+     "s": 1,
+     "i": 11
+    },
+    {
+     "t": 138.0,
+     "w": "moves.",
+     "word": "moves",
+     "kind": "action",
+     "s": 3,
+     "i": 12
+    },
+    {
+     "t": 152.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 166.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 175.0,
+     "w": "CPU",
+     "word": "cpu",
+     "kind": "object",
+     "s": 3,
+     "i": 14
+    },
+    {
+     "t": 190.0,
+     "w": "core",
+     "word": "core",
+     "kind": "object",
+     "s": 1,
+     "i": 15
+    },
+    {
+     "t": 198.0,
+     "w": "works",
+     "word": "works",
+     "kind": "object",
+     "s": 1,
+     "i": 16
+    },
+    {
+     "t": 211.0,
+     "w": "what",
+     "word": "what",
+     "kind": "object",
+     "s": 1,
+     "i": 18
+    },
+    {
+     "t": 216.5,
+     "w": "changes.",
+     "word": "changes",
+     "kind": "object",
+     "s": 3,
+     "i": 19
+    },
+    {
+     "t": 230.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 244.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 253.0,
+     "w": "Data",
+     "word": "data",
+     "kind": "object",
+     "s": 1,
+     "i": 20
+    },
+    {
+     "t": 262.0,
+     "w": "streams",
+     "word": "streams",
+     "kind": "object",
+     "s": 2,
+     "i": 21
+    },
+    {
+     "t": 276.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 284.0,
+     "w": "memory",
+     "word": "memory",
+     "kind": "object",
+     "s": 1,
+     "i": 25
+    },
+    {
+     "t": 293.5,
+     "w": "next",
+     "word": "next",
+     "kind": "object",
+     "s": 1,
+     "i": 26
+    },
+    {
+     "t": 300.5,
+     "w": "door.",
+     "word": "door",
+     "kind": "object",
+     "s": 3,
+     "i": 27
+    },
+    {
+     "t": 314.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 328.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 333.5,
+     "w": "GPU",
+     "word": "gpu",
+     "kind": "object",
+     "s": 3,
+     "i": 29
+    },
+    {
+     "t": 347.0,
+     "w": "paints",
+     "word": "paints",
+     "kind": "object",
+     "s": 1,
+     "i": 30
+    },
+    {
+     "t": 358.0,
+     "w": "frame.",
+     "word": "frame",
+     "kind": "object",
+     "s": 3,
+     "i": 32
+    },
+    {
+     "t": 372.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 388.5,
+     "w": "display",
+     "word": "display",
+     "kind": "object",
+     "s": 3,
+     "i": 34
+    },
+    {
+     "t": 402.0,
+     "w": "engine",
+     "word": "engine",
+     "kind": "object",
+     "s": 1,
+     "i": 35
+    },
+    {
+     "t": 413.0,
+     "w": "sends",
+     "word": "sends",
+     "kind": "action",
+     "s": 2,
+     "i": 36
+    },
+    {
+     "t": 427.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 431.5,
+     "w": "screen.",
+     "word": "screen",
+     "kind": "object",
+     "s": 3,
+     "i": 40
+    },
+    {
+     "t": 445.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 459.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 473.0,
+     "w": "time.",
+     "word": "time",
+     "kind": "object",
+     "s": 3,
+     "i": 42
+    },
+    {
+     "t": 487.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 494.0,
+     "w": "again.",
+     "word": "again",
+     "kind": "object",
+     "s": 3,
+     "i": 44
+    },
+    {
+     "t": 508.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "from": 2765,
+   "to": 3565,
+   "bg": "dark",
+   "transitionIn": {
+    "type": "cut",
+    "frames": 0,
+    "origin": [
+     0.5,
+     0.5
+    ]
+   },
+   "props": {},
+   "cues": {
+    "i:0": 8.0,
+    "w:zoom": 8.0,
+    "i:1": 17.5,
+    "w:into": 17.5,
+    "i:2": 25.5,
+    "w:one": 25.5,
+    "i:3": 33.0,
+    "w:gpu": 33.0,
+    "i:4": 47.0,
+    "w:core": 47.0,
+    "i:5": 71.5,
+    "w:its": 71.5,
+    "i:6": 78.0,
+    "w:built": 78.0,
+    "i:7": 85.5,
+    "w:from": 85.5,
+    "i:8": 91.5,
+    "w:logic": 91.5,
+    "i:9": 112.5,
+    "w:tiny": 112.5,
+    "i:10": 122.5,
+    "w:circuits": 122.5,
+    "i:11": 133.5,
+    "w:that": 133.5,
+    "i:12": 139.0,
+    "w:add": 139.0,
+    "i:13": 156.0,
+    "w:compare": 156.0,
+    "i:14": 173.5,
+    "w:and": 173.5,
+    "i:15": 181.5,
+    "w:choose": 181.5,
+    "i:16": 208.0,
+    "i:17": 215.5,
+    "w:again": 215.5,
+    "i:18": 237.5,
+    "w:each": 237.5,
+    "i:19": 244.0,
+    "w:circuit": 244.0,
+    "i:20": 254.5,
+    "w:is": 254.5,
+    "i:21": 258.5,
+    "w:made": 258.5,
+    "i:22": 264.0,
+    "w:of": 264.0,
+    "i:23": 267.5,
+    "w:switches": 267.5,
+    "i:24": 279.0,
+    "w:called": 279.0,
+    "i:25": 286.0,
+    "w:transistors": 286.0,
+    "i:26": 334.0,
+    "w:apple": 334.0,
+    "i:27": 343.0,
+    "w:doesnt": 343.0,
+    "i:28": 351.0,
+    "w:say": 351.0,
+    "i:29": 357.0,
+    "w:how": 357.0,
+    "i:30": 362.0,
+    "w:many": 362.0,
+    "i:31": 369.5,
+    "w:but": 369.5,
+    "i:32": 373.5,
+    "i:33": 379.0,
+    "w:billions": 379.0
+   },
+   "beats": [
+    {
+     "t": 7.0,
+     "w": "Zoom",
+     "word": "zoom",
+     "kind": "action",
+     "s": 2,
+     "i": 0
+    },
+    {
+     "t": 24.5,
+     "w": "one",
+     "word": "one",
+     "kind": "number",
+     "s": 3,
+     "i": 2
+    },
+    {
+     "t": 32.0,
+     "w": "GPU",
+     "word": "gpu",
+     "kind": "object",
+     "s": 3,
+     "i": 3
+    },
+    {
+     "t": 46.0,
+     "w": "core.",
+     "word": "core",
+     "kind": "object",
+     "s": 3,
+     "i": 4
+    },
+    {
+     "t": 60.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 77.0,
+     "w": "built",
+     "word": "built",
+     "kind": "action",
+     "s": 2,
+     "i": 6
+    },
+    {
+     "t": 90.5,
+     "w": "logic:",
+     "word": "logic",
+     "kind": "object",
+     "s": 3,
+     "i": 8
+    },
+    {
+     "t": 104.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 111.5,
+     "w": "tiny",
+     "word": "tiny",
+     "kind": "state",
+     "s": 1,
+     "i": 9
+    },
+    {
+     "t": 121.5,
+     "w": "circuits",
+     "word": "circuits",
+     "kind": "object",
+     "s": 2,
+     "i": 10
+    },
+    {
+     "t": 138.0,
+     "w": "add,",
+     "word": "add",
+     "kind": "object",
+     "s": 1,
+     "i": 12
+    },
+    {
+     "t": 155.0,
+     "w": "compare",
+     "word": "compare",
+     "kind": "object",
+     "s": 2,
+     "i": 13
+    },
+    {
+     "t": 169.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 180.5,
+     "w": "choose.",
+     "word": "choose",
+     "kind": "object",
+     "s": 3,
+     "i": 15
+    },
+    {
+     "t": 194.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 207.0,
+     "w": "Zoom",
+     "word": "zoom",
+     "kind": "action",
+     "s": 2,
+     "i": 16
+    },
+    {
+     "t": 214.5,
+     "w": "again.",
+     "word": "again",
+     "kind": "object",
+     "s": 3,
+     "i": 17
+    },
+    {
+     "t": 228.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 236.5,
+     "w": "Each",
+     "word": "each",
+     "kind": "object",
+     "s": 1,
+     "i": 18
+    },
+    {
+     "t": 243.0,
+     "w": "circuit",
+     "word": "circuit",
+     "kind": "object",
+     "s": 2,
+     "i": 19
+    },
+    {
+     "t": 257.5,
+     "w": "made",
+     "word": "made",
+     "kind": "object",
+     "s": 1,
+     "i": 21
+    },
+    {
+     "t": 266.5,
+     "w": "switches",
+     "word": "switches",
+     "kind": "object",
+     "s": 2,
+     "i": 23
+    },
+    {
+     "t": 278.0,
+     "w": "called",
+     "word": "called",
+     "kind": "object",
+     "s": 1,
+     "i": 24
+    },
+    {
+     "t": 285.0,
+     "w": "transistors.",
+     "word": "transistors",
+     "kind": "object",
+     "s": 3,
+     "i": 25
+    },
+    {
+     "t": 299.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 313.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 327.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 333.0,
+     "w": "Apple",
+     "word": "apple",
+     "kind": "object",
+     "s": 1,
+     "i": 26
+    },
+    {
+     "t": 342.0,
+     "w": "doesn't",
+     "word": "doesn't",
+     "kind": "object",
+     "s": 2,
+     "i": 27
+    },
+    {
+     "t": 350.0,
+     "w": "say",
+     "word": "say",
+     "kind": "object",
+     "s": 1,
+     "i": 28
+    },
+    {
+     "t": 356.0,
+     "w": "how",
+     "word": "how",
+     "kind": "object",
+     "s": 1,
+     "i": 29
+    },
+    {
+     "t": 361.0,
+     "w": "many.",
+     "word": "many",
+     "kind": "object",
+     "s": 3,
+     "i": 30
+    },
+    {
+     "t": 378.0,
+     "w": "billions.",
+     "word": "billions",
+     "kind": "number",
+     "s": 3,
+     "i": 33
+    },
+    {
+     "t": 392.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "from": 3565,
+   "to": 4332,
+   "bg": "dark",
+   "transitionIn": {
+    "type": "cut",
+    "frames": 0,
+    "origin": [
+     0.5,
+     0.5
+    ]
+   },
+   "props": {},
+   "cues": {
+    "i:0": 3.0,
+    "w:heres": 3.0,
+    "i:1": 11.0,
+    "w:one": 11.0,
+    "i:2": 23.0,
+    "w:a": 23.0,
+    "i:3": 27.0,
+    "w:switch": 27.0,
+    "i:4": 59.5,
+    "w:voltage": 59.5,
+    "i:5": 73.0,
+    "w:on": 73.0,
+    "i:6": 77.5,
+    "w:the": 77.5,
+    "i:7": 81.0,
+    "w:gate": 81.0,
+    "i:8": 89.0,
+    "w:turns": 89.0,
+    "i:9": 97.5,
+    "i:10": 100.5,
+    "w:current": 100.5,
+    "i:11": 110.0,
+    "i:12": 120.0,
+    "w:or": 120.0,
+    "i:13": 128.0,
+    "w:off": 128.0,
+    "i:14": 152.0,
+    "i:15": 157.5,
+    "w:channel": 157.5,
+    "i:16": 174.0,
+    "w:is": 174.0,
+    "i:17": 180.0,
+    "i:18": 182.0,
+    "w:stack": 182.0,
+    "i:19": 191.5,
+    "w:of": 191.5,
+    "i:20": 195.0,
+    "w:thin": 195.0,
+    "i:21": 205.0,
+    "w:silicon": 205.0,
+    "i:22": 220.0,
+    "w:sheets": 220.0,
+    "i:23": 254.0,
+    "i:24": 259.0,
+    "i:25": 265.5,
+    "w:wraps": 265.5,
+    "i:26": 275.0,
+    "w:all": 275.0,
+    "i:27": 283.0,
+    "w:four": 283.0,
+    "i:28": 291.5,
+    "w:sides": 291.5,
+    "i:29": 301.0,
+    "i:30": 303.5,
+    "w:each": 303.5,
+    "i:31": 309.5,
+    "i:32": 331.5,
+    "w:thats": 331.5,
+    "i:33": 339.5,
+    "w:called": 339.5,
+    "i:34": 347.5,
+    "w:gate-all-around": 347.5
+   },
+   "beats": [
+    {
+     "t": 2.0,
+     "w": "Here's",
+     "word": "here's",
+     "kind": "object",
+     "s": 1,
+     "i": 0
+    },
+    {
+     "t": 10.0,
+     "w": "one:",
+     "word": "one",
+     "kind": "number",
+     "s": 3,
+     "i": 1
+    },
+    {
+     "t": 26.0,
+     "w": "switch.",
+     "word": "switch",
+     "kind": "object",
+     "s": 3,
+     "i": 3
+    },
+    {
+     "t": 40.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 54.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 58.5,
+     "w": "Voltage",
+     "word": "voltage",
+     "kind": "object",
+     "s": 2,
+     "i": 4
+    },
+    {
+     "t": 72.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 80.0,
+     "w": "gate",
+     "word": "gate",
+     "kind": "object",
+     "s": 1,
+     "i": 7
+    },
+    {
+     "t": 88.0,
+     "w": "turns",
+     "word": "turns",
+     "kind": "action",
+     "s": 2,
+     "i": 8
+    },
+    {
+     "t": 99.5,
+     "w": "current",
+     "word": "current",
+     "kind": "object",
+     "s": 2,
+     "i": 10
+    },
+    {
+     "t": 113.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 127.0,
+     "w": "off.",
+     "word": "off",
+     "kind": "object",
+     "s": 3,
+     "i": 13
+    },
+    {
+     "t": 141.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 156.5,
+     "w": "channel",
+     "word": "channel",
+     "kind": "object",
+     "s": 2,
+     "i": 15
+    },
+    {
+     "t": 170.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 181.0,
+     "w": "stack",
+     "word": "stack",
+     "kind": "action",
+     "s": 2,
+     "i": 18
+    },
+    {
+     "t": 194.0,
+     "w": "thin",
+     "word": "thin",
+     "kind": "object",
+     "s": 1,
+     "i": 20
+    },
+    {
+     "t": 204.0,
+     "w": "silicon",
+     "word": "silicon",
+     "kind": "object",
+     "s": 2,
+     "i": 21
+    },
+    {
+     "t": 219.0,
+     "w": "sheets.",
+     "word": "sheets",
+     "kind": "object",
+     "s": 3,
+     "i": 22
+    },
+    {
+     "t": 233.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 247.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 258.0,
+     "w": "gate",
+     "word": "gate",
+     "kind": "object",
+     "s": 1,
+     "i": 24
+    },
+    {
+     "t": 264.5,
+     "w": "wraps",
+     "word": "wraps",
+     "kind": "object",
+     "s": 1,
+     "i": 25
+    },
+    {
+     "t": 274.0,
+     "w": "all",
+     "word": "all",
+     "kind": "object",
+     "s": 1,
+     "i": 26
+    },
+    {
+     "t": 282.0,
+     "w": "four",
+     "word": "four",
+     "kind": "number",
+     "s": 3,
+     "i": 27
+    },
+    {
+     "t": 290.5,
+     "w": "sides",
+     "word": "sides",
+     "kind": "object",
+     "s": 1,
+     "i": 28
+    },
+    {
+     "t": 302.5,
+     "w": "each",
+     "word": "each",
+     "kind": "object",
+     "s": 1,
+     "i": 30
+    },
+    {
+     "t": 308.5,
+     "w": "one.",
+     "word": "one",
+     "kind": "number",
+     "s": 3,
+     "i": 31
+    },
+    {
+     "t": 322.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 338.5,
+     "w": "called",
+     "word": "called",
+     "kind": "object",
+     "s": 1,
+     "i": 33
+    },
+    {
+     "t": 346.5,
+     "w": "gate-all-around.",
+     "word": "gateallaround",
+     "kind": "object",
+     "s": 3,
+     "i": 34
+    },
+    {
+     "t": 360.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 374.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "from": 4332,
+   "to": 5327,
+   "bg": "dark",
+   "transitionIn": {
+    "type": "cut",
+    "frames": 0,
+    "origin": [
+     0.5,
+     0.5
+    ]
+   },
+   "props": {},
+   "cues": {
+    "i:0": 8.5,
+    "w:older": 8.5,
+    "i:1": 19.0,
+    "w:finfet": 19.0,
+    "i:2": 33.0,
+    "w:transistors": 33.0,
+    "i:3": 52.0,
+    "w:gripped": 52.0,
+    "i:4": 60.5,
+    "w:only": 60.5,
+    "i:5": 69.0,
+    "w:three": 69.0,
+    "i:6": 77.5,
+    "w:sides": 77.5,
+    "i:7": 110.5,
+    "w:a": 110.5,
+    "i:8": 114.5,
+    "w:tighter": 114.5,
+    "i:9": 123.5,
+    "w:grip": 123.5,
+    "i:10": 131.0,
+    "w:leaks": 131.0,
+    "i:11": 139.5,
+    "w:less": 139.5,
+    "i:12": 172.5,
+    "w:at": 172.5,
+    "i:13": 177.0,
+    "w:the": 177.0,
+    "i:14": 181.0,
+    "w:same": 181.0,
+    "i:15": 189.0,
+    "w:speed": 189.0,
+    "i:16": 205.0,
+    "w:tsmc": 205.0,
+    "i:17": 226.0,
+    "w:says": 226.0,
+    "i:18": 233.0,
+    "w:it": 233.0,
+    "i:19": 236.5,
+    "w:uses": 236.5,
+    "i:20": 245.5,
+    "w:25": 245.5,
+    "i:21": 257.5,
+    "w:to": 257.5,
+    "i:22": 260.5,
+    "w:30": 260.5,
+    "i:23": 268.5,
+    "w:percent": 268.5,
+    "i:24": 278.5,
+    "i:25": 284.0,
+    "w:power": 284.0,
+    "i:26": 301.5,
+    "w:compared": 301.5,
+    "i:27": 314.0,
+    "w:with": 314.0,
+    "i:28": 319.5,
+    "w:its": 319.5,
+    "i:29": 325.0,
+    "w:own": 325.0,
+    "i:30": 333.5,
+    "w:3": 333.5,
+    "i:31": 340.5,
+    "w:nanometer": 340.5,
+    "i:32": 353.5,
+    "w:process": 353.5,
+    "i:33": 382.5,
+    "i:34": 390.5,
+    "w:heat": 390.5,
+    "i:35": 400.5,
+    "w:so": 400.5,
+    "i:36": 406.0,
+    "i:37": 409.0,
+    "w:chip": 409.0,
+    "i:38": 415.5,
+    "w:stays": 415.5,
+    "i:39": 424.0,
+    "w:fast": 424.0,
+    "i:40": 442.5,
+    "w:and": 442.5,
+    "i:41": 450.5,
+    "w:frames": 450.5,
+    "i:42": 464.5,
+    "w:stay": 464.5,
+    "i:43": 472.5,
+    "w:on": 472.5,
+    "i:44": 476.5,
+    "w:time": 476.5
+   },
+   "beats": [
+    {
+     "t": 7.5,
+     "w": "Older",
+     "word": "older",
+     "kind": "object",
+     "s": 1,
+     "i": 0
+    },
+    {
+     "t": 18.0,
+     "w": "FinFET",
+     "word": "finfet",
+     "kind": "object",
+     "s": 3,
+     "i": 1
+    },
+    {
+     "t": 32.0,
+     "w": "transistors",
+     "word": "transistors",
+     "kind": "object",
+     "s": 2,
+     "i": 2
+    },
+    {
+     "t": 46.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 51.0,
+     "w": "gripped",
+     "word": "gripped",
+     "kind": "object",
+     "s": 2,
+     "i": 3
+    },
+    {
+     "t": 59.5,
+     "w": "only",
+     "word": "only",
+     "kind": "object",
+     "s": 1,
+     "i": 4
+    },
+    {
+     "t": 68.0,
+     "w": "three",
+     "word": "three",
+     "kind": "number",
+     "s": 3,
+     "i": 5
+    },
+    {
+     "t": 76.5,
+     "w": "sides.",
+     "word": "sides",
+     "kind": "object",
+     "s": 3,
+     "i": 6
+    },
+    {
+     "t": 90.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 104.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 113.5,
+     "w": "tighter",
+     "word": "tighter",
+     "kind": "object",
+     "s": 2,
+     "i": 8
+    },
+    {
+     "t": 122.5,
+     "w": "grip",
+     "word": "grip",
+     "kind": "object",
+     "s": 1,
+     "i": 9
+    },
+    {
+     "t": 130.0,
+     "w": "leaks",
+     "word": "leaks",
+     "kind": "action",
+     "s": 2,
+     "i": 10
+    },
+    {
+     "t": 138.5,
+     "w": "less.",
+     "word": "less",
+     "kind": "state",
+     "s": 3,
+     "i": 11
+    },
+    {
+     "t": 152.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 166.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 180.0,
+     "w": "same",
+     "word": "same",
+     "kind": "state",
+     "s": 1,
+     "i": 14
+    },
+    {
+     "t": 188.0,
+     "w": "speed,",
+     "word": "speed",
+     "kind": "object",
+     "s": 1,
+     "i": 15
+    },
+    {
+     "t": 204.0,
+     "w": "TSMC",
+     "word": "tsmc",
+     "kind": "object",
+     "s": 1,
+     "i": 16
+    },
+    {
+     "t": 218.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 225.0,
+     "w": "says",
+     "word": "says",
+     "kind": "object",
+     "s": 1,
+     "i": 17
+    },
+    {
+     "t": 235.5,
+     "w": "uses",
+     "word": "uses",
+     "kind": "object",
+     "s": 1,
+     "i": 19
+    },
+    {
+     "t": 244.5,
+     "w": "25",
+     "word": "25",
+     "kind": "number",
+     "s": 3,
+     "i": 20
+    },
+    {
+     "t": 259.5,
+     "w": "30",
+     "word": "30",
+     "kind": "number",
+     "s": 3,
+     "i": 22
+    },
+    {
+     "t": 267.5,
+     "w": "percent",
+     "word": "percent",
+     "kind": "object",
+     "s": 2,
+     "i": 23
+    },
+    {
+     "t": 277.5,
+     "w": "less",
+     "word": "less",
+     "kind": "state",
+     "s": 3,
+     "i": 24
+    },
+    {
+     "t": 283.0,
+     "w": "power.",
+     "word": "power",
+     "kind": "object",
+     "s": 3,
+     "i": 25
+    },
+    {
+     "t": 300.5,
+     "w": "Compared",
+     "word": "compared",
+     "kind": "object",
+     "s": 2,
+     "i": 26
+    },
+    {
+     "t": 314.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 324.0,
+     "w": "own",
+     "word": "own",
+     "kind": "object",
+     "s": 1,
+     "i": 29
+    },
+    {
+     "t": 332.5,
+     "w": "3",
+     "word": "3",
+     "kind": "number",
+     "s": 3,
+     "i": 30
+    },
+    {
+     "t": 339.5,
+     "w": "nanometer",
+     "word": "nanometer",
+     "kind": "object",
+     "s": 2,
+     "i": 31
+    },
+    {
+     "t": 352.5,
+     "w": "process.",
+     "word": "process",
+     "kind": "object",
+     "s": 3,
+     "i": 32
+    },
+    {
+     "t": 366.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 381.5,
+     "w": "Less",
+     "word": "less",
+     "kind": "state",
+     "s": 3,
+     "i": 33
+    },
+    {
+     "t": 389.5,
+     "w": "heat,",
+     "word": "heat",
+     "kind": "object",
+     "s": 1,
+     "i": 34
+    },
+    {
+     "t": 403.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 408.0,
+     "w": "chip",
+     "word": "chip",
+     "kind": "object",
+     "s": 1,
+     "i": 37
+    },
+    {
+     "t": 414.5,
+     "w": "stays",
+     "word": "stays",
+     "kind": "object",
+     "s": 1,
+     "i": 38
+    },
+    {
+     "t": 423.0,
+     "w": "fast.",
+     "word": "fast",
+     "kind": "state",
+     "s": 3,
+     "i": 39
+    },
+    {
+     "t": 437.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 449.5,
+     "w": "frames",
+     "word": "frames",
+     "kind": "object",
+     "s": 1,
+     "i": 41
+    },
+    {
+     "t": 463.5,
+     "w": "stay",
+     "word": "stay",
+     "kind": "object",
+     "s": 1,
+     "i": 42
+    },
+    {
+     "t": 475.5,
+     "w": "time.",
+     "word": "time",
+     "kind": "object",
+     "s": 3,
+     "i": 44
+    },
+    {
+     "t": 489.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "from": 5327,
+   "to": 6282,
+   "bg": "dark",
+   "transitionIn": {
+    "type": "cut",
+    "frames": 0,
+    "origin": [
+     0.5,
+     0.5
+    ]
+   },
+   "props": {},
+   "cues": {
+    "i:0": 9.5,
+    "w:how": 9.5,
+    "i:1": 16.5,
+    "w:small": 16.5,
+    "i:2": 43.5,
+    "w:a": 43.5,
+    "i:3": 47.5,
+    "w:human": 47.5,
+    "i:4": 57.5,
+    "w:hair": 57.5,
+    "i:5": 64.5,
+    "w:is": 64.5,
+    "i:6": 68.0,
+    "w:about": 68.0,
+    "i:7": 79.0,
+    "w:80000": 79.0,
+    "i:8": 100.5,
+    "w:nanometers": 100.5,
+    "i:9": 117.0,
+    "w:wide": 117.0,
+    "i:10": 142.5,
+    "i:11": 147.5,
+    "w:red": 147.5,
+    "i:12": 154.5,
+    "w:blood": 154.5,
+    "i:13": 163.0,
+    "w:cell": 163.0,
+    "i:14": 178.0,
+    "i:15": 188.0,
+    "w:7000": 188.0,
+    "i:16": 219.5,
+    "i:17": 223.5,
+    "w:flu": 223.5,
+    "i:18": 231.0,
+    "w:virus": 231.0,
+    "i:19": 242.5,
+    "i:20": 250.5,
+    "w:100": 250.5,
+    "i:21": 270.5,
+    "w:these": 270.5,
+    "i:22": 278.0,
+    "w:switches": 278.0,
+    "i:23": 290.0,
+    "w:sit": 290.0,
+    "i:24": 296.5,
+    "w:just": 296.5,
+    "i:25": 303.5,
+    "w:tens": 303.5,
+    "i:26": 312.5,
+    "w:of": 312.5,
+    "i:27": 316.0,
+    "i:28": 331.5,
+    "w:apart": 331.5,
+    "i:29": 361.0,
+    "w:and": 361.0,
+    "i:30": 368.5,
+    "w:2": 368.5,
+    "i:31": 374.5,
+    "w:nanometer": 374.5,
+    "i:32": 398.0,
+    "w:thats": 398.0,
+    "i:33": 405.5,
+    "w:the": 405.5,
+    "i:34": 409.0,
+    "w:generations": 409.0,
+    "i:35": 428.0,
+    "w:name": 428.0,
+    "i:36": 438.0,
+    "w:not": 438.0,
+    "i:37": 444.0,
+    "i:38": 446.5,
+    "w:length": 446.5,
+    "i:39": 453.0,
+    "w:you": 453.0,
+    "i:40": 456.5,
+    "w:can": 456.5,
+    "i:41": 461.5,
+    "w:measure": 461.5
+   },
+   "beats": [
+    {
+     "t": 8.5,
+     "w": "How",
+     "word": "how",
+     "kind": "object",
+     "s": 1,
+     "i": 0
+    },
+    {
+     "t": 15.5,
+     "w": "small?",
+     "word": "small",
+     "kind": "state",
+     "s": 3,
+     "i": 1
+    },
+    {
+     "t": 29.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 46.5,
+     "w": "human",
+     "word": "human",
+     "kind": "object",
+     "s": 1,
+     "i": 3
+    },
+    {
+     "t": 56.5,
+     "w": "hair",
+     "word": "hair",
+     "kind": "object",
+     "s": 1,
+     "i": 4
+    },
+    {
+     "t": 70.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 78.0,
+     "w": "80,000",
+     "word": "80000",
+     "kind": "number",
+     "s": 3,
+     "i": 7
+    },
+    {
+     "t": 92.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 99.5,
+     "w": "nanometers",
+     "word": "nanometers",
+     "kind": "object",
+     "s": 2,
+     "i": 8
+    },
+    {
+     "t": 116.0,
+     "w": "wide.",
+     "word": "wide",
+     "kind": "object",
+     "s": 3,
+     "i": 9
+    },
+    {
+     "t": 130.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 146.5,
+     "w": "red",
+     "word": "red",
+     "kind": "object",
+     "s": 1,
+     "i": 11
+    },
+    {
+     "t": 153.5,
+     "w": "blood",
+     "word": "blood",
+     "kind": "object",
+     "s": 1,
+     "i": 12
+    },
+    {
+     "t": 162.0,
+     "w": "cell,",
+     "word": "cell",
+     "kind": "object",
+     "s": 1,
+     "i": 13
+    },
+    {
+     "t": 176.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 187.0,
+     "w": "7,000.",
+     "word": "7000",
+     "kind": "number",
+     "s": 3,
+     "i": 15
+    },
+    {
+     "t": 201.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 215.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 222.5,
+     "w": "flu",
+     "word": "flu",
+     "kind": "object",
+     "s": 1,
+     "i": 17
+    },
+    {
+     "t": 230.0,
+     "w": "virus,",
+     "word": "virus",
+     "kind": "object",
+     "s": 1,
+     "i": 18
+    },
+    {
+     "t": 244.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 249.5,
+     "w": "100.",
+     "word": "100",
+     "kind": "number",
+     "s": 3,
+     "i": 20
+    },
+    {
+     "t": 263.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 277.0,
+     "w": "switches",
+     "word": "switches",
+     "kind": "object",
+     "s": 2,
+     "i": 22
+    },
+    {
+     "t": 289.0,
+     "w": "sit",
+     "word": "sit",
+     "kind": "object",
+     "s": 1,
+     "i": 23
+    },
+    {
+     "t": 302.5,
+     "w": "tens",
+     "word": "tens",
+     "kind": "object",
+     "s": 3,
+     "i": 25
+    },
+    {
+     "t": 315.0,
+     "w": "nanometers",
+     "word": "nanometers",
+     "kind": "object",
+     "s": 2,
+     "i": 27
+    },
+    {
+     "t": 330.5,
+     "w": "apart.",
+     "word": "apart",
+     "kind": "object",
+     "s": 3,
+     "i": 28
+    },
+    {
+     "t": 344.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 358.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 367.5,
+     "w": "2",
+     "word": "2",
+     "kind": "number",
+     "s": 3,
+     "i": 30
+    },
+    {
+     "t": 373.5,
+     "w": "nanometer?",
+     "word": "nanometer",
+     "kind": "object",
+     "s": 3,
+     "i": 31
+    },
+    {
+     "t": 387.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 401.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 408.0,
+     "w": "generation's",
+     "word": "generation's",
+     "kind": "object",
+     "s": 2,
+     "i": 34
+    },
+    {
+     "t": 422.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 427.0,
+     "w": "name,",
+     "word": "name",
+     "kind": "object",
+     "s": 3,
+     "i": 35
+    },
+    {
+     "t": 437.0,
+     "w": "not",
+     "word": "not",
+     "kind": "object",
+     "s": 1,
+     "i": 36
+    },
+    {
+     "t": 445.5,
+     "w": "length",
+     "word": "length",
+     "kind": "object",
+     "s": 1,
+     "i": 38
+    },
+    {
+     "t": 460.5,
+     "w": "measure.",
+     "word": "measure",
+     "kind": "object",
+     "s": 3,
+     "i": 41
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "from": 6282,
+   "to": 7219,
+   "bg": "dark",
+   "transitionIn": {
+    "type": "cut",
+    "frames": 0,
+    "origin": [
+     0.5,
+     0.5
+    ]
+   },
+   "props": {},
+   "cues": {
+    "i:0": 3.5,
+    "w:so": 3.5,
+    "i:1": 9.0,
+    "w:how": 9.0,
+    "i:2": 12.5,
+    "w:do": 12.5,
+    "i:3": 15.5,
+    "w:you": 15.5,
+    "i:4": 19.5,
+    "w:design": 19.5,
+    "i:5": 29.5,
+    "w:a": 29.5,
+    "i:6": 32.0,
+    "w:chip": 32.0,
+    "i:7": 40.0,
+    "w:like": 40.0,
+    "i:8": 45.0,
+    "w:this": 45.0,
+    "i:9": 77.5,
+    "w:apples": 77.5,
+    "i:10": 91.5,
+    "w:silicon": 91.5,
+    "i:11": 105.0,
+    "w:team": 105.0,
+    "i:12": 113.0,
+    "w:plans": 113.0,
+    "i:13": 122.0,
+    "w:it": 122.0,
+    "i:14": 125.5,
+    "w:long": 125.5,
+    "i:15": 134.0,
+    "w:before": 134.0,
+    "i:16": 143.5,
+    "w:any": 143.5,
+    "i:17": 149.5,
+    "i:18": 157.0,
+    "w:exists": 157.0,
+    "i:19": 191.0,
+    "w:engineers": 191.0,
+    "i:20": 207.0,
+    "w:describe": 207.0,
+    "i:21": 222.0,
+    "w:every": 222.0,
+    "i:22": 230.5,
+    "w:block": 230.5,
+    "i:23": 239.5,
+    "w:in": 239.5,
+    "i:24": 243.0,
+    "w:code": 243.0,
+    "i:25": 269.0,
+    "w:they": 269.0,
+    "i:26": 275.5,
+    "w:simulate": 275.5,
+    "i:27": 289.0,
+    "w:and": 289.0,
+    "i:28": 292.5,
+    "w:check": 292.5,
+    "i:29": 301.0,
+    "i:30": 306.0,
+    "w:again": 306.0,
+    "i:31": 316.5,
+    "i:32": 320.5,
+    "i:33": 338.5,
+    "w:while": 338.5,
+    "i:34": 346.0,
+    "w:mistakes": 346.0,
+    "i:35": 358.5,
+    "w:are": 358.5,
+    "i:36": 362.0,
+    "w:cheap": 362.0,
+    "i:37": 390.0,
+    "w:then": 390.0,
+    "i:38": 396.5,
+    "w:the": 396.5,
+    "i:39": 400.0,
+    "i:40": 411.5,
+    "w:goes": 411.5,
+    "i:41": 418.5,
+    "w:to": 418.5,
+    "i:42": 422.0,
+    "i:43": 425.0,
+    "w:factory": 425.0,
+    "i:44": 445.0,
+    "w:tape-out": 445.0
+   },
+   "beats": [
+    {
+     "t": 8.0,
+     "w": "how",
+     "word": "how",
+     "kind": "object",
+     "s": 1,
+     "i": 1
+    },
+    {
+     "t": 18.5,
+     "w": "design",
+     "word": "design",
+     "kind": "object",
+     "s": 3,
+     "i": 4
+    },
+    {
+     "t": 31.0,
+     "w": "chip",
+     "word": "chip",
+     "kind": "object",
+     "s": 1,
+     "i": 6
+    },
+    {
+     "t": 39.0,
+     "w": "like",
+     "word": "like",
+     "kind": "object",
+     "s": 1,
+     "i": 7
+    },
+    {
+     "t": 53.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 67.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 76.5,
+     "w": "Apple's",
+     "word": "apple's",
+     "kind": "object",
+     "s": 2,
+     "i": 9
+    },
+    {
+     "t": 90.5,
+     "w": "silicon",
+     "word": "silicon",
+     "kind": "object",
+     "s": 2,
+     "i": 10
+    },
+    {
+     "t": 104.0,
+     "w": "team",
+     "word": "team",
+     "kind": "object",
+     "s": 1,
+     "i": 11
+    },
+    {
+     "t": 112.0,
+     "w": "plans",
+     "word": "plans",
+     "kind": "object",
+     "s": 1,
+     "i": 12
+    },
+    {
+     "t": 124.5,
+     "w": "long",
+     "word": "long",
+     "kind": "object",
+     "s": 1,
+     "i": 14
+    },
+    {
+     "t": 133.0,
+     "w": "before",
+     "word": "before",
+     "kind": "object",
+     "s": 1,
+     "i": 15
+    },
+    {
+     "t": 142.5,
+     "w": "any",
+     "word": "any",
+     "kind": "object",
+     "s": 1,
+     "i": 16
+    },
+    {
+     "t": 148.5,
+     "w": "chip",
+     "word": "chip",
+     "kind": "object",
+     "s": 1,
+     "i": 17
+    },
+    {
+     "t": 156.0,
+     "w": "exists.",
+     "word": "exists",
+     "kind": "object",
+     "s": 3,
+     "i": 18
+    },
+    {
+     "t": 170.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 184.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 190.0,
+     "w": "Engineers",
+     "word": "engineers",
+     "kind": "object",
+     "s": 2,
+     "i": 19
+    },
+    {
+     "t": 206.0,
+     "w": "describe",
+     "word": "describe",
+     "kind": "object",
+     "s": 2,
+     "i": 20
+    },
+    {
+     "t": 221.0,
+     "w": "every",
+     "word": "every",
+     "kind": "state",
+     "s": 1,
+     "i": 21
+    },
+    {
+     "t": 229.5,
+     "w": "block",
+     "word": "block",
+     "kind": "object",
+     "s": 1,
+     "i": 22
+    },
+    {
+     "t": 242.0,
+     "w": "code.",
+     "word": "code",
+     "kind": "object",
+     "s": 3,
+     "i": 24
+    },
+    {
+     "t": 256.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 270.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 274.5,
+     "w": "simulate",
+     "word": "simulate",
+     "kind": "object",
+     "s": 3,
+     "i": 26
+    },
+    {
+     "t": 291.5,
+     "w": "check",
+     "word": "check",
+     "kind": "object",
+     "s": 1,
+     "i": 28
+    },
+    {
+     "t": 305.0,
+     "w": "again",
+     "word": "again",
+     "kind": "object",
+     "s": 1,
+     "i": 30
+    },
+    {
+     "t": 319.5,
+     "w": "again,",
+     "word": "again",
+     "kind": "object",
+     "s": 1,
+     "i": 32
+    },
+    {
+     "t": 337.5,
+     "w": "while",
+     "word": "while",
+     "kind": "object",
+     "s": 1,
+     "i": 33
+    },
+    {
+     "t": 345.0,
+     "w": "mistakes",
+     "word": "mistakes",
+     "kind": "object",
+     "s": 2,
+     "i": 34
+    },
+    {
+     "t": 361.0,
+     "w": "cheap.",
+     "word": "cheap",
+     "kind": "state",
+     "s": 3,
+     "i": 36
+    },
+    {
+     "t": 375.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 389.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 399.0,
+     "w": "design",
+     "word": "design",
+     "kind": "object",
+     "s": 3,
+     "i": 39
+    },
+    {
+     "t": 410.5,
+     "w": "goes",
+     "word": "goes",
+     "kind": "object",
+     "s": 1,
+     "i": 40
+    },
+    {
+     "t": 424.0,
+     "w": "factory:",
+     "word": "factory",
+     "kind": "object",
+     "s": 2,
+     "i": 43
+    },
+    {
+     "t": 438.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 444.0,
+     "w": "tape-out.",
+     "word": "tapeout",
+     "kind": "object",
+     "s": 3,
+     "i": 44
+    },
+    {
+     "t": 458.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "from": 7219,
+   "to": 8464,
+   "bg": "dark",
+   "transitionIn": {
+    "type": "cut",
+    "frames": 0,
+    "origin": [
+     0.5,
+     0.5
+    ]
+   },
+   "props": {},
+   "cues": {
+    "i:0": 8.0,
+    "w:tsmc": 8.0,
+    "i:1": 31.5,
+    "w:builds": 31.5,
+    "i:2": 41.5,
+    "w:it": 41.5,
+    "i:3": 48.5,
+    "w:in": 48.5,
+    "i:4": 53.5,
+    "w:taiwan": 53.5,
+    "i:5": 89.0,
+    "i:6": 94.5,
+    "w:starts": 94.5,
+    "i:7": 105.0,
+    "w:as": 105.0,
+    "i:8": 109.0,
+    "w:a": 109.0,
+    "i:9": 112.0,
+    "w:polished": 112.0,
+    "i:10": 125.0,
+    "w:silicon": 125.0,
+    "i:11": 136.5,
+    "w:wafer": 136.5,
+    "i:12": 153.5,
+    "w:300": 153.5,
+    "i:13": 166.5,
+    "w:millimeters": 166.5,
+    "i:14": 180.5,
+    "w:across": 180.5,
+    "i:15": 214.0,
+    "w:patterns": 214.0,
+    "i:16": 226.5,
+    "w:are": 226.5,
+    "i:17": 230.0,
+    "w:printed": 230.0,
+    "i:18": 240.0,
+    "w:on": 240.0,
+    "i:19": 243.0,
+    "i:20": 252.0,
+    "w:layer": 252.0,
+    "i:21": 261.5,
+    "w:by": 261.5,
+    "i:22": 266.0,
+    "i:23": 298.5,
+    "w:the": 298.5,
+    "i:24": 304.0,
+    "w:finest": 304.0,
+    "i:25": 315.0,
+    "w:use": 315.0,
+    "i:26": 320.5,
+    "w:extreme": 320.5,
+    "i:27": 332.5,
+    "w:ultraviolet": 332.5,
+    "i:28": 350.0,
+    "w:light": 350.0,
+    "i:29": 359.5,
+    "w:euv": 359.5,
+    "i:30": 389.5,
+    "w:just": 389.5,
+    "i:31": 395.5,
+    "w:13.5": 395.5,
+    "i:32": 420.5,
+    "w:nanometers": 420.5,
+    "i:33": 438.0,
+    "i:34": 442.5,
+    "w:wavelength": 442.5,
+    "i:35": 479.5,
+    "w:only": 479.5,
+    "i:36": 489.0,
+    "w:asml": 489.0,
+    "i:37": 507.5,
+    "w:makes": 507.5,
+    "i:38": 514.5,
+    "w:those": 514.5,
+    "i:39": 522.5,
+    "w:machines": 522.5,
+    "i:40": 561.5,
+    "w:hundreds": 561.5,
+    "i:41": 573.0,
+    "w:of": 573.0,
+    "i:42": 576.0,
+    "w:steps": 576.0,
+    "i:43": 590.5,
+    "w:over": 590.5,
+    "i:44": 597.5,
+    "w:months": 597.5
+   },
+   "beats": [
+    {
+     "t": 7.0,
+     "w": "TSMC",
+     "word": "tsmc",
+     "kind": "object",
+     "s": 3,
+     "i": 0
+    },
+    {
+     "t": 21.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 30.5,
+     "w": "builds",
+     "word": "builds",
+     "kind": "action",
+     "s": 2,
+     "i": 1
+    },
+    {
+     "t": 44.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 52.5,
+     "w": "Taiwan.",
+     "word": "taiwan",
+     "kind": "object",
+     "s": 3,
+     "i": 4
+    },
+    {
+     "t": 66.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 80.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 93.5,
+     "w": "starts",
+     "word": "starts",
+     "kind": "action",
+     "s": 2,
+     "i": 6
+    },
+    {
+     "t": 111.0,
+     "w": "polished",
+     "word": "polished",
+     "kind": "object",
+     "s": 2,
+     "i": 9
+    },
+    {
+     "t": 124.0,
+     "w": "silicon",
+     "word": "silicon",
+     "kind": "object",
+     "s": 2,
+     "i": 10
+    },
+    {
+     "t": 135.5,
+     "w": "wafer,",
+     "word": "wafer",
+     "kind": "object",
+     "s": 1,
+     "i": 11
+    },
+    {
+     "t": 152.5,
+     "w": "300",
+     "word": "300",
+     "kind": "number",
+     "s": 3,
+     "i": 12
+    },
+    {
+     "t": 165.5,
+     "w": "millimeters",
+     "word": "millimeters",
+     "kind": "object",
+     "s": 2,
+     "i": 13
+    },
+    {
+     "t": 179.5,
+     "w": "across.",
+     "word": "across",
+     "kind": "object",
+     "s": 3,
+     "i": 14
+    },
+    {
+     "t": 193.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 207.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 213.0,
+     "w": "Patterns",
+     "word": "patterns",
+     "kind": "object",
+     "s": 2,
+     "i": 15
+    },
+    {
+     "t": 229.0,
+     "w": "printed",
+     "word": "printed",
+     "kind": "object",
+     "s": 2,
+     "i": 17
+    },
+    {
+     "t": 243.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 251.0,
+     "w": "layer",
+     "word": "layer",
+     "kind": "object",
+     "s": 1,
+     "i": 20
+    },
+    {
+     "t": 265.0,
+     "w": "layer.",
+     "word": "layer",
+     "kind": "object",
+     "s": 3,
+     "i": 22
+    },
+    {
+     "t": 279.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 293.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 303.0,
+     "w": "finest",
+     "word": "finest",
+     "kind": "object",
+     "s": 1,
+     "i": 24
+    },
+    {
+     "t": 314.0,
+     "w": "use",
+     "word": "use",
+     "kind": "object",
+     "s": 1,
+     "i": 25
+    },
+    {
+     "t": 319.5,
+     "w": "extreme",
+     "word": "extreme",
+     "kind": "object",
+     "s": 2,
+     "i": 26
+    },
+    {
+     "t": 331.5,
+     "w": "ultraviolet",
+     "word": "ultraviolet",
+     "kind": "object",
+     "s": 2,
+     "i": 27
+    },
+    {
+     "t": 349.0,
+     "w": "light,",
+     "word": "light",
+     "kind": "object",
+     "s": 1,
+     "i": 28
+    },
+    {
+     "t": 358.5,
+     "w": "EUV,",
+     "word": "euv",
+     "kind": "object",
+     "s": 1,
+     "i": 29
+    },
+    {
+     "t": 372.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 386.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 394.5,
+     "w": "13.5",
+     "word": "135",
+     "kind": "number",
+     "s": 3,
+     "i": 31
+    },
+    {
+     "t": 408.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 419.5,
+     "w": "nanometers",
+     "word": "nanometers",
+     "kind": "object",
+     "s": 2,
+     "i": 32
+    },
+    {
+     "t": 433.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 441.5,
+     "w": "wavelength.",
+     "word": "wavelength",
+     "kind": "object",
+     "s": 3,
+     "i": 34
+    },
+    {
+     "t": 455.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 469.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 478.5,
+     "w": "Only",
+     "word": "only",
+     "kind": "object",
+     "s": 1,
+     "i": 35
+    },
+    {
+     "t": 488.0,
+     "w": "ASML",
+     "word": "asml",
+     "kind": "object",
+     "s": 3,
+     "i": 36
+    },
+    {
+     "t": 502.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 506.5,
+     "w": "makes",
+     "word": "makes",
+     "kind": "object",
+     "s": 1,
+     "i": 37
+    },
+    {
+     "t": 521.5,
+     "w": "machines.",
+     "word": "machines",
+     "kind": "object",
+     "s": 3,
+     "i": 39
+    },
+    {
+     "t": 535.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 549.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 560.5,
+     "w": "Hundreds",
+     "word": "hundreds",
+     "kind": "number",
+     "s": 3,
+     "i": 40
+    },
+    {
+     "t": 575.0,
+     "w": "steps,",
+     "word": "steps",
+     "kind": "object",
+     "s": 1,
+     "i": 42
+    },
+    {
+     "t": 589.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 596.5,
+     "w": "months.",
+     "word": "months",
+     "kind": "object",
+     "s": 3,
+     "i": 44
+    },
+    {
+     "t": 610.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "from": 8464,
+   "to": 9223,
+   "bg": "dark",
+   "transitionIn": {
+    "type": "cut",
+    "frames": 0,
+    "origin": [
+     0.5,
+     0.5
+    ]
+   },
+   "props": {},
+   "cues": {
+    "i:0": 11.5,
+    "w:a": 11.5,
+    "i:1": 15.5,
+    "w:diamond": 15.5,
+    "i:2": 26.5,
+    "w:saw": 26.5,
+    "i:3": 36.5,
+    "w:cuts": 36.5,
+    "i:4": 44.5,
+    "w:the": 44.5,
+    "i:5": 48.0,
+    "w:wafer": 48.0,
+    "i:6": 58.5,
+    "w:into": 58.5,
+    "i:7": 66.5,
+    "w:hundreds": 66.5,
+    "i:8": 78.0,
+    "w:of": 78.0,
+    "i:9": 81.5,
+    "w:dies": 81.5,
+    "i:10": 116.5,
+    "w:each": 116.5,
+    "i:11": 124.0,
+    "w:one": 124.0,
+    "i:12": 128.5,
+    "w:is": 128.5,
+    "i:13": 132.0,
+    "w:tested": 132.0,
+    "i:14": 173.5,
+    "i:15": 179.0,
+    "w:good": 179.0,
+    "i:16": 186.0,
+    "w:ones": 186.0,
+    "i:17": 193.5,
+    "w:are": 193.5,
+    "i:18": 198.0,
+    "w:packaged": 198.0,
+    "i:19": 210.5,
+    "w:with": 210.5,
+    "i:20": 215.0,
+    "w:their": 215.0,
+    "i:21": 221.0,
+    "w:memory": 221.0,
+    "i:22": 233.0,
+    "w:side": 233.0,
+    "i:23": 242.0,
+    "w:by": 242.0,
+    "i:24": 247.0,
+    "i:25": 269.0,
+    "w:then": 269.0,
+    "i:26": 278.0,
+    "w:onto": 278.0,
+    "i:27": 286.0,
+    "i:28": 288.5,
+    "w:logic": 288.5,
+    "i:29": 299.5,
+    "w:board": 299.5,
+    "i:30": 315.5,
+    "w:inside": 315.5,
+    "i:31": 327.0,
+    "w:an": 327.0,
+    "i:32": 330.5,
+    "w:iphone": 330.5,
+    "i:33": 343.5,
+    "w:18": 343.5,
+    "i:34": 356.0,
+    "w:pro": 356.0
+   },
+   "beats": [
+    {
+     "t": 14.5,
+     "w": "diamond",
+     "word": "diamond",
+     "kind": "object",
+     "s": 3,
+     "i": 1
+    },
+    {
+     "t": 25.5,
+     "w": "saw",
+     "word": "saw",
+     "kind": "object",
+     "s": 1,
+     "i": 2
+    },
+    {
+     "t": 35.5,
+     "w": "cuts",
+     "word": "cuts",
+     "kind": "action",
+     "s": 2,
+     "i": 3
+    },
+    {
+     "t": 47.0,
+     "w": "wafer",
+     "word": "wafer",
+     "kind": "object",
+     "s": 1,
+     "i": 5
+    },
+    {
+     "t": 61.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 65.5,
+     "w": "hundreds",
+     "word": "hundreds",
+     "kind": "number",
+     "s": 3,
+     "i": 7
+    },
+    {
+     "t": 80.5,
+     "w": "dies.",
+     "word": "dies",
+     "kind": "object",
+     "s": 3,
+     "i": 9
+    },
+    {
+     "t": 94.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 108.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 115.5,
+     "w": "Each",
+     "word": "each",
+     "kind": "object",
+     "s": 1,
+     "i": 10
+    },
+    {
+     "t": 123.0,
+     "w": "one",
+     "word": "one",
+     "kind": "number",
+     "s": 3,
+     "i": 11
+    },
+    {
+     "t": 131.0,
+     "w": "tested.",
+     "word": "tested",
+     "kind": "object",
+     "s": 3,
+     "i": 13
+    },
+    {
+     "t": 145.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 159.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 173.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 178.0,
+     "w": "good",
+     "word": "good",
+     "kind": "object",
+     "s": 1,
+     "i": 15
+    },
+    {
+     "t": 185.0,
+     "w": "ones",
+     "word": "ones",
+     "kind": "object",
+     "s": 1,
+     "i": 16
+    },
+    {
+     "t": 197.0,
+     "w": "packaged",
+     "word": "packaged",
+     "kind": "object",
+     "s": 2,
+     "i": 18
+    },
+    {
+     "t": 211.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 220.0,
+     "w": "memory,",
+     "word": "memory",
+     "kind": "object",
+     "s": 1,
+     "i": 21
+    },
+    {
+     "t": 232.0,
+     "w": "side",
+     "word": "side",
+     "kind": "object",
+     "s": 3,
+     "i": 22
+    },
+    {
+     "t": 246.0,
+     "w": "side.",
+     "word": "side",
+     "kind": "object",
+     "s": 3,
+     "i": 24
+    },
+    {
+     "t": 260.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 277.0,
+     "w": "onto",
+     "word": "onto",
+     "kind": "object",
+     "s": 1,
+     "i": 26
+    },
+    {
+     "t": 287.5,
+     "w": "logic",
+     "word": "logic",
+     "kind": "object",
+     "s": 1,
+     "i": 28
+    },
+    {
+     "t": 298.5,
+     "w": "board,",
+     "word": "board",
+     "kind": "object",
+     "s": 1,
+     "i": 29
+    },
+    {
+     "t": 314.5,
+     "w": "inside",
+     "word": "inside",
+     "kind": "object",
+     "s": 1,
+     "i": 30
+    },
+    {
+     "t": 329.5,
+     "w": "iPhone",
+     "word": "iphone",
+     "kind": "object",
+     "s": 3,
+     "i": 32
+    },
+    {
+     "t": 342.5,
+     "w": "18",
+     "word": "18",
+     "kind": "number",
+     "s": 3,
+     "i": 33
+    },
+    {
+     "t": 355.0,
+     "w": "Pro.",
+     "word": "pro",
+     "kind": "object",
+     "s": 3,
+     "i": 34
+    },
+    {
+     "t": 369.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "from": 9223,
+   "to": 10128,
+   "bg": "dark",
+   "transitionIn": {
+    "type": "cut",
+    "frames": 0,
+    "origin": [
+     0.5,
+     0.5
+    ]
+   },
+   "props": {},
+   "cues": {
+    "i:0": 11.0,
+    "w:but": 11.0,
+    "i:1": 16.5,
+    "w:a": 16.5,
+    "i:2": 19.0,
+    "w:fast": 19.0,
+    "i:3": 29.0,
+    "w:chip": 29.0,
+    "i:4": 36.0,
+    "w:alone": 36.0,
+    "i:5": 45.0,
+    "w:doesnt": 45.0,
+    "i:6": 53.5,
+    "w:make": 53.5,
+    "i:7": 58.5,
+    "i:8": 60.5,
+    "w:phone": 60.5,
+    "i:9": 69.5,
+    "w:smooth": 69.5,
+    "i:10": 100.0,
+    "w:apple": 100.0,
+    "i:11": 110.5,
+    "w:designs": 110.5,
+    "i:12": 123.0,
+    "w:the": 123.0,
+    "i:13": 126.5,
+    "i:14": 134.0,
+    "w:and": 134.0,
+    "i:15": 138.5,
+    "w:ios": 138.5,
+    "i:16": 152.0,
+    "w:together": 152.0,
+    "i:17": 170.5,
+    "w:for": 170.5,
+    "i:18": 176.0,
+    "w:each": 176.0,
+    "i:19": 181.0,
+    "w:other": 181.0,
+    "i:20": 208.5,
+    "w:one": 208.5,
+    "i:21": 215.5,
+    "w:goal": 215.5,
+    "i:22": 234.0,
+    "i:23": 238.5,
+    "w:next": 238.5,
+    "i:24": 246.5,
+    "w:frame": 246.5,
+    "i:25": 262.0,
+    "w:on": 262.0,
+    "i:26": 270.0,
+    "w:time": 270.0,
+    "i:27": 298.5,
+    "w:so": 298.5,
+    "i:28": 307.0,
+    "w:if": 307.0,
+    "i:29": 312.0,
+    "i:30": 316.0,
+    "w:recipe": 316.0,
+    "i:31": 329.5,
+    "w:is": 329.5,
+    "i:32": 335.0,
+    "w:no": 335.0,
+    "i:33": 343.0,
+    "w:secret": 343.0,
+    "i:34": 370.0,
+    "w:why": 370.0,
+    "i:35": 377.0,
+    "w:cant": 377.0,
+    "i:36": 385.0,
+    "w:anyone": 385.0,
+    "i:37": 395.5,
+    "w:copy": 395.5,
+    "i:38": 406.0,
+    "w:it": 406.0
+   },
+   "beats": [
+    {
+     "t": 18.0,
+     "w": "fast",
+     "word": "fast",
+     "kind": "state",
+     "s": 1,
+     "i": 2
+    },
+    {
+     "t": 28.0,
+     "w": "chip",
+     "word": "chip",
+     "kind": "object",
+     "s": 1,
+     "i": 3
+    },
+    {
+     "t": 35.0,
+     "w": "alone",
+     "word": "alone",
+     "kind": "object",
+     "s": 3,
+     "i": 4
+    },
+    {
+     "t": 44.0,
+     "w": "doesn't",
+     "word": "doesn't",
+     "kind": "object",
+     "s": 2,
+     "i": 5
+    },
+    {
+     "t": 52.5,
+     "w": "make",
+     "word": "make",
+     "kind": "object",
+     "s": 1,
+     "i": 6
+    },
+    {
+     "t": 59.5,
+     "w": "phone",
+     "word": "phone",
+     "kind": "object",
+     "s": 1,
+     "i": 8
+    },
+    {
+     "t": 68.5,
+     "w": "smooth.",
+     "word": "smooth",
+     "kind": "object",
+     "s": 3,
+     "i": 9
+    },
+    {
+     "t": 82.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 99.0,
+     "w": "Apple",
+     "word": "apple",
+     "kind": "object",
+     "s": 1,
+     "i": 10
+    },
+    {
+     "t": 109.5,
+     "w": "designs",
+     "word": "designs",
+     "kind": "object",
+     "s": 2,
+     "i": 11
+    },
+    {
+     "t": 125.5,
+     "w": "chip",
+     "word": "chip",
+     "kind": "object",
+     "s": 1,
+     "i": 13
+    },
+    {
+     "t": 137.5,
+     "w": "iOS",
+     "word": "ios",
+     "kind": "object",
+     "s": 1,
+     "i": 15
+    },
+    {
+     "t": 151.0,
+     "w": "together,",
+     "word": "together",
+     "kind": "object",
+     "s": 3,
+     "i": 16
+    },
+    {
+     "t": 165.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 175.0,
+     "w": "each",
+     "word": "each",
+     "kind": "object",
+     "s": 1,
+     "i": 18
+    },
+    {
+     "t": 180.0,
+     "w": "other.",
+     "word": "other",
+     "kind": "object",
+     "s": 3,
+     "i": 19
+    },
+    {
+     "t": 194.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 207.5,
+     "w": "One",
+     "word": "one",
+     "kind": "number",
+     "s": 3,
+     "i": 20
+    },
+    {
+     "t": 214.5,
+     "w": "goal:",
+     "word": "goal",
+     "kind": "object",
+     "s": 1,
+     "i": 21
+    },
+    {
+     "t": 228.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 237.5,
+     "w": "next",
+     "word": "next",
+     "kind": "object",
+     "s": 1,
+     "i": 23
+    },
+    {
+     "t": 245.5,
+     "w": "frame,",
+     "word": "frame",
+     "kind": "object",
+     "s": 3,
+     "i": 24
+    },
+    {
+     "t": 259.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 269.0,
+     "w": "time.",
+     "word": "time",
+     "kind": "object",
+     "s": 3,
+     "i": 26
+    },
+    {
+     "t": 283.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 297.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 306.0,
+     "w": "if",
+     "word": "if",
+     "kind": "object",
+     "s": 1,
+     "i": 28
+    },
+    {
+     "t": 315.0,
+     "w": "recipe",
+     "word": "recipe",
+     "kind": "object",
+     "s": 1,
+     "i": 30
+    },
+    {
+     "t": 329.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 334.0,
+     "w": "no",
+     "word": "no",
+     "kind": "object",
+     "s": 1,
+     "i": 32
+    },
+    {
+     "t": 342.0,
+     "w": "secret,",
+     "word": "secret",
+     "kind": "object",
+     "s": 1,
+     "i": 33
+    },
+    {
+     "t": 356.0,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 369.0,
+     "w": "why",
+     "word": "why",
+     "kind": "object",
+     "s": 1,
+     "i": 34
+    },
+    {
+     "t": 376.0,
+     "w": "can't",
+     "word": "can't",
+     "kind": "object",
+     "s": 1,
+     "i": 35
+    },
+    {
+     "t": 384.0,
+     "w": "anyone",
+     "word": "anyone",
+     "kind": "object",
+     "s": 1,
+     "i": 36
+    },
+    {
+     "t": 394.5,
+     "w": "copy",
+     "word": "copy",
+     "kind": "action",
+     "s": 3,
+     "i": 37
+    },
+    {
+     "t": 408.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 422.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    },
+    {
+     "t": 436.5,
+     "w": "",
+     "word": "",
+     "kind": "drift",
+     "s": 1
+    }
+   ]
+  }
+ ],
+ "style": "explainer",
+ "safe": {
+  "focusY": 0.5,
+  "zoom": 1,
+  "fadeTo": 0
+ },
+ "beats": {
+  "count": 428,
+  "words": 293,
+  "per_s": 2.54
+ },
+ "gl": "angle"
+}
