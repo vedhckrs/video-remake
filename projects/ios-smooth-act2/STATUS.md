@@ -28,3 +28,22 @@ says so.** Act 1 is approved and final (v4); see ../ios-smooth-act1/STATUS.md.
 - Face ID depth surface (oval mound, no features) - his call.
 - S10 roll call is parts rising from the open phone, not five in a row.
 - Act 3 plan: keep the API for research / script / reviews and draw on the plan (Fable on the API runs out mid-file).
+
+## 2 Dec 2026 - rendered and delivered (v1)
+- Ved said "start" (11:0x). Full render 9,299 frames, 1920x1080 @ 60 -> `out/ios-smooth-act2_raw_v1.mp4`.
+- Sound mixed: -14.2 LUFS, true peak -1.0 dBTP, earshot critique all ok except band_mid slightly high (voice).
+- Sync check on the picture: three cues moved in sound_hits.py (S02 set 381->373, S08 padlock 487, S09 unlock 641);
+  backup `out/sound_hits.before_sync.py`.
+- Camera: every scene jiggle rms <= 0.68 (gate 0.9); spikes at 10.4 / 36.3 / 116 s are eased moves or hard cuts.
+  qa_explainer: 16/18; direction reversals 6.1/min vs gate 6 (part motion counted; not re-rendered), pace 168 wpm warn.
+- Joins checked frame by frame (out/chk2/joins.jpg): clean.
+- Delivered `C:\Users\VED\Documents\Local\Reverse\deliverables\ios-smooth\ios-smooth_act2_v1.mp4`. Waiting for Ved's review.
+
+## 2 Dec 2026 - v2 (board parts blink fixed)
+- Ved approved v1 but saw the board's tiny parts blink. Cause: `passives()` in `src/kit/cine3d/internals_parts.tsx` placed
+  parts without checking each other -> overlapping tops at one height z-fought on camera moves.
+- Fix (kit + skill template): shared `placed` footprints per board face (no overlaps, 0.008 gap) and per-run height
+  steps (+0..3.5 %). Re-rendered the whole act (raw v2), same mix re-applied (-14.2 LUFS, -1.0 dBTP).
+- Delivered `deliverables\ios-smooth\ios-smooth_act2_v2.mp4`.
+- Still there (also in v1): a brief sparkle on the top board's far edge seen almost edge-on in S08 (~107.3-107.7 s) -
+  sub-pixel aliasing, not overlap. Fix if Ved wants: re-render S08 at --scale=2 and downscale, splice in.
