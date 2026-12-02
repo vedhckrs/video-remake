@@ -15,7 +15,7 @@ import React, {useMemo} from 'react';
 import * as THREE from 'three';
 import {DEG, camAt, clamp, drawTexture, makeCamera, mixN, projectPoint, seeded, type CamKey, type OrbitKey, type Px, type V3} from './core';
 import {poseAt, poseMatrix, type Pose, type PoseKey, type Shell} from './phone';
-import {add, addInst, batteryTex, emitterTex, box, brushTex, chassisTex, circle, cyl, decal, dimpleTex, displayBackTex, face, grainTex, lathe, lensTex, markTex, mat, mat4, merge, newPart, oledTex, passiveGeo, passives, pcbTex, poly, rimMat, rr, screwGeo, slab, uvBox, withHoles, type P2, type PartRec, type Rect} from './internals_parts';
+import {add, addInst, batteryTex, emitterTex, box, brushTex, chassisTex, circle, cyl, decal, dimpleTex, displayBackTex, face, grainTex, lathe, lensTex, markTex, mat, mat4, merge, newPart, oledTex, passiveGeo, passives, pcbTex, type Footprint, poly, rimMat, rr, screwGeo, slab, uvBox, withHoles, type P2, type PartRec, type Rect} from './internals_parts';
 
 // ---------------------------------------------------------------------------------------------------------------
 // Parts, state, layout (pure maths - shared by the 3D component and by internalsView)
@@ -188,8 +188,8 @@ const build = (): Built => {
   const rubber = (p: PartRec) => mat(p, {color: '#08090A', roughness: 0.92});
   const pg = passiveGeo(), screw = screwGeo();
   const termM = (p: PartRec) => mat(p, {color: '#A4A9B0', metalness: 1, roughness: 0.5, envMapIntensity: 0.75});
-  const putPassives = (p: PartRec, seed: number, area: Rect[], keep: Rect[], rows: number, z: number, back = false) => {
-    const q = passives(seed, area, keep, rows, z, back);
+  const putPassives = (p: PartRec, seed: number, area: Rect[], keep: Rect[], rows: number, z: number, back = false, placed: Footprint[] = []) => {
+    const q = passives(seed, area, keep, rows, z, back, placed);
     addInst(p, pg.body, mat(p, {color: '#FFFFFF', roughness: 0.55}), q.body, q.cols, {shadow: false});
     addInst(p, pg.term, termM(p), q.body, undefined, {shadow: false});
   };
@@ -305,14 +305,15 @@ const build = (): Built => {
     skin(p, topShape(), ZB.r1, true, pcbTex('pcbTopIn', bx0, by0, bx1, by1, 700, 12, fpIn, true), [bx0, by0, bx1, by1]);
     fpIn.forEach((r, i) => chip(p, r, ZB.r1, 0.03, {key: 'in' + i, lines: ['IC ' + (i + 4), '2640'], back: true}));
     putPassives(p, 21, [{x: BT.x, y: BT.y, w: BT.w - 0.3, h: BT.h - 0.3}], [...fpIn, ...canIn, NAND], 70, ZB.r1, true);
-    putPassives(p, 22, [{x: BT.x, y: BT.y, w: BT.w - 0.1, h: BT.h - 0.1}], [...fpTop, {x: 1.4, y: 1.01, w: 1.26, h: 1.26}], 74, z);
+    const fpA: Footprint[] = [];
+    putPassives(p, 22, [{x: BT.x, y: BT.y, w: BT.w - 0.1, h: BT.h - 0.1}], [...fpTop, {x: 1.4, y: 1.01, w: 1.26, h: 1.26}], 74, z, false, fpA);
     // RF section: shield fence round the modem, small silver front-end modules, generic ICs
     add(p, slab(withHoles(rr(1.26, 1.26, 0.04, 1.4, 1.01), [rr(1.22, 1.22, 0.03, 1.4, 1.01)]), z, z + 0.042, 0.002, 1), steel(p, '#C2C6CC', 0.3));
     chip(p, FE1, z, 0.034, {key: 'fe1', silver: true, lines: ['FEM 1'], matrix: true});
     chip(p, FE2, z, 0.034, {key: 'fe2', silver: true, lines: ['FEM 2']});
     chip(p, PM3, z, 0.03, {key: 'u7', lines: ['U7', 'AUDIO']});
     chip(p, U9, z, 0.03, {key: 'u9', lines: ['CTRL 2640']});
-    putPassives(p, 23, [{x: 1.4, y: 1.01, w: 1.1, h: 1.1}], fpTop, 12, z);
+    putPassives(p, 23, [{x: 1.4, y: 1.01, w: 1.1, h: 1.1}], fpTop, 12, z, false, fpA);
     b2b(p, 'boardTop', -1.9, 0.98, 0.5, false, z, true); b2b(p, 'boardTop', -0.9, 0.42, 0.42, true, z); b2b(p, 'boardTop', 0.5, 1.58, 0.46, true, z, true); b2b(p, 'boardTop', -0.5, 1.6, 0.36, true, z); b2b(p, 'boardTop', 0.62, 0.96, 0.34, false, z, true);
     addInst(p, unitBox, gold(p), pins.boardTop!, undefined, {shadow: false});
     const sc: P2[] = [[-2.0, 0.42], [0.25, 0.42], [-2.0, 1.6], [1.98, 1.62]];
@@ -329,8 +330,9 @@ const build = (): Built => {
     chip(p, fps[3], z, 0.034, {key: 'u5', lines: ['SENSOR', 'HUB']});
     chip(p, fps[4], z, 0.04, {key: 'u6', silver: true, lines: ['AMP'], matrix: true});
     chip(p, fps[5], z, 0.032, {key: 'u8', lines: ['U8', 'CODEC']});
-    putPassives(p, 31, [{x: BT.x, y: BT.y, w: BT.w - 0.34, h: BT.h - 0.34}], fps, 80, z);
-    putPassives(p, 32, [{x: ARM.x, y: ARM.y - 0.04, w: ARM.w - 0.12, h: ARM.h - 0.14}], fps, 16, z);
+    const fpB: Footprint[] = [];
+    putPassives(p, 31, [{x: BT.x, y: BT.y, w: BT.w - 0.34, h: BT.h - 0.34}], fps, 80, z, false, fpB);
+    putPassives(p, 32, [{x: ARM.x, y: ARM.y - 0.04, w: ARM.w - 0.12, h: ARM.h - 0.14}], fps, 16, z, false, fpB);
     b2b(p, 'boardBottom', -1.54, -0.42, 0.5, true, z, true);
     addInst(p, unitBox, gold(p), pins.boardBottom!, undefined, {shadow: false});
     // display side: two shield cans

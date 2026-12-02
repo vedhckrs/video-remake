@@ -363,18 +363,27 @@ export const decal = (p: PartRec, t: THREE.Texture, cx: number, cy: number, w: n
 
 const inRect = (x: number, y: number, r: Rect, pad = 0) => Math.abs(x - r.x) < r.w / 2 + pad && Math.abs(y - r.y) < r.h / 2 + pad;
 /** rows of two-terminal passives inside `area`, clear of `keep` rects: matrices for body and terminals + body colours */
-export const passives = (seed: number, area: Rect[], keep: Rect[], rows: number, z: number, back = false) => {
+export type Footprint = {x: number; y: number; hx: number; hy: number};
+export const passives = (seed: number, area: Rect[], keep: Rect[], rows: number, z: number, back = false, placed: Footprint[] = []) => {
   const r = seeded(seed), body: THREE.Matrix4[] = [], cols: THREE.Color[] = [];
   const pal = ['#B49A72', '#8E7655', '#C7B693', '#2A2C31', '#1B1D21', '#6D5B45'];
-  let guard = 0;
+  // `placed`: footprints already on this board face (shared across calls); parts never overlap (overlapping tops at one height z-fight and blink on camera moves)
+  const GAP = 0.008;
+  let guard = 0, run = 0;
   while (body.length < rows * 4 && guard++ < rows * 40) {
     const a = area[Math.floor(r() * area.length)];
     const x0 = a.x + (r() - 0.5) * a.w, y0 = a.y + (r() - 0.5) * a.h;
-    const horiz = r() > 0.5, n = 1 + Math.floor(r() * 7), big = r() > 0.8 ? 1.6 : 1, L = 0.062 * big, Wd = 0.034 * big, H = 0.026 * big;
+    const horiz = r() > 0.5, n = 1 + Math.floor(r() * 7), big = r() > 0.8 ? 1.6 : 1, L = 0.062 * big, Wd = 0.034 * big;
+    // each run a slightly different height, so no two tops (even touching ones) share a depth
+    const H = 0.026 * big * (1 + 0.035 * (run++ % 7) / 6);
     const pitch = Wd + 0.016, col = new THREE.Color(pal[Math.floor(r() * pal.length)]);
+    // horiz: part length along x, run steps along y; otherwise rotated 90 degrees
+    const hx = (horiz ? L : Wd) / 2, hy = (horiz ? Wd : L) / 2;
     for (let i = 0; i < n; i++) {
       const x = x0 + (horiz ? 0 : i * pitch), y = y0 + (horiz ? i * pitch : 0);
       if (!area.some((q) => inRect(x, y, q, -0.05)) || keep.some((q) => inRect(x, y, q, 0.06))) continue;
+      if (placed.some((q) => Math.abs(q.x - x) < q.hx + hx + GAP && Math.abs(q.y - y) < q.hy + hy + GAP)) continue;
+      placed.push({x, y, hx, hy});
       body.push(new THREE.Matrix4().compose(new THREE.Vector3(x, y, back ? z - H : z), new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 0, 1), horiz ? 0 : PI / 2), new THREE.Vector3(L, Wd, H)));
       cols.push(col);
     }

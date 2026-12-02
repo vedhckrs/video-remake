@@ -50,7 +50,7 @@ T = [
     ("S02", 95, "glass_lift", dict(pan=-0.25), "back glass lifts off the stack"),
     ("S02", 198, "slide", dict(pan=-0.2, rate=0.72, db=-1, take=2), "battery slides out, the biggest part"),
     ("S02", 261, "slide", dict(pan=-0.15, rate=0.95, db=-3, take=3), "logic board slides out"),
-    ("S02", 381, "set", dict(pan=-0.2, rate=0.9), "the stack closes and the phone stands up"),
+    ("S02", 373, "set", dict(pan=-0.2, rate=0.9), "the stack closes and the phone stands up"),
     ("S02", 393, "glass_swipe", dict(pan=-0.3, db=-1), "thumb flicks the live feed on the display (Act 1's scroll)"),
     # ---------------- S03 modules 23.8-38.6
     ("S03", 152, "taptic", dict(pan=-0.1, take=1), "Taptic Engine jolts: 'taps'"),
@@ -75,6 +75,7 @@ T = [
     ("S05", 251, "lock", dict(pan=0.4, db=-2), "32 locks"),
     ("S05", 305, "slide", dict(pan=0.1, rate=0.95, db=-2, take=4), "the memory slides off the die to sit beside it"),
     ("S05", 450, "plate_seat", dict(pan=0.0, db=1, take=2), "the chip presses straight onto the vapor chamber: contact (hero)"),
+    ("S05", 502, "air_short", dict(pan=0.1, at="peak", db=-4, rate=0.8, take=1), "the chamber outline grows to 3x its old area"),
     # ---------------- S06 C2 modem 74.9-88.6
     ("S06", 90, "switch", dict(pan=0.6, db=-4), "the packet reaches the cell tower; its light comes on"),
     ("S06", 236, "lock", dict(pan=0.4, db=-4, rate=1.1), "-15 % readout settles"),
@@ -90,7 +91,7 @@ T = [
     ("S08", 236, "hinge", dict(pan=-0.1, take=2, db=-1), "the board opens like the sandwich again"),
     ("S08", 310, "node_ticks", dict(pan=-0.5, db=-2, rate=0.95), "photo and app tiles stream into the storage chip"),
     ("S08", 400, "set", dict(pan=-0.1, rate=1.08, db=-2, take=1), "the sandwich closes"),
-    ("S08", 490, "lock", dict(pan=0.1, db=-1, rate=0.95), "Secure Enclave: the padlock snaps shut"),
+    ("S08", 487, "lock", dict(pan=0.1, db=-1, rate=0.95), "Secure Enclave: the padlock snaps shut"),
     # ---------------- S09 Face ID 117.4-140.6
     ("S09", 68, "switch", dict(pan=0.1, db=-4), "dot projector switches on in the ghosted phone"),
     ("S09", 94, "air_short", dict(pan=0.2, rate=1.15, db=-3, take=3), "thousands of dots fan out onto the relief"),
@@ -100,7 +101,7 @@ T = [
     ("S09", 520, "slide", dict(pan=-0.2, rate=1.1, db=-3, take=3), "the depth map flies into the vault"),
     ("S09", 545, "node_ticks", dict(pan=0.0, db=-2, rate=1.1, take=2), "it turns into math: the numbers fill in"),
     ("S09", 600, "seat", dict(pan=0.0, db=-3, rate=1.2), "MATCH: the grids lock together, the padlock goes green"),
-    ("S09", 636, "lock", dict(pan=0.0, db=-3, rate=0.85, take=3), "the phone unlocks"),
+    ("S09", 641, "lock", dict(pan=0.0, db=-3, rate=0.85, take=3), "the phone unlocks"),
     # ---------------- S10 handoff 140.6-155.0
     ("S10", 7, "set", dict(pan=-0.1, rate=0.85, db=-2, take=1), "roll call: the battery rises to camera"),
     ("S10", 24, "set", dict(pan=0.2, rate=1.0, db=-4, take=2), "the C2 rises"),
@@ -132,7 +133,6 @@ SILENT = [
     ("S04", 342, "the A20 Pro lid rises on the outer face, camera turns to the cross-section"),
     ("S05", 20, "log zoom into the lid; the lid turns to glass"),
     ("S05", 356, "last year's dashed memory outline lifts away"),
-    ("S05", 500, "the chamber outline grows to 3x (the voice carries the number)"),
     ("S05", 570, "sustained-performance bar fills"),
     ("S06", 66, "the radio packet travels to the tower (Act 1: a radio 'ping' read as a cheap synth beep - waves stay silent)"),
     ("S06", 104, "the compare panel slides in; C1X / C2 tiles"),
