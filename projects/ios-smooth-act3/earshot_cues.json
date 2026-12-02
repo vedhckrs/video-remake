@@ -1,0 +1,340 @@
+{
+ "fps": 60,
+ "events": [
+  {
+   "f": 24,
+   "kind": "glass_lift",
+   "id": "S01 12"
+  },
+  {
+   "f": 344,
+   "kind": "lock",
+   "id": "S01 172"
+  },
+  {
+   "f": 366,
+   "kind": "lock",
+   "id": "S01 183"
+  },
+  {
+   "f": 436,
+   "kind": "card_set",
+   "id": "S01 218"
+  },
+  {
+   "f": 532,
+   "kind": "node_ticks",
+   "id": "S01 266"
+  },
+  {
+   "f": 726,
+   "kind": "node_ticks",
+   "id": "S02 42"
+  },
+  {
+   "f": 962,
+   "kind": "switch",
+   "id": "S02 160 (run 1/2)"
+  },
+  {
+   "f": 1114,
+   "kind": "switch",
+   "id": "S02 236 (run 1/4)"
+  },
+  {
+   "f": 1250,
+   "kind": "switch",
+   "id": "S02 304 (run 1/7)"
+  },
+  {
+   "f": 1372,
+   "kind": "switch",
+   "id": "S02 365"
+  },
+  {
+   "f": 1468,
+   "kind": "switch",
+   "id": "S02 413 (run 1/3)"
+  },
+  {
+   "f": 1806,
+   "kind": "lock",
+   "id": "S03 36"
+  },
+  {
+   "f": 2010,
+   "kind": "glass_tap",
+   "id": "S03 138"
+  },
+  {
+   "f": 2084,
+   "kind": "switch",
+   "id": "S03 175"
+  },
+  {
+   "f": 2278,
+   "kind": "node_ticks",
+   "id": "S03 272"
+  },
+  {
+   "f": 2402,
+   "kind": "switch",
+   "id": "S03 334 (run 1/7)"
+  },
+  {
+   "f": 2598,
+   "kind": "glass_swipe",
+   "id": "S03 432"
+  },
+  {
+   "f": 2680,
+   "kind": "clock_tick",
+   "id": "S03 473"
+  },
+  {
+   "f": 2935,
+   "kind": "air_long",
+   "id": "S04 85"
+  },
+  {
+   "f": 3041,
+   "kind": "switch",
+   "id": "S04 138"
+  },
+  {
+   "f": 3075,
+   "kind": "switch",
+   "id": "S04 155"
+  },
+  {
+   "f": 3125,
+   "kind": "switch",
+   "id": "S04 180"
+  },
+  {
+   "f": 3525,
+   "kind": "lock",
+   "id": "S04 380"
+  },
+  {
+   "f": 3749,
+   "kind": "switch",
+   "id": "S05 92"
+  },
+  {
+   "f": 3819,
+   "kind": "switch",
+   "id": "S05 127"
+  },
+  {
+   "f": 4049,
+   "kind": "air_short",
+   "id": "S05 242"
+  },
+  {
+   "f": 4093,
+   "kind": "lock",
+   "id": "S05 264 (run 1/4)"
+  },
+  {
+   "f": 4257,
+   "kind": "lock",
+   "id": "S05 346"
+  },
+  {
+   "f": 4438,
+   "kind": "lock",
+   "id": "S06 53 (run 1/3)"
+  },
+  {
+   "f": 4588,
+   "kind": "node_ticks",
+   "id": "S06 128"
+  },
+  {
+   "f": 4676,
+   "kind": "slide",
+   "id": "S06 172"
+  },
+  {
+   "f": 4816,
+   "kind": "ratchet",
+   "id": "S06 242 (run 1/8)"
+  },
+  {
+   "f": 4870,
+   "kind": "lock",
+   "id": "S06 269"
+  },
+  {
+   "f": 5112,
+   "kind": "ratchet",
+   "id": "S06 390 (run 1/2)"
+  },
+  {
+   "f": 5286,
+   "kind": "clock_tick",
+   "id": "S06 477"
+  },
+  {
+   "f": 5475,
+   "kind": "ratchet",
+   "id": "S07 74 (run 1/10)"
+  },
+  {
+   "f": 5693,
+   "kind": "ratchet",
+   "id": "S07 183 (run 1/8)"
+  },
+  {
+   "f": 5737,
+   "kind": "air_long",
+   "id": "S07 205"
+  },
+  {
+   "f": 5819,
+   "kind": "ratchet",
+   "id": "S07 246 (run 1/6)"
+  },
+  {
+   "f": 5931,
+   "kind": "lock",
+   "id": "S07 302"
+  },
+  {
+   "f": 6075,
+   "kind": "slide",
+   "id": "S07 374"
+  },
+  {
+   "f": 6676,
+   "kind": "node_ticks",
+   "id": "S08 197"
+  },
+  {
+   "f": 6838,
+   "kind": "node_ticks",
+   "id": "S08 278"
+  },
+  {
+   "f": 6882,
+   "kind": "knock_dull",
+   "id": "S08 300"
+  },
+  {
+   "f": 6952,
+   "kind": "lock",
+   "id": "S08 335"
+  },
+  {
+   "f": 7146,
+   "kind": "card_set",
+   "id": "S08 432"
+  },
+  {
+   "f": 7170,
+   "kind": "lock",
+   "id": "S08 444"
+  },
+  {
+   "f": 7567,
+   "kind": "lock",
+   "id": "S09 174"
+  },
+  {
+   "f": 7643,
+   "kind": "node_ticks",
+   "id": "S09 212"
+  },
+  {
+   "f": 7719,
+   "kind": "ratchet",
+   "id": "S09 250"
+  },
+  {
+   "f": 7747,
+   "kind": "ratchet",
+   "id": "S09 264"
+  },
+  {
+   "f": 7856,
+   "kind": "card_set",
+   "id": "S09 318.5"
+  },
+  {
+   "f": 8037,
+   "kind": "lock",
+   "id": "S09 409"
+  },
+  {
+   "f": 8335,
+   "kind": "ratchet",
+   "id": "S09 558 (run 1/12)"
+  },
+  {
+   "f": 8500,
+   "kind": "saw",
+   "id": "S10 18"
+  },
+  {
+   "f": 8696,
+   "kind": "node_ticks",
+   "id": "S10 116"
+  },
+  {
+   "f": 8820,
+   "kind": "glass_lift",
+   "id": "S10 178"
+  },
+  {
+   "f": 8886,
+   "kind": "set",
+   "id": "S10 211"
+  },
+  {
+   "f": 8916,
+   "kind": "set",
+   "id": "S10 226"
+  },
+  {
+   "f": 9038,
+   "kind": "seat",
+   "id": "S10 287"
+  },
+  {
+   "f": 9110,
+   "kind": "set",
+   "id": "S10 323"
+  },
+  {
+   "f": 9279,
+   "kind": "air_short",
+   "id": "S11 28"
+  },
+  {
+   "f": 9559,
+   "kind": "lock",
+   "id": "S11 168"
+  },
+  {
+   "f": 9713,
+   "kind": "glass_swipe",
+   "id": "S11 245"
+  },
+  {
+   "f": 9763,
+   "kind": "clock_tick",
+   "id": "S11 270"
+  },
+  {
+   "f": 9851,
+   "kind": "set",
+   "id": "S11 314 (run 1/3)"
+  },
+  {
+   "f": 9955,
+   "kind": "slide",
+   "id": "S11 366"
+  }
+ ]
+}
