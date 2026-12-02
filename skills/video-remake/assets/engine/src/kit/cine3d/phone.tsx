@@ -135,6 +135,9 @@ export type PartState = {
   glass?: number;
   /** distance moved along the phone's normal, in model units (back parts move out the back, the display out the front) */
   lift?: number;
+  /** while fading (opacity < 1) the group writes depth only above this opacity (default 0.6). A low value (e.g. 0.02)
+   *  makes a group fading in hide what is behind it from the start, so it never pops when it crosses 0.6 */
+  depthAt?: number;
 };
 export type Shell = Partial<Record<PartGroup, PartState>>;
 
@@ -335,7 +338,7 @@ export const PhoneModel: React.FC<PhoneModelProps> = ({pose, shell = {}, liveScr
   (extra.gloss as THREE.MeshBasicMaterial).envMap = scene.environment;
   (extra.gloss as THREE.MeshBasicMaterial).reflectivity = 0.07 * screenGloss;
   // per-group state for this frame
-  const st = (g: PartGroup) => ({opacity: clamp(shell[g]?.opacity ?? 1), glass: clamp(shell[g]?.glass ?? 0), lift: shell[g]?.lift ?? 0});
+  const st = (g: PartGroup) => ({opacity: clamp(shell[g]?.opacity ?? 1), glass: clamp(shell[g]?.glass ?? 0), lift: shell[g]?.lift ?? 0, depthAt: shell[g]?.depthAt ?? 0.6});
   const groups = {display: st('display'), frame: st('frame'), backGlass: st('backGlass'), camera: st('camera'), inner: st('inner')};
   for (const p of model.parts) {
     const g = groups[p.group];
@@ -348,7 +351,7 @@ export const PhoneModel: React.FC<PhoneModelProps> = ({pose, shell = {}, liveScr
     if (m.transparent !== tr) m.needsUpdate = true;
     m.transparent = tr;
     m.opacity = o.opacity * solid;
-    m.depthWrite = solid < 0.999 ? solid > 0.6 : o.depthWrite;
+    m.depthWrite = solid < 0.999 ? solid > g.depthAt : o.depthWrite;
     if ('envMapIntensity' in m) (m as THREE.MeshStandardMaterial).envMapIntensity = envIntensity * (m.userData.envK ?? 1);
     const local = new THREE.Matrix4().makeTranslation(0, 0, LIFT_DIR[p.group] * g.lift).multiply(p.base);
     p.mesh.matrix.copy(local);

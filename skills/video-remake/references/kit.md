@@ -273,6 +273,22 @@ v.point('gate')
 - A custom shot with `TransistorModel` needs `<Stage3D clipping>` (the cut uses a clipping plane).
 - `TransistorModel`, `PhoneModel`, `PhoneFloor`, `Stage3D` and `Studio` are exported for a custom shot.
 
+### Wafer3D (2 Dec 2026: 300 mm silicon wafer, approved by Ved for Act 3 "Into the chip")
+`wafer.tsx` (+ `wafer_mat.tsx`, `wafer_parts.tsx`, `wafer_tex.tsx`): a procedural 300 mm wafer, 0.775 mm, notch, bevel,
+dies about 8.0 x 12.3 mm in a grid (col -18..17, row -12..11), exposure fields 3x2 dies. Look (v2, Ved): dark
+near-monochrome metal dies; the rainbow comes ONLY from the light as one broad band (uPitch / uBand / uSheenGain);
+pale blue-grey dicing tape in a steel ring; machined saw spindle.
+- `Wafer3D` props: layers 0..4, expose {layer, progress} (field-by-field printing ON the wafer - never a beam), sheen,
+  bare, ring, dice 0..1, blade, bladeSpin, bladeRaise (mm, lifts saw straight up out of the cut), separate, test,
+  pick {col, row, lift, height?, tilt?}, highlightDie, macro, spin, pose, highlightColor, envIntensity, glow.
+- `waferView(...)` anchors: center, notch, diameterA/B, rimTop/Right/Left, currentField, blade, bladeHub, pickedDie,
+  frameTop; helpers die(col,row), dieQuad, fieldPoint, at([x,y,z] mm). Demo poses: the wafer-demo world.
+
+Transistor3D additions (2 Dec 2026, all default off): `crossCut` 0..1 (a section ACROSS the channel at the hero gate -
+film it from yaw 90 with cut 0, metal 0), `wrapSides` 0..4 (gate fills round the middle sheet: top, right, bottom, left),
+`wrapAll` 0..1 (all sheets). PhoneShot shell part state: optional `depthAt` (opacity at which a fading part starts
+writing depth; default 0.6 - use about 0.02 for slow fade-ins to avoid a pop).
+
 ### MacShot (26 Nov 2026: the MacBook Air M1 2020, built in code from Ved's reference photos - no model file)
 ```tsx
 <MacShot t={t} W={W} H={H} cam={CAM} lid={112} finish="spaceGrey" screen={<MyDesktop />} screenOn={1}
