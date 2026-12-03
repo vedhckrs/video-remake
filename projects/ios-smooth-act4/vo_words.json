@@ -1,0 +1,2355 @@
+{
+  "text": "It's not the parts. Other phones have fast chips and fast screens too. Samsung's Galaxy S26 Ultra runs a Snapdragon 8 Elite Gen 5. Its screen refreshes up to 120 times a second, like this one. Same ingredients. So the secret isn't what's inside. It's who makes it. Picture an iPhone as a stack of layers. At the bottom, the chip. On top of it, iOS. Then the frameworks and tools developers build with. Then the apps you use. On an iPhone, Apple designs the chip, the system and the tools. One company, the whole stack. Android works another way. Google leads the system and shares its code openly. Many companies build the phones. Their chips come from Qualcomm, MediaTek, Samsung's own Exynos line, or Google's Tensor. Each phone maker adapts Android to its hardware. It's a different model, built for choice. That choice means Android has to fit many different chips. Even Google, which designs Tensor for its Pixel phones, builds Android for everyone's. iOS has a smaller job. iOS 27 runs on more than 30 iPhone models. Every one has an Apple chip inside. So each release is tuned for chips Apple designed itself. The tools speak the same chip. Swift, Apple's programming language, turns code into fast machine code for it. Metal gives apps direct access to the GPU. It was built for Apple's own A7. Core ML runs AI models across the CPU, the GPU and the Neural Engine. And apps get much of the smoothness for free. In a standard iPhone app, every view has its own Core Animation layer. The app only sets where a motion starts and ends. Core Animation does the rest, on dedicated graphics hardware. Remember the render server? That's where it runs. The same chips go further. iPhone, iPad and Mac all run on Apple silicon, one family of chips. Apple calls it a common architecture across its products. One set of tools builds for all of them. iPhone and iPad apps can even run on a Mac, without changes. And Apple has a head start. It has designed its own phone chips for over 15 years. Swift and Metal arrived 12 years ago. And it gets in early at the factory. Apple called the A17 Pro the industry's first 3 nanometer chip. For 2 nanometers, it reportedly booked a large share of TSMC's first output. So why can't anyone copy it? Copying one part isn't enough. You'd need the chip, the system and the tools, made by one company, for each other, for years. That's what gets the next frame done inside 8.3 milliseconds. Back to the scroll. Your thumb moves. Chip, system and app work as one. 120 frames a second, every single one on time. You never notice a thing. And that's why iOS feels so smooth.",
+  "words": [
+    {
+      "w": "It's",
+      "start": 0.0,
+      "end": 0.209
+    },
+    {
+      "w": "not",
+      "start": 0.255,
+      "end": 0.395
+    },
+    {
+      "w": "the",
+      "start": 0.43,
+      "end": 0.499
+    },
+    {
+      "w": "parts.",
+      "start": 0.546,
+      "end": 1.033
+    },
+    {
+      "w": "Other",
+      "start": 1.672,
+      "end": 1.881
+    },
+    {
+      "w": "phones",
+      "start": 1.916,
+      "end": 2.171
+    },
+    {
+      "w": "have",
+      "start": 2.218,
+      "end": 2.38
+    },
+    {
+      "w": "fast",
+      "start": 2.438,
+      "end": 2.705
+    },
+    {
+      "w": "chips",
+      "start": 2.763,
+      "end": 3.042
+    },
+    {
+      "w": "and",
+      "start": 3.077,
+      "end": 3.17
+    },
+    {
+      "w": "fast",
+      "start": 3.239,
+      "end": 3.471
+    },
+    {
+      "w": "screens",
+      "start": 3.506,
+      "end": 3.855
+    },
+    {
+      "w": "too.",
+      "start": 3.913,
+      "end": 4.331
+    },
+    {
+      "w": "Samsung's",
+      "start": 4.969,
+      "end": 5.515
+    },
+    {
+      "w": "Galaxy",
+      "start": 5.596,
+      "end": 6.107
+    },
+    {
+      "w": "S26",
+      "start": 6.188,
+      "end": 6.734
+    },
+    {
+      "w": "Ultra",
+      "start": 6.838,
+      "end": 7.175
+    },
+    {
+      "w": "runs",
+      "start": 7.465,
+      "end": 7.674
+    },
+    {
+      "w": "a",
+      "start": 7.709,
+      "end": 7.732
+    },
+    {
+      "w": "Snapdragon",
+      "start": 7.79,
+      "end": 8.359
+    },
+    {
+      "w": "8",
+      "start": 8.464,
+      "end": 8.626
+    },
+    {
+      "w": "Elite",
+      "start": 8.696,
+      "end": 8.963
+    },
+    {
+      "w": "Gen",
+      "start": 9.009,
+      "end": 9.172
+    },
+    {
+      "w": "5.",
+      "start": 9.242,
+      "end": 9.648
+    },
+    {
+      "w": "Its",
+      "start": 10.194,
+      "end": 10.368
+    },
+    {
+      "w": "screen",
+      "start": 10.426,
+      "end": 10.728
+    },
+    {
+      "w": "refreshes",
+      "start": 10.786,
+      "end": 11.215
+    },
+    {
+      "w": "up",
+      "start": 11.262,
+      "end": 11.355
+    },
+    {
+      "w": "to",
+      "start": 11.413,
+      "end": 11.482
+    },
+    {
+      "w": "120",
+      "start": 11.598,
+      "end": 12.202
+    },
+    {
+      "w": "times",
+      "start": 12.26,
+      "end": 12.516
+    },
+    {
+      "w": "a",
+      "start": 12.562,
+      "end": 12.597
+    },
+    {
+      "w": "second,",
+      "start": 12.655,
+      "end": 13.096
+    },
+    {
+      "w": "like",
+      "start": 13.282,
+      "end": 13.444
+    },
+    {
+      "w": "this",
+      "start": 13.468,
+      "end": 13.607
+    },
+    {
+      "w": "one.",
+      "start": 13.665,
+      "end": 13.92
+    },
+    {
+      "w": "Same",
+      "start": 14.385,
+      "end": 14.605
+    },
+    {
+      "w": "ingredients.",
+      "start": 14.64,
+      "end": 15.325
+    },
+    {
+      "w": "So",
+      "start": 15.964,
+      "end": 16.08
+    },
+    {
+      "w": "the",
+      "start": 16.138,
+      "end": 16.208
+    },
+    {
+      "w": "secret",
+      "start": 16.254,
+      "end": 16.579
+    },
+    {
+      "w": "isn't",
+      "start": 16.649,
+      "end": 16.904
+    },
+    {
+      "w": "what's",
+      "start": 16.939,
+      "end": 17.136
+    },
+    {
+      "w": "inside.",
+      "start": 17.183,
+      "end": 17.752
+    },
+    {
+      "w": "It's",
+      "start": 18.1,
+      "end": 18.274
+    },
+    {
+      "w": "who",
+      "start": 18.309,
+      "end": 18.425
+    },
+    {
+      "w": "makes",
+      "start": 18.483,
+      "end": 18.715
+    },
+    {
+      "w": "it.",
+      "start": 18.773,
+      "end": 19.029
+    },
+    {
+      "w": "Picture",
+      "start": 19.899,
+      "end": 20.225
+    },
+    {
+      "w": "an",
+      "start": 20.248,
+      "end": 20.317
+    },
+    {
+      "w": "iPhone",
+      "start": 20.387,
+      "end": 20.84
+    },
+    {
+      "w": "as",
+      "start": 20.875,
+      "end": 20.968
+    },
+    {
+      "w": "a",
+      "start": 21.014,
+      "end": 21.037
+    },
+    {
+      "w": "stack",
+      "start": 21.072,
+      "end": 21.316
+    },
+    {
+      "w": "of",
+      "start": 21.374,
+      "end": 21.432
+    },
+    {
+      "w": "layers.",
+      "start": 21.502,
+      "end": 22.059
+    },
+    {
+      "w": "At",
+      "start": 22.697,
+      "end": 22.814
+    },
+    {
+      "w": "the",
+      "start": 22.848,
+      "end": 22.918
+    },
+    {
+      "w": "bottom,",
+      "start": 22.964,
+      "end": 23.417
+    },
+    {
+      "w": "the",
+      "start": 23.499,
+      "end": 23.603
+    },
+    {
+      "w": "chip.",
+      "start": 23.661,
+      "end": 24.044
+    },
+    {
+      "w": "On",
+      "start": 24.683,
+      "end": 24.845
+    },
+    {
+      "w": "top",
+      "start": 24.903,
+      "end": 25.112
+    },
+    {
+      "w": "of",
+      "start": 25.17,
+      "end": 25.228
+    },
+    {
+      "w": "it,",
+      "start": 25.286,
+      "end": 25.519
+    },
+    {
+      "w": "iOS.",
+      "start": 25.658,
+      "end": 26.401
+    },
+    {
+      "w": "Then",
+      "start": 27.04,
+      "end": 27.225
+    },
+    {
+      "w": "the",
+      "start": 27.272,
+      "end": 27.341
+    },
+    {
+      "w": "frameworks",
+      "start": 27.388,
+      "end": 27.887
+    },
+    {
+      "w": "and",
+      "start": 27.934,
+      "end": 28.038
+    },
+    {
+      "w": "tools",
+      "start": 28.096,
+      "end": 28.363
+    },
+    {
+      "w": "developers",
+      "start": 28.41,
+      "end": 28.886
+    },
+    {
+      "w": "build",
+      "start": 28.944,
+      "end": 29.153
+    },
+    {
+      "w": "with.",
+      "start": 29.211,
+      "end": 29.559
+    },
+    {
+      "w": "Then",
+      "start": 30.197,
+      "end": 30.395
+    },
+    {
+      "w": "the",
+      "start": 30.453,
+      "end": 30.534
+    },
+    {
+      "w": "apps",
+      "start": 30.592,
+      "end": 30.848
+    },
+    {
+      "w": "you",
+      "start": 30.906,
+      "end": 30.999
+    },
+    {
+      "w": "use.",
+      "start": 31.068,
+      "end": 31.463
+    },
+    {
+      "w": "On",
+      "start": 32.206,
+      "end": 32.369
+    },
+    {
+      "w": "an",
+      "start": 32.415,
+      "end": 32.485
+    },
+    {
+      "w": "iPhone,",
+      "start": 32.554,
+      "end": 33.042
+    },
+    {
+      "w": "Apple",
+      "start": 33.123,
+      "end": 33.402
+    },
+    {
+      "w": "designs",
+      "start": 33.437,
+      "end": 33.785
+    },
+    {
+      "w": "the",
+      "start": 33.832,
+      "end": 33.902
+    },
+    {
+      "w": "chip,",
+      "start": 33.96,
+      "end": 34.378
+    },
+    {
+      "w": "the",
+      "start": 34.54,
+      "end": 34.645
+    },
+    {
+      "w": "system",
+      "start": 34.703,
+      "end": 35.039
+    },
+    {
+      "w": "and",
+      "start": 35.097,
+      "end": 35.26
+    },
+    {
+      "w": "the",
+      "start": 35.318,
+      "end": 35.388
+    },
+    {
+      "w": "tools.",
+      "start": 35.422,
+      "end": 35.887
+    },
+    {
+      "w": "One",
+      "start": 36.433,
+      "end": 36.641
+    },
+    {
+      "w": "company,",
+      "start": 36.688,
+      "end": 37.176
+    },
+    {
+      "w": "the",
+      "start": 37.21,
+      "end": 37.315
+    },
+    {
+      "w": "whole",
+      "start": 37.373,
+      "end": 37.605
+    },
+    {
+      "w": "stack.",
+      "start": 37.64,
+      "end": 38.162
+    },
+    {
+      "w": "Android",
+      "start": 38.708,
+      "end": 39.149
+    },
+    {
+      "w": "works",
+      "start": 39.184,
+      "end": 39.393
+    },
+    {
+      "w": "another",
+      "start": 39.428,
+      "end": 39.672
+    },
+    {
+      "w": "way.",
+      "start": 39.73,
+      "end": 40.101
+    },
+    {
+      "w": "Google",
+      "start": 40.392,
+      "end": 40.763
+    },
+    {
+      "w": "leads",
+      "start": 40.809,
+      "end": 41.077
+    },
+    {
+      "w": "the",
+      "start": 41.111,
+      "end": 41.181
+    },
+    {
+      "w": "system",
+      "start": 41.227,
+      "end": 41.529
+    },
+    {
+      "w": "and",
+      "start": 41.576,
+      "end": 41.645
+    },
+    {
+      "w": "shares",
+      "start": 41.692,
+      "end": 41.97
+    },
+    {
+      "w": "its",
+      "start": 42.017,
+      "end": 42.121
+    },
+    {
+      "w": "code",
+      "start": 42.179,
+      "end": 42.435
+    },
+    {
+      "w": "openly.",
+      "start": 42.47,
+      "end": 43.062
+    },
+    {
+      "w": "Many",
+      "start": 43.7,
+      "end": 43.898
+    },
+    {
+      "w": "companies",
+      "start": 43.956,
+      "end": 44.327
+    },
+    {
+      "w": "build",
+      "start": 44.374,
+      "end": 44.559
+    },
+    {
+      "w": "the",
+      "start": 44.594,
+      "end": 44.664
+    },
+    {
+      "w": "phones.",
+      "start": 44.687,
+      "end": 45.186
+    },
+    {
+      "w": "Their",
+      "start": 45.732,
+      "end": 45.929
+    },
+    {
+      "w": "chips",
+      "start": 45.976,
+      "end": 46.208
+    },
+    {
+      "w": "come",
+      "start": 46.255,
+      "end": 46.417
+    },
+    {
+      "w": "from",
+      "start": 46.44,
+      "end": 46.568
+    },
+    {
+      "w": "Qualcomm,",
+      "start": 46.626,
+      "end": 47.276
+    },
+    {
+      "w": "MediaTek,",
+      "start": 47.462,
+      "end": 48.124
+    },
+    {
+      "w": "Samsung's",
+      "start": 48.229,
+      "end": 48.716
+    },
+    {
+      "w": "own",
+      "start": 48.774,
+      "end": 48.937
+    },
+    {
+      "w": "Exynos",
+      "start": 49.006,
+      "end": 49.448
+    },
+    {
+      "w": "line,",
+      "start": 49.506,
+      "end": 49.912
+    },
+    {
+      "w": "or",
+      "start": 50.202,
+      "end": 50.446
+    },
+    {
+      "w": "Google's",
+      "start": 50.585,
+      "end": 50.934
+    },
+    {
+      "w": "Tensor.",
+      "start": 50.98,
+      "end": 51.468
+    },
+    {
+      "w": "Each",
+      "start": 52.106,
+      "end": 52.304
+    },
+    {
+      "w": "phone",
+      "start": 52.339,
+      "end": 52.571
+    },
+    {
+      "w": "maker",
+      "start": 52.606,
+      "end": 52.861
+    },
+    {
+      "w": "adapts",
+      "start": 52.919,
+      "end": 53.267
+    },
+    {
+      "w": "Android",
+      "start": 53.337,
+      "end": 53.755
+    },
+    {
+      "w": "to",
+      "start": 53.813,
+      "end": 53.883
+    },
+    {
+      "w": "its",
+      "start": 53.952,
+      "end": 54.045
+    },
+    {
+      "w": "hardware.",
+      "start": 54.092,
+      "end": 54.614
+    },
+    {
+      "w": "It's",
+      "start": 54.962,
+      "end": 55.137
+    },
+    {
+      "w": "a",
+      "start": 55.16,
+      "end": 55.195
+    },
+    {
+      "w": "different",
+      "start": 55.253,
+      "end": 55.566
+    },
+    {
+      "w": "model,",
+      "start": 55.601,
+      "end": 55.949
+    },
+    {
+      "w": "built",
+      "start": 56.007,
+      "end": 56.228
+    },
+    {
+      "w": "for",
+      "start": 56.263,
+      "end": 56.356
+    },
+    {
+      "w": "choice.",
+      "start": 56.414,
+      "end": 56.901
+    },
+    {
+      "w": "That",
+      "start": 57.54,
+      "end": 57.726
+    },
+    {
+      "w": "choice",
+      "start": 57.772,
+      "end": 58.039
+    },
+    {
+      "w": "means",
+      "start": 58.085,
+      "end": 58.294
+    },
+    {
+      "w": "Android",
+      "start": 58.399,
+      "end": 58.77
+    },
+    {
+      "w": "has",
+      "start": 58.805,
+      "end": 58.91
+    },
+    {
+      "w": "to",
+      "start": 58.956,
+      "end": 59.003
+    },
+    {
+      "w": "fit",
+      "start": 59.061,
+      "end": 59.212
+    },
+    {
+      "w": "many",
+      "start": 59.316,
+      "end": 59.548
+    },
+    {
+      "w": "different",
+      "start": 59.595,
+      "end": 59.873
+    },
+    {
+      "w": "chips.",
+      "start": 59.897,
+      "end": 60.338
+    },
+    {
+      "w": "Even",
+      "start": 60.976,
+      "end": 61.232
+    },
+    {
+      "w": "Google,",
+      "start": 61.301,
+      "end": 61.754
+    },
+    {
+      "w": "which",
+      "start": 61.87,
+      "end": 62.091
+    },
+    {
+      "w": "designs",
+      "start": 62.149,
+      "end": 62.532
+    },
+    {
+      "w": "Tensor",
+      "start": 62.59,
+      "end": 62.927
+    },
+    {
+      "w": "for",
+      "start": 62.985,
+      "end": 63.09
+    },
+    {
+      "w": "its",
+      "start": 63.136,
+      "end": 63.241
+    },
+    {
+      "w": "Pixel",
+      "start": 63.299,
+      "end": 63.601
+    },
+    {
+      "w": "phones,",
+      "start": 63.635,
+      "end": 64.077
+    },
+    {
+      "w": "builds",
+      "start": 64.367,
+      "end": 64.645
+    },
+    {
+      "w": "Android",
+      "start": 64.715,
+      "end": 65.087
+    },
+    {
+      "w": "for",
+      "start": 65.121,
+      "end": 65.214
+    },
+    {
+      "w": "everyone's.",
+      "start": 65.272,
+      "end": 65.969
+    },
+    {
+      "w": "iOS",
+      "start": 66.608,
+      "end": 67.014
+    },
+    {
+      "w": "has",
+      "start": 67.072,
+      "end": 67.2
+    },
+    {
+      "w": "a",
+      "start": 67.246,
+      "end": 67.269
+    },
+    {
+      "w": "smaller",
+      "start": 67.327,
+      "end": 67.676
+    },
+    {
+      "w": "job.",
+      "start": 67.734,
+      "end": 68.14
+    },
+    {
+      "w": "iOS",
+      "start": 68.546,
+      "end": 68.871
+    },
+    {
+      "w": "27",
+      "start": 68.93,
+      "end": 69.382
+    },
+    {
+      "w": "runs",
+      "start": 69.44,
+      "end": 69.649
+    },
+    {
+      "w": "on",
+      "start": 69.696,
+      "end": 69.777
+    },
+    {
+      "w": "more",
+      "start": 69.835,
+      "end": 69.998
+    },
+    {
+      "w": "than",
+      "start": 70.032,
+      "end": 70.16
+    },
+    {
+      "w": "30",
+      "start": 70.218,
+      "end": 70.485
+    },
+    {
+      "w": "iPhone",
+      "start": 70.555,
+      "end": 70.95
+    },
+    {
+      "w": "models.",
+      "start": 70.973,
+      "end": 71.461
+    },
+    {
+      "w": "Every",
+      "start": 72.099,
+      "end": 72.296
+    },
+    {
+      "w": "one",
+      "start": 72.343,
+      "end": 72.459
+    },
+    {
+      "w": "has",
+      "start": 72.494,
+      "end": 72.622
+    },
+    {
+      "w": "an",
+      "start": 72.668,
+      "end": 72.738
+    },
+    {
+      "w": "Apple",
+      "start": 72.796,
+      "end": 73.063
+    },
+    {
+      "w": "chip",
+      "start": 73.086,
+      "end": 73.272
+    },
+    {
+      "w": "inside.",
+      "start": 73.33,
+      "end": 73.864
+    },
+    {
+      "w": "So",
+      "start": 74.409,
+      "end": 74.537
+    },
+    {
+      "w": "each",
+      "start": 74.595,
+      "end": 74.746
+    },
+    {
+      "w": "release",
+      "start": 74.804,
+      "end": 75.152
+    },
+    {
+      "w": "is",
+      "start": 75.211,
+      "end": 75.315
+    },
+    {
+      "w": "tuned",
+      "start": 75.373,
+      "end": 75.675
+    },
+    {
+      "w": "for",
+      "start": 75.71,
+      "end": 75.826
+    },
+    {
+      "w": "chips",
+      "start": 75.872,
+      "end": 76.139
+    },
+    {
+      "w": "Apple",
+      "start": 76.197,
+      "end": 76.453
+    },
+    {
+      "w": "designed",
+      "start": 76.499,
+      "end": 76.813
+    },
+    {
+      "w": "itself.",
+      "start": 76.859,
+      "end": 77.37
+    },
+    {
+      "w": "The",
+      "start": 78.009,
+      "end": 78.136
+    },
+    {
+      "w": "tools",
+      "start": 78.194,
+      "end": 78.577
+    },
+    {
+      "w": "speak",
+      "start": 78.682,
+      "end": 78.926
+    },
+    {
+      "w": "the",
+      "start": 78.984,
+      "end": 79.053
+    },
+    {
+      "w": "same",
+      "start": 79.1,
+      "end": 79.309
+    },
+    {
+      "w": "chip.",
+      "start": 79.344,
+      "end": 79.692
+    },
+    {
+      "w": "Swift,",
+      "start": 80.331,
+      "end": 80.795
+    },
+    {
+      "w": "Apple's",
+      "start": 80.865,
+      "end": 81.213
+    },
+    {
+      "w": "programming",
+      "start": 81.271,
+      "end": 81.724
+    },
+    {
+      "w": "language,",
+      "start": 81.77,
+      "end": 82.281
+    },
+    {
+      "w": "turns",
+      "start": 82.571,
+      "end": 82.85
+    },
+    {
+      "w": "code",
+      "start": 82.92,
+      "end": 83.256
+    },
+    {
+      "w": "into",
+      "start": 83.303,
+      "end": 83.5
+    },
+    {
+      "w": "fast",
+      "start": 83.605,
+      "end": 83.895
+    },
+    {
+      "w": "machine",
+      "start": 83.953,
+      "end": 84.29
+    },
+    {
+      "w": "code",
+      "start": 84.348,
+      "end": 84.568
+    },
+    {
+      "w": "for",
+      "start": 84.603,
+      "end": 84.754
+    },
+    {
+      "w": "it.",
+      "start": 84.812,
+      "end": 85.021
+    },
+    {
+      "w": "Metal",
+      "start": 85.659,
+      "end": 85.88
+    },
+    {
+      "w": "gives",
+      "start": 85.938,
+      "end": 86.147
+    },
+    {
+      "w": "apps",
+      "start": 86.217,
+      "end": 86.472
+    },
+    {
+      "w": "direct",
+      "start": 86.519,
+      "end": 86.913
+    },
+    {
+      "w": "access",
+      "start": 86.971,
+      "end": 87.343
+    },
+    {
+      "w": "to",
+      "start": 87.378,
+      "end": 87.436
+    },
+    {
+      "w": "the",
+      "start": 87.482,
+      "end": 87.552
+    },
+    {
+      "w": "GPU.",
+      "start": 87.598,
+      "end": 88.272
+    },
+    {
+      "w": "It",
+      "start": 88.91,
+      "end": 89.015
+    },
+    {
+      "w": "was",
+      "start": 89.05,
+      "end": 89.154
+    },
+    {
+      "w": "built",
+      "start": 89.212,
+      "end": 89.41
+    },
+    {
+      "w": "for",
+      "start": 89.456,
+      "end": 89.56
+    },
+    {
+      "w": "Apple's",
+      "start": 89.618,
+      "end": 89.944
+    },
+    {
+      "w": "own",
+      "start": 90.013,
+      "end": 90.176
+    },
+    {
+      "w": "A7.",
+      "start": 90.245,
+      "end": 90.884
+    },
+    {
+      "w": "Core",
+      "start": 91.174,
+      "end": 91.453
+    },
+    {
+      "w": "ML",
+      "start": 91.499,
+      "end": 91.778
+    },
+    {
+      "w": "runs",
+      "start": 91.859,
+      "end": 92.126
+    },
+    {
+      "w": "AI",
+      "start": 92.208,
+      "end": 92.475
+    },
+    {
+      "w": "models",
+      "start": 92.533,
+      "end": 92.858
+    },
+    {
+      "w": "across",
+      "start": 92.904,
+      "end": 93.229
+    },
+    {
+      "w": "the",
+      "start": 93.264,
+      "end": 93.334
+    },
+    {
+      "w": "CPU,",
+      "start": 93.369,
+      "end": 93.972
+    },
+    {
+      "w": "the",
+      "start": 94.112,
+      "end": 94.193
+    },
+    {
+      "w": "GPU",
+      "start": 94.251,
+      "end": 94.75
+    },
+    {
+      "w": "and",
+      "start": 94.832,
+      "end": 94.982
+    },
+    {
+      "w": "the",
+      "start": 95.04,
+      "end": 95.11
+    },
+    {
+      "w": "Neural",
+      "start": 95.18,
+      "end": 95.435
+    },
+    {
+      "w": "Engine.",
+      "start": 95.505,
+      "end": 95.911
+    },
+    {
+      "w": "And",
+      "start": 96.457,
+      "end": 96.619
+    },
+    {
+      "w": "apps",
+      "start": 96.701,
+      "end": 96.945
+    },
+    {
+      "w": "get",
+      "start": 96.991,
+      "end": 97.13
+    },
+    {
+      "w": "much",
+      "start": 97.2,
+      "end": 97.397
+    },
+    {
+      "w": "of",
+      "start": 97.444,
+      "end": 97.49
+    },
+    {
+      "w": "the",
+      "start": 97.537,
+      "end": 97.606
+    },
+    {
+      "w": "smoothness",
+      "start": 97.653,
+      "end": 98.117
+    },
+    {
+      "w": "for",
+      "start": 98.152,
+      "end": 98.256
+    },
+    {
+      "w": "free.",
+      "start": 98.315,
+      "end": 98.756
+    },
+    {
+      "w": "In",
+      "start": 99.22,
+      "end": 99.348
+    },
+    {
+      "w": "a",
+      "start": 99.394,
+      "end": 99.417
+    },
+    {
+      "w": "standard",
+      "start": 99.464,
+      "end": 99.812
+    },
+    {
+      "w": "iPhone",
+      "start": 99.859,
+      "end": 100.253
+    },
+    {
+      "w": "app,",
+      "start": 100.3,
+      "end": 100.602
+    },
+    {
+      "w": "every",
+      "start": 100.787,
+      "end": 101.066
+    },
+    {
+      "w": "view",
+      "start": 101.124,
+      "end": 101.31
+    },
+    {
+      "w": "has",
+      "start": 101.368,
+      "end": 101.496
+    },
+    {
+      "w": "its",
+      "start": 101.542,
+      "end": 101.658
+    },
+    {
+      "w": "own",
+      "start": 101.716,
+      "end": 101.902
+    },
+    {
+      "w": "Core",
+      "start": 101.96,
+      "end": 102.192
+    },
+    {
+      "w": "Animation",
+      "start": 102.25,
+      "end": 102.703
+    },
+    {
+      "w": "layer.",
+      "start": 102.761,
+      "end": 103.133
+    },
+    {
+      "w": "The",
+      "start": 103.539,
+      "end": 103.667
+    },
+    {
+      "w": "app",
+      "start": 103.725,
+      "end": 103.887
+    },
+    {
+      "w": "only",
+      "start": 103.945,
+      "end": 104.166
+    },
+    {
+      "w": "sets",
+      "start": 104.224,
+      "end": 104.445
+    },
+    {
+      "w": "where",
+      "start": 104.468,
+      "end": 104.607
+    },
+    {
+      "w": "a",
+      "start": 104.642,
+      "end": 104.665
+    },
+    {
+      "w": "motion",
+      "start": 104.746,
+      "end": 105.083
+    },
+    {
+      "w": "starts",
+      "start": 105.141,
+      "end": 105.513
+    },
+    {
+      "w": "and",
+      "start": 105.617,
+      "end": 105.815
+    },
+    {
+      "w": "ends.",
+      "start": 105.896,
+      "end": 106.36
+    },
+    {
+      "w": "Core",
+      "start": 106.906,
+      "end": 107.15
+    },
+    {
+      "w": "Animation",
+      "start": 107.196,
+      "end": 107.649
+    },
+    {
+      "w": "does",
+      "start": 107.707,
+      "end": 107.87
+    },
+    {
+      "w": "the",
+      "start": 107.904,
+      "end": 107.974
+    },
+    {
+      "w": "rest,",
+      "start": 108.032,
+      "end": 108.485
+    },
+    {
+      "w": "on",
+      "start": 108.74,
+      "end": 108.903
+    },
+    {
+      "w": "dedicated",
+      "start": 108.961,
+      "end": 109.414
+    },
+    {
+      "w": "graphics",
+      "start": 109.449,
+      "end": 109.832
+    },
+    {
+      "w": "hardware.",
+      "start": 109.878,
+      "end": 110.377
+    },
+    {
+      "w": "Remember",
+      "start": 111.016,
+      "end": 111.341
+    },
+    {
+      "w": "the",
+      "start": 111.388,
+      "end": 111.457
+    },
+    {
+      "w": "render",
+      "start": 111.515,
+      "end": 111.771
+    },
+    {
+      "w": "server?",
+      "start": 111.829,
+      "end": 112.223
+    },
+    {
+      "w": "That's",
+      "start": 112.293,
+      "end": 112.502
+    },
+    {
+      "w": "where",
+      "start": 112.525,
+      "end": 112.676
+    },
+    {
+      "w": "it",
+      "start": 112.711,
+      "end": 112.769
+    },
+    {
+      "w": "runs.",
+      "start": 112.816,
+      "end": 113.21
+    },
+    {
+      "w": "The",
+      "start": 113.617,
+      "end": 113.733
+    },
+    {
+      "w": "same",
+      "start": 113.779,
+      "end": 113.977
+    },
+    {
+      "w": "chips",
+      "start": 114.011,
+      "end": 114.255
+    },
+    {
+      "w": "go",
+      "start": 114.302,
+      "end": 114.418
+    },
+    {
+      "w": "further.",
+      "start": 114.487,
+      "end": 114.94
+    },
+    {
+      "w": "iPhone,",
+      "start": 115.579,
+      "end": 116.101
+    },
+    {
+      "w": "iPad",
+      "start": 116.171,
+      "end": 116.554
+    },
+    {
+      "w": "and",
+      "start": 116.589,
+      "end": 116.658
+    },
+    {
+      "w": "Mac",
+      "start": 116.717,
+      "end": 116.972
+    },
+    {
+      "w": "all",
+      "start": 117.076,
+      "end": 117.32
+    },
+    {
+      "w": "run",
+      "start": 117.378,
+      "end": 117.529
+    },
+    {
+      "w": "on",
+      "start": 117.576,
+      "end": 117.657
+    },
+    {
+      "w": "Apple",
+      "start": 117.727,
+      "end": 118.017
+    },
+    {
+      "w": "silicon,",
+      "start": 118.052,
+      "end": 118.621
+    },
+    {
+      "w": "one",
+      "start": 118.806,
+      "end": 119.039
+    },
+    {
+      "w": "family",
+      "start": 119.085,
+      "end": 119.422
+    },
+    {
+      "w": "of",
+      "start": 119.468,
+      "end": 119.515
+    },
+    {
+      "w": "chips.",
+      "start": 119.573,
+      "end": 120.002
+    },
+    {
+      "w": "Apple",
+      "start": 120.641,
+      "end": 120.954
+    },
+    {
+      "w": "calls",
+      "start": 121.001,
+      "end": 121.233
+    },
+    {
+      "w": "it",
+      "start": 121.279,
+      "end": 121.337
+    },
+    {
+      "w": "a",
+      "start": 121.372,
+      "end": 121.407
+    },
+    {
+      "w": "common",
+      "start": 121.477,
+      "end": 121.802
+    },
+    {
+      "w": "architecture",
+      "start": 121.86,
+      "end": 122.429
+    },
+    {
+      "w": "across",
+      "start": 122.463,
+      "end": 122.765
+    },
+    {
+      "w": "its",
+      "start": 122.8,
+      "end": 122.905
+    },
+    {
+      "w": "products.",
+      "start": 122.951,
+      "end": 123.52
+    },
+    {
+      "w": "One",
+      "start": 124.159,
+      "end": 124.368
+    },
+    {
+      "w": "set",
+      "start": 124.403,
+      "end": 124.542
+    },
+    {
+      "w": "of",
+      "start": 124.577,
+      "end": 124.635
+    },
+    {
+      "w": "tools",
+      "start": 124.693,
+      "end": 124.983
+    },
+    {
+      "w": "builds",
+      "start": 125.041,
+      "end": 125.331
+    },
+    {
+      "w": "for",
+      "start": 125.378,
+      "end": 125.482
+    },
+    {
+      "w": "all",
+      "start": 125.54,
+      "end": 125.703
+    },
+    {
+      "w": "of",
+      "start": 125.749,
+      "end": 125.807
+    },
+    {
+      "w": "them.",
+      "start": 125.854,
+      "end": 126.156
+    },
+    {
+      "w": "iPhone",
+      "start": 126.794,
+      "end": 127.212
+    },
+    {
+      "w": "and",
+      "start": 127.247,
+      "end": 127.328
+    },
+    {
+      "w": "iPad",
+      "start": 127.386,
+      "end": 127.781
+    },
+    {
+      "w": "apps",
+      "start": 127.839,
+      "end": 128.094
+    },
+    {
+      "w": "can",
+      "start": 128.141,
+      "end": 128.269
+    },
+    {
+      "w": "even",
+      "start": 128.327,
+      "end": 128.57
+    },
+    {
+      "w": "run",
+      "start": 128.629,
+      "end": 128.803
+    },
+    {
+      "w": "on",
+      "start": 128.861,
+      "end": 128.942
+    },
+    {
+      "w": "a",
+      "start": 128.977,
+      "end": 129.0
+    },
+    {
+      "w": "Mac,",
+      "start": 129.081,
+      "end": 129.464
+    },
+    {
+      "w": "without",
+      "start": 129.65,
+      "end": 129.987
+    },
+    {
+      "w": "changes.",
+      "start": 130.033,
+      "end": 130.591
+    },
+    {
+      "w": "And",
+      "start": 131.461,
+      "end": 131.612
+    },
+    {
+      "w": "Apple",
+      "start": 131.67,
+      "end": 131.937
+    },
+    {
+      "w": "has",
+      "start": 131.972,
+      "end": 132.1
+    },
+    {
+      "w": "a",
+      "start": 132.146,
+      "end": 132.181
+    },
+    {
+      "w": "head",
+      "start": 132.251,
+      "end": 132.425
+    },
+    {
+      "w": "start.",
+      "start": 132.483,
+      "end": 132.913
+    },
+    {
+      "w": "It",
+      "start": 133.319,
+      "end": 133.423
+    },
+    {
+      "w": "has",
+      "start": 133.458,
+      "end": 133.551
+    },
+    {
+      "w": "designed",
+      "start": 133.598,
+      "end": 133.969
+    },
+    {
+      "w": "its",
+      "start": 134.004,
+      "end": 134.12
+    },
+    {
+      "w": "own",
+      "start": 134.178,
+      "end": 134.341
+    },
+    {
+      "w": "phone",
+      "start": 134.399,
+      "end": 134.666
+    },
+    {
+      "w": "chips",
+      "start": 134.689,
+      "end": 134.921
+    },
+    {
+      "w": "for",
+      "start": 134.968,
+      "end": 135.06
+    },
+    {
+      "w": "over",
+      "start": 135.119,
+      "end": 135.316
+    },
+    {
+      "w": "15",
+      "start": 135.374,
+      "end": 135.792
+    },
+    {
+      "w": "years.",
+      "start": 135.85,
+      "end": 136.256
+    },
+    {
+      "w": "Swift",
+      "start": 136.999,
+      "end": 137.313
+    },
+    {
+      "w": "and",
+      "start": 137.382,
+      "end": 137.522
+    },
+    {
+      "w": "Metal",
+      "start": 137.58,
+      "end": 137.835
+    },
+    {
+      "w": "arrived",
+      "start": 137.998,
+      "end": 138.416
+    },
+    {
+      "w": "12",
+      "start": 138.474,
+      "end": 138.718
+    },
+    {
+      "w": "years",
+      "start": 138.776,
+      "end": 138.961
+    },
+    {
+      "w": "ago.",
+      "start": 138.996,
+      "end": 139.368
+    },
+    {
+      "w": "And",
+      "start": 139.832,
+      "end": 139.972
+    },
+    {
+      "w": "it",
+      "start": 140.03,
+      "end": 140.088
+    },
+    {
+      "w": "gets",
+      "start": 140.146,
+      "end": 140.343
+    },
+    {
+      "w": "in",
+      "start": 140.389,
+      "end": 140.459
+    },
+    {
+      "w": "early",
+      "start": 140.529,
+      "end": 140.854
+    },
+    {
+      "w": "at",
+      "start": 140.993,
+      "end": 141.133
+    },
+    {
+      "w": "the",
+      "start": 141.167,
+      "end": 141.237
+    },
+    {
+      "w": "factory.",
+      "start": 141.283,
+      "end": 141.829
+    },
+    {
+      "w": "Apple",
+      "start": 142.468,
+      "end": 142.793
+    },
+    {
+      "w": "called",
+      "start": 142.828,
+      "end": 143.071
+    },
+    {
+      "w": "the",
+      "start": 143.106,
+      "end": 143.187
+    },
+    {
+      "w": "A17",
+      "start": 143.292,
+      "end": 143.942
+    },
+    {
+      "w": "Pro",
+      "start": 144.012,
+      "end": 144.232
+    },
+    {
+      "w": "the",
+      "start": 144.302,
+      "end": 144.372
+    },
+    {
+      "w": "industry's",
+      "start": 144.441,
+      "end": 144.906
+    },
+    {
+      "w": "first",
+      "start": 144.964,
+      "end": 145.231
+    },
+    {
+      "w": "3",
+      "start": 145.335,
+      "end": 145.521
+    },
+    {
+      "w": "nanometer",
+      "start": 145.591,
+      "end": 146.044
+    },
+    {
+      "w": "chip.",
+      "start": 146.09,
+      "end": 146.45
+    },
+    {
+      "w": "For",
+      "start": 147.088,
+      "end": 147.228
+    },
+    {
+      "w": "2",
+      "start": 147.286,
+      "end": 147.425
+    },
+    {
+      "w": "nanometers,",
+      "start": 147.495,
+      "end": 148.203
+    },
+    {
+      "w": "it",
+      "start": 148.493,
+      "end": 148.598
+    },
+    {
+      "w": "reportedly",
+      "start": 148.656,
+      "end": 149.143
+    },
+    {
+      "w": "booked",
+      "start": 149.19,
+      "end": 149.41
+    },
+    {
+      "w": "a",
+      "start": 149.445,
+      "end": 149.468
+    },
+    {
+      "w": "large",
+      "start": 149.538,
+      "end": 149.863
+    },
+    {
+      "w": "share",
+      "start": 149.898,
+      "end": 150.142
+    },
+    {
+      "w": "of",
+      "start": 150.188,
+      "end": 150.246
+    },
+    {
+      "w": "TSMC's",
+      "start": 150.304,
+      "end": 151.024
+    },
+    {
+      "w": "first",
+      "start": 151.105,
+      "end": 151.384
+    },
+    {
+      "w": "output.",
+      "start": 151.442,
+      "end": 151.965
+    },
+    {
+      "w": "So",
+      "start": 152.51,
+      "end": 152.684
+    },
+    {
+      "w": "why",
+      "start": 152.742,
+      "end": 152.905
+    },
+    {
+      "w": "can't",
+      "start": 152.963,
+      "end": 153.16
+    },
+    {
+      "w": "anyone",
+      "start": 153.218,
+      "end": 153.532
+    },
+    {
+      "w": "copy",
+      "start": 153.578,
+      "end": 153.892
+    },
+    {
+      "w": "it?",
+      "start": 153.95,
+      "end": 154.171
+    },
+    {
+      "w": "Copying",
+      "start": 154.809,
+      "end": 155.239
+    },
+    {
+      "w": "one",
+      "start": 155.32,
+      "end": 155.471
+    },
+    {
+      "w": "part",
+      "start": 155.506,
+      "end": 155.715
+    },
+    {
+      "w": "isn't",
+      "start": 155.761,
+      "end": 155.947
+    },
+    {
+      "w": "enough.",
+      "start": 155.994,
+      "end": 156.423
+    },
+    {
+      "w": "You'd",
+      "start": 156.772,
+      "end": 156.992
+    },
+    {
+      "w": "need",
+      "start": 157.039,
+      "end": 157.201
+    },
+    {
+      "w": "the",
+      "start": 157.236,
+      "end": 157.306
+    },
+    {
+      "w": "chip,",
+      "start": 157.352,
+      "end": 157.724
+    },
+    {
+      "w": "the",
+      "start": 157.863,
+      "end": 157.967
+    },
+    {
+      "w": "system",
+      "start": 158.025,
+      "end": 158.362
+    },
+    {
+      "w": "and",
+      "start": 158.478,
+      "end": 158.699
+    },
+    {
+      "w": "the",
+      "start": 158.745,
+      "end": 158.815
+    },
+    {
+      "w": "tools,",
+      "start": 158.873,
+      "end": 159.372
+    },
+    {
+      "w": "made",
+      "start": 159.535,
+      "end": 159.732
+    },
+    {
+      "w": "by",
+      "start": 159.767,
+      "end": 159.871
+    },
+    {
+      "w": "one",
+      "start": 159.953,
+      "end": 160.115
+    },
+    {
+      "w": "company,",
+      "start": 160.162,
+      "end": 160.533
+    },
+    {
+      "w": "for",
+      "start": 160.568,
+      "end": 160.696
+    },
+    {
+      "w": "each",
+      "start": 160.765,
+      "end": 160.963
+    },
+    {
+      "w": "other,",
+      "start": 161.009,
+      "end": 161.299
+    },
+    {
+      "w": "for",
+      "start": 161.346,
+      "end": 161.497
+    },
+    {
+      "w": "years.",
+      "start": 161.555,
+      "end": 161.984
+    },
+    {
+      "w": "That's",
+      "start": 162.333,
+      "end": 162.542
+    },
+    {
+      "w": "what",
+      "start": 162.565,
+      "end": 162.658
+    },
+    {
+      "w": "gets",
+      "start": 162.704,
+      "end": 162.844
+    },
+    {
+      "w": "the",
+      "start": 162.878,
+      "end": 162.948
+    },
+    {
+      "w": "next",
+      "start": 162.983,
+      "end": 163.145
+    },
+    {
+      "w": "frame",
+      "start": 163.203,
+      "end": 163.447
+    },
+    {
+      "w": "done",
+      "start": 163.494,
+      "end": 163.656
+    },
+    {
+      "w": "inside",
+      "start": 163.691,
+      "end": 163.993
+    },
+    {
+      "w": "8.3",
+      "start": 164.074,
+      "end": 164.69
+    },
+    {
+      "w": "milliseconds.",
+      "start": 164.759,
+      "end": 165.514
+    },
+    {
+      "w": "Back",
+      "start": 166.257,
+      "end": 166.454
+    },
+    {
+      "w": "to",
+      "start": 166.501,
+      "end": 166.547
+    },
+    {
+      "w": "the",
+      "start": 166.594,
+      "end": 166.663
+    },
+    {
+      "w": "scroll.",
+      "start": 166.698,
+      "end": 167.197
+    },
+    {
+      "w": "Your",
+      "start": 167.836,
+      "end": 167.987
+    },
+    {
+      "w": "thumb",
+      "start": 168.022,
+      "end": 168.219
+    },
+    {
+      "w": "moves.",
+      "start": 168.277,
+      "end": 168.741
+    },
+    {
+      "w": "Chip,",
+      "start": 169.206,
+      "end": 169.566
+    },
+    {
+      "w": "system",
+      "start": 169.647,
+      "end": 169.949
+    },
+    {
+      "w": "and",
+      "start": 169.984,
+      "end": 170.053
+    },
+    {
+      "w": "app",
+      "start": 170.077,
+      "end": 170.239
+    },
+    {
+      "w": "work",
+      "start": 170.297,
+      "end": 170.495
+    },
+    {
+      "w": "as",
+      "start": 170.553,
+      "end": 170.634
+    },
+    {
+      "w": "one.",
+      "start": 170.715,
+      "end": 171.064
+    },
+    {
+      "w": "120",
+      "start": 171.702,
+      "end": 171.865
+    },
+    {
+      "w": "frames",
+      "start": 171.923,
+      "end": 172.178
+    },
+    {
+      "w": "a",
+      "start": 172.225,
+      "end": 172.248
+    },
+    {
+      "w": "second,",
+      "start": 172.306,
+      "end": 172.701
+    },
+    {
+      "w": "every",
+      "start": 172.817,
+      "end": 173.072
+    },
+    {
+      "w": "single",
+      "start": 173.13,
+      "end": 173.409
+    },
+    {
+      "w": "one",
+      "start": 173.455,
+      "end": 173.571
+    },
+    {
+      "w": "on",
+      "start": 173.606,
+      "end": 173.676
+    },
+    {
+      "w": "time.",
+      "start": 173.722,
+      "end": 174.082
+    },
+    {
+      "w": "You",
+      "start": 174.372,
+      "end": 174.488
+    },
+    {
+      "w": "never",
+      "start": 174.547,
+      "end": 174.721
+    },
+    {
+      "w": "notice",
+      "start": 174.767,
+      "end": 175.011
+    },
+    {
+      "w": "a",
+      "start": 175.046,
+      "end": 175.069
+    },
+    {
+      "w": "thing.",
+      "start": 175.115,
+      "end": 175.475
+    },
+    {
+      "w": "And",
+      "start": 176.114,
+      "end": 176.242
+    },
+    {
+      "w": "that's",
+      "start": 176.3,
+      "end": 176.474
+    },
+    {
+      "w": "why",
+      "start": 176.509,
+      "end": 176.636
+    },
+    {
+      "w": "iOS",
+      "start": 176.694,
+      "end": 177.008
+    },
+    {
+      "w": "feels",
+      "start": 177.054,
+      "end": 177.275
+    },
+    {
+      "w": "so",
+      "start": 177.298,
+      "end": 177.403
+    },
+    {
+      "w": "smooth.",
+      "start": 177.461,
+      "end": 178.099
+    }
+  ]
+}

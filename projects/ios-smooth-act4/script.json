@@ -1,0 +1,999 @@
+{
+ "id": "ios-smooth-act4",
+ "title": "Why iOS feels so smooth - Act 4: Why nobody copies it",
+ "style": "explainer",
+ "handle": null,
+ "output": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 60
+ },
+ "voice": {
+  "name": "Liam",
+  "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "stability": 0.4,
+  "similarity": 0.8,
+  "style": 0.35,
+  "speed": 1.1
+ },
+ "music": {
+  "style": "tech_film",
+  "key": "E",
+  "bpm": 93,
+  "note": "Act 1's score language (E Dorian, ~93 BPM, felt piano / muted guitar / marimba / upright bass); blocks from the scene sections"
+ },
+ "facts_checked_2026_12_02": {
+  "rival_parts": "Samsung AU Galaxy S26 Ultra compare page (samsung.com/au/smartphones/galaxy-s26-ultra/compare/): 'Snapdragon 8 Elite Gen 5 processor for Galaxy', 'up to 120 Hz Adaptive Refresh Rate'. Confirmed by the maker.",
+  "android_model": "source.android.com/docs/setup/about: 'AOSP is led by Google'; source open to anyone; 'device builders port Android to a device'; SoC creators listed among AOSP developers. Chips: Qualcomm (Samsung page), MediaTek Dimensity 9500 (GSMArena, Android Authority, Sep 2025), Samsung Exynos 2600 (GSMArena, Android Authority, Dec 2025), Google Tensor G5 in Pixel 10 Pro (blog.google, 20 Aug 2025).",
+  "ios27_devices": "apple.com/ios: 'iOS 27 is compatible with these devices' - 33 entries from iPhone Duo / iPhone 18 Pro Max back to iPhone 11 and 'iPhone SE (2nd generation and later)' = 34 models, all with Apple A-series chips -> voiced 'more than 30'.",
+  "tools": "Swift: developer.apple.com/swift ('for all Apple platforms'; LLVM -> optimized machine code). Metal: developer docs ('direct access to a device's GPU'); Apple Newsroom 2 Jun 2014 ('maximizes performance on the A7 chip'). Core ML: developer docs ('leveraging the CPU, GPU, and Neural Engine').",
+  "core_animation": "developer.apple.com/documentation/quartzcore: you configure 'the start and end points, and Core Animation does the rest'; 'handing over most of the work to dedicated graphics hardware'. UIView.layer: 'The view's Core Animation layer to use for rendering. This property is never nil.' Render server = Act 1 callback.",
+  "apple_silicon": "Apple Newsroom 22 Jun 2020: 'a common architecture across all Apple products'; chips 'custom designed for iPhone, iPad'; developers can make iOS and iPadOS apps available on the Mac 'without any modifications'.",
+  "head_start": "A4 (2010, Act 1) -> 2026 = 16 years -> 'over 15 years'. Swift + Metal announced 2 Jun 2014 (Apple Newsroom) -> 12 years. A17 Pro 'the industry's first 3-nanometer chip' (Apple Newsroom 12 Sep 2023). 2 nm: DigiTimes via MacRumors 28 Aug 2025 ('almost half' of TSMC's initial capacity) and Commercial Times via TrendForce 28 Oct 2025 ('most') - press only, figures differ -> voiced 'reportedly a large share', no percentage.",
+  "left_out": "Patent counts (no reliable count found); any 'first on 2 nm' claim (Samsung announced Exynos 2600 as the first 2 nm smartphone chip, Dec 2025); Core ML year (2017, press only); any benchmark or smoothness comparison."
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "section": "turn",
+   "bg": "dark",
+   "text": "It's not the parts. Other phones have fast chips and fast screens too. Samsung's Galaxy S26 Ultra runs a Snapdragon 8 Elite Gen 5. Its screen refreshes up to 120 times a second, like this one. Same ingredients. So the secret isn't what's inside. It's who makes it.",
+   "keywords": {
+    "parts.": "select",
+    "Snapdragon": "select",
+    "120": "select",
+    "ingredients.": "select",
+    "who": "select"
+   },
+   "visual": "World 'Why nobody copies it'. Frame 0 is Act 3's last frame: the real iPhone 18 Pro (PhoneShot, burgundy, three-quarter front, feed scrolling) at left-centre and the second real PhoneShot beside it, screen off, dark glass. 'It's not the parts': the real iPhone turns to x-ray (internals kit, board and A20 Pro visible) and three part tiles lift out of it in a row above the phones, one per beat - 'chip', 'screen', 'memory' (flat glass label plates, no lines). 'Other phones have fast chips and fast screens too': the dark phone steps back and fades; on the right half a clean spec card builds in its place (no phone drawn - there is no Samsung model): small Samsung logo (Simple Icons) at its top, title 'Galaxy S26 Ultra'. 'Snapdragon 8 Elite Gen 5': first row fills - small Qualcomm logo + 'Snapdragon 8 Elite Gen 5 for Galaxy'. 'up to 120 times a second': second row - readout rolls 0 -> '120 Hz' with label 'adaptive refresh'; at the same moment a matching '120 Hz' plate appears under the iPhone (its ProMotion figure from Act 1), the two plates level with each other. 'Same ingredients': the iPhone's three part tiles slide right and lock next to the card's rows; a tick fills inside each pair's plate (no stamp). Small source line bottom-right: 'Samsung spec page, Dec 2026'. 'the secret isn't what's inside': the part tiles and the card dim to 30 %. 'It's who makes it': one eased push back onto the iPhone alone, the x-ray fading out, the card sliding off right - the seam into S02. Key content inside x 4-96 %, y 5-77 %.",
+   "hits": [
+    {
+     "frame": 13,
+     "sfx": "card_set",
+     "pan": 0.45,
+     "db": -2,
+     "take": 1,
+     "note": "the 'iPhone 18 Pro' spec card sets down beside the phone as it eases left"
+    },
+    {
+     "frame": 49,
+     "sfx": "card_set",
+     "pan": 0.7,
+     "db": -3,
+     "rate": 0.95,
+     "take": 2,
+     "note": "the Galaxy S26 Ultra spec card sets down beside it (no phone drawn)"
+    },
+    {
+     "frame": 328,
+     "sfx": "ratchet",
+     "pan": 0.7,
+     "db": -2,
+     "run": {
+      "n": 8,
+      "dur": 0.75,
+      "ease": "out",
+      "db_end": -3,
+      "rate_end": -0.06
+     },
+     "note": "the Galaxy readout rolls up to 120 Hz"
+    },
+    {
+     "frame": 352,
+     "sfx": "lock",
+     "pan": 0.7,
+     "db": -3,
+     "take": 1,
+     "note": "'120 Hz' settles, level with the iPhone's ProMotion row"
+    },
+    {
+     "frame": 431,
+     "sfx": "lock",
+     "pan": 0.3,
+     "db": -4,
+     "rate": 1.2,
+     "take": 2,
+     "note": "'same': the chip pair locks, a tick fills between the rows"
+    },
+    {
+     "frame": 439,
+     "sfx": "lock",
+     "pan": 0.3,
+     "db": -5,
+     "rate": 1.3,
+     "take": 3,
+     "note": "'ingredients': the screen pair locks with its tick"
+    },
+    {
+     "frame": 540,
+     "sfx": "slide",
+     "pan": 0.6,
+     "db": -4,
+     "rate": 0.85,
+     "take": 1,
+     "note": "'who makes it': the cards slide off right, one eased push back onto the iPhone"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "section": "promise",
+   "bg": "dark",
+   "text": "Picture an iPhone as a stack of layers. At the bottom, the chip. On top of it, iOS. Then the frameworks and tools developers build with. Then the apps you use. On an iPhone, Apple designs the chip, the system and the tools. One company, the whole stack.",
+   "keywords": {
+    "stack": "select",
+    "chip.": "select",
+    "iOS.": "select",
+    "apps": "select",
+    "whole": "select"
+   },
+   "visual": "NEW 3D glass layer stack kit, introduced here and carried to the end of the act (one world, one object). 'Picture an iPhone as a stack of layers': the iPhone from S01 rotates to lie flat and dissolves into four empty glass slabs stacked with even gaps, seen three-quarter from above, camera centred. Each layer then lights and takes its label as it is named, bottom to top, one per phrase: 'the chip' - bottom slab fills with the 2D silicon kit's DieFloorplan texture (CPU blue, GPU green, Neural Engine amber, cache violet - Act 3's colours), label 'chip'. 'iOS' - second slab lights a cool white, label 'iOS'. 'frameworks and tools developers build with' - third slab lights, label 'frameworks + tools'; three small chips sit on it in a row ('Swift' with its Simple Icons logo, 'Metal' and 'Core ML' as text cards). 'the apps you use' - top slab shows a 3 x 2 grid of plain rounded app tiles (no third-party logos), label 'apps'. Labels sit in one clean column at the right (x ~78-94 %), never overlapping. 'Apple designs the chip, the system and the tools': a small Apple logo (Simple Icons) lands on the chip slab, then on iOS, then on frameworks - three beats, one per noun. 'One company, the whole stack': the four slabs close their gaps in one eased move and line up perfectly edge to edge; one bracket plate along the left edge reads 'one company'. Camera: one slow eased rise up the stack, bottom to top. Key content inside x 4-96 %, y 5-77 %.",
+   "hits": [
+    {
+     "frame": 39,
+     "sfx": "air_short",
+     "pan": 0.0,
+     "at": "peak",
+     "db": -5,
+     "rate": 0.85,
+     "take": 1,
+     "note": "the iPhone tips back flat and dissolves into four empty glass slabs"
+    },
+    {
+     "frame": 125,
+     "sfx": "switch",
+     "pan": 0.1,
+     "db": -3,
+     "rate": 0.9,
+     "note": "'the chip': the bottom slab lights with the die floorplan"
+    },
+    {
+     "frame": 184,
+     "sfx": "switch",
+     "pan": 0.1,
+     "db": -4,
+     "rate": 1.0,
+     "note": "'iOS': the second slab lights cool white"
+    },
+    {
+     "frame": 236,
+     "sfx": "switch",
+     "pan": 0.1,
+     "db": -4,
+     "rate": 1.1,
+     "note": "'frameworks and tools': the third slab lights, Swift / Metal / Core ML chips beside it"
+    },
+    {
+     "frame": 332,
+     "sfx": "switch",
+     "pan": 0.1,
+     "db": -5,
+     "rate": 1.2,
+     "note": "'the apps you use': the top slab lights"
+    },
+    {
+     "frame": 436,
+     "sfx": "set",
+     "pan": -0.1,
+     "db": -6,
+     "rate": 1.25,
+     "run": {
+      "n": 3,
+      "dur": 1.53,
+      "ease": "lin",
+      "db_end": -1,
+      "rate_end": 0.08
+     },
+     "note": "Apple marks land on the chip, iOS and frameworks slabs, one per noun"
+    },
+    {
+     "frame": 541,
+     "sfx": "slab_set",
+     "pan": 0.0,
+     "db": 0,
+     "take": 1,
+     "note": "'the whole stack': the four slabs close their gaps and sit edge to edge"
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "section": "basics",
+   "bg": "dark",
+   "text": "Android works another way. Google leads the system and shares its code openly. Many companies build the phones. Their chips come from Qualcomm, MediaTek, Samsung's own Exynos line, or Google's Tensor. Each phone maker adapts Android to its hardware. It's a different model, built for choice.",
+   "keywords": {
+    "Android": "select",
+    "Google": "select",
+    "Qualcomm,": "select",
+    "MediaTek,": "select",
+    "adapts": "select",
+    "choice.": "select"
+   },
+   "visual": "Same glass stack kit; the Apple stack slides left and shrinks to about 35 % (x 6-38 %), and a second stack builds on the right (x 46-94 %). 'Android works another way': the right stack's system slab lights a neutral green-grey with the Android logo (Simple Icons) and label 'Android'. 'Google leads the system and shares its code openly': a Google logo plate sits beside it with the text 'led by Google - open source (AOSP)'. 'Many companies build the phones': the apps and frameworks slabs appear above, then the chip layer below splits into four side-by-side chip slabs, landing one per name: Qualcomm (logo, 'Snapdragon'), MediaTek (logo, 'Dimensity'), Samsung (logo, 'Exynos'), Google (logo, 'Tensor'). Neutral grey slabs, no colour judgement. 'Each phone maker adapts Android to its hardware': the Android slab copies itself onto each of the four chip slabs in turn (four short steps, left to right), each copy taking a slightly different tint and outline - a tailored version per maker; label 'each maker ports Android'. 'a different model, built for choice': both stacks level at the same height and size, side by side, with plain captions 'one maker' (left) and 'many makers' (right). No better/worse marks, no ticks or crosses. Key content inside x 4-96 %, y 5-77 %.",
+   "hits": [
+    {
+     "frame": 38,
+     "sfx": "slab_set",
+     "pan": 0.5,
+     "db": -3,
+     "rate": 1.05,
+     "take": 2,
+     "note": "the Android system slab settles on the right"
+    },
+    {
+     "frame": 172,
+     "sfx": "slab_set",
+     "pan": 0.5,
+     "db": -4,
+     "rate": 1.1,
+     "take": 3,
+     "run": {
+      "n": 2,
+      "dur": 0.8,
+      "ease": "lin",
+      "db_end": -1,
+      "rate_end": 0.04
+     },
+     "note": "'many companies build the phones': the frameworks and apps slabs drop in above"
+    },
+    {
+     "frame": 254,
+     "sfx": "slab_set",
+     "pan": 0.3,
+     "db": -5,
+     "rate": 1.3,
+     "take": 1,
+     "note": "Qualcomm's chip slab lands"
+    },
+    {
+     "frame": 279,
+     "sfx": "slab_set",
+     "pan": 0.45,
+     "db": -5,
+     "rate": 1.25,
+     "take": 2,
+     "note": "MediaTek's lands beside it"
+    },
+    {
+     "frame": 325,
+     "sfx": "slab_set",
+     "pan": 0.6,
+     "db": -5,
+     "rate": 1.3,
+     "take": 3,
+     "note": "Samsung's Exynos lands"
+    },
+    {
+     "frame": 384,
+     "sfx": "slab_set",
+     "pan": 0.75,
+     "db": -5,
+     "rate": 1.25,
+     "take": 1,
+     "note": "Google's Tensor lands"
+    },
+    {
+     "frame": 443,
+     "sfx": "lock",
+     "pan": 0.5,
+     "db": -7,
+     "rate": 1.25,
+     "run": {
+      "n": 4,
+      "dur": 0.9,
+      "ease": "lin",
+      "db_end": -1,
+      "rate_end": 0.08
+     },
+     "note": "'adapts Android': each maker slab seats under the system in turn, a slight fit gap each"
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "section": "mechanism",
+   "bg": "dark",
+   "text": "That choice means Android has to fit many different chips. Even Google, which designs Tensor for its Pixel phones, builds Android for everyone's. iOS has a smaller job. iOS 27 runs on more than 30 iPhone models. Every one has an Apple chip inside. So each release is tuned for chips Apple designed itself.",
+   "keywords": {
+    "many": "select",
+    "Pixel": "select",
+    "27": "select",
+    "30": "select",
+    "tuned": "select"
+   },
+   "visual": "Glass stack kit, still split. 'Android has to fit many different chips': on the right stack the Android slab stretches to span all four chip slabs; small fit gaps open where the slab edges don't quite match each chip (the kit's slight misalign), shown as dark slivers, no red. 'Even Google, which designs Tensor for its Pixel phones': the Google/Tensor chip slab lifts slightly and a small text plate reads 'Pixel - Tensor G5 (Google)'; 'builds Android for everyone's': it settles back into the row of four - same slab, same gaps as the others. 'iOS has a smaller job': one eased move brings the Apple stack back to centre-left at full size; the Android stack dims and slides off right. 'iOS 27 runs on more than 30 iPhone models': above the stack a compact grid of small flat name chips (text only, no phone drawings) fills quickly from iPhone 18 Pro back to iPhone 11 and iPhone SE; a counter rolls to '30+ models'; source line 'iOS 27 compatible iPhones - apple.com/ios'. 'Every one has an Apple chip inside': each name chip gets a tiny Apple logo dot in one sweep. 'tuned for chips Apple designed itself': the iOS slab lowers onto the chip slab and fits it with zero gap - the edges sit flush and the seam disappears; label 'tuned for Apple chips'. Key content inside x 4-96 %, y 5-77 %.",
+   "hits": [
+    {
+     "frame": 84,
+     "sfx": "knock_dull",
+     "pan": 0.5,
+     "db": -5,
+     "take": 1,
+     "note": "'many different chips': the four maker plates sit unevenly, dark fit slivers open"
+    },
+    {
+     "frame": 150,
+     "sfx": "card_set",
+     "pan": 0.65,
+     "db": -3,
+     "take": 3,
+     "note": "Tensor's slab lifts; the real Tensor G5 photo arrives as a framed print"
+    },
+    {
+     "frame": 233,
+     "sfx": "slab_set",
+     "pan": 0.75,
+     "db": -4,
+     "rate": 1.2,
+     "take": 2,
+     "note": "'builds Android for everyone's': it settles back into the row of four"
+    },
+    {
+     "frame": 272,
+     "sfx": "slide",
+     "pan": 0.6,
+     "db": -4,
+     "rate": 0.85,
+     "take": 2,
+     "note": "'iOS has a smaller job': the Android stack slides off right as the camera comes onto the Apple stack"
+    },
+    {
+     "frame": 363,
+     "sfx": "node_ticks",
+     "pan": 0.45,
+     "db": -3,
+     "take": 1,
+     "note": "34 identical iPhone chips fill the grid one after another"
+    },
+    {
+     "frame": 394,
+     "sfx": "lock",
+     "pan": 0.2,
+     "db": -3,
+     "take": 2,
+     "note": "the counter settles on '30+ iPhone models'"
+    },
+    {
+     "frame": 447,
+     "sfx": "node_ticks",
+     "pan": 0.45,
+     "db": -6,
+     "rate": 1.1,
+     "take": 2,
+     "note": "'every one has an Apple chip inside': a tiny Apple mark sweeps across every chip"
+    },
+    {
+     "frame": 585,
+     "sfx": "slab_set",
+     "pan": -0.3,
+     "db": 1,
+     "rate": 0.9,
+     "take": 3,
+     "note": "'designed itself': the iOS slab lowers onto the chip slab and sits flush, the seam gone"
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "section": "mechanism",
+   "bg": "dark",
+   "text": "The tools speak the same chip. Swift, Apple's programming language, turns code into fast machine code for it. Metal gives apps direct access to the GPU. It was built for Apple's own A7. Core ML runs AI models across the CPU, the GPU and the Neural Engine.",
+   "keywords": {
+    "Swift,": "select",
+    "Metal": "select",
+    "GPU.": "select",
+    "A7.": "select",
+    "Neural": "select"
+   },
+   "visual": "Camera rises to the frameworks slab of the Apple stack; the chip slab below shows the DieFloorplan (CPU blue, GPU green, Neural Engine amber, cache violet). One signal at a time, carried as blocks lighting in turn down through the glass - never a line. 'Swift, Apple's programming language': the Swift chip (Simple Icons logo) lights on the frameworks slab; 'turns code into fast machine code': a small code card with three short neutral lines (tag 'illustration') compresses into one dense block that drops through the iOS slab and lands on the CPU district, which lights blue. 'Metal gives apps direct access to the GPU': the 'Metal' text card lights; the iOS slab opens a square window directly under it and the GPU district lights green through it - the direct route; label 'direct GPU access'. 'built for Apple's own A7': a small plate 'Metal, 2014 - made for the A7 (Apple)' fades in at the side. 'Core ML runs AI models': the 'Core ML' text card lights and a small model block splits into three that land on the CPU (blue), GPU (green) and Neural Engine (amber) districts one by one, in the order spoken; label 'Core ML: CPU + GPU + Neural Engine (Apple)'. Labels in one column at the right, never overlapping. Key content inside x 4-96 %, y 5-77 %.",
+   "hits": [
+    {
+     "frame": 189,
+     "sfx": "node_ticks",
+     "pan": 0.0,
+     "db": -4,
+     "rate": 1.05,
+     "take": 2,
+     "note": "Swift's code card squeezed into one block: it drops through the glass as blocks lighting in turn"
+    },
+    {
+     "frame": 225,
+     "sfx": "switch",
+     "pan": -0.05,
+     "db": -3,
+     "rate": 0.95,
+     "note": "it lands on the CPU district, which lights blue"
+    },
+    {
+     "frame": 260,
+     "sfx": "glass_lift",
+     "pan": -0.25,
+     "db": -4,
+     "rate": 1.1,
+     "take": 1,
+     "note": "'direct access': the iOS slab opens a square window under the Metal card"
+    },
+    {
+     "frame": 298,
+     "sfx": "switch",
+     "pan": -0.15,
+     "db": -3,
+     "rate": 0.85,
+     "note": "straight through to the GPU district, which lights green"
+    },
+    {
+     "frame": 340,
+     "sfx": "card_set",
+     "pan": -0.7,
+     "db": -3,
+     "take": 1,
+     "note": "'built for Apple's own A7': the A7 photo arrives as a framed print (left)"
+    },
+    {
+     "frame": 470.5,
+     "sfx": "switch",
+     "pan": 0.1,
+     "db": -4,
+     "rate": 1.0,
+     "run": {
+      "n": 3,
+      "dur": 1.82,
+      "ease": "lin",
+      "db_end": -1,
+      "rate_end": 0.12
+     },
+     "note": "Core ML's model block lands on the CPU, the GPU, the Neural Engine, in the order spoken"
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "section": "mechanism",
+   "bg": "dark",
+   "text": "And apps get much of the smoothness for free. In a standard iPhone app, every view has its own Core Animation layer. The app only sets where a motion starts and ends. Core Animation does the rest, on dedicated graphics hardware. Remember the render server? That's where it runs.",
+   "keywords": {
+    "free.": "select",
+    "layer.": "select",
+    "ends.": "select",
+    "hardware.": "select",
+    "render": "select"
+   },
+   "visual": "Camera rises to the apps slab, then a clean cut to the real iPhone 18 Pro (PhoneShot), screen front-on and large, showing a simple app screen (a list of plain cards, no third-party content). 'apps get much of the smoothness for free': the screen content tilts back in 3D into its layers - each card becomes a thin glass sheet floating above the screen (exploded view, about 8 sheets), tag 'illustration'. 'every view has its own Core Animation layer': the sheets light one by one, top to bottom; one label 'Core Animation layer' on the first only. 'sets where a motion starts and ends': one card sheet shows two ghost positions marked by small plates 'start' and 'end'. 'Core Animation does the rest': the sheet moves from start to end smoothly while a row of small frame blocks under it lights tick by tick (the in-between frames, filled by the system). 'dedicated graphics hardware': a tile of the GPU district (green) lights at the bottom of the frame. 'Remember the render server?': Act 1's render-server box returns (same look as Act 1), small, between the app box and the GPU tile; label 'render server - outside the app'. 'That's where it runs': the frame blocks now light inside the render-server box while the app box beside it shows a busy indicator - the motion keeps going. Key content inside x 4-96 %, y 5-77 %.",
+   "hits": [
+    {
+     "frame": 100,
+     "sfx": "glass_lift",
+     "pan": -0.2,
+     "db": -4,
+     "take": 2,
+     "note": "the phone turns three-quarter and the screen comes apart into thin glass sheets"
+    },
+    {
+     "frame": 137,
+     "sfx": "switch",
+     "pan": -0.2,
+     "db": -6,
+     "rate": 1.2,
+     "run": {
+      "n": 7,
+      "dur": 1.4,
+      "ease": "lin",
+      "db_end": -2,
+      "rate_end": 0.1
+     },
+     "note": "'every view has its own layer': the sheets light one by one, top to bottom"
+    },
+    {
+     "frame": 323,
+     "sfx": "node_ticks",
+     "pan": 0.1,
+     "db": -3,
+     "rate": 0.85,
+     "take": 1,
+     "note": "'Core Animation does the rest': the sheet glides start to end, the frame blocks fill tick by tick"
+    },
+    {
+     "frame": 407,
+     "sfx": "switch",
+     "pan": 0.15,
+     "db": -2,
+     "rate": 0.9,
+     "note": "'dedicated graphics hardware': the GPU tile lights"
+    },
+    {
+     "frame": 460,
+     "sfx": "set",
+     "pan": 0.15,
+     "db": -4,
+     "rate": 1.05,
+     "take": 2,
+     "note": "'remember the render server?': Act 1's server box returns between app and GPU"
+    },
+    {
+     "frame": 499,
+     "sfx": "clock_tick",
+     "pan": 0.15,
+     "db": -1,
+     "note": "'that's where it runs': the frames tick on inside the server while the app is busy"
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "section": "basics",
+   "bg": "dark",
+   "text": "The same chips go further. iPhone, iPad and Mac all run on Apple silicon, one family of chips. Apple calls it a common architecture across its products. One set of tools builds for all of them. iPhone and iPad apps can even run on a Mac, without changes.",
+   "keywords": {
+    "iPad": "select",
+    "Mac": "select",
+    "silicon,": "select",
+    "common": "select",
+    "changes.": "select"
+   },
+   "visual": "Clean cut to a wide shot, three subjects in a row on one floor: left the real iPhone 18 Pro (PhoneShot), centre an iPad as a flat code-drawn tablet silhouette with a clear 'illustration' tag (no iPad model exists - Ved to confirm; fallback: a text card 'iPad'), right the code-built MacBook (MacShot), lid open. 'iPhone, iPad and Mac': each device lights as it is named, one per word. 'all run on Apple silicon, one family of chips': a glass chip slab (the stack kit's chip layer, DieFloorplan colours) slides under each device in turn; the three slabs share the same block layout at different sizes; label 'Apple silicon'. 'a common architecture across its products': one long glass plate slides in under all three, label 'common architecture' with source line 'Apple Newsroom, 22 Jun 2020'. 'One set of tools builds for all of them': the frameworks slab (Swift chip, Metal and Core ML cards) rises behind the row and a small copy of it lands on each device, three beats. 'iPhone and iPad apps can even run on a Mac': an app tile lifts off the iPhone screen and slides across into the MacBook's screen, where it opens as a window; 'without changes': the tile keeps exactly the same look; a small plate 'same app, no changes'. Camera: one eased pan left to right. Key content inside x 4-96 %, y 5-77 %.",
+   "hits": [
+    {
+     "frame": 136,
+     "sfx": "slab_set",
+     "pan": -0.55,
+     "db": -4,
+     "rate": 1.2,
+     "take": 1,
+     "note": "'Apple silicon': a glass chip slab settles under the iPhone"
+    },
+    {
+     "frame": 151,
+     "sfx": "slab_set",
+     "pan": 0.0,
+     "db": -4,
+     "rate": 1.05,
+     "take": 2,
+     "note": "a larger one under the iPad"
+    },
+    {
+     "frame": 166,
+     "sfx": "slab_set",
+     "pan": 0.55,
+     "db": -3,
+     "rate": 0.92,
+     "take": 3,
+     "note": "the largest under the Mac: same block layout, three sizes"
+    },
+    {
+     "frame": 236,
+     "sfx": "slide",
+     "pan": -0.3,
+     "db": -3,
+     "rate": 0.85,
+     "take": 3,
+     "note": "'common architecture': one long glass plate slides in under all three"
+    },
+    {
+     "frame": 430,
+     "sfx": "glass_lift",
+     "pan": -0.5,
+     "db": -4,
+     "rate": 1.1,
+     "take": 2,
+     "note": "an app card lifts off the iPhone screen"
+    },
+    {
+     "frame": 467,
+     "sfx": "card_set",
+     "pan": 0.5,
+     "db": -3,
+     "take": 2,
+     "note": "it crosses and opens as a window on the Mac, the same look"
+    },
+    {
+     "frame": 500,
+     "sfx": "lock",
+     "pan": 0.3,
+     "db": -3,
+     "rate": 1.1,
+     "take": 1,
+     "note": "'without changes': the tick fills on 'same app, no changes'"
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "section": "history",
+   "bg": "dark",
+   "text": "And Apple has a head start. It has designed its own phone chips for over 15 years. Swift and Metal arrived 12 years ago. And it gets in early at the factory. Apple called the A17 Pro the industry's first 3 nanometer chip. For 2 nanometers, it reportedly booked a large share of TSMC's first output.",
+   "keywords": {
+    "head": "select",
+    "15": "select",
+    "12": "select",
+    "A17": "select",
+    "reportedly": "select"
+   },
+   "visual": "A horizontal timeline track of glass plates (solid blocks, not a line) across y ~40 %, the camera tracking along it in one eased move per phrase. 'a head start': the track slides in from the left with a plate 'head start'. 'designed its own phone chips for over 15 years': a chain of small chip slabs lights in turn along the track (plain A-series chip silhouettes, no dates repeated from Act 1), counter rolls to '15+ years'. 'Swift and Metal arrived 12 years ago': two plates drop onto the track at one point - Swift (logo) and Metal (text card); readout '12 years'. 'books early at the factory': cut to a plain text card 'TSMC' (plain text, no logo) with Act 3's 3D wafer turning slowly behind it. 'the A17 Pro the industry's first 3 nanometer chip': a plate 'A17 Pro - industry's first 3 nm chip (Apple, Sep 2023)'. 'For 2 nanometers': a second plate '2 nm - A20 family'. 'reportedly booked a large share of TSMC's first output': a capacity bar fills a large part in Apple's colour with the rest neutral (no percentage on screen), tag 'reportedly - DigiTimes, Commercial Times (2025)'. Plates in one row, never overlapping. Key content inside x 4-96 %, y 5-77 %.",
+   "hits": [
+    {
+     "frame": 80,
+     "sfx": "node_ticks",
+     "pan": -0.1,
+     "db": -3,
+     "take": 1,
+     "note": "'its own phone chips': a chip silhouette lights in each plate along the track"
+    },
+    {
+     "frame": 116,
+     "sfx": "ratchet",
+     "pan": 0.0,
+     "db": -1,
+     "run": {
+      "n": 8,
+      "dur": 0.67,
+      "ease": "out",
+      "db_end": -3,
+      "rate_end": -0.06
+     },
+     "note": "the counter rolls to 15"
+    },
+    {
+     "frame": 137,
+     "sfx": "lock",
+     "pan": 0.0,
+     "db": -3,
+     "take": 2,
+     "note": "'15+ years' settles"
+    },
+    {
+     "frame": 181,
+     "sfx": "set",
+     "pan": 0.1,
+     "db": -4,
+     "rate": 1.15,
+     "run": {
+      "n": 2,
+      "dur": 0.57,
+      "ease": "lin",
+      "db_end": -1,
+      "rate_end": 0.06
+     },
+     "note": "the Swift plate, then the Metal plate, drop onto the track at one point"
+    },
+    {
+     "frame": 231,
+     "sfx": "lock",
+     "pan": 0.15,
+     "db": -4,
+     "rate": 1.1,
+     "take": 3,
+     "note": "'12 years ago' settles under the bracket"
+    },
+    {
+     "frame": 430,
+     "sfx": "lock",
+     "pan": 0.2,
+     "db": -3,
+     "rate": 0.95,
+     "take": 1,
+     "note": "'3 nm' settles on the A17 Pro card: the industry's first 3 nm chip"
+    },
+    {
+     "frame": 483,
+     "sfx": "card_set",
+     "pan": 0.2,
+     "db": -3,
+     "rate": 0.95,
+     "take": 3,
+     "note": "'for 2 nanometers': the '2 nm - A20 family' plate sets down"
+    },
+    {
+     "frame": 542,
+     "sfx": "slide",
+     "pan": 0.1,
+     "db": -4,
+     "rate": 0.8,
+     "take": 4,
+     "note": "'booked a large share': the capacity bar fills a large part in Apple's colour"
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "section": "mechanism",
+   "bg": "dark",
+   "text": "So why can't anyone copy it? Copying one part isn't enough. You'd need the chip, the system and the tools, made by one company, for each other, for years. That's what gets the next frame done inside 8.3 milliseconds.",
+   "keywords": {
+    "isn't": "select",
+    "chip,": "select",
+    "tools,": "select",
+    "years.": "select",
+    "8.3": "select"
+   },
+   "visual": "Back to the glass layer stack, centred, full size. 'why can't anyone copy it?': the dark second iPhone (PhoneShot, screen off) from Act 3 slides in beside the stack. 'Copying one part isn't enough': a single chip slab drops into a stack beside the dark phone - the slabs above it stay empty glass and it sits with a visible fit gap (kit misalign). 'the chip, the system and the tools': on the real stack the chip, iOS and frameworks slabs light in turn, one per noun, Act 3's colours on the chip. 'made by one company, for each other': the slabs close their gaps flush; the Apple logo plate sits on the left bracket. 'for years': a short pile of year plates builds behind the stack (solid blocks). 'the next frame done inside 8.3 milliseconds': Act 1's 8.3 ms timer bar appears above the stack (y ~8-14 %) and drains while one frame passes up through the slabs as each layer lights in turn (chip -> iOS -> frameworks -> app); the bar stops with time to spare, a tick inside its readout plate. The dark phone and its half-empty stack fade out. Key content inside x 4-96 %, y 5-77 %.",
+   "hits": [
+    {
+     "frame": 12,
+     "sfx": "slide",
+     "pan": -0.6,
+     "db": -3,
+     "rate": 0.8,
+     "take": 2,
+     "note": "'why can't anyone copy it?': the dark second iPhone slides in beside the stack"
+    },
+    {
+     "frame": 104,
+     "sfx": "knock_dull",
+     "pan": -0.35,
+     "db": -3,
+     "take": 2,
+     "note": "'copying one part': a lone chip slab slides into the empty stack and sits with a fit gap"
+    },
+    {
+     "frame": 150,
+     "sfx": "switch",
+     "pan": 0.3,
+     "db": -4,
+     "rate": 0.95,
+     "run": {
+      "n": 3,
+      "dur": 1.5,
+      "ease": "lin",
+      "db_end": -1,
+      "rate_end": 0.12
+     },
+     "note": "the chip, iOS and frameworks slabs light in turn, one per noun"
+    },
+    {
+     "frame": 252,
+     "sfx": "slab_set",
+     "pan": 0.3,
+     "db": 0,
+     "rate": 0.95,
+     "take": 1,
+     "note": "'for each other': the slabs close their gaps flush"
+    },
+    {
+     "frame": 374,
+     "sfx": "clock_tick",
+     "pan": 0.0,
+     "db": 1,
+     "note": "ON TIME: the 8.3 ms bar stops with time to spare, the tick in its readout"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "section": "handoff",
+   "bg": "dark",
+   "text": "Back to the scroll. Your thumb moves. Chip, system and app work as one. 120 frames a second, every single one on time. You never notice a thing. And that's why iOS feels so smooth.",
+   "keywords": {
+    "scroll.": "select",
+    "thumb": "select",
+    "120": "select",
+    "time.": "select",
+    "smooth.": "select"
+   },
+   "visual": "The glass stack folds back into the real iPhone 18 Pro (PhoneShot, burgundy) in one eased move - the slabs slide into the phone and its screen lights. 'Back to the scroll': the phone turns to the same front framing as Act 1's opening, the same feed scrolling. 'Your thumb moves': no hand drawn - a small touch-point ring ticks once at the screen's lower third and the feed flicks. 'Chip, system and app work as one': three thin glass plates 'chip', 'iOS', 'app' light once in turn at the phone's side, then merge into one plate. '120 frames a second': a frame counter at top right rolls quickly up to '120 / s'. 'every single one on time': a row of small frame blocks under the counter fills left to right, each block on its tick, none late. 'You never notice a thing': the counter, plates and blocks fade away, leaving only the phone scrolling, the camera in one slow eased push. 'And that's why iOS feels so smooth': the scroll settles; clean cut to the film title card 'Why iOS feels so smooth' (same title style as the act cards), no channel name, no handle. Hold 2 s. Key content inside x 4-96 %, y 5-77 %.",
+   "hits": [
+    {
+     "frame": 28,
+     "sfx": "seat",
+     "pan": 0.0,
+     "db": -5,
+     "rate": 1.1,
+     "take": 2,
+     "note": "the glass stack folds back into the iPhone; its screen lights"
+    },
+    {
+     "frame": 68,
+     "sfx": "glass_swipe",
+     "pan": 0.0,
+     "db": -1,
+     "take": 1,
+     "note": "'your thumb moves': the touch ring ticks, the feed flicks (Act 1's scroll)"
+    },
+    {
+     "frame": 147,
+     "sfx": "lock",
+     "pan": 0.35,
+     "db": -3,
+     "take": 1,
+     "note": "'work as one': chip, iOS and app plates merge into one plate"
+    },
+    {
+     "frame": 236,
+     "sfx": "clock_tick",
+     "pan": 0.8,
+     "db": 0,
+     "note": "'every single one on time': the frame row fills, the tick"
+    },
+    {
+     "frame": 318,
+     "sfx": "pulse",
+     "pan": -0.3,
+     "db": -3,
+     "note": "the title lands: 'Why iOS feels so smooth.' - one felt pulse under the score's last bars"
+    }
+   ]
+  }
+ ],
+ "gl": "angle",
+ "sound": {
+  "palette": "sfx_palette.json",
+  "auto_transitions": false,
+  "hit_sub": false,
+  "jitter_db": 0.8,
+  "jitter_rate": 0.04,
+  "mix": {
+   "music_db": -15.5,
+   "duck_voice_db": 6.5,
+   "duck_fx_db": 2.0,
+   "duck_window_s": 0.3,
+   "duck_smooth_s": 0.35,
+   "music_width": 1.7,
+   "music_eq": "equalizer=f=2600:t=q:w=1.0:g=-3,highshelf=f=9000:g=1.5",
+   "fx_room": 0.22,
+   "fx_eq": "highshelf=f=7000:g=-2",
+   "master_af": "highpass=f=28,equalizer=f=2200:t=q:w=1.2:g=-1.5",
+   "lufs": -14.0,
+   "tp_db": -1.0,
+   "stems": true,
+   "fade_out_s": 0.8
+  }
+ },
+ "sound_silent_beats": [
+  {
+   "t": 0.0,
+   "note": "Act 3's last frame carries on (a hard cut at the act change): the score's open note, no air"
+  },
+  {
+   "t": 0.27,
+   "note": "the dark second iPhone steps back and fades"
+  },
+  {
+   "t": 4.87,
+   "note": "the Samsung logo and 'Galaxy S26 Ultra' title build word by word"
+  },
+  {
+   "t": 7.7,
+   "note": "Snapdragon badge and 'Snapdragon 8 Elite Gen 5' (left to the voice)"
+  },
+  {
+   "t": 16.57,
+   "note": "'the secret isn't what's inside': the cards dim to 30 %"
+  },
+  {
+   "t": 19.47,
+   "note": "hard cut (same framing): the iPhone carries on"
+  },
+  {
+   "t": 21.27,
+   "note": "the slabs open their even gaps"
+  },
+  {
+   "t": 28.0,
+   "note": "Swift / Metal / Core ML chips appear on the frameworks label"
+  },
+  {
+   "t": 36.53,
+   "note": "'one company' bracket plate"
+  },
+  {
+   "t": 38.43,
+   "note": "hard cut: the Apple stack slides left and shrinks (one eased move)"
+  },
+  {
+   "t": 40.3,
+   "note": "'led by Google - open source (AOSP)' plate"
+  },
+  {
+   "t": 55.1,
+   "note": "'one maker' / 'many makers' captions, 'built for choice'"
+  },
+  {
+   "t": 57.22,
+   "note": "hard cut from S03's last framing"
+  },
+  {
+   "t": 63.22,
+   "note": "'Pixel - Tensor G5' plate"
+  },
+  {
+   "t": 68.22,
+   "note": "the iOS 27 icon and 'iOS 27 runs on' readout"
+  },
+  {
+   "t": 75.25,
+   "note": "'tuned for Apple chips' plate"
+  },
+  {
+   "t": 77.68,
+   "note": "hard cut: the camera rises to the frameworks slab"
+  },
+  {
+   "t": 78.35,
+   "note": "Swift, Metal and Core ML cards stand on the frameworks slab"
+  },
+  {
+   "t": 82.68,
+   "note": "the code card squeezes into one dense block"
+  },
+  {
+   "t": 86.75,
+   "note": "Metal's blocks pass straight through the window (the GPU light carries it)"
+  },
+  {
+   "t": 96.18,
+   "note": "hard cut to the real iPhone with a plain app"
+  },
+  {
+   "t": 104.85,
+   "note": "'start' / 'end' ghost plates"
+  },
+  {
+   "t": 112.52,
+   "note": "the card glides back; the app box shows its busy indicator"
+  },
+  {
+   "t": 113.42,
+   "note": "hard cut to the wide shot: iPhone, iPad print, MacBook"
+  },
+  {
+   "t": 115.45,
+   "note": "iPhone, iPad, Mac light as they are named (left to the voice)"
+  },
+  {
+   "t": 124.15,
+   "note": "the tools card rises behind the row, small copies land at each device"
+  },
+  {
+   "t": 131.03,
+   "note": "hard cut: the timeline track, 'head start' plate already settled"
+  },
+  {
+   "t": 139.77,
+   "note": "hard cut: the TSMC wordmark, the 3D wafer turning behind it"
+  },
+  {
+   "t": 142.3,
+   "note": "the A17 Pro chip package and the quote card"
+  },
+  {
+   "t": 151.43,
+   "note": "the source line 'DigiTimes, Commercial Times (2025)'"
+  },
+  {
+   "t": 152.23,
+   "note": "hard cut back to the glass stack"
+  },
+  {
+   "t": 153.33,
+   "note": "the half-built empty stack beside the dark phone"
+  },
+  {
+   "t": 161.23,
+   "note": "'for years': a short pile of year plates builds behind the stack"
+  },
+  {
+   "t": 162.23,
+   "note": "the dark phone and its stack fade out; the timer drops in"
+  },
+  {
+   "t": 163.07,
+   "note": "one frame passes up through the slabs (the timer carries it)"
+  },
+  {
+   "t": 165.88,
+   "note": "hard cut into the fold"
+  },
+  {
+   "t": 171.45,
+   "note": "the '120 frames / s' counter rolls (left to the voice)"
+  },
+  {
+   "t": 174.28,
+   "note": "'you never notice a thing': overlays clear, one slow push, only the phone scrolling"
+  },
+  {
+   "t": 178.45,
+   "note": "the fade to black: only the score's last chord, faded with the picture"
+  }
+ ]
+}

@@ -273,6 +273,16 @@ v.point('gate')
 - A custom shot with `TransistorModel` needs `<Stage3D clipping>` (the cut uses a clipping plane).
 - `TransistorModel`, `PhoneModel`, `PhoneFloor`, `Stage3D` and `Studio` are exported for a custom shot.
 
+### LayerStack3D (2 Dec 2026: glass technology stack, approved by Ved for Act 4 "Why nobody copies it")
+`stack.tsx` (+ `stack_parts.tsx`): vertical stack of real glass slabs (custom refraction shader over MeshPhysicalMaterial,
+premultiplied alpha, frosted inner panel per slab: 'die' | 'ui' | 'grid' | 'blocks' | 'none'), Simple Icons marks etched
+on the front edge, inner light = the panel brightening (no glow sprites). ~1 s per 1080p frame.
+- `LayerStack3D` props: layers [{id, label?, tint?, logos?, pattern?}], gap, lit, align (1 aligned / 0 'other model'),
+  misalign {seed, amount}, explode, merge, highlight, shims, spin, pose, scale, size, glass {...}, keyFrom, glow.
+- `stackView(...)` anchors: layer(id).front/top/left/right/back/center/frontLeft/frontRight/backRight, top, base,
+  gap(idA,idB), shim(k), at(), world(), stackLayout(). Demo: sandbox stack-demo; used in ios-smooth-act4 worlds.
+- Rules learned: use plain app tiles (no third-party app logos); move the camera in when a fit gap must read.
+
 ### Wafer3D (2 Dec 2026: 300 mm silicon wafer, approved by Ved for Act 3 "Into the chip")
 `wafer.tsx` (+ `wafer_mat.tsx`, `wafer_parts.tsx`, `wafer_tex.tsx`): a procedural 300 mm wafer, 0.775 mm, notch, bevel,
 dies about 8.0 x 12.3 mm in a grid (col -18..17, row -12..11), exposure fields 3x2 dies. Look (v2, Ved): dark

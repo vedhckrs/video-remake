@@ -8,3 +8,4 @@ export * from './macbook';
 export * from './macinnards';
 export * from './internals';
 export * from './wafer';
+export * from './stack';
