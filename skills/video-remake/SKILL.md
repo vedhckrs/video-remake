@@ -109,8 +109,10 @@ github.com/Leonxlnx/earshot; effects and music are made in code, never AI-genera
   with the picture cues, `critique` vs 7 professional launch films (fixes with timestamps), `describe`
   on the music (mood), `measure` → `out/listen_report.md`. Fix what it flags, re-mix, listen again; then
   ask Ved for one human listen on headphones (earshot's ears are models).
-Default voice: Liam (young US male, social-media creator) - match the reference's voice
-(gender, age, energy) from `recipe.voice`; list others with the ElevenLabs voices API.
+Voice (Ved's rule, 4 Dec 2026 - always): YouTube English, long or Short -> **Mark - Natural Conversations**
+(`UgBBYS2sOqTuMpoF3BR0`, American male); Instagram-only Reels and every Hinglish video -> **Bunty - Punchy,
+Crisp and Reel King** (`FZkK3TvQ0pjyDmT8fzIW`, Indian male). Both are in Ved's ElevenLabs library. Do not swap
+the voice to match the reference; match only its pace and energy with the voice settings.
 
 **5. Timeline.** `rm/plan_timeline <project>` → `project.json`: scene frames cut in the voice's
 pauses, transition per scene (iris on background flips, the reference's in-act type otherwise,
