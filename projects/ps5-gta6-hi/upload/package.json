@@ -1,0 +1,15 @@
+{
+ "name": "PS5-GTA6-HI",
+ "title": "PS5 ke andar kya hai jo GTA 6 chalata hai",
+ "master": "PS5-GTA6-HI_1080x1920_60fps.mp4",
+ "duration": 85.417,
+ "lufs": -14.4,
+ "true_peak": -1.9,
+ "video_mbps": 12.15,
+ "audio": "audio re-mastered from the mix WAV at AAC 320k",
+ "captions": {
+  "cues": 66,
+  "longest": 37,
+  "matches_voice": true
+ }
+}

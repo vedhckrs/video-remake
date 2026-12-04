@@ -134,10 +134,28 @@ export const ExplainerCaptions: React.FC<{project: Project}> = ({project}) => {
       </svg>
     );
   }
+  // Rounded frosted pill behind the whole phrase (script.json "caption_bg": "pill"; Ved, 4 Dec 2026: "use entire frame
+  // for visual, and for caption only make caption background rounded like transparent"). Sized to the FULL page (all
+  // its words, not only the spoken ones) so it never jumps while words appear; fades in over 3 design frames.
+  let pill: React.ReactNode = null;
+  if (captions.bg === 'pill' && placed.length) {
+    const xs = placed.map((w) => w.rect.x), xe = placed.map((w) => w.rect.x + w.rect.w);
+    const ys = placed.map((w) => w.rect.y), ye = placed.map((w) => w.rect.y + w.rect.h);
+    const px = size * 0.5, py = size * 0.16;
+    const x0 = Math.min(...xs) - px, x1 = Math.max(...xe) + px, y0 = Math.min(...ys) - py, y1 = Math.max(...ye) + py;
+    const pin = Math.min(1, Math.max(0, (frame - (page.from - 1)) / (3 * k)));
+    pill = (
+      <div style={{position: 'absolute', left: x0, top: y0, width: x1 - x0, height: y1 - y0, borderRadius: Math.min(size * 0.62, (y1 - y0) / 2),
+                   background: 'rgba(8, 11, 18, 0.50)', backdropFilter: 'blur(14px) saturate(1.2)', WebkitBackdropFilter: 'blur(14px) saturate(1.2)',
+                   border: '1.5px solid rgba(255,255,255,0.10)', boxShadow: '0 6px 24px rgba(0,0,0,0.25)', opacity: pin,
+                   transform: `scale(${0.97 + 0.03 * pin})`, transformOrigin: '50% 50%'}} />
+    );
+  }
   return (
     <>
     {scrim}
     <div style={{position: 'absolute', inset: 0, zIndex: 1000, opacity: 1 - out, filter: out > 0 ? `blur(${out * 10}px)` : undefined, pointerEvents: 'none'}}>
+      {pill}
       {box}
       {visible.map((w, i) => {
         const p = Math.min(1, Math.max(0, (frame - w.frame) / (3.5 * k)));

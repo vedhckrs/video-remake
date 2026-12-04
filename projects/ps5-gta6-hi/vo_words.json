@@ -1,0 +1,1481 @@
+{
+  "text": "[curious] GTA 6 aaya twenty twenty-six mein. Aapka PS5? Twenty twenty. [impressed] Toh six saal purana console ise chala kaise raha hai? Game two hundred gigabytes se bhi bada hai... aur PS5 ki memory ek time pe sirf sixteen GB hold karti hai. [mischievously] Toh chalo, box kholte hain. Plastic hatao... ek huge fan. Ek heavy heatsink. Aur neeche, ek chhoti si chip, jo almost saara kaam karti hai. [whispers] Ye chip actually do brains hai. Ek sochta hai... ek draw karta hai. [excited] Sochne wala brain hai CPU. Aap gas dabate ho, aur ye har car, road pe har insaan, aur peeche aate har cop ko track karta hai. Draw karne wala brain hai GPU. [serious] Aur sabse tough job isi ki hai. Jo poori picture aap dekh rahe ho, ye use scratch se paint karta hai, thirty times every second. Har street light. Baarish mein har reflection. Matlab ek picture... thirty-three milliseconds mein. [impressed] Aapke blink se bhi fast. [mischievously] Lekin asli magic ab hai. Wo two hundred gigabytes wali problem yaad hai? PS5 poori city kabhi load hi nahi karta. Sirf utna... jitna aapke aas-paas hai. Jab aap drive karte ho, iska super-fast SSD chupchaap aage ki streets pehle se load kar leta hai. Every second, gigabytes. [laughs softly] Isliye aap bas drive karte rehte ho. No waiting. Itna kaam, toh heat bhi bahut. Isliye Sony ne chip pe liquid metal lagaya... aur ek giant fan, jo sab cool rakhta hai. [curious] Toh kya aapka PS5 maxed out hai? [sighs] Almost. Digital Foundry ke according, GTA 6 thirty frames pe chalta hai, PS5 Pro pe bhi. Pro zyada sharp dikhta hai... lekin sixty FPS mode? Nahi hai. [impressed] Six saal purana console... aur decade ka sabse awaited game chala raha hai. [playful] Aap kya choose karoge, better graphics ya sixty FPS? Comment karo: thirty ya sixty.",
+  "words": [
+    {
+      "w": "GTA",
+      "start": 0.192,
+      "end": 0.512
+    },
+    {
+      "w": "6",
+      "start": 0.576,
+      "end": 0.768
+    },
+    {
+      "w": "aaya",
+      "start": 0.8,
+      "end": 1.024
+    },
+    {
+      "w": "twenty",
+      "start": 1.088,
+      "end": 1.216
+    },
+    {
+      "w": "twenty-six",
+      "start": 1.28,
+      "end": 1.6
+    },
+    {
+      "w": "mein.",
+      "start": 1.664,
+      "end": 2.112
+    },
+    {
+      "w": "Aapka",
+      "start": 2.144,
+      "end": 2.336
+    },
+    {
+      "w": "PS5?",
+      "start": 2.368,
+      "end": 3.136
+    },
+    {
+      "w": "Twenty",
+      "start": 3.232,
+      "end": 3.328
+    },
+    {
+      "w": "twenty.",
+      "start": 3.392,
+      "end": 3.904
+    },
+    {
+      "w": "Toh",
+      "start": 3.968,
+      "end": 4.16
+    },
+    {
+      "w": "six",
+      "start": 4.224,
+      "end": 4.416
+    },
+    {
+      "w": "saal",
+      "start": 4.448,
+      "end": 4.608
+    },
+    {
+      "w": "purana",
+      "start": 4.672,
+      "end": 4.864
+    },
+    {
+      "w": "console",
+      "start": 4.928,
+      "end": 5.184
+    },
+    {
+      "w": "ise",
+      "start": 5.28,
+      "end": 5.376
+    },
+    {
+      "w": "chala",
+      "start": 5.44,
+      "end": 5.632
+    },
+    {
+      "w": "kaise",
+      "start": 5.664,
+      "end": 5.824
+    },
+    {
+      "w": "raha",
+      "start": 5.888,
+      "end": 5.984
+    },
+    {
+      "w": "hai?",
+      "start": 6.016,
+      "end": 6.4
+    },
+    {
+      "w": "Game",
+      "start": 6.528,
+      "end": 6.656
+    },
+    {
+      "w": "two",
+      "start": 6.72,
+      "end": 6.784
+    },
+    {
+      "w": "hundred",
+      "start": 6.848,
+      "end": 7.04
+    },
+    {
+      "w": "gigabytes",
+      "start": 7.104,
+      "end": 7.424
+    },
+    {
+      "w": "se",
+      "start": 7.456,
+      "end": 7.488
+    },
+    {
+      "w": "bhi",
+      "start": 7.51,
+      "end": 7.552
+    },
+    {
+      "w": "bada",
+      "start": 7.584,
+      "end": 7.744
+    },
+    {
+      "w": "hai...",
+      "start": 7.904,
+      "end": 8.106
+    },
+    {
+      "w": "aur",
+      "start": 8.15,
+      "end": 8.192
+    },
+    {
+      "w": "PS5",
+      "start": 8.256,
+      "end": 8.576
+    },
+    {
+      "w": "ki",
+      "start": 8.64,
+      "end": 8.704
+    },
+    {
+      "w": "memory",
+      "start": 8.864,
+      "end": 9.024
+    },
+    {
+      "w": "ek",
+      "start": 9.088,
+      "end": 9.216
+    },
+    {
+      "w": "time",
+      "start": 9.28,
+      "end": 9.344
+    },
+    {
+      "w": "pe",
+      "start": 9.408,
+      "end": 9.536
+    },
+    {
+      "w": "sirf",
+      "start": 9.578,
+      "end": 9.792
+    },
+    {
+      "w": "sixteen",
+      "start": 9.888,
+      "end": 10.112
+    },
+    {
+      "w": "GB",
+      "start": 10.176,
+      "end": 10.368
+    },
+    {
+      "w": "hold",
+      "start": 10.432,
+      "end": 10.496
+    },
+    {
+      "w": "karti",
+      "start": 10.56,
+      "end": 10.752
+    },
+    {
+      "w": "hai.",
+      "start": 10.784,
+      "end": 11.136
+    },
+    {
+      "w": "Toh",
+      "start": 11.25,
+      "end": 11.286
+    },
+    {
+      "w": "chalo,",
+      "start": 11.306,
+      "end": 11.776
+    },
+    {
+      "w": "box",
+      "start": 11.84,
+      "end": 11.904
+    },
+    {
+      "w": "kholte",
+      "start": 11.968,
+      "end": 12.16
+    },
+    {
+      "w": "hain.",
+      "start": 12.288,
+      "end": 12.586
+    },
+    {
+      "w": "Plastic",
+      "start": 12.63,
+      "end": 12.928
+    },
+    {
+      "w": "hatao...",
+      "start": 13.034,
+      "end": 13.664
+    },
+    {
+      "w": "ek",
+      "start": 13.696,
+      "end": 13.888
+    },
+    {
+      "w": "huge",
+      "start": 13.952,
+      "end": 14.272
+    },
+    {
+      "w": "fan.",
+      "start": 14.56,
+      "end": 14.912
+    },
+    {
+      "w": "Ek",
+      "start": 14.976,
+      "end": 15.04
+    },
+    {
+      "w": "heavy",
+      "start": 15.104,
+      "end": 15.296
+    },
+    {
+      "w": "heatsink.",
+      "start": 15.36,
+      "end": 16.0
+    },
+    {
+      "w": "Aur",
+      "start": 16.032,
+      "end": 16.128
+    },
+    {
+      "w": "neeche,",
+      "start": 16.192,
+      "end": 16.704
+    },
+    {
+      "w": "ek",
+      "start": 16.768,
+      "end": 16.832
+    },
+    {
+      "w": "chhoti",
+      "start": 16.864,
+      "end": 17.12
+    },
+    {
+      "w": "si",
+      "start": 17.152,
+      "end": 17.28
+    },
+    {
+      "w": "chip,",
+      "start": 17.376,
+      "end": 17.6
+    },
+    {
+      "w": "jo",
+      "start": 17.664,
+      "end": 17.792
+    },
+    {
+      "w": "almost",
+      "start": 17.856,
+      "end": 18.24
+    },
+    {
+      "w": "saara",
+      "start": 18.304,
+      "end": 18.496
+    },
+    {
+      "w": "kaam",
+      "start": 18.56,
+      "end": 18.688
+    },
+    {
+      "w": "karti",
+      "start": 18.72,
+      "end": 18.88
+    },
+    {
+      "w": "hai.",
+      "start": 18.944,
+      "end": 19.346
+    },
+    {
+      "w": "Ye",
+      "start": 19.456,
+      "end": 19.584
+    },
+    {
+      "w": "chip",
+      "start": 19.648,
+      "end": 19.84
+    },
+    {
+      "w": "actually",
+      "start": 19.904,
+      "end": 20.224
+    },
+    {
+      "w": "do",
+      "start": 20.288,
+      "end": 20.416
+    },
+    {
+      "w": "brains",
+      "start": 20.48,
+      "end": 20.736
+    },
+    {
+      "w": "hai.",
+      "start": 20.928,
+      "end": 21.152
+    },
+    {
+      "w": "Ek",
+      "start": 21.184,
+      "end": 21.312
+    },
+    {
+      "w": "sochta",
+      "start": 21.376,
+      "end": 21.632
+    },
+    {
+      "w": "hai...",
+      "start": 21.824,
+      "end": 22.048
+    },
+    {
+      "w": "ek",
+      "start": 22.08,
+      "end": 22.208
+    },
+    {
+      "w": "draw",
+      "start": 22.272,
+      "end": 22.4
+    },
+    {
+      "w": "karta",
+      "start": 22.464,
+      "end": 22.656
+    },
+    {
+      "w": "hai.",
+      "start": 22.88,
+      "end": 23.113
+    },
+    {
+      "w": "Sochne",
+      "start": 23.168,
+      "end": 23.424
+    },
+    {
+      "w": "wala",
+      "start": 23.488,
+      "end": 23.616
+    },
+    {
+      "w": "brain",
+      "start": 23.68,
+      "end": 23.872
+    },
+    {
+      "w": "hai",
+      "start": 23.968,
+      "end": 24.064
+    },
+    {
+      "w": "CPU.",
+      "start": 24.192,
+      "end": 24.8
+    },
+    {
+      "w": "Aap",
+      "start": 24.832,
+      "end": 24.96
+    },
+    {
+      "w": "gas",
+      "start": 25.056,
+      "end": 25.152
+    },
+    {
+      "w": "dabate",
+      "start": 25.184,
+      "end": 25.408
+    },
+    {
+      "w": "ho,",
+      "start": 25.472,
+      "end": 25.76
+    },
+    {
+      "w": "aur",
+      "start": 25.792,
+      "end": 25.856
+    },
+    {
+      "w": "ye",
+      "start": 25.92,
+      "end": 25.984
+    },
+    {
+      "w": "har",
+      "start": 26.048,
+      "end": 26.176
+    },
+    {
+      "w": "car,",
+      "start": 26.24,
+      "end": 26.592
+    },
+    {
+      "w": "road",
+      "start": 26.624,
+      "end": 26.752
+    },
+    {
+      "w": "pe",
+      "start": 26.816,
+      "end": 26.88
+    },
+    {
+      "w": "har",
+      "start": 26.944,
+      "end": 27.008
+    },
+    {
+      "w": "insaan,",
+      "start": 27.072,
+      "end": 27.562
+    },
+    {
+      "w": "aur",
+      "start": 27.606,
+      "end": 27.648
+    },
+    {
+      "w": "peeche",
+      "start": 27.712,
+      "end": 27.904
+    },
+    {
+      "w": "aate",
+      "start": 27.968,
+      "end": 28.224
+    },
+    {
+      "w": "har",
+      "start": 28.288,
+      "end": 28.416
+    },
+    {
+      "w": "cop",
+      "start": 28.48,
+      "end": 28.608
+    },
+    {
+      "w": "ko",
+      "start": 28.672,
+      "end": 28.736
+    },
+    {
+      "w": "track",
+      "start": 28.832,
+      "end": 28.928
+    },
+    {
+      "w": "karta",
+      "start": 28.96,
+      "end": 29.12
+    },
+    {
+      "w": "hai.",
+      "start": 29.184,
+      "end": 29.568
+    },
+    {
+      "w": "Draw",
+      "start": 29.664,
+      "end": 29.76
+    },
+    {
+      "w": "karne",
+      "start": 29.824,
+      "end": 29.952
+    },
+    {
+      "w": "wala",
+      "start": 30.016,
+      "end": 30.144
+    },
+    {
+      "w": "brain",
+      "start": 30.208,
+      "end": 30.4
+    },
+    {
+      "w": "hai",
+      "start": 30.496,
+      "end": 30.592
+    },
+    {
+      "w": "GPU.",
+      "start": 30.656,
+      "end": 31.242
+    },
+    {
+      "w": "Aur",
+      "start": 31.296,
+      "end": 31.488
+    },
+    {
+      "w": "sabse",
+      "start": 31.52,
+      "end": 31.808
+    },
+    {
+      "w": "tough",
+      "start": 31.84,
+      "end": 32.0
+    },
+    {
+      "w": "job",
+      "start": 32.128,
+      "end": 32.256
+    },
+    {
+      "w": "isi",
+      "start": 32.32,
+      "end": 32.448
+    },
+    {
+      "w": "ki",
+      "start": 32.512,
+      "end": 32.576
+    },
+    {
+      "w": "hai.",
+      "start": 32.64,
+      "end": 33.066
+    },
+    {
+      "w": "Jo",
+      "start": 33.11,
+      "end": 33.152
+    },
+    {
+      "w": "poori",
+      "start": 33.216,
+      "end": 33.408
+    },
+    {
+      "w": "picture",
+      "start": 33.536,
+      "end": 33.664
+    },
+    {
+      "w": "aap",
+      "start": 33.706,
+      "end": 33.792
+    },
+    {
+      "w": "dekh",
+      "start": 33.856,
+      "end": 33.952
+    },
+    {
+      "w": "rahe",
+      "start": 33.984,
+      "end": 34.112
+    },
+    {
+      "w": "ho,",
+      "start": 34.176,
+      "end": 34.454
+    },
+    {
+      "w": "ye",
+      "start": 34.474,
+      "end": 34.496
+    },
+    {
+      "w": "use",
+      "start": 34.56,
+      "end": 34.752
+    },
+    {
+      "w": "scratch",
+      "start": 34.816,
+      "end": 35.072
+    },
+    {
+      "w": "se",
+      "start": 35.136,
+      "end": 35.2
+    },
+    {
+      "w": "paint",
+      "start": 35.296,
+      "end": 35.392
+    },
+    {
+      "w": "karta",
+      "start": 35.424,
+      "end": 35.584
+    },
+    {
+      "w": "hai,",
+      "start": 35.648,
+      "end": 35.936
+    },
+    {
+      "w": "thirty",
+      "start": 35.968,
+      "end": 36.224
+    },
+    {
+      "w": "times",
+      "start": 36.288,
+      "end": 36.608
+    },
+    {
+      "w": "every",
+      "start": 36.672,
+      "end": 36.864
+    },
+    {
+      "w": "second.",
+      "start": 36.928,
+      "end": 37.472
+    },
+    {
+      "w": "Har",
+      "start": 37.504,
+      "end": 37.632
+    },
+    {
+      "w": "street",
+      "start": 37.696,
+      "end": 37.888
+    },
+    {
+      "w": "light.",
+      "start": 38.08,
+      "end": 38.304
+    },
+    {
+      "w": "Baarish",
+      "start": 38.336,
+      "end": 38.592
+    },
+    {
+      "w": "mein",
+      "start": 38.624,
+      "end": 38.784
+    },
+    {
+      "w": "har",
+      "start": 38.848,
+      "end": 38.912
+    },
+    {
+      "w": "reflection.",
+      "start": 38.976,
+      "end": 39.648
+    },
+    {
+      "w": "Matlab",
+      "start": 39.68,
+      "end": 40.0
+    },
+    {
+      "w": "ek",
+      "start": 40.064,
+      "end": 40.192
+    },
+    {
+      "w": "picture...",
+      "start": 40.224,
+      "end": 40.736
+    },
+    {
+      "w": "thirty-three",
+      "start": 40.768,
+      "end": 41.28
+    },
+    {
+      "w": "milliseconds",
+      "start": 41.344,
+      "end": 41.696
+    },
+    {
+      "w": "mein.",
+      "start": 41.728,
+      "end": 42.066
+    },
+    {
+      "w": "Aapke",
+      "start": 42.176,
+      "end": 42.496
+    },
+    {
+      "w": "blink",
+      "start": 42.518,
+      "end": 42.688
+    },
+    {
+      "w": "se",
+      "start": 42.72,
+      "end": 42.784
+    },
+    {
+      "w": "bhi",
+      "start": 42.816,
+      "end": 42.912
+    },
+    {
+      "w": "fast.",
+      "start": 42.944,
+      "end": 43.463
+    },
+    {
+      "w": "Lekin",
+      "start": 43.52,
+      "end": 43.776
+    },
+    {
+      "w": "asli",
+      "start": 43.84,
+      "end": 44.096
+    },
+    {
+      "w": "magic",
+      "start": 44.128,
+      "end": 44.416
+    },
+    {
+      "w": "ab",
+      "start": 44.48,
+      "end": 44.576
+    },
+    {
+      "w": "hai.",
+      "start": 44.608,
+      "end": 45.056
+    },
+    {
+      "w": "Wo",
+      "start": 45.12,
+      "end": 45.184
+    },
+    {
+      "w": "two",
+      "start": 45.248,
+      "end": 45.312
+    },
+    {
+      "w": "hundred",
+      "start": 45.376,
+      "end": 45.504
+    },
+    {
+      "w": "gigabytes",
+      "start": 45.568,
+      "end": 45.888
+    },
+    {
+      "w": "wali",
+      "start": 45.93,
+      "end": 46.016
+    },
+    {
+      "w": "problem",
+      "start": 46.08,
+      "end": 46.272
+    },
+    {
+      "w": "yaad",
+      "start": 46.336,
+      "end": 46.464
+    },
+    {
+      "w": "hai?",
+      "start": 46.624,
+      "end": 46.816
+    },
+    {
+      "w": "PS5",
+      "start": 46.848,
+      "end": 47.36
+    },
+    {
+      "w": "poori",
+      "start": 47.424,
+      "end": 47.616
+    },
+    {
+      "w": "city",
+      "start": 47.68,
+      "end": 47.872
+    },
+    {
+      "w": "kabhi",
+      "start": 47.914,
+      "end": 48.128
+    },
+    {
+      "w": "load",
+      "start": 48.192,
+      "end": 48.256
+    },
+    {
+      "w": "hi",
+      "start": 48.32,
+      "end": 48.352
+    },
+    {
+      "w": "nahi",
+      "start": 48.384,
+      "end": 48.448
+    },
+    {
+      "w": "karta.",
+      "start": 48.512,
+      "end": 48.992
+    },
+    {
+      "w": "Sirf",
+      "start": 49.024,
+      "end": 49.248
+    },
+    {
+      "w": "utna...",
+      "start": 49.28,
+      "end": 49.706
+    },
+    {
+      "w": "jitna",
+      "start": 49.75,
+      "end": 49.856
+    },
+    {
+      "w": "aapke",
+      "start": 49.888,
+      "end": 50.112
+    },
+    {
+      "w": "aas-paas",
+      "start": 50.176,
+      "end": 50.496
+    },
+    {
+      "w": "hai.",
+      "start": 50.56,
+      "end": 50.912
+    },
+    {
+      "w": "Jab",
+      "start": 50.944,
+      "end": 51.008
+    },
+    {
+      "w": "aap",
+      "start": 51.04,
+      "end": 51.136
+    },
+    {
+      "w": "drive",
+      "start": 51.264,
+      "end": 51.392
+    },
+    {
+      "w": "karte",
+      "start": 51.424,
+      "end": 51.584
+    },
+    {
+      "w": "ho,",
+      "start": 51.648,
+      "end": 51.99
+    },
+    {
+      "w": "iska",
+      "start": 52.074,
+      "end": 52.16
+    },
+    {
+      "w": "super-fast",
+      "start": 52.224,
+      "end": 52.672
+    },
+    {
+      "w": "SSD",
+      "start": 52.8,
+      "end": 53.184
+    },
+    {
+      "w": "chupchaap",
+      "start": 53.216,
+      "end": 53.696
+    },
+    {
+      "w": "aage",
+      "start": 53.76,
+      "end": 53.888
+    },
+    {
+      "w": "ki",
+      "start": 53.952,
+      "end": 54.016
+    },
+    {
+      "w": "streets",
+      "start": 54.08,
+      "end": 54.4
+    },
+    {
+      "w": "pehle",
+      "start": 54.432,
+      "end": 54.592
+    },
+    {
+      "w": "se",
+      "start": 54.656,
+      "end": 54.72
+    },
+    {
+      "w": "load",
+      "start": 54.784,
+      "end": 54.848
+    },
+    {
+      "w": "kar",
+      "start": 54.912,
+      "end": 54.976
+    },
+    {
+      "w": "leta",
+      "start": 55.072,
+      "end": 55.168
+    },
+    {
+      "w": "hai.",
+      "start": 55.328,
+      "end": 55.52
+    },
+    {
+      "w": "Every",
+      "start": 55.552,
+      "end": 55.744
+    },
+    {
+      "w": "second,",
+      "start": 55.808,
+      "end": 56.32
+    },
+    {
+      "w": "gigabytes.",
+      "start": 56.352,
+      "end": 57.11
+    },
+    {
+      "w": "Isliye",
+      "start": 57.632,
+      "end": 57.792
+    },
+    {
+      "w": "aap",
+      "start": 57.824,
+      "end": 57.92
+    },
+    {
+      "w": "bas",
+      "start": 58.016,
+      "end": 58.112
+    },
+    {
+      "w": "drive",
+      "start": 58.24,
+      "end": 58.368
+    },
+    {
+      "w": "karte",
+      "start": 58.432,
+      "end": 58.56
+    },
+    {
+      "w": "rehte",
+      "start": 58.592,
+      "end": 58.752
+    },
+    {
+      "w": "ho.",
+      "start": 58.816,
+      "end": 59.136
+    },
+    {
+      "w": "No",
+      "start": 59.2,
+      "end": 59.264
+    },
+    {
+      "w": "waiting.",
+      "start": 59.328,
+      "end": 59.936
+    },
+    {
+      "w": "Itna",
+      "start": 59.968,
+      "end": 60.16
+    },
+    {
+      "w": "kaam,",
+      "start": 60.224,
+      "end": 60.63
+    },
+    {
+      "w": "toh",
+      "start": 60.65,
+      "end": 60.8
+    },
+    {
+      "w": "heat",
+      "start": 60.896,
+      "end": 60.992
+    },
+    {
+      "w": "bhi",
+      "start": 61.014,
+      "end": 61.056
+    },
+    {
+      "w": "bahut.",
+      "start": 61.12,
+      "end": 61.6
+    },
+    {
+      "w": "Isliye",
+      "start": 61.632,
+      "end": 61.888
+    },
+    {
+      "w": "Sony",
+      "start": 61.952,
+      "end": 62.144
+    },
+    {
+      "w": "ne",
+      "start": 62.208,
+      "end": 62.336
+    },
+    {
+      "w": "chip",
+      "start": 62.4,
+      "end": 62.528
+    },
+    {
+      "w": "pe",
+      "start": 62.624,
+      "end": 62.72
+    },
+    {
+      "w": "liquid",
+      "start": 62.848,
+      "end": 62.976
+    },
+    {
+      "w": "metal",
+      "start": 63.04,
+      "end": 63.168
+    },
+    {
+      "w": "lagaya...",
+      "start": 63.232,
+      "end": 63.638
+    },
+    {
+      "w": "aur",
+      "start": 63.658,
+      "end": 63.68
+    },
+    {
+      "w": "ek",
+      "start": 63.744,
+      "end": 63.936
+    },
+    {
+      "w": "giant",
+      "start": 63.968,
+      "end": 64.192
+    },
+    {
+      "w": "fan,",
+      "start": 64.256,
+      "end": 64.608
+    },
+    {
+      "w": "jo",
+      "start": 64.64,
+      "end": 64.832
+    },
+    {
+      "w": "sab",
+      "start": 64.864,
+      "end": 65.024
+    },
+    {
+      "w": "cool",
+      "start": 65.088,
+      "end": 65.152
+    },
+    {
+      "w": "rakhta",
+      "start": 65.216,
+      "end": 65.408
+    },
+    {
+      "w": "hai.",
+      "start": 65.6,
+      "end": 65.802
+    },
+    {
+      "w": "Toh",
+      "start": 65.856,
+      "end": 65.942
+    },
+    {
+      "w": "kya",
+      "start": 65.962,
+      "end": 66.048
+    },
+    {
+      "w": "aapka",
+      "start": 66.08,
+      "end": 66.304
+    },
+    {
+      "w": "PS5",
+      "start": 66.336,
+      "end": 66.752
+    },
+    {
+      "w": "maxed",
+      "start": 66.848,
+      "end": 66.976
+    },
+    {
+      "w": "out",
+      "start": 67.008,
+      "end": 67.136
+    },
+    {
+      "w": "hai?",
+      "start": 67.392,
+      "end": 67.67
+    },
+    {
+      "w": "Almost.",
+      "start": 68.224,
+      "end": 69.024
+    },
+    {
+      "w": "Digital",
+      "start": 69.056,
+      "end": 69.312
+    },
+    {
+      "w": "Foundry",
+      "start": 69.376,
+      "end": 69.6
+    },
+    {
+      "w": "ke",
+      "start": 69.632,
+      "end": 69.696
+    },
+    {
+      "w": "according,",
+      "start": 69.952,
+      "end": 70.24
+    },
+    {
+      "w": "GTA",
+      "start": 70.272,
+      "end": 70.592
+    },
+    {
+      "w": "6",
+      "start": 70.72,
+      "end": 70.848
+    },
+    {
+      "w": "thirty",
+      "start": 70.88,
+      "end": 71.104
+    },
+    {
+      "w": "frames",
+      "start": 71.2,
+      "end": 71.296
+    },
+    {
+      "w": "pe",
+      "start": 71.328,
+      "end": 71.36
+    },
+    {
+      "w": "chalta",
+      "start": 71.424,
+      "end": 71.616
+    },
+    {
+      "w": "hai,",
+      "start": 71.776,
+      "end": 71.958
+    },
+    {
+      "w": "PS5",
+      "start": 71.978,
+      "end": 72.32
+    },
+    {
+      "w": "Pro",
+      "start": 72.384,
+      "end": 72.512
+    },
+    {
+      "w": "pe",
+      "start": 72.544,
+      "end": 72.576
+    },
+    {
+      "w": "bhi.",
+      "start": 72.64,
+      "end": 73.088
+    },
+    {
+      "w": "Pro",
+      "start": 73.152,
+      "end": 73.216
+    },
+    {
+      "w": "zyada",
+      "start": 73.28,
+      "end": 73.536
+    },
+    {
+      "w": "sharp",
+      "start": 73.632,
+      "end": 73.728
+    },
+    {
+      "w": "dikhta",
+      "start": 73.76,
+      "end": 73.984
+    },
+    {
+      "w": "hai...",
+      "start": 74.112,
+      "end": 74.304
+    },
+    {
+      "w": "lekin",
+      "start": 74.336,
+      "end": 74.56
+    },
+    {
+      "w": "sixty",
+      "start": 74.656,
+      "end": 74.816
+    },
+    {
+      "w": "FPS",
+      "start": 74.88,
+      "end": 75.136
+    },
+    {
+      "w": "mode?",
+      "start": 75.2,
+      "end": 75.616
+    },
+    {
+      "w": "Nahi",
+      "start": 75.648,
+      "end": 75.776
+    },
+    {
+      "w": "hai.",
+      "start": 75.84,
+      "end": 76.234
+    },
+    {
+      "w": "Six",
+      "start": 76.352,
+      "end": 76.544
+    },
+    {
+      "w": "saal",
+      "start": 76.608,
+      "end": 76.736
+    },
+    {
+      "w": "purana",
+      "start": 76.8,
+      "end": 77.056
+    },
+    {
+      "w": "console...",
+      "start": 77.344,
+      "end": 77.674
+    },
+    {
+      "w": "aur",
+      "start": 77.718,
+      "end": 77.76
+    },
+    {
+      "w": "decade",
+      "start": 77.824,
+      "end": 78.08
+    },
+    {
+      "w": "ka",
+      "start": 78.176,
+      "end": 78.272
+    },
+    {
+      "w": "sabse",
+      "start": 78.304,
+      "end": 78.592
+    },
+    {
+      "w": "awaited",
+      "start": 78.656,
+      "end": 78.976
+    },
+    {
+      "w": "game",
+      "start": 79.04,
+      "end": 79.104
+    },
+    {
+      "w": "chala",
+      "start": 79.168,
+      "end": 79.296
+    },
+    {
+      "w": "raha",
+      "start": 79.36,
+      "end": 79.488
+    },
+    {
+      "w": "hai.",
+      "start": 79.648,
+      "end": 79.817
+    },
+    {
+      "w": "Aap",
+      "start": 79.872,
+      "end": 80.0
+    },
+    {
+      "w": "kya",
+      "start": 80.042,
+      "end": 80.128
+    },
+    {
+      "w": "choose",
+      "start": 80.192,
+      "end": 80.256
+    },
+    {
+      "w": "karoge,",
+      "start": 80.32,
+      "end": 80.832
+    },
+    {
+      "w": "better",
+      "start": 80.896,
+      "end": 80.96
+    },
+    {
+      "w": "graphics",
+      "start": 81.024,
+      "end": 81.472
+    },
+    {
+      "w": "ya",
+      "start": 81.536,
+      "end": 81.6
+    },
+    {
+      "w": "sixty",
+      "start": 81.696,
+      "end": 81.856
+    },
+    {
+      "w": "FPS?",
+      "start": 81.92,
+      "end": 82.56
+    },
+    {
+      "w": "Comment",
+      "start": 82.624,
+      "end": 82.688
+    },
+    {
+      "w": "karo:",
+      "start": 82.752,
+      "end": 83.104
+    },
+    {
+      "w": "thirty",
+      "start": 83.136,
+      "end": 83.584
+    },
+    {
+      "w": "ya",
+      "start": 83.648,
+      "end": 83.712
+    },
+    {
+      "w": "sixty.",
+      "start": 83.808,
+      "end": 84.224
+    }
+  ],
+  "speed": 1.25
+}

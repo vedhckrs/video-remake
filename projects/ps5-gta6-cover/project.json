@@ -1,0 +1,79 @@
+{
+ "id": "ps5-gta6-cover",
+ "title": "PS5 GTA 6 cover",
+ "canvas": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 60
+ },
+ "baseFps": 30,
+ "output": {
+  "width": 1080,
+  "height": 1920
+ },
+ "durationInFrames": 60,
+ "theme": {
+  "dark": {
+   "bg": "#0E0F11",
+   "fg": "#FFFFFF",
+   "mute": "#8E9196",
+   "grid": "rgba(255,255,255,0.045)",
+   "card": "#1A1C21",
+   "cardBorder": "rgba(255,255,255,0.08)"
+  },
+  "light": {
+   "bg": "#F6F7F9",
+   "fg": "#0E0F11",
+   "mute": "#6B6E73",
+   "grid": "rgba(14,15,17,0.06)",
+   "card": "#FFFFFF",
+   "cardBorder": "rgba(14,15,17,0.08)"
+  },
+  "accent": "#3B8CFF",
+  "accent2": "#DC1E30",
+  "select": {
+   "fill": "rgba(59,140,255,0.16)",
+   "border": "#3B8CFF"
+  },
+  "fontSans": "Poppins",
+  "fontSerif": "Instrument Serif",
+  "fontMono": "JetBrains Mono"
+ },
+ "audio": {
+  "vo": null,
+  "sfx": []
+ },
+ "captions": {
+  "y": 0.115,
+  "size": 54,
+  "pages": [],
+  "bg": "pill",
+  "mode": "explainer"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "from": 0,
+   "to": 60,
+   "bg": "dark",
+   "transitionIn": {
+    "type": "cut",
+    "frames": 0
+   },
+   "props": {},
+   "cues": {},
+   "beats": []
+  }
+ ],
+ "style": "explainer",
+ "safe": {
+  "focusY": 0.44,
+  "zoom": 0.86,
+  "fadeTo": 0
+ },
+ "beats": {
+  "count": 210,
+  "words": 167,
+  "per_s": 2.56
+ }
+}

@@ -38,6 +38,11 @@ Quotes are Ved's words. Apply them every time without asking again.
 ## Money and approvals
 - Show the script + ElevenLabs cost and **wait for Ved's yes** before generating the voice; any re-voice
   is asked again (re-voice of one line ≈ 266–604 characters). One recommended option, cost shown first.
+- 4 Dec 2026: voice on **Eleven v4 with audio tags** ("use auto tags expression features and model ElevenLabs V4");
+  first voice **only the hook (10-15 s) in both languages** for his listen and approval ("first give only hook ...
+  listen and approval, than start"), then the full takes. Scripts must "think like human" - a friend talking, not
+  a spec list; he caught "200-gigabyte city" (it is a game) and a hook line he misread (state both years plainly).
+  He also had a rejected take deleted from ElevenLabs history AND locally - on request only.
 - Keys: ElevenLabs `%USERPROFILE%\.config\elevenlabs\api_key`, read at use, never printed/logged/copied.
   On a 401 or a missing key file: say so and ask Ved — never look for keys elsewhere.
 

@@ -2,7 +2,9 @@
 
 usage:
   tts.py <project dir> --estimate        # characters, credit balance; generates nothing (free)
-  tts.py <project dir> --yes             # generate (paid: ~1 credit per character on multilingual v2)
+  tts.py <project dir> --yes             # generate (paid: ~1 credit per character; [audio tags] count too)
+script.json "voice": {"model": "eleven_v4"} uses Eleven v4: [audio tags] in the text steer delivery (dropped from the
+word timings, so captions never show them); style/speed are not sent to v4.
   tts.py <project dir> --redo "<old sentence>" --new "<new sentence>" [--yes]
         # re-voice ONE sentence (Ved approves the cost first): generates only the new sentence with the
         # neighbouring text as context, splices it into the pauses around the old one, matches loudness,
@@ -24,7 +26,7 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from rmcommon import ENGINE, project_paths  # noqa: E402
+from rmcommon import ENGINE, project_paths, voice_settings  # noqa: E402
 
 API = "https://api.elevenlabs.io"
 
@@ -42,8 +44,14 @@ def full_text(script):
 
 def words_from_alignment(al):
     chars, t0s, t1s = al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]
-    words, cur, s, e = [], "", None, None
+    words, cur, s, e, tag = [], "", None, None, False
     for c, a, b in zip(chars, t0s, t1s):
+        # [audio tags] (Eleven v3/v4) come back in the alignment but are not spoken: drop them
+        if c == "[":
+            tag = True
+        if tag:
+            tag = c != "]"
+            c = " "
         if c.isspace():
             if cur:
                 words.append({"w": cur, "start": round(s, 3), "end": round(e, 3)})
@@ -90,8 +98,7 @@ def redo_sentence(P, script, v, h, old, new, yes):
     prev_text = " ".join(w["w"] for w in words[max(0, i0 - 40):i0])
     next_text = " ".join(w["w"] for w in words[i1 + 1:i1 + 41])
     body = {"text": new, "model_id": v.get("model", "eleven_multilingual_v2"), "previous_text": prev_text, "next_text": next_text,
-            "voice_settings": {"stability": v.get("stability", 0.4), "similarity_boost": v.get("similarity", 0.8),
-                               "style": v.get("style", 0.25), "use_speaker_boost": True, "speed": v.get("speed", 1.0)}}
+            "voice_settings": voice_settings(v)}
     r = requests.post(f"{API}/v1/text-to-speech/{v['voice_id']}/with-timestamps?output_format=mp3_44100_128",
                       headers={**h, "Content-Type": "application/json"}, json=body, timeout=300)
     if not r.ok:
@@ -183,8 +190,7 @@ def main():
         print("[video-remake] estimate only - rerun with --yes after the user approves the cost")
         return
     body = {"text": text, "model_id": v.get("model", "eleven_multilingual_v2"),
-            "voice_settings": {"stability": v.get("stability", 0.4), "similarity_boost": v.get("similarity", 0.8),
-                               "style": v.get("style", 0.25), "use_speaker_boost": True, "speed": v.get("speed", 1.0)}}
+            "voice_settings": voice_settings(v)}
     r = requests.post(f"{API}/v1/text-to-speech/{v['voice_id']}/with-timestamps?output_format=mp3_44100_128",
                       headers={**h, "Content-Type": "application/json"}, json=body, timeout=300)
     if not r.ok:

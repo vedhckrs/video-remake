@@ -1,0 +1,1341 @@
+{
+  "text": "[curious] GTA 6 came out in 2026. Your PS5? 2020. [impressed] So how is a six-year-old console running it? The game is over 200 gigabytes... and your PS5 can only hold 16 gigabytes in memory at once. [mischievously] So let's open the box. Plastic off... a huge fan. A heavy heatsink. And underneath, one small chip doing almost all the work. [whispers] That chip is actually two brains. One thinks... one draws. [excited] The thinking brain is the CPU. You hit the gas, and it's tracking every car, every person on the street, every cop coming after you. The drawing brain is the GPU. [serious] And it has the hardest job in the box. It paints the whole picture you see from scratch, 30 times every second. Every street light. Every reflection in the rain. That's one picture every 33 milliseconds. [impressed] Faster than you can blink. [mischievously] But here's the real magic. Remember that 200-gigabyte problem? Your PS5 never loads the whole city. Only what's around you. As you drive, its super-fast SSD is quietly pulling in the next streets before you get there. Gigabytes, every second. [laughs softly] That's why you just keep driving. No waiting. All of this gets hot. So Sony put liquid metal on that chip... and a giant fan to keep it cool. [curious] So is your PS5 maxed out? [sighs] Pretty much. Digital Foundry found GTA 6 runs at 30 frames, even on the PS5 Pro. The Pro looks sharper... but a 60 FPS mode? Not there. [impressed] A six-year-old console... running the most awaited game of the decade. [playful] So what would you pick, better graphics or 60 FPS? Comment 30 or 60.",
+  "words": [
+    {
+      "w": "GTA",
+      "start": 0.128,
+      "end": 0.512
+    },
+    {
+      "w": "6",
+      "start": 0.576,
+      "end": 0.832
+    },
+    {
+      "w": "came",
+      "start": 0.896,
+      "end": 0.96
+    },
+    {
+      "w": "out",
+      "start": 1.024,
+      "end": 1.088
+    },
+    {
+      "w": "in",
+      "start": 1.152,
+      "end": 1.216
+    },
+    {
+      "w": "2026.",
+      "start": 1.28,
+      "end": 2.432
+    },
+    {
+      "w": "Your",
+      "start": 2.496,
+      "end": 2.56
+    },
+    {
+      "w": "PS5?",
+      "start": 2.624,
+      "end": 3.392
+    },
+    {
+      "w": "2020.",
+      "start": 3.456,
+      "end": 4.224
+    },
+    {
+      "w": "So",
+      "start": 4.288,
+      "end": 4.416
+    },
+    {
+      "w": "how",
+      "start": 4.48,
+      "end": 4.544
+    },
+    {
+      "w": "is",
+      "start": 4.608,
+      "end": 4.672
+    },
+    {
+      "w": "a",
+      "start": 4.768,
+      "end": 4.864
+    },
+    {
+      "w": "six-year-old",
+      "start": 4.928,
+      "end": 5.376
+    },
+    {
+      "w": "console",
+      "start": 5.44,
+      "end": 5.76
+    },
+    {
+      "w": "running",
+      "start": 5.888,
+      "end": 6.08
+    },
+    {
+      "w": "it?",
+      "start": 6.144,
+      "end": 6.528
+    },
+    {
+      "w": "The",
+      "start": 6.56,
+      "end": 6.592
+    },
+    {
+      "w": "game",
+      "start": 6.688,
+      "end": 6.784
+    },
+    {
+      "w": "is",
+      "start": 6.848,
+      "end": 6.912
+    },
+    {
+      "w": "over",
+      "start": 7.04,
+      "end": 7.168
+    },
+    {
+      "w": "200",
+      "start": 7.296,
+      "end": 7.424
+    },
+    {
+      "w": "gigabytes...",
+      "start": 7.456,
+      "end": 8.384
+    },
+    {
+      "w": "and",
+      "start": 8.416,
+      "end": 8.448
+    },
+    {
+      "w": "your",
+      "start": 8.512,
+      "end": 8.576
+    },
+    {
+      "w": "PS5",
+      "start": 8.608,
+      "end": 9.024
+    },
+    {
+      "w": "can",
+      "start": 9.088,
+      "end": 9.152
+    },
+    {
+      "w": "only",
+      "start": 9.248,
+      "end": 9.344
+    },
+    {
+      "w": "hold",
+      "start": 9.472,
+      "end": 9.6
+    },
+    {
+      "w": "16",
+      "start": 9.728,
+      "end": 9.984
+    },
+    {
+      "w": "gigabytes",
+      "start": 10.048,
+      "end": 10.432
+    },
+    {
+      "w": "in",
+      "start": 10.464,
+      "end": 10.496
+    },
+    {
+      "w": "memory",
+      "start": 10.56,
+      "end": 10.752
+    },
+    {
+      "w": "at",
+      "start": 10.816,
+      "end": 10.88
+    },
+    {
+      "w": "once.",
+      "start": 10.944,
+      "end": 11.52
+    },
+    {
+      "w": "So",
+      "start": 11.648,
+      "end": 11.968
+    },
+    {
+      "w": "let's",
+      "start": 12.096,
+      "end": 12.288
+    },
+    {
+      "w": "open",
+      "start": 12.384,
+      "end": 12.48
+    },
+    {
+      "w": "the",
+      "start": 12.544,
+      "end": 12.608
+    },
+    {
+      "w": "box.",
+      "start": 12.8,
+      "end": 13.312
+    },
+    {
+      "w": "Plastic",
+      "start": 13.376,
+      "end": 13.696
+    },
+    {
+      "w": "off...",
+      "start": 13.824,
+      "end": 14.4
+    },
+    {
+      "w": "a",
+      "start": 14.464,
+      "end": 14.592
+    },
+    {
+      "w": "huge",
+      "start": 14.72,
+      "end": 15.04
+    },
+    {
+      "w": "fan.",
+      "start": 15.104,
+      "end": 15.68
+    },
+    {
+      "w": "A",
+      "start": 15.744,
+      "end": 15.872
+    },
+    {
+      "w": "heavy",
+      "start": 15.936,
+      "end": 16.128
+    },
+    {
+      "w": "heatsink.",
+      "start": 16.192,
+      "end": 16.896
+    },
+    {
+      "w": "And",
+      "start": 16.928,
+      "end": 16.96
+    },
+    {
+      "w": "underneath,",
+      "start": 17.024,
+      "end": 17.664
+    },
+    {
+      "w": "one",
+      "start": 17.728,
+      "end": 17.92
+    },
+    {
+      "w": "small",
+      "start": 17.984,
+      "end": 18.176
+    },
+    {
+      "w": "chip",
+      "start": 18.24,
+      "end": 18.432
+    },
+    {
+      "w": "doing",
+      "start": 18.496,
+      "end": 18.752
+    },
+    {
+      "w": "almost",
+      "start": 18.944,
+      "end": 19.136
+    },
+    {
+      "w": "all",
+      "start": 19.2,
+      "end": 19.264
+    },
+    {
+      "w": "the",
+      "start": 19.328,
+      "end": 19.456
+    },
+    {
+      "w": "work.",
+      "start": 19.552,
+      "end": 19.968
+    },
+    {
+      "w": "That",
+      "start": 20.032,
+      "end": 20.16
+    },
+    {
+      "w": "chip",
+      "start": 20.224,
+      "end": 20.352
+    },
+    {
+      "w": "is",
+      "start": 20.416,
+      "end": 20.544
+    },
+    {
+      "w": "actually",
+      "start": 20.608,
+      "end": 20.992
+    },
+    {
+      "w": "two",
+      "start": 21.088,
+      "end": 21.184
+    },
+    {
+      "w": "brains.",
+      "start": 21.248,
+      "end": 21.952
+    },
+    {
+      "w": "One",
+      "start": 22.016,
+      "end": 22.144
+    },
+    {
+      "w": "thinks...",
+      "start": 22.208,
+      "end": 22.848
+    },
+    {
+      "w": "one",
+      "start": 22.912,
+      "end": 23.04
+    },
+    {
+      "w": "draws.",
+      "start": 23.104,
+      "end": 23.872
+    },
+    {
+      "w": "The",
+      "start": 23.936,
+      "end": 24.0
+    },
+    {
+      "w": "thinking",
+      "start": 24.064,
+      "end": 24.32
+    },
+    {
+      "w": "brain",
+      "start": 24.448,
+      "end": 24.576
+    },
+    {
+      "w": "is",
+      "start": 24.64,
+      "end": 24.704
+    },
+    {
+      "w": "the",
+      "start": 24.768,
+      "end": 24.832
+    },
+    {
+      "w": "CPU.",
+      "start": 24.896,
+      "end": 25.6
+    },
+    {
+      "w": "You",
+      "start": 25.632,
+      "end": 25.664
+    },
+    {
+      "w": "hit",
+      "start": 25.728,
+      "end": 25.792
+    },
+    {
+      "w": "the",
+      "start": 25.856,
+      "end": 25.92
+    },
+    {
+      "w": "gas,",
+      "start": 26.048,
+      "end": 26.24
+    },
+    {
+      "w": "and",
+      "start": 26.272,
+      "end": 26.304
+    },
+    {
+      "w": "it's",
+      "start": 26.336,
+      "end": 26.432
+    },
+    {
+      "w": "tracking",
+      "start": 26.496,
+      "end": 26.816
+    },
+    {
+      "w": "every",
+      "start": 26.88,
+      "end": 27.072
+    },
+    {
+      "w": "car,",
+      "start": 27.136,
+      "end": 27.52
+    },
+    {
+      "w": "every",
+      "start": 27.584,
+      "end": 27.776
+    },
+    {
+      "w": "person",
+      "start": 27.872,
+      "end": 27.968
+    },
+    {
+      "w": "on",
+      "start": 28.032,
+      "end": 28.096
+    },
+    {
+      "w": "the",
+      "start": 28.128,
+      "end": 28.16
+    },
+    {
+      "w": "street,",
+      "start": 28.224,
+      "end": 28.608
+    },
+    {
+      "w": "every",
+      "start": 28.672,
+      "end": 28.928
+    },
+    {
+      "w": "cop",
+      "start": 29.024,
+      "end": 29.12
+    },
+    {
+      "w": "coming",
+      "start": 29.184,
+      "end": 29.376
+    },
+    {
+      "w": "after",
+      "start": 29.44,
+      "end": 29.632
+    },
+    {
+      "w": "you.",
+      "start": 29.696,
+      "end": 30.08
+    },
+    {
+      "w": "The",
+      "start": 30.144,
+      "end": 30.208
+    },
+    {
+      "w": "drawing",
+      "start": 30.368,
+      "end": 30.528
+    },
+    {
+      "w": "brain",
+      "start": 30.592,
+      "end": 30.784
+    },
+    {
+      "w": "is",
+      "start": 30.848,
+      "end": 30.912
+    },
+    {
+      "w": "the",
+      "start": 30.976,
+      "end": 31.104
+    },
+    {
+      "w": "GPU.",
+      "start": 31.168,
+      "end": 31.808
+    },
+    {
+      "w": "And",
+      "start": 31.872,
+      "end": 32.0
+    },
+    {
+      "w": "it",
+      "start": 32.064,
+      "end": 32.192
+    },
+    {
+      "w": "has",
+      "start": 32.256,
+      "end": 32.32
+    },
+    {
+      "w": "the",
+      "start": 32.384,
+      "end": 32.512
+    },
+    {
+      "w": "hardest",
+      "start": 32.576,
+      "end": 32.832
+    },
+    {
+      "w": "job",
+      "start": 32.928,
+      "end": 33.024
+    },
+    {
+      "w": "in",
+      "start": 33.056,
+      "end": 33.088
+    },
+    {
+      "w": "the",
+      "start": 33.12,
+      "end": 33.152
+    },
+    {
+      "w": "box.",
+      "start": 33.216,
+      "end": 33.728
+    },
+    {
+      "w": "It",
+      "start": 33.792,
+      "end": 33.92
+    },
+    {
+      "w": "paints",
+      "start": 34.016,
+      "end": 34.144
+    },
+    {
+      "w": "the",
+      "start": 34.176,
+      "end": 34.304
+    },
+    {
+      "w": "whole",
+      "start": 34.368,
+      "end": 34.56
+    },
+    {
+      "w": "picture",
+      "start": 34.688,
+      "end": 34.816
+    },
+    {
+      "w": "you",
+      "start": 34.88,
+      "end": 34.944
+    },
+    {
+      "w": "see",
+      "start": 35.008,
+      "end": 35.136
+    },
+    {
+      "w": "from",
+      "start": 35.232,
+      "end": 35.328
+    },
+    {
+      "w": "scratch,",
+      "start": 35.52,
+      "end": 35.904
+    },
+    {
+      "w": "30",
+      "start": 35.968,
+      "end": 36.16
+    },
+    {
+      "w": "times",
+      "start": 36.224,
+      "end": 36.544
+    },
+    {
+      "w": "every",
+      "start": 36.608,
+      "end": 36.864
+    },
+    {
+      "w": "second.",
+      "start": 37.152,
+      "end": 37.526
+    },
+    {
+      "w": "Every",
+      "start": 37.61,
+      "end": 37.696
+    },
+    {
+      "w": "street",
+      "start": 37.76,
+      "end": 37.952
+    },
+    {
+      "w": "light.",
+      "start": 38.016,
+      "end": 38.368
+    },
+    {
+      "w": "Every",
+      "start": 38.4,
+      "end": 38.592
+    },
+    {
+      "w": "reflection",
+      "start": 38.784,
+      "end": 38.976
+    },
+    {
+      "w": "in",
+      "start": 39.008,
+      "end": 39.04
+    },
+    {
+      "w": "the",
+      "start": 39.104,
+      "end": 39.168
+    },
+    {
+      "w": "rain.",
+      "start": 39.424,
+      "end": 39.722
+    },
+    {
+      "w": "That's",
+      "start": 39.766,
+      "end": 39.936
+    },
+    {
+      "w": "one",
+      "start": 40.0,
+      "end": 40.128
+    },
+    {
+      "w": "picture",
+      "start": 40.192,
+      "end": 40.448
+    },
+    {
+      "w": "every",
+      "start": 40.512,
+      "end": 40.832
+    },
+    {
+      "w": "33",
+      "start": 40.864,
+      "end": 41.28
+    },
+    {
+      "w": "milliseconds.",
+      "start": 41.696,
+      "end": 42.121
+    },
+    {
+      "w": "Faster",
+      "start": 42.176,
+      "end": 42.368
+    },
+    {
+      "w": "than",
+      "start": 42.432,
+      "end": 42.496
+    },
+    {
+      "w": "you",
+      "start": 42.528,
+      "end": 42.56
+    },
+    {
+      "w": "can",
+      "start": 42.624,
+      "end": 42.688
+    },
+    {
+      "w": "blink.",
+      "start": 42.752,
+      "end": 43.264
+    },
+    {
+      "w": "But",
+      "start": 43.328,
+      "end": 43.456
+    },
+    {
+      "w": "here's",
+      "start": 43.52,
+      "end": 43.776
+    },
+    {
+      "w": "the",
+      "start": 43.84,
+      "end": 43.968
+    },
+    {
+      "w": "real",
+      "start": 44.064,
+      "end": 44.16
+    },
+    {
+      "w": "magic.",
+      "start": 44.224,
+      "end": 44.8
+    },
+    {
+      "w": "Remember",
+      "start": 44.864,
+      "end": 45.056
+    },
+    {
+      "w": "that",
+      "start": 45.12,
+      "end": 45.248
+    },
+    {
+      "w": "200-gigabyte",
+      "start": 45.312,
+      "end": 45.952
+    },
+    {
+      "w": "problem?",
+      "start": 46.016,
+      "end": 46.592
+    },
+    {
+      "w": "Your",
+      "start": 46.656,
+      "end": 46.72
+    },
+    {
+      "w": "PS5",
+      "start": 46.784,
+      "end": 47.296
+    },
+    {
+      "w": "never",
+      "start": 47.36,
+      "end": 47.552
+    },
+    {
+      "w": "loads",
+      "start": 47.616,
+      "end": 47.808
+    },
+    {
+      "w": "the",
+      "start": 47.84,
+      "end": 47.872
+    },
+    {
+      "w": "whole",
+      "start": 47.968,
+      "end": 48.064
+    },
+    {
+      "w": "city.",
+      "start": 48.288,
+      "end": 48.544
+    },
+    {
+      "w": "Only",
+      "start": 48.576,
+      "end": 48.768
+    },
+    {
+      "w": "what's",
+      "start": 48.8,
+      "end": 48.896
+    },
+    {
+      "w": "around",
+      "start": 48.96,
+      "end": 49.216
+    },
+    {
+      "w": "you.",
+      "start": 49.408,
+      "end": 49.632
+    },
+    {
+      "w": "As",
+      "start": 49.664,
+      "end": 49.728
+    },
+    {
+      "w": "you",
+      "start": 49.792,
+      "end": 49.856
+    },
+    {
+      "w": "drive,",
+      "start": 50.08,
+      "end": 50.336
+    },
+    {
+      "w": "its",
+      "start": 50.368,
+      "end": 50.56
+    },
+    {
+      "w": "super-fast",
+      "start": 50.688,
+      "end": 51.072
+    },
+    {
+      "w": "SSD",
+      "start": 51.2,
+      "end": 51.52
+    },
+    {
+      "w": "is",
+      "start": 51.584,
+      "end": 51.712
+    },
+    {
+      "w": "quietly",
+      "start": 51.776,
+      "end": 52.16
+    },
+    {
+      "w": "pulling",
+      "start": 52.224,
+      "end": 52.352
+    },
+    {
+      "w": "in",
+      "start": 52.416,
+      "end": 52.48
+    },
+    {
+      "w": "the",
+      "start": 52.544,
+      "end": 52.608
+    },
+    {
+      "w": "next",
+      "start": 52.672,
+      "end": 52.8
+    },
+    {
+      "w": "streets",
+      "start": 52.864,
+      "end": 53.056
+    },
+    {
+      "w": "before",
+      "start": 53.216,
+      "end": 53.376
+    },
+    {
+      "w": "you",
+      "start": 53.44,
+      "end": 53.504
+    },
+    {
+      "w": "get",
+      "start": 53.568,
+      "end": 53.632
+    },
+    {
+      "w": "there.",
+      "start": 53.696,
+      "end": 54.144
+    },
+    {
+      "w": "Gigabytes,",
+      "start": 54.176,
+      "end": 54.816
+    },
+    {
+      "w": "every",
+      "start": 54.848,
+      "end": 55.104
+    },
+    {
+      "w": "second.",
+      "start": 55.392,
+      "end": 55.744
+    },
+    {
+      "w": "That's",
+      "start": 55.808,
+      "end": 55.936
+    },
+    {
+      "w": "why",
+      "start": 56.0,
+      "end": 56.064
+    },
+    {
+      "w": "you",
+      "start": 56.128,
+      "end": 56.192
+    },
+    {
+      "w": "just",
+      "start": 56.256,
+      "end": 56.384
+    },
+    {
+      "w": "keep",
+      "start": 56.448,
+      "end": 56.512
+    },
+    {
+      "w": "driving.",
+      "start": 56.576,
+      "end": 57.12
+    },
+    {
+      "w": "No",
+      "start": 57.152,
+      "end": 57.28
+    },
+    {
+      "w": "waiting.",
+      "start": 57.568,
+      "end": 57.888
+    },
+    {
+      "w": "All",
+      "start": 57.92,
+      "end": 57.984
+    },
+    {
+      "w": "of",
+      "start": 58.048,
+      "end": 58.112
+    },
+    {
+      "w": "this",
+      "start": 58.176,
+      "end": 58.24
+    },
+    {
+      "w": "gets",
+      "start": 58.304,
+      "end": 58.496
+    },
+    {
+      "w": "hot.",
+      "start": 58.56,
+      "end": 59.072
+    },
+    {
+      "w": "So",
+      "start": 59.136,
+      "end": 59.2
+    },
+    {
+      "w": "Sony",
+      "start": 59.296,
+      "end": 59.392
+    },
+    {
+      "w": "put",
+      "start": 59.488,
+      "end": 59.584
+    },
+    {
+      "w": "liquid",
+      "start": 59.744,
+      "end": 59.904
+    },
+    {
+      "w": "metal",
+      "start": 60.0,
+      "end": 60.096
+    },
+    {
+      "w": "on",
+      "start": 60.16,
+      "end": 60.224
+    },
+    {
+      "w": "that",
+      "start": 60.288,
+      "end": 60.352
+    },
+    {
+      "w": "chip...",
+      "start": 60.416,
+      "end": 60.758
+    },
+    {
+      "w": "and",
+      "start": 60.778,
+      "end": 60.8
+    },
+    {
+      "w": "a",
+      "start": 60.992,
+      "end": 61.024
+    },
+    {
+      "w": "giant",
+      "start": 61.056,
+      "end": 61.376
+    },
+    {
+      "w": "fan",
+      "start": 61.472,
+      "end": 61.568
+    },
+    {
+      "w": "to",
+      "start": 61.6,
+      "end": 61.632
+    },
+    {
+      "w": "keep",
+      "start": 61.696,
+      "end": 61.76
+    },
+    {
+      "w": "it",
+      "start": 61.824,
+      "end": 61.888
+    },
+    {
+      "w": "cool.",
+      "start": 62.144,
+      "end": 62.528
+    },
+    {
+      "w": "So",
+      "start": 62.794,
+      "end": 62.848
+    },
+    {
+      "w": "is",
+      "start": 62.912,
+      "end": 62.976
+    },
+    {
+      "w": "your",
+      "start": 63.04,
+      "end": 63.104
+    },
+    {
+      "w": "PS5",
+      "start": 63.168,
+      "end": 63.616
+    },
+    {
+      "w": "maxed",
+      "start": 63.68,
+      "end": 63.904
+    },
+    {
+      "w": "out?",
+      "start": 63.936,
+      "end": 64.448
+    },
+    {
+      "w": "Pretty",
+      "start": 64.928,
+      "end": 65.024
+    },
+    {
+      "w": "much.",
+      "start": 65.088,
+      "end": 65.696
+    },
+    {
+      "w": "Digital",
+      "start": 65.728,
+      "end": 65.984
+    },
+    {
+      "w": "Foundry",
+      "start": 66.048,
+      "end": 66.304
+    },
+    {
+      "w": "found",
+      "start": 66.368,
+      "end": 66.56
+    },
+    {
+      "w": "GTA",
+      "start": 66.592,
+      "end": 66.944
+    },
+    {
+      "w": "6",
+      "start": 67.008,
+      "end": 67.2
+    },
+    {
+      "w": "runs",
+      "start": 67.264,
+      "end": 67.328
+    },
+    {
+      "w": "at",
+      "start": 67.392,
+      "end": 67.584
+    },
+    {
+      "w": "30",
+      "start": 67.616,
+      "end": 67.84
+    },
+    {
+      "w": "frames,",
+      "start": 68.032,
+      "end": 68.256
+    },
+    {
+      "w": "even",
+      "start": 68.288,
+      "end": 68.48
+    },
+    {
+      "w": "on",
+      "start": 68.512,
+      "end": 68.544
+    },
+    {
+      "w": "the",
+      "start": 68.576,
+      "end": 68.608
+    },
+    {
+      "w": "PS5",
+      "start": 68.672,
+      "end": 69.12
+    },
+    {
+      "w": "Pro.",
+      "start": 69.408,
+      "end": 69.718
+    },
+    {
+      "w": "The",
+      "start": 69.738,
+      "end": 69.76
+    },
+    {
+      "w": "Pro",
+      "start": 69.824,
+      "end": 69.952
+    },
+    {
+      "w": "looks",
+      "start": 70.048,
+      "end": 70.144
+    },
+    {
+      "w": "sharper...",
+      "start": 70.208,
+      "end": 70.87
+    },
+    {
+      "w": "but",
+      "start": 70.954,
+      "end": 71.04
+    },
+    {
+      "w": "a",
+      "start": 71.104,
+      "end": 71.168
+    },
+    {
+      "w": "60",
+      "start": 71.264,
+      "end": 71.424
+    },
+    {
+      "w": "FPS",
+      "start": 71.552,
+      "end": 71.808
+    },
+    {
+      "w": "mode?",
+      "start": 71.872,
+      "end": 72.352
+    },
+    {
+      "w": "Not",
+      "start": 72.384,
+      "end": 72.512
+    },
+    {
+      "w": "there.",
+      "start": 72.576,
+      "end": 73.112
+    },
+    {
+      "w": "A",
+      "start": 73.256,
+      "end": 73.28
+    },
+    {
+      "w": "six-year-old",
+      "start": 73.344,
+      "end": 73.792
+    },
+    {
+      "w": "console...",
+      "start": 73.856,
+      "end": 74.4
+    },
+    {
+      "w": "running",
+      "start": 74.432,
+      "end": 74.56
+    },
+    {
+      "w": "the",
+      "start": 74.624,
+      "end": 74.688
+    },
+    {
+      "w": "most",
+      "start": 74.752,
+      "end": 74.944
+    },
+    {
+      "w": "awaited",
+      "start": 75.008,
+      "end": 75.328
+    },
+    {
+      "w": "game",
+      "start": 75.392,
+      "end": 75.456
+    },
+    {
+      "w": "of",
+      "start": 75.52,
+      "end": 75.584
+    },
+    {
+      "w": "the",
+      "start": 75.648,
+      "end": 75.712
+    },
+    {
+      "w": "decade.",
+      "start": 75.776,
+      "end": 76.425
+    },
+    {
+      "w": "So",
+      "start": 76.48,
+      "end": 76.672
+    },
+    {
+      "w": "what",
+      "start": 76.704,
+      "end": 76.736
+    },
+    {
+      "w": "would",
+      "start": 76.8,
+      "end": 76.864
+    },
+    {
+      "w": "you",
+      "start": 76.928,
+      "end": 76.992
+    },
+    {
+      "w": "pick,",
+      "start": 77.056,
+      "end": 77.44
+    },
+    {
+      "w": "better",
+      "start": 77.536,
+      "end": 77.632
+    },
+    {
+      "w": "graphics",
+      "start": 77.856,
+      "end": 78.08
+    },
+    {
+      "w": "or",
+      "start": 78.144,
+      "end": 78.336
+    },
+    {
+      "w": "60",
+      "start": 78.432,
+      "end": 78.592
+    },
+    {
+      "w": "FPS?",
+      "start": 78.656,
+      "end": 79.53
+    },
+    {
+      "w": "Comment",
+      "start": 79.638,
+      "end": 79.744
+    },
+    {
+      "w": "30",
+      "start": 79.808,
+      "end": 80.128
+    },
+    {
+      "w": "or",
+      "start": 80.192,
+      "end": 80.256
+    },
+    {
+      "w": "60.",
+      "start": 80.32,
+      "end": 80.896
+    }
+  ],
+  "speed": 1.25
+}

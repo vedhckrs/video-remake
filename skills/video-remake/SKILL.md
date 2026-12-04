@@ -113,6 +113,13 @@ Voice (Ved's rule, 4 Dec 2026 - always): YouTube English, long or Short -> **Mar
 (`UgBBYS2sOqTuMpoF3BR0`, American male); Instagram-only Reels and every Hinglish video -> **Bunty - Punchy,
 Crisp and Reel King** (`FZkK3TvQ0pjyDmT8fzIW`, Indian male). Both are in Ved's ElevenLabs library. Do not swap
 the voice to match the reference; match only its pace and energy with the voice settings.
+Model (Ved, 4 Dec 2026): **Eleven v4** (`"model": "eleven_v4"` in script.json) with **audio tags** - `[curious]`,
+`[excited]`, `[whispers]`, `[impressed]`, `[mischievously]`, `[laughs softly]`, `[sighs]`... at most 1-2 per line, where
+the feeling changes. v4 has no style/speed sliders (tts.py sends neither); tags + punctuation (`...`, `?`) set the
+delivery. Tags are dropped from the word timings, so captions never show them. Hinglish: write numbers as English
+words ("two hundred", "sixteen GB", "twenty twenty-six") - with digits Bunty read "200" in Hindi ("do sau").
+Before the full take, voice ONLY the hook (first 10-15 s, both languages) and wait for Ved's OK on it.
+Scripts sound like a person talking to a friend, not a spec sheet: specs go on screen as labels.
 
 **5. Timeline.** `rm/plan_timeline <project>` → `project.json`: scene frames cut in the voice's
 pauses, transition per scene (iris on background flips, the reference's in-act type otherwise,

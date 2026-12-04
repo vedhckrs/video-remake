@@ -1,5 +1,6 @@
 """Shared paths for the video-remake scripts."""
 import os
+import re
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -33,3 +34,21 @@ def project_paths(project_dir) -> SimpleNamespace:
     proj = Path(project_dir).resolve()
     pid = proj.name
     return SimpleNamespace(id=pid, proj=proj, pub=ENGINE / "public" / pid, out=proj / "out")
+
+
+# ---- ElevenLabs audio tags (Eleven v3 / v4): "[curious] So how ..." - the tag steers delivery and is not spoken
+AUDIO_TAG = re.compile(r"\[[^\]]*\]")
+
+
+def spoken(text: str) -> str:
+    """Scene text without [audio tags] - what the voice actually says (captions, word counts)."""
+    return " ".join(AUDIO_TAG.sub(" ", text).split())
+
+
+def voice_settings(v: dict) -> dict:
+    """ElevenLabs voice_settings for script.json "voice". Eleven v4 has no style/speed controls (tags + punctuation
+    steer the delivery), so those are only sent to the older models."""
+    vs = {"stability": v.get("stability", 0.4), "similarity_boost": v.get("similarity", 0.8), "use_speaker_boost": True}
+    if not str(v.get("model", "eleven_multilingual_v2")).startswith("eleven_v4"):
+        vs.update(style=v.get("style", 0.25), speed=v.get("speed", 1.0))
+    return vs

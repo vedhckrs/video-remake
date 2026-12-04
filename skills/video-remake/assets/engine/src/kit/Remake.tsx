@@ -142,6 +142,7 @@ export const Remake: React.FC<{project: Project; scenes: Record<string, React.FC
       ))}
       {project.captions.mode === 'explainer' ? <ExplainerCaptions project={project} /> : <Captions project={project} />}
       {project.handle ? <Handle project={project} /> : null}
+      {project.watermark ? <Watermark project={project} /> : null}
       {project.audio.vo ? <Audio src={staticFile(project.audio.vo)} volume={project.audio.voVolume ?? 1} /> : null}
       {project.audio.music ? (
         <Audio
@@ -162,6 +163,26 @@ export const Remake: React.FC<{project: Project; scenes: Record<string, React.FC
       ))}
     </AbsoluteFill>
     </SafeFrame.Provider>
+  );
+};
+
+/** Channel watermark (Ved, 4 Dec 2026: "Explivolt small white on top right safe area entire video transparent").
+ *  Defaults for 9:16: right edge at 94 % of the width, baseline area at y 9.4-10.6 % - below the apps' top bar (0-8 %)
+ *  and above the captions (11.5 %); 16:9: top-right corner at 96 % / 4.5 %. White, 55 % opacity, soft shadow, on every frame. */
+const Watermark: React.FC<{project: Project}> = ({project}) => {
+  const wm = project.watermark!;
+  const W = project.canvas.width, H = project.canvas.height;
+  const land = W > H;
+  const u = Math.min(W, H) / 1080;
+  const size = (wm.size ?? (land ? 26 : 30)) * u;
+  const x = (wm.x ?? (land ? 0.96 : 0.94)) * W, y = (wm.y ?? (land ? 0.045 : 0.094)) * H;
+  const right = (wm.align ?? 'right') === 'right';
+  return (
+    <div style={{position: 'absolute', top: y, ...(right ? {right: W - x} : {left: x}), zIndex: 950, pointerEvents: 'none',
+                 fontFamily: SANS, fontWeight: 600, fontSize: size, lineHeight: 1, letterSpacing: 0.6 * u, color: '#FFFFFF',
+                 opacity: wm.opacity ?? 0.55, textShadow: `0 ${1.5 * u}px ${4 * u}px rgba(0,0,0,0.45)`, whiteSpace: 'nowrap'}}>
+      {wm.text}
+    </div>
   );
 };
 

@@ -157,6 +157,28 @@ python compare.py <project>            (explainer: python qa_explainer.py <proje
   fixed), lower-third captions with scrim, new kit `Photo` + `SourceCredit` and scene `"credit"` in script.json;
   QA / render / camera scripts landscape-aware, safe-area tools skip 16:9. Portrait regression: 15 stills (six-agents,
   fps-explainer) pixel-identical, plan_timeline output byte-identical. Demo project `landscape-demo`.
+- 4 Dec — Eleven v4 + audio tags: `rmcommon.spoken()` / `voice_settings()`; `tts.py` drops `[tags]` from the word
+  timings and sends no style/speed to v4; `plan_timeline` counts only spoken words. Hook-only voice preview before the
+  full take. First use: `ps5-gta6` (English, Mark) + `ps5-gta6-hi` (Hinglish, Bunty).
+- 4 Dec — after Ved's review of the PS5 / GTA 6 Short:
+  - `"watermark": {"text": "Explivolt"}` in script.json -> engine draws the channel name top-right on every frame
+    (9:16: right edge 94 %, y 9.4 %, below the apps' icons, above the captions; white 55 %).
+  - `"caption_bg": "pill"` -> each caption phrase on a rounded frosted semi-transparent box (sized to the whole page so it
+    never jumps). Use it with full-frame art: Ved rejected the dark top band ("use entire frame for visual"); set
+    `"safe": {"fadeTo": 0}` and tell world artists NOT to fade the top.
+  - ONE world set for two voices: worlds key every animation through `cue(beats, ['english', 'hinglish'], n)`
+    (`projects/ps5-gta6/worlds/cue.ts`); the Hinglish project's scenes.tsx imports the English worlds.
+  - Final picture: render at 120 fps (input prop fpsScale 2) and blend to 60. **Blend pairs (2k, 2k+1)**:
+    `tmix=frames=2:weights=1 1,select='mod(n,2)',setpts=N/(60*TB)` + `-r 60`. The old `tmix,fps=60` averaged
+    (2k-1, 2k), which leaves one half/half ghost frame at EVERY hard cut (`final-film/make_film.py` still has it).
+    Project script: `projects/ps5-gta6/render_120to60.py` (scene chunks, resumable).
+  - `upload_package.py` compares captions with the SPOKEN text (audio tags stripped).
+  - camera_motion reads big detailed art that moves fast (posters, game cases, heatsinks) as camera motion: big
+    changes in a hook should be one-frame CUTS with a slow push inside each picture, not whip-zooms.
+  - Thumbnail taste (Ved, 4 Dec): no person; never two copies of the same art (case + poster). Code-built cover from
+    the video's own parts (`ps5-gta6-cover` project, `worlds/cover.tsx`): the real game case leaning on the PS5.
+  - Music: project composer `projects/ps5-gta6/compose_music.py` A (synthwave, chosen) / B (dark tech), arc locked to
+    the scene times; the default bed read as "corporate". Effects: ~140 cues, no accent on plain cuts, fx bus -6 dB.
 
 ---
 

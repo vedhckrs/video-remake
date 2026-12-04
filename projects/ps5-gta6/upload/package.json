@@ -1,0 +1,19 @@
+{
+ "name": "PS5-GTA6",
+ "title": "What's Inside the PS5 That Runs GTA 6",
+ "master": "PS5-GTA6_1080x1920_60fps.mp4",
+ "duration": 82.033,
+ "lufs": -14.6,
+ "true_peak": -1.7,
+ "video_mbps": 12.18,
+ "audio": "audio re-mastered from the mix WAV at AAC 320k",
+ "captions": {
+  "cues": 61,
+  "longest": 38,
+  "matches_voice": true
+ },
+ "cover_master": "cover_master_1520x2688.png",
+ "headline_top": 304,
+ "grid_top": 234,
+ "frame_pick": "frame_pick_0m05s.jpg"
+}
