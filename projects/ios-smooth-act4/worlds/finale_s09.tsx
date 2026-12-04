@@ -24,10 +24,11 @@ const EMPTY: StackLayer[] = [
 ];
 const LONE: StackLayer[] = [{id: 'chip', tint: '#ADA4EE', pattern: 'die'}];
 
-const ST_X = 5, ST_SC = 0.9, DARK_X = -12.5, LONE_X = -4.2, LONE_SC = 0.62, GAP_L = 0.26;
+export const ST_X = 5, ST_SC = 0.9;
+const DARK_X = -12.5, LONE_X = -4.2, LONE_SC = 0.62, GAP_L = 0.26;
 const C0: O = {yaw: 24, pitch: 21, dist: 40, fov: 22, tgt: [ST_X, 2.9, 0]};
 const C1: O = {yaw: 14, pitch: 16, dist: 54, fov: 22, tgt: [-2.2, 3.9, 0]};
-const C2: O = {yaw: 20, pitch: 19, dist: 44, fov: 22, tgt: [ST_X, 3.2, 0]};
+export const C2: O = {yaw: 20, pitch: 19, dist: 44, fov: 22, tgt: [ST_X, 3.2, 0]};
 
 export const S09: React.FC<SceneProps> = ({t, W, H, spec}) => {
   const w = (word: string, d: number, n = 0) => wordAt(spec, word, d, n);

@@ -36,3 +36,19 @@
   4. per-cue sync check (frames at sfx_cues.json onsets), cut pairs check.
   5. deliver deliverables/ios-smooth/ios-smooth_act4_v1.mp4.
 - Not yet done: PR of stack kit + Act 4 project to vedhckrs/video-remake; then final assembly + overnight 4K 120->60.
+
+## 3 Dec 2026 - resumed on Ved's word ("now start where you left")
+- Render + jig + mix + listen chain started. Stack kit + Act 4 project merged to vedhckrs/video-remake (PR #18), zips rebuilt.
+
+## 3 Dec 2026 ~12:15 - v1 DELIVERED
+- deliverables/ios-smooth/ios-smooth_act4_v1.mp4 (179.3 s, 1080p60, -14.2 LUFS, -1.2 dBTP, score in: music_frac 1.0).
+- Camera: overall 0.44; S10 0.94 (spike 166.3 s = S10 opening: phone edge-on with a tiny stack sliding in - weak picture too).
+- Sync spot-check of 10 cue roles: all on their action. Cuts clean (S03->S04 seamless).
+- Weak: S10 opening fold (edge-on phone), S08 opening dim plates. Fix in code for the final 4K render if Ved agrees.
+- 3 Dec: S10 fold redone (stack sinks into phone back, one 111 deg turn, edge-on passed in ~0.3 s), S08 plates soft-lit at open. Code only, checked on stills; in final 4K render.
+
+## 3 Dec 2026 ~12:50 - FINAL 4K FILM RENDER STARTED (Ved: "Yes, start now")
+- Engine: src/Root.tsx gained input prop fpsScale (120 fps render without touching project.json).
+- Pipeline: D:\VideoBlueprintemakesinal-film\make_film.py (resumable; re-run it to continue). progress.log there.
+- 4K test: 0.53 s per 4K frame, 4 tabs = 7.5/8 GB GPU; est. 9-11 h; final ~2 GB.
+- Output: deliverables/ios-smooth/Why-iOS-feels-so-smooth_4K60.mp4

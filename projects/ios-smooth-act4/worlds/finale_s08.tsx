@@ -18,14 +18,15 @@ const APPLE_C = '#CFE2FF';
 const N = 16, X0 = 119, PITCH = 106, SZ = 92, TY = 446;
 const px = (i: number) => X0 + i * PITCH;
 
-/** one solid year plate with a plain chip silhouette (package + die) that lights */
+/** one solid year plate with a plain chip silhouette (package + die): a soft base light when unlit (about 45 %),
+ *  the die lights fully in CPU blue in turn */
 const YearPlate: React.FC<{x: number; y: number; a: number; lit: number; hi: number}> = ({x, y, a, lit, hi}) => a <= 0.003 ? null : (
   <div style={{position: 'absolute', left: x, top: y, width: SZ, height: SZ, opacity: Math.min(1, a * 1.8), borderRadius: 14, boxSizing: 'border-box',
-               background: `linear-gradient(160deg, rgba(${lerp(30, 40, hi)},${lerp(38, 58, hi)},${lerp(58, 86, hi)},0.95), rgba(8,11,18,0.95))`,
-               border: `1.5px solid rgba(${hi > 0.5 ? '98,200,255' : '255,255,255'},${0.14 + 0.3 * hi})`, boxShadow: '0 12px 26px rgba(0,0,0,0.45), inset 0 1px 0 rgba(255,255,255,0.12)'}}>
+               background: `linear-gradient(160deg, rgba(${lerp(44, 46, hi)},${lerp(56, 62, hi)},${lerp(82, 92, hi)},0.96), rgba(12,16,26,0.96))`,
+               border: `1.5px solid rgba(${hi > 0.5 ? '98,200,255' : '255,255,255'},${0.24 + 0.24 * hi})`, boxShadow: '0 12px 26px rgba(0,0,0,0.45), inset 0 1px 0 rgba(255,255,255,0.2)'}}>
     <svg width={SZ} height={SZ} viewBox="0 0 88 88" style={{position: 'absolute', inset: 0}}>
-      <rect x={20} y={20} width={48} height={48} rx={7} fill="#151A24" stroke={`rgba(200,214,240,${0.25 + 0.4 * lit})`} strokeWidth={1.5} />
-      <rect x={30} y={30} width={28} height={28} rx={3} fill={lit > 0.01 ? CPU : '#2A3242'} fillOpacity={0.25 + 0.6 * lit} stroke={CPU} strokeOpacity={0.6 * lit} strokeWidth={1.5} />
+      <rect x={20} y={20} width={48} height={48} rx={7} fill="#1C2230" stroke={`rgba(200,214,240,${0.45 + 0.3 * lit})`} strokeWidth={1.5} />
+      <rect x={30} y={30} width={28} height={28} rx={3} fill={lit > 0.01 ? CPU : '#7D8FAE'} fillOpacity={0.42 + 0.43 * lit} stroke={CPU} strokeOpacity={0.6 * lit} strokeWidth={1.5} />
       {[0, 1, 2].map((k) => <rect key={k} x={33 + k * 8.5} y={34} width={5} height={20} rx={1} fill="#FFFFFF" opacity={0.35 * lit} />)}
     </svg>
   </div>
