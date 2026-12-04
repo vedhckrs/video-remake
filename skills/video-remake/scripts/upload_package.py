@@ -404,7 +404,14 @@ def readme_text(st, top, files, thumb, notes):
             "YouTube/captions_en.srt": f"English subtitles with exact timing ({(st.get('captions') or {}).get('cues', '?')} lines)",
             "Instagram/UPLOAD_INSTAGRAM.md": "step-by-step Instagram Reels guide + copy-paste caption",
             "Instagram/grid_preview_1080x1440.jpg": "how the cover should look in your profile grid (3:4 crop)"}
+    two = [r for r in files if r.endswith(".mp4") and r != st["master"]]
+    if two:                               # two languages: English master -> YouTube, the other MP4 -> Instagram
+        what[st["master"]] = "THE ENGLISH VIDEO (upload this to YouTube)"
+        for r in two:
+            what[r] = "THE HINGLISH VIDEO (upload this to Instagram)" if "Hinglish" in r else "the second-language video"
     for rel in files:
+        if rel.endswith(".srt") and rel != "YouTube/captions_en.srt":
+            what[rel] = "subtitles for the second-language video"
         if "_Thumbnail_master_" in rel:
             what[rel] = "full-size original of the thumbnail (keep for edits)"
         if rel.startswith("YouTube/frame_pick_"):
@@ -473,8 +480,10 @@ def pack(dest, top, files, master_rel, force):
     try:
         complete = names == {f"{top}/{rel}" for rel in files}
         same = complete and all(sha(folder / rel) == sha(tmp / top / rel) for rel in files)
-        v, au, _ = probe(tmp / top / master_rel)
-        vid_ok = bool(v and v["codec_name"] == "h264" and (int(v["width"]), int(v["height"])) == (W, H) and au)
+        vid_ok = True
+        for rel in [master_rel] + [r for r in files if r.endswith(".mp4") and r != master_rel]:   # every video
+            v, au, _ = probe(tmp / top / rel)
+            vid_ok = vid_ok and bool(v and v["codec_name"] == "h264" and (int(v["width"]), int(v["height"])) == (W, H) and au)
         for rel in files:
             if rel.endswith((".md", ".srt")):
                 (tmp / top / rel).read_text(encoding="utf-8")
@@ -517,6 +526,15 @@ def cmd_build(P, a):
             files[f"YouTube/{fp.name}"] = fp
         files["Instagram/UPLOAD_INSTAGRAM.md"] = up / "UPLOAD_INSTAGRAM.md"
         files["Instagram/grid_preview_1080x1440.jpg"] = up / "grid_preview_1080x1440.jpg"
+        for spec in a.add or []:          # second language (5 Dec 2026): --add Instagram/<Name>_Hinglish_...mp4=<path>
+            rel, _, src = spec.partition("=")
+            if not rel or not src or not Path(src).exists():
+                die(f"--add needs <path in zip>=<existing file>, got '{spec}'")
+            files[rel] = Path(src)
+        for rel in files:                 # a guide must name every video it sits next to
+            if rel.endswith(".mp4") and rel.startswith("Instagram/") and \
+                    Path(rel).name not in (up / "UPLOAD_INSTAGRAM.md").read_text(encoding="utf-8"):
+                die(f"UPLOAD_INSTAGRAM.md never names {Path(rel).name} - update the guide first")
         top = f"{name}_Final_Upload"
         files = {"README.md": readme_text(st, top, files, thumb, a.note or []), **files}
         zips.append(pack(dest, top, files, st["master"], a.force))
@@ -558,6 +576,9 @@ def main():
                         "once and YouTube/ + Instagram/ folders; split: <Name>_YouTube.zip + <Name>_Instagram.zip")
     b.add_argument("--note", action="append", help="extra line for the README specs table (combined), e.g. "
                    "'v2, the final: the safe-area version Ved approved' or 'QA 17/18, safe-area check PASS'")
+    b.add_argument("--add", action="append", help="combined layout: extra file '<path in zip>=<file>', e.g. the Hinglish "
+                   "master: 'Instagram/<Name>_Hinglish_1080x1920_60fps.mp4=<hi project>/upload/<...>.mp4' (re-probed "
+                   "in the zip; UPLOAD_INSTAGRAM.md must name it)")
     a = ap.parse_args()
     P = project_paths(a.project)
     {"master": cmd_master, "frames": cmd_frames, "cover": cmd_cover, "build": cmd_build}[a.cmd](P, a)

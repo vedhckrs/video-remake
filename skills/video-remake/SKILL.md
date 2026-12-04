@@ -304,8 +304,8 @@ ONE verified zip, `<Name>_Final_Upload.zip` (Ved, 25 Nov 2026): the master MP4 (
 stream-copied, audio re-mastered at AAC 320k) and the final thumbnail once in the main folder, a generated
 `README.md`, and `YouTube/` (detailed `UPLOAD_YOUTUBE.md`, `captions_en.srt`, fallback frame) and `Instagram/`
 (detailed `UPLOAD_INSTAGRAM.md`, grid preview) folders. Two languages: the English MP4 goes in `YouTube/`, the
-Hinglish MP4 in `Instagram/` (assembled by hand from both projects' `master` outputs, then zip + verify; example
-`upload-packages/PS5-GTA6_Final_Upload`). Separate zips only when Ved asks (`build --layout split`):
+Hinglish MP4 in `Instagram/`: `master` both projects, then `build --add "Instagram/<Name>_Hinglish_1080x1920_60fps.mp4=<hi
+project>/upload/<...>.mp4"` (re-probed in the zip; UPLOAD_INSTAGRAM.md must name it; example `Nvidia_Number_One_Final_Upload`). Separate zips only when Ved asks (`build --layout split`):
 `rm/upload_package <project> master --name <Name> --title "<title>"` → cover: **no person, no AI face** (Ved, 4 Dec
 2026) - build it in code from the video's own REAL elements (the product, the official game/box art, unaltered and
 credited) plus the hook's headline, as a 1-frame composition (`projects/ps5-gta6-cover`, `worlds/cover.tsx`); never two
