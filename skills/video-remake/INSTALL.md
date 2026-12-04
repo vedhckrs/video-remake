@@ -76,8 +76,9 @@ cd "$env:VB_HOME\tools\earshot"; & "$env:LOCALAPPDATA\Programs\Python\Python312\
 In Claude Code: "break down this video <path>" (video-blueprint) or
 "make a video like <reference video> about <topic / repo / product>" (video-remake).
 The script and the voice cost are shown for your OK before anything paid is generated.
-After you approve a video: "make the upload package" → final 1080p60 master, GPT Image 2.6 cover (cost shown
-first), captions, and separate YouTube / Instagram zips with step-by-step upload guides.
+After you approve a video: "make the upload package" → final 1080p60 master (120 fps blended to 60), a cover built
+from the video's own real art (GPT Image 2.6 only if you ask - cost shown first), captions, and one zip with YouTube /
+Instagram folders and step-by-step upload guides.
 
 ## Licences to know
 - All-In-One music-section weights are CC-BY-NC-SA (internal analysis only); SAM 3 uses Meta's SAM License.

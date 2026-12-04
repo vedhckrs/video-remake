@@ -121,7 +121,16 @@ def _portrait_frame(project, script, W):
     # Was caption_y 0.165 + safe {0.50, 0.82} (content ~26-84 %). Override per video in script.json ("caption_y",
     # "safe" - partial dicts are merged over these defaults).
     project["captions"]["y"] = script.get("caption_y", 0.115)
-    project["safe"] = {"focusY": 0.44, "zoom": 0.86, "fadeTo": 0.21, **(script.get("safe") or {})}
+    # Full frame + caption pill - the default since 4 Dec 2026 (Ved on the PS5 / GTA 6 Short: "why the black patch on top -
+    # I want you use entire frame for visual, and for caption only make caption background rounded like transparent"):
+    # no dark top fade (fadeTo 0) and each caption phrase on a frosted rounded pill. Old look: "safe": {"fadeTo": 0.21},
+    # "caption_bg": "none".
+    project["safe"] = {"focusY": 0.44, "zoom": 0.86, "fadeTo": 0.0, **(script.get("safe") or {})}
+    bg = script.get("caption_bg", "pill")
+    if bg and bg != "none":
+        project["captions"]["bg"] = bg
+    else:
+        project["captions"].pop("bg", None)
 
 
 def _explainer_tracks(project, script, scenes_w, pages, F, TS, total, fps, D):

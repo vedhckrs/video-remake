@@ -64,6 +64,14 @@ Run with core python: `rm/upload_package <project> <command>` (see the script's 
    - the steps only Ved can do: posting, the comment-to-DM tool, the cover crop;
    - no "done" claim for anything unverified.
 
+## Two languages in one package (4 Dec 2026)
+English video for YouTube + Hinglish twin for Instagram: run `master` in both projects, then assemble by hand -
+`<Name>_Thumbnail_1080x1920.jpg` + master PNG in the main folder, `YouTube/<Name>_YouTube_English_1080x1920_60fps.mp4`
++ `UPLOAD_YOUTUBE.md` + `captions_en.srt` + `frame_pick_*.jpg`, `Instagram/<Name>_Instagram_Hinglish_1080x1920_60fps.mp4`
++ `UPLOAD_INSTAGRAM.md` (Hinglish caption, 5 hashtags) + `grid_preview_1080x1440.jpg`, a README; zip (media stored,
+text deflated), then CRC test + SHA-256 round trip. Example: `upload-packages/PS5-GTA6_Final_Upload`. Pick the
+fallback frame by LOOKING (0:05 caught a plate mid-swap; 0:04.7 was clean).
+
 ## File names in the guides (checked by `build`)
 
 The guides must name the files exactly as they appear in the zip, and say where each one is.
@@ -79,9 +87,17 @@ The guides must name the files exactly as they appear in the zip, and say where 
 In the one-zip layout the "Files you'll use" table gets a **Where** column ("main folder" / "this folder").
 `build` stops when a guide never names the master MP4 or its thumbnail, or still names the other layout's thumbnail.
 
-## Cover: GPT Image 2.6, photoreal VIRAL style, 9:16 (Ved, updated 25 Nov 2026)
+## Cover (Ved, latest 4 Dec 2026)
 
-**Read this first - it overrides the Flare notes and the template further down.**
+**4 Dec 2026 - read this first, it overrides everything below:** "I don't want human in thumbnail" and "if we show the
+GTA poster on the case, why again the same poster". Build the cover IN CODE from the video's own REAL elements - the
+product (e.g. the PS5 console from the scenes), the official box / key art shown unaltered with its credit pill - under
+the hook's headline (2-4 words, the paradox; the title tells, the cover shows). One copy of each piece of art. A 1-frame
+composition project renders it: `projects/ps5-gta6-cover` + `worlds/cover.tsx` (`node stills.mjs <cover-id> 0 2` ->
+2160x3840 master, resize to 1080x1920, crop the 3:4 grid preview). 0 credits. Use GPT Image 2.6 (below) only when Ved
+asks for it.
+
+### GPT Image 2.6, photoreal viral style (Ved, 25 Nov 2026 - only on request now)
 - Ved rejected the first-style covers: "I want thumbnail more real, it looks AI". He also rejected a real stock-photo
   composite: "no no no, use GPT image only but create like viral thumbnail". So: **GPT Image 2.6, mode Sunburst**
   (same 175 credits as Flare at 2K High; better photoreal and text layout), a **real-photo look** (35 mm, f/2-2.8,
@@ -110,7 +126,7 @@ In the one-zip layout the "Files you'll use" table gets a **Where** column ("mai
   - Tell Ved the cost: 175 × one cover per video.
   - Then `images_generate` with the same settings, `creations_wait`, and download the full-res `url` (1520×2688 PNG).
   - Run `account_balance` again and report before → after.
-  - Stock photos (if any) come from `stock_search` with `license: "premium"` and `ai_generated: "excluded"`. They cost 0 credits on Ved's Premium plan, but check the balance before and after anyway.
+  - Stock photos (if any) come from `stock_search` with `license: "premium"` and `ai_generated: "excluded"`. They cost 0 credits on Ved's Plus plan (since 27 Nov 2026), but check the balance before and after anyway.
 - **No Magnific connector on this account:** give Ved the prompt and these settings to paste on magnific.com (AI Image Generator → GPT 2.6 → Flare, 2K, Quality High, Thinking High, 9:16, 1 image, AI prompt **Off**). He saves the PNG, and you continue with `cover <png>`.
 - **Check the image before using it** (Read it, then crop the top half at full size):
   - every word spelled exactly;

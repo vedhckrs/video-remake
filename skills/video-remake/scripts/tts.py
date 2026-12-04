@@ -5,6 +5,7 @@ usage:
   tts.py <project dir> --yes             # generate (paid: ~1 credit per character; [audio tags] count too)
 script.json "voice": {"model": "eleven_v4"} uses Eleven v4: [audio tags] in the text steer delivery (dropped from the
 word timings, so captions never show them); style/speed are not sent to v4.
+  tts.py <project dir> --speedup 1.25        # tempo-change the approved take (pitch kept, word times scaled; free)
   tts.py <project dir> --redo "<old sentence>" --new "<new sentence>" [--yes]
         # re-voice ONE sentence (Ved approves the cost first): generates only the new sentence with the
         # neighbouring text as context, splices it into the pauses around the old one, matches loudness,
@@ -160,6 +161,37 @@ def redo_sentence(P, script, v, h, old, new, yes):
           f"backup vo_take{n}.mp3; voice now {len(out) / sr:.2f}s. Re-run plan_timeline.")
 
 
+def speedup(P, k):
+    """Ved, 4 Dec 2026 ("make both 1.25x fast"): tempo-change the approved take (ffmpeg atempo, pitch kept) and scale
+    the word timings to match. The first run keeps the original as vo_1x.mp3 / vo_words_1x.json and every run starts
+    from that original, so --speedup 1.25 twice is still 1.25x. Re-run plan_timeline afterwards."""
+    import shutil
+    import subprocess
+    vo, vw = P.pub / "vo.mp3", P.proj / "vo_words.json"
+    b_vo, b_vw = P.pub / "vo_1x.mp3", P.proj / "vo_words_1x.json"
+    if not b_vo.exists():
+        shutil.copy2(vo, b_vo)
+    if not b_vw.exists():
+        shutil.copy2(vw, b_vw)
+    if abs(k - 1) < 1e-6:
+        shutil.copy2(b_vo, vo)
+        shutil.copy2(b_vw, vw)
+        print("[video-remake] voice: back to the 1x take")
+        return
+    r = subprocess.run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-i", str(b_vo), "-filter:a", f"atempo={k}",
+                        "-c:a", "libmp3lame", "-b:a", "192k", str(vo)], capture_output=True, text=True)
+    if r.returncode:
+        sys.exit(r.stderr[-500:])
+    d = json.loads(b_vw.read_text(encoding="utf-8"))
+    for w in d["words"]:
+        w["start"], w["end"] = round(w["start"] / k, 3), round(w["end"] / k, 3)
+    d["speed"] = k
+    vw.write_text(json.dumps(d, indent=2, ensure_ascii=False), encoding="utf-8")
+    last = d["words"][-1]["end"] if d["words"] else 0
+    print(f"[video-remake] voice: {k}x -> {last:.2f} s, {len(d['words']) / last * 60 if last else 0:.0f} wpm "
+          f"(original kept as vo_1x.mp3). Re-run plan_timeline.")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("project")
@@ -167,8 +199,12 @@ def main():
     ap.add_argument("--yes", action="store_true", help="the user approved the cost")
     ap.add_argument("--redo", help="exact old sentence to re-voice (as in vo_words.json, with punctuation)")
     ap.add_argument("--new", help="replacement sentence")
+    ap.add_argument("--speedup", type=float, help="speed the existing take up (e.g. 1.25), pitch kept; free, no API call")
     a = ap.parse_args()
     P = project_paths(a.project)
+    if a.speedup:
+        speedup(P, a.speedup)
+        return
     script = json.loads((P.proj / "script.json").read_text(encoding="utf-8"))
     if a.redo:
         if not a.new:
