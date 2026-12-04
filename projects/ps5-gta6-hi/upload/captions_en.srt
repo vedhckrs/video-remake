@@ -1,0 +1,263 @@
+1
+00:00:00,192 --> 00:00:02,124
+GTA 6 aaya twenty twenty-six mein.
+
+2
+00:00:02,144 --> 00:00:03,212
+Aapka PS5?
+
+3
+00:00:03,232 --> 00:00:03,948
+Twenty twenty.
+
+4
+00:00:03,968 --> 00:00:05,260
+Toh six saal purana console
+
+5
+00:00:05,280 --> 00:00:06,508
+ise chala kaise raha hai?
+
+6
+00:00:06,528 --> 00:00:07,436
+Game two hundred gigabytes
+
+7
+00:00:07,456 --> 00:00:08,130
+se bhi bada hai...
+
+8
+00:00:08,150 --> 00:00:09,868
+aur PS5 ki memory ek time pe sirf
+
+9
+00:00:09,888 --> 00:00:11,230
+sixteen GB hold karti hai.
+
+10
+00:00:11,250 --> 00:00:12,610
+Toh chalo, box kholte hain.
+
+11
+00:00:12,630 --> 00:00:13,676
+Plastic hatao...
+
+12
+00:00:13,696 --> 00:00:14,956
+ek huge fan.
+
+13
+00:00:14,976 --> 00:00:16,012
+Ek heavy heatsink.
+
+14
+00:00:16,032 --> 00:00:17,644
+Aur neeche, ek chhoti si chip,
+
+15
+00:00:17,664 --> 00:00:19,436
+jo almost saara kaam karti hai.
+
+16
+00:00:19,456 --> 00:00:21,164
+Ye chip actually do brains hai.
+
+17
+00:00:21,184 --> 00:00:22,060
+Ek sochta hai...
+
+18
+00:00:22,080 --> 00:00:23,148
+ek draw karta hai.
+
+19
+00:00:23,168 --> 00:00:24,812
+Sochne wala brain hai CPU.
+
+20
+00:00:24,832 --> 00:00:25,772
+Aap gas dabate ho,
+
+21
+00:00:25,792 --> 00:00:26,604
+aur ye har car,
+
+22
+00:00:26,624 --> 00:00:27,586
+road pe har insaan,
+
+23
+00:00:27,606 --> 00:00:28,652
+aur peeche aate har cop
+
+24
+00:00:28,672 --> 00:00:29,644
+ko track karta hai.
+
+25
+00:00:29,664 --> 00:00:31,276
+Draw karne wala brain hai GPU.
+
+26
+00:00:31,296 --> 00:00:33,090
+Aur sabse tough job isi ki hai.
+
+27
+00:00:33,110 --> 00:00:34,454
+Jo poori picture aap dekh rahe ho,
+
+28
+00:00:34,474 --> 00:00:35,948
+ye use scratch se paint karta hai,
+
+29
+00:00:35,968 --> 00:00:37,484
+thirty times every second.
+
+30
+00:00:37,504 --> 00:00:38,316
+Har street light.
+
+31
+00:00:38,336 --> 00:00:39,660
+Baarish mein har reflection.
+
+32
+00:00:39,680 --> 00:00:40,748
+Matlab ek picture...
+
+33
+00:00:40,768 --> 00:00:42,156
+thirty-three milliseconds mein.
+
+34
+00:00:42,176 --> 00:00:43,500
+Aapke blink se bhi fast.
+
+35
+00:00:43,520 --> 00:00:45,100
+Lekin asli magic ab hai.
+
+36
+00:00:45,120 --> 00:00:45,910
+Wo two hundred gigabytes
+
+37
+00:00:45,930 --> 00:00:46,828
+wali problem yaad hai?
+
+38
+00:00:46,848 --> 00:00:48,172
+PS5 poori city kabhi
+
+39
+00:00:48,192 --> 00:00:49,004
+load hi nahi karta.
+
+40
+00:00:49,024 --> 00:00:49,730
+Sirf utna...
+
+41
+00:00:49,750 --> 00:00:50,924
+jitna aapke aas-paas hai.
+
+42
+00:00:50,944 --> 00:00:52,054
+Jab aap drive karte ho,
+
+43
+00:00:52,074 --> 00:00:54,060
+iska super-fast SSD chupchaap aage ki
+
+44
+00:00:54,080 --> 00:00:55,532
+streets pehle se load kar leta hai.
+
+45
+00:00:55,552 --> 00:00:57,360
+Every second, gigabytes.
+
+46
+00:00:57,632 --> 00:00:59,180
+Isliye aap bas drive karte rehte ho.
+
+47
+00:00:59,200 --> 00:00:59,948
+No waiting.
+
+48
+00:00:59,968 --> 00:01:01,612
+Itna kaam, toh heat bhi bahut.
+
+49
+00:01:01,632 --> 00:01:02,828
+Isliye Sony ne chip pe
+
+50
+00:01:02,848 --> 00:01:03,638
+liquid metal lagaya...
+
+51
+00:01:03,658 --> 00:01:04,620
+aur ek giant fan,
+
+52
+00:01:04,640 --> 00:01:05,836
+jo sab cool rakhta hai.
+
+53
+00:01:05,856 --> 00:01:07,920
+Toh kya aapka PS5 maxed out hai?
+
+54
+00:01:08,224 --> 00:01:09,036
+Almost.
+
+55
+00:01:09,056 --> 00:01:10,252
+Digital Foundry ke according,
+
+56
+00:01:10,272 --> 00:01:11,958
+GTA 6 thirty frames pe chalta hai,
+
+57
+00:01:11,978 --> 00:01:13,132
+PS5 Pro pe bhi.
+
+58
+00:01:13,152 --> 00:01:14,316
+Pro zyada sharp dikhta hai...
+
+59
+00:01:14,336 --> 00:01:15,628
+lekin sixty FPS mode?
+
+60
+00:01:15,648 --> 00:01:16,332
+Nahi hai.
+
+61
+00:01:16,352 --> 00:01:17,698
+Six saal purana console...
+
+62
+00:01:17,718 --> 00:01:19,020
+aur decade ka sabse awaited
+
+63
+00:01:19,040 --> 00:01:19,852
+game chala raha hai.
+
+64
+00:01:19,872 --> 00:01:20,876
+Aap kya choose karoge,
+
+65
+00:01:20,896 --> 00:01:22,604
+better graphics ya sixty FPS?
+
+66
+00:01:22,624 --> 00:01:24,474
+Comment karo: thirty ya sixty.

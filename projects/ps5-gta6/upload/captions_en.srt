@@ -1,0 +1,243 @@
+1
+00:00:00,128 --> 00:00:02,476
+GTA 6 came out in 2026.
+
+2
+00:00:02,496 --> 00:00:03,436
+Your PS5?
+
+3
+00:00:03,456 --> 00:00:04,268
+2020.
+
+4
+00:00:04,288 --> 00:00:05,420
+So how is a six-year-old
+
+5
+00:00:05,440 --> 00:00:06,540
+console running it?
+
+6
+00:00:06,560 --> 00:00:08,396
+The game is over 200 gigabytes...
+
+7
+00:00:08,416 --> 00:00:10,028
+and your PS5 can only hold 16
+
+8
+00:00:10,048 --> 00:00:11,628
+gigabytes in memory at once.
+
+9
+00:00:11,648 --> 00:00:13,356
+So let's open the box.
+
+10
+00:00:13,376 --> 00:00:14,444
+Plastic off...
+
+11
+00:00:14,464 --> 00:00:15,724
+a huge fan.
+
+12
+00:00:15,744 --> 00:00:16,908
+A heavy heatsink.
+
+13
+00:00:16,928 --> 00:00:17,708
+And underneath,
+
+14
+00:00:17,728 --> 00:00:18,924
+one small chip doing
+
+15
+00:00:18,944 --> 00:00:20,012
+almost all the work.
+
+16
+00:00:20,032 --> 00:00:21,996
+That chip is actually two brains.
+
+17
+00:00:22,016 --> 00:00:22,892
+One thinks...
+
+18
+00:00:22,912 --> 00:00:23,916
+one draws.
+
+19
+00:00:23,936 --> 00:00:25,612
+The thinking brain is the CPU.
+
+20
+00:00:25,632 --> 00:00:26,252
+You hit the gas,
+
+21
+00:00:26,272 --> 00:00:27,564
+and it's tracking every car,
+
+22
+00:00:27,584 --> 00:00:28,652
+every person on the street,
+
+23
+00:00:28,672 --> 00:00:30,124
+every cop coming after you.
+
+24
+00:00:30,144 --> 00:00:31,852
+The drawing brain is the GPU.
+
+25
+00:00:31,872 --> 00:00:33,772
+And it has the hardest job in the box.
+
+26
+00:00:33,792 --> 00:00:34,860
+It paints the whole picture
+
+27
+00:00:34,880 --> 00:00:35,948
+you see from scratch,
+
+28
+00:00:35,968 --> 00:00:37,590
+30 times every second.
+
+29
+00:00:37,610 --> 00:00:38,380
+Every street light.
+
+30
+00:00:38,400 --> 00:00:39,746
+Every reflection in the rain.
+
+31
+00:00:39,766 --> 00:00:40,844
+That's one picture every
+
+32
+00:00:40,864 --> 00:00:42,156
+33 milliseconds.
+
+33
+00:00:42,176 --> 00:00:43,308
+Faster than you can blink.
+
+34
+00:00:43,328 --> 00:00:44,844
+But here's the real magic.
+
+35
+00:00:44,864 --> 00:00:46,636
+Remember that 200-gigabyte problem?
+
+36
+00:00:46,656 --> 00:00:48,556
+Your PS5 never loads the whole city.
+
+37
+00:00:48,576 --> 00:00:49,644
+Only what's around you.
+
+38
+00:00:49,664 --> 00:00:51,756
+As you drive, its super-fast SSD is
+
+39
+00:00:51,776 --> 00:00:53,196
+quietly pulling in the next streets
+
+40
+00:00:53,216 --> 00:00:54,156
+before you get there.
+
+41
+00:00:54,176 --> 00:00:55,788
+Gigabytes, every second.
+
+42
+00:00:55,808 --> 00:00:57,132
+That's why you just keep driving.
+
+43
+00:00:57,152 --> 00:00:57,900
+No waiting.
+
+44
+00:00:57,920 --> 00:00:59,116
+All of this gets hot.
+
+45
+00:00:59,136 --> 00:01:00,140
+So Sony put liquid metal
+
+46
+00:01:00,160 --> 00:01:00,758
+on that chip...
+
+47
+00:01:00,778 --> 00:01:02,774
+and a giant fan to keep it cool.
+
+48
+00:01:02,794 --> 00:01:04,698
+So is your PS5 maxed out?
+
+49
+00:01:04,928 --> 00:01:05,708
+Pretty much.
+
+50
+00:01:05,728 --> 00:01:07,244
+Digital Foundry found GTA 6
+
+51
+00:01:07,264 --> 00:01:08,268
+runs at 30 frames,
+
+52
+00:01:08,288 --> 00:01:09,718
+even on the PS5 Pro.
+
+53
+00:01:09,738 --> 00:01:10,934
+The Pro looks sharper...
+
+54
+00:01:10,954 --> 00:01:12,364
+but a 60 FPS mode?
+
+55
+00:01:12,384 --> 00:01:13,236
+Not there.
+
+56
+00:01:13,256 --> 00:01:14,412
+A six-year-old console...
+
+57
+00:01:14,432 --> 00:01:15,372
+running the most awaited
+
+58
+00:01:15,392 --> 00:01:16,460
+game of the decade.
+
+59
+00:01:16,480 --> 00:01:17,516
+So what would you pick,
+
+60
+00:01:17,536 --> 00:01:19,618
+better graphics or 60 FPS?
+
+61
+00:01:19,638 --> 00:01:21,146
+Comment 30 or 60.

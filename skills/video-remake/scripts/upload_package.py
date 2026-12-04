@@ -37,7 +37,7 @@ from fractions import Fraction
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from rmcommon import MASTER_AF, VB_HOME, project_paths  # noqa: E402
+from rmcommon import MASTER_AF, VB_HOME, project_paths, spoken  # noqa: E402
 
 W, H = 1080, 1920
 SHORTS_TOP_UI = int(0.12 * H)       # top ~12 % is covered by app buttons on Shorts / Reels
@@ -179,7 +179,8 @@ def write_srt(words_json, srt_path, video_dur):
         end = min(end, video_dur)
         blocks.append(f"{i + 1}\n{_ts(start)} --> {_ts(end)}\n{_txt(c)}\n")
     Path(srt_path).write_text("\n".join(blocks), encoding="utf-8", newline="\n")
-    said = data.get("text", " ".join(w["w"] for w in words)).split()
+    # Eleven v3/v4 [audio tags] are in the voice text but not spoken (tts.py drops them from the words)
+    said = spoken(data.get("text", " ".join(w["w"] for w in words))).split()
     back = " ".join(_txt(c) for c in cues).split()
     return len(cues), max(len(_txt(c)) for c in cues), said == back
 

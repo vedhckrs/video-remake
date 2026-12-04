@@ -48,6 +48,8 @@ export type Project = {
   gl?: string;
   theme: Theme;
   handle?: string;
+  /** channel watermark on every frame (script.json "watermark"), e.g. {text: 'Explivolt'} - top-right by default */
+  watermark?: {text: string; x?: number; y?: number; size?: number; opacity?: number; align?: 'left' | 'right'};
   audio: {
     vo?: string;
     voVolume?: number;
@@ -60,7 +62,9 @@ export type Project = {
      *  `y` is the top of the LAST line and a second line grows upwards (default on landscape canvases) */
     anchor?: 'top' | 'bottom';
     /** lower-third readability gradient strength 0..1 (default 0.75 with anchor 'bottom', 0 = off) */
-    scrim?: number};
+    scrim?: number;
+    /** 'pill' = a rounded frosted semi-transparent box behind each phrase (script.json "caption_bg") */
+    bg?: 'pill'};
   /** 'explainer' = keyframes-explainer style: grid backdrop, screen-locked presenter, explainer captions, rail. */
   style?: 'remake' | 'explainer';
   /** Presenter track, all times in DESIGN frames (baseFps). Poses: kit/explainer/presenter.tsx POSES. */

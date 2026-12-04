@@ -33,7 +33,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from rmcommon import ENGINE, project_paths  # noqa: E402
+from rmcommon import ENGINE, project_paths, spoken  # noqa: E402
 
 DEFAULT_THEME = {
     "dark": {"bg": "#08090B", "fg": "#F2F2F0", "mute": "#6E7074", "grid": "#2A2C31", "card": "#15171B", "cardBorder": "#2A2D33"},
@@ -302,7 +302,7 @@ def main():
     # ---- split the voice words back into scenes (same whitespace tokens as the script text)
     scenes_w, k = [], 0
     for s in script["scenes"]:
-        n = len(s["text"].split())
+        n = len(spoken(s["text"]).split())
         scenes_w.append(vw[k:k + n])
         k += n
     if k != len(vw):
@@ -405,13 +405,14 @@ def main():
         "output": {"width": int(out.get("width") or W), "height": int(out.get("height") or H)},
         "durationInFrames": total, "theme": theme,
         "handle": script.get("handle"),
+        "watermark": script.get("watermark"),   # e.g. {"text": "Explivolt"} - engine draws it top-right on every frame
         "audio": {"vo": f"{P.id}/vo.mp3", "voVolume": 1.0,
                   "music": {"src": f"{P.id}/music.wav", "volume": round(max(0.06, min(0.35, level * 0.8)), 3), "fadeOutFrames": F(1.0)}
                   if (P.pub / "music.wav").exists() else None,
                   "sfx": sorted(sfx, key=lambda x: x["frame"])},
         "captions": {"y": script.get("caption_y", rec["captions"]["y"]),
                      "size": int(script.get("caption_size") or max(28, rec["captions"]["size_px"] * 1.0)),
-                     "pages": pages},
+                     "pages": pages, **({"bg": script["caption_bg"]} if script.get("caption_bg") else {})},   # "pill" = frosted rounded box
         "scenes": scenes,
     }
     if project["audio"]["music"] is None:

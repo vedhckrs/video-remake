@@ -1,0 +1,922 @@
+{
+ "id": "ps5-gta6-hi",
+ "title": "PS5 ke andar kya hai jo GTA 6 chalata hai",
+ "style": "explainer",
+ "handle": null,
+ "output": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 60
+ },
+ "voice": {
+  "name": "Bunty - Punchy, Crisp and Reel King",
+  "voice_id": "FZkK3TvQ0pjyDmT8fzIW",
+  "model": "eleven_v4",
+  "stability": 0.4,
+  "similarity": 0.8,
+  "style": 0.35,
+  "speed": 1.1,
+  "note": "Eleven v4: audio tags in [brackets] steer delivery; style/speed sliders not supported - strip tags from captions"
+ },
+ "facts_checked_2026_12_04": {
+  "gta6_release": "PlayStation Store page playstation.com/en-us/games/grand-theft-auto-vi + Vice FAQ: out 19 Nov 2026 on PS5 and Xbox Series X|S (checked 4 Dec 2026).",
+  "gta6_size": "PS Store listing reports: 210 GB (PlayStation Game Size tracker) / 223.1 GB (exputer, dexerto). Rockstar gives no official figure -> say 'over 200 gigabytes'.",
+  "gta6_perf": "Digital Foundry GTA 6 tech review as reported by gtaboom, twistedvoxel, tomsguide, thegta6map: PS5 and PS5 Pro ~1440p internal, 30 fps target, no performance/60 fps mode; Pro: PSSR upscale toward 4K + ray-traced shadows. RE-CHECK against the DF video itself before voicing.",
+  "ps5_apu": "Sony reveal (Mark Cerny, 18 Mar 2020; Newegg spec table, Engadget, Android Central): one custom AMD chip, CPU 8 Zen 2 cores up to 3.5 GHz, GPU RDNA 2 36 CUs up to 2.23 GHz, 10.28 TFLOPS.",
+  "ps5_memory": "16 GB GDDR6, 256-bit, 448 GB/s (same sources).",
+  "ps5_ssd": "825 GB custom SSD, 5.5 GB/s raw, typically 8-9 GB/s compressed via hardware Kraken decompression (same sources).",
+  "ps5_launch": "PS5 launched 12 Nov 2020 (US/Japan) and 19 Nov 2020 (Europe/most regions) - six years before GTA 6 (19 Nov 2026).",
+  "ps5_cooling": "Sony PS5 teardown video (Oct 2020): liquid metal thermal interface, 120 mm double-sided intake fan, large heatsink with heat pipes.",
+  "frame_math": "30 fps -> 1000/30 = 33.3 ms per frame; 10.28 TFLOPS / 30 = ~343 billion operations per frame."
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "section": "hook",
+   "bg": "dark",
+   "text": "[curious] GTA 6 aaya twenty twenty-six mein. Aapka PS5? Twenty twenty. [impressed] Toh six saal purana console ise chala kaise raha hai?",
+   "keywords": {},
+   "hits": [
+    {
+     "frame": 0.0,
+     "sfx": "hit",
+     "note": "poster crashes in",
+     "db": -1
+    },
+    {
+     "frame": 0.0,
+     "sfx": "whoosh_in",
+     "note": "poster push",
+     "db": -4
+    },
+    {
+     "frame": 16.5,
+     "sfx": "hit",
+     "note": "punch to logo",
+     "db": -2
+    },
+    {
+     "frame": 23.0,
+     "sfx": "swish",
+     "note": "poster -> game case",
+     "db": -2
+    },
+    {
+     "frame": 37.5,
+     "sfx": "hit",
+     "note": "giant 2026 slams",
+     "db": -1
+    },
+    {
+     "frame": 50.5,
+     "sfx": "glint",
+     "note": "case tilt sweep",
+     "db": -5
+    },
+    {
+     "frame": 61.0,
+     "sfx": "whoosh_in",
+     "note": "case pushed off, console falling",
+     "db": -2
+    },
+    {
+     "frame": 70.0,
+     "sfx": "hit",
+     "note": "PS5 lands huge",
+     "db": 0
+    },
+    {
+     "frame": 70.0,
+     "sfx": "sub",
+     "db": -3,
+     "note": "weight under PS5 lands huge"
+    },
+    {
+     "frame": 76.0,
+     "sfx": "glint",
+     "note": "light strip ignites",
+     "db": -4
+    },
+    {
+     "frame": 96.0,
+     "sfx": "hit",
+     "note": "giant 2020 band",
+     "db": -1
+    },
+    {
+     "frame": 118.0,
+     "sfx": "whoosh_in",
+     "note": "split-screen VS",
+     "db": -2
+    },
+    {
+     "frame": 122.0,
+     "sfx": "pop",
+     "note": "VS plate",
+     "db": -4
+    },
+    {
+     "frame": 125.5,
+     "sfx": "tick",
+     "note": "six blocks land",
+     "run": {
+      "n": 6,
+      "dur": 0.55,
+      "ease": "lin",
+      "rate_end": 0.25
+     },
+     "db": -5
+    },
+    {
+     "frame": 147.0,
+     "sfx": "whoosh_in",
+     "note": "rush up the strip",
+     "db": -3
+    },
+    {
+     "frame": 162.0,
+     "sfx": "hit",
+     "note": "case slams onto console",
+     "db": 0
+    },
+    {
+     "frame": 162.0,
+     "sfx": "sub",
+     "db": -3,
+     "note": "weight under case slams onto console"
+    },
+    {
+     "frame": 169.0,
+     "sfx": "pop",
+     "note": "how? plate",
+     "db": -2
+    }
+   ],
+   "visual": "HOOK, a big change every 0.5 s: GTA 6 logo slams in with a '2026' stamp -> a PS5 slams in beside it with a '2020' stamp -> a '6 YEARS' gap arrow stretches between them -> the PS5 shakes under the GTA 6 logo -> big '?'.",
+   "transition": "cut"
+  },
+  {
+   "id": "S02",
+   "section": "problem",
+   "bg": "dark",
+   "text": "Game two hundred gigabytes se bhi bada hai... aur PS5 ki memory ek time pe sirf sixteen GB hold karti hai. [mischievously] Toh chalo, box kholte hain.",
+   "keywords": {},
+   "hits": [
+    {
+     "frame": 0.0,
+     "sfx": "hit",
+     "note": "case lands",
+     "db": -1
+    },
+    {
+     "frame": 0.0,
+     "sfx": "sub",
+     "db": -3,
+     "note": "weight under case lands"
+    },
+    {
+     "frame": 6.5,
+     "sfx": "zip",
+     "note": "200+ GB counter",
+     "db": -6,
+     "run": {
+      "n": 4,
+      "dur": 0.5
+     }
+    },
+    {
+     "frame": 52.5,
+     "sfx": "pop",
+     "note": "16 GB chip",
+     "db": -2
+    },
+    {
+     "frame": 101.5,
+     "sfx": "click",
+     "note": "case leans into chip",
+     "db": -2
+    },
+    {
+     "frame": 118.0,
+     "sfx": "accent",
+     "note": "doesn't fit strain",
+     "db": -3
+    },
+    {
+     "frame": 144.0,
+     "sfx": "whoosh_in",
+     "note": "to the console",
+     "db": -3
+    },
+    {
+     "frame": 160.0,
+     "sfx": "click",
+     "note": "panel unlatches",
+     "db": -2
+    }
+   ],
+   "visual": "A giant '200 GB' game block crashes down next to a tiny '16 GB' memory chip; it tries to squeeze in and cracks; big '?' over the PS5.",
+   "transition": "cut"
+  },
+  {
+   "id": "S03",
+   "section": "teardown",
+   "bg": "dark",
+   "text": "Plastic hatao... ek huge fan. Ek heavy heatsink. Aur neeche, ek chhoti si chip, jo almost saara kaam karti hai.",
+   "keywords": {
+    "chhoti": "select",
+    "ek": "bold"
+   },
+   "hits": [
+    {
+     "frame": 12.0,
+     "sfx": "swish",
+     "note": "panels slide off",
+     "db": -2
+    },
+    {
+     "frame": 58.0,
+     "sfx": "whoosh_in",
+     "note": "fan spins up",
+     "db": -5
+    },
+    {
+     "frame": 82.0,
+     "sfx": "swish",
+     "note": "heatsink lifts",
+     "db": -3
+    },
+    {
+     "frame": 107.0,
+     "sfx": "tap",
+     "note": "board slides in",
+     "db": -3
+    },
+    {
+     "frame": 142.5,
+     "sfx": "glint",
+     "note": "one AMD chip",
+     "db": -3
+    },
+    {
+     "frame": 178.0,
+     "sfx": "tick",
+     "note": "blocks light along traces",
+     "db": -7,
+     "run": {
+      "n": 4,
+      "dur": 0.4
+     }
+    }
+   ],
+   "visual": "Fast teardown, one hit per word: panels fly off -> huge fan spins up -> heavy heatsink lifts -> spotlight on one small chip (real AMD mark).",
+   "transition": "cut"
+  },
+  {
+   "id": "S04",
+   "section": "chip",
+   "bg": "dark",
+   "text": "[whispers] Ye chip actually do brains hai. Ek sochta hai... ek draw karta hai.",
+   "keywords": {
+    "sochta": "select",
+    "draw": "select"
+   },
+   "hits": [
+    {
+     "frame": 6.5,
+     "sfx": "glint",
+     "note": "lid sweep",
+     "db": -3
+    },
+    {
+     "frame": 31.5,
+     "sfx": "whoosh_in",
+     "note": "lid lifts, die splits",
+     "db": -4
+    },
+    {
+     "frame": 58.5,
+     "sfx": "tick",
+     "note": "8 CPU cores light",
+     "run": {
+      "n": 4,
+      "dur": 0.45
+     },
+     "db": -5
+    },
+    {
+     "frame": 85.0,
+     "sfx": "tick",
+     "note": "36 GPU units ripple",
+     "run": {
+      "n": 4,
+      "dur": 0.45,
+      "rate_end": 0.2
+     },
+     "db": -5
+    }
+   ],
+   "visual": "The chip splits into two glowing halves: 'THINKS' (CPU) and 'DRAWS' (GPU). Small spec label: 8 cores | 36 compute units.",
+   "transition": "cut"
+  },
+  {
+   "id": "S05",
+   "section": "cpu",
+   "bg": "dark",
+   "text": "[excited] Sochne wala brain hai CPU. Aap gas dabate ho, aur ye har car, road pe har insaan, aur peeche aate har cop ko track karta hai.",
+   "keywords": {
+    "CPU.": "select",
+    "cop": "bold"
+   },
+   "hits": [
+    {
+     "frame": 31.0,
+     "sfx": "pop",
+     "note": "CPU plate docks",
+     "db": -2
+    },
+    {
+     "frame": 56.5,
+     "sfx": "whoosh_in",
+     "note": "car launches",
+     "db": -2
+    },
+    {
+     "frame": 92.0,
+     "sfx": "tap",
+     "note": "brackets on cars",
+     "run": {
+      "n": 3,
+      "dur": 0.35
+     },
+     "db": -3
+    },
+    {
+     "frame": 117.0,
+     "sfx": "tap",
+     "note": "brackets on people",
+     "db": -4,
+     "run": {
+      "n": 3,
+      "dur": 0.35
+     }
+    },
+    {
+     "frame": 159.5,
+     "sfx": "notify",
+     "note": "police car",
+     "db": -5
+    },
+    {
+     "frame": 170.0,
+     "sfx": "success",
+     "note": "all brackets pulse",
+     "db": -2
+    }
+   ],
+   "visual": "Night street from above: on 'gas' a car launches; every car, every pedestrian dot and a chasing police car get tracked with thin lines back to the CPU half. Small label: 8 Zen 2 cores, 3.5 GHz.",
+   "transition": "cut"
+  },
+  {
+   "id": "S06",
+   "section": "gpu",
+   "bg": "dark",
+   "text": "Draw karne wala brain hai GPU. [serious] Aur sabse tough job isi ki hai.",
+   "keywords": {
+    "GPU.": "select",
+    "tough": "bold"
+   },
+   "hits": [
+    {
+     "frame": 30.0,
+     "sfx": "tick",
+     "note": "36 CUs ripple",
+     "db": -6,
+     "run": {
+      "n": 4,
+      "dur": 0.5
+     }
+    },
+    {
+     "frame": 65.5,
+     "sfx": "riser",
+     "note": "every CU busy, load meter",
+     "db": -5
+    },
+    {
+     "frame": 74.5,
+     "sfx": "zip",
+     "note": "drum to 10 trillion",
+     "run": {
+      "n": 4,
+      "dur": 0.5
+     },
+     "db": -5
+    }
+   ],
+   "visual": "Camera swings to the GPU half; it heats up gold; 'HARDEST JOB' stamp. Small label: ~10 trillion calculations / s.",
+   "transition": "cut"
+  },
+  {
+   "id": "S07",
+   "section": "frame",
+   "bg": "dark",
+   "text": "Jo poori picture aap dekh rahe ho, ye use scratch se paint karta hai, thirty times every second. Har street light. Baarish mein har reflection.",
+   "keywords": {
+    "reflection.": "bold"
+   },
+   "hits": [
+    {
+     "frame": 2,
+     "sfx": "type_run",
+     "note": "render buckets fill",
+     "db": -8
+    },
+    {
+     "frame": 12.5,
+     "sfx": "tap",
+     "note": "blank canvas",
+     "db": -3
+    },
+    {
+     "frame": 51.0,
+     "sfx": "swish",
+     "note": "paint passes",
+     "db": -2
+    },
+    {
+     "frame": 85.5,
+     "sfx": "tick",
+     "note": "30 frame slots",
+     "db": -6,
+     "run": {
+      "n": 4,
+      "dur": 0.6
+     }
+    },
+    {
+     "frame": 149.0,
+     "sfx": "pop",
+     "note": "street lights on",
+     "db": -4,
+     "run": {
+      "n": 4,
+      "dur": 0.5
+     }
+    },
+    {
+     "frame": 176.0,
+     "sfx": "glint",
+     "note": "wet reflections",
+     "db": -3
+    }
+   ],
+   "visual": "A blank frame paints itself from scratch: sky, street lights pop on one by one, rain, reflections - a '30 / second' counter ticks frames by.",
+   "transition": "cut"
+  },
+  {
+   "id": "S08",
+   "section": "blink",
+   "bg": "dark",
+   "text": "Matlab ek picture... thirty-three milliseconds mein. [impressed] Aapke blink se bhi fast.",
+   "keywords": {
+    "blink": "bold"
+   },
+   "hits": [
+    {
+     "frame": 32.0,
+     "sfx": "hit",
+     "note": "33 ms timer",
+     "db": -2
+    },
+    {
+     "frame": 84.5,
+     "sfx": "click",
+     "note": "frame vs blink scale",
+     "db": -2
+    },
+    {
+     "frame": 97.5,
+     "sfx": "success",
+     "note": "check mark",
+     "db": -2
+    }
+   ],
+   "visual": "A '33 ms' timer races a cartoon eye blink; the frame finishes first.",
+   "transition": "cut"
+  },
+  {
+   "id": "S09",
+   "section": "turn",
+   "bg": "dark",
+   "text": "[mischievously] Lekin asli magic ab hai. Wo two hundred gigabytes wali problem yaad hai?",
+   "keywords": {
+    "magic": "select"
+   },
+   "hits": [
+    {
+     "frame": 18.5,
+     "sfx": "glint",
+     "note": "THE REAL MAGIC",
+     "db": -3
+    },
+    {
+     "frame": 48.0,
+     "sfx": "swish",
+     "note": "case glides in",
+     "db": -2
+    },
+    {
+     "frame": 56.0,
+     "sfx": "hit",
+     "note": "case lands by chip",
+     "db": -1
+    },
+    {
+     "frame": 56.0,
+     "sfx": "sub",
+     "db": -3,
+     "note": "weight under case lands by chip"
+    },
+    {
+     "frame": 77.0,
+     "sfx": "pop",
+     "note": "200+ GB vs 16 GB line",
+     "db": -3
+    }
+   ],
+   "visual": "Callback: the 200 GB block slams back over the 16 GB chip; 'THE REAL MAGIC' stamp.",
+   "transition": "cut"
+  },
+  {
+   "id": "S10",
+   "section": "local",
+   "bg": "dark",
+   "text": "PS5 poori city kabhi load hi nahi karta. Sirf utna... jitna aapke aas-paas hai.",
+   "keywords": {
+    "poori": "select",
+    "aas-paas": "bold"
+   },
+   "hits": [
+    {
+     "frame": 0.0,
+     "sfx": "whoosh_in",
+     "note": "camera rises to the map",
+     "db": -4
+    },
+    {
+     "frame": 24.5,
+     "sfx": "swish",
+     "note": "whole city",
+     "db": -3
+    },
+    {
+     "frame": 45.5,
+     "sfx": "pop",
+     "note": "legend",
+     "db": -3
+    },
+    {
+     "frame": 64.5,
+     "sfx": "whoosh_in",
+     "note": "push in to the lit circle",
+     "db": -3
+    },
+    {
+     "frame": 99.5,
+     "sfx": "glint",
+     "note": "circle pulses",
+     "db": -3
+    }
+   ],
+   "visual": "Top-down city map: only a glowing circle around the player car is lit; everything else is dark.",
+   "transition": "cut"
+  },
+  {
+   "id": "S11",
+   "section": "ssd",
+   "bg": "dark",
+   "text": "Jab aap drive karte ho, iska super-fast SSD chupchaap aage ki streets pehle se load kar leta hai. Every second, gigabytes.",
+   "keywords": {
+    "pehle": "select",
+    "gigabytes.": "bold"
+   },
+   "hits": [
+    {
+     "frame": 55.0,
+     "sfx": "pop",
+     "note": "SSD plate",
+     "db": -2
+    },
+    {
+     "frame": 67.5,
+     "sfx": "tick",
+     "note": "flash chips light",
+     "db": -7,
+     "run": {
+      "n": 4,
+      "dur": 0.4
+     }
+    },
+    {
+     "frame": 93.5,
+     "sfx": "zip",
+     "note": "tiles build ahead",
+     "db": -6
+    },
+    {
+     "frame": 161.5,
+     "sfx": "zip",
+     "note": "GB/s meter",
+     "run": {
+      "n": 4,
+      "dur": 0.45
+     },
+     "db": -5
+    }
+   ],
+   "visual": "The car drives; the SSD (flash chips glow) streams the next street tiles in ahead of it, tiles behind fade out; small label: 5.5 GB/s raw, ~9 GB/s with hardware decompression.",
+   "transition": "cut"
+  },
+  {
+   "id": "S12",
+   "section": "seamless",
+   "bg": "dark",
+   "text": "[laughs softly] Isliye aap bas drive karte rehte ho. No waiting.",
+   "keywords": {},
+   "hits": [
+    {
+     "frame": 0.0,
+     "sfx": "whoosh_in",
+     "note": "car speeds",
+     "db": -3
+    },
+    {
+     "frame": 54.0,
+     "sfx": "hit",
+     "note": "LOADING bar crushed",
+     "db": -1
+    },
+    {
+     "frame": 58.0,
+     "sfx": "whoosh_in",
+     "note": "open road",
+     "db": -2
+    }
+   ],
+   "visual": "The car keeps driving, a 'LOADING...' bar tries to appear and gets crushed away.",
+   "transition": "cut"
+  },
+  {
+   "id": "S13",
+   "section": "heat",
+   "bg": "dark",
+   "text": "Itna kaam, toh heat bhi bahut. Isliye Sony ne chip pe liquid metal lagaya... aur ek giant fan, jo sab cool rakhta hai.",
+   "keywords": {
+    "liquid": "select",
+    "metal": "select"
+   },
+   "hits": [
+    {
+     "frame": 27.5,
+     "sfx": "riser",
+     "note": "heat map grows",
+     "db": -5
+    },
+    {
+     "frame": 86.0,
+     "sfx": "swish",
+     "note": "liquid metal spreads",
+     "db": -2
+    },
+    {
+     "frame": 91.5,
+     "sfx": "glint",
+     "note": "metal sweep",
+     "db": -3
+    },
+    {
+     "frame": 128.0,
+     "sfx": "whoosh_in",
+     "note": "fan spins, heat out",
+     "db": -3
+    },
+    {
+     "frame": 153.0,
+     "sfx": "success",
+     "note": "cools to blue",
+     "db": -2
+    }
+   ],
+   "visual": "Heat map turns the chip red; silver liquid metal flows over it; the giant fan pulls heat out of the back.",
+   "transition": "cut"
+  },
+  {
+   "id": "S14",
+   "section": "maxed",
+   "bg": "dark",
+   "text": "[curious] Toh kya aapka PS5 maxed out hai? [sighs] Almost.",
+   "keywords": {
+    "maxed": "select"
+   },
+   "hits": [
+    {
+     "frame": 14.0,
+     "sfx": "tap",
+     "note": "console slides in",
+     "db": -3
+    },
+    {
+     "frame": 29.5,
+     "sfx": "zip",
+     "note": "needle sweeps",
+     "run": {
+      "n": 4,
+      "dur": 0.5,
+      "rate_end": 0.3
+     },
+     "db": -5
+    },
+    {
+     "frame": 70.5,
+     "sfx": "click",
+     "note": "needle at the limit",
+     "db": -2
+    }
+   ],
+   "visual": "A performance gauge climbs into the red and pins at the limit.",
+   "transition": "cut"
+  },
+  {
+   "id": "S15",
+   "section": "proof",
+   "bg": "dark",
+   "text": "Digital Foundry ke according, GTA 6 thirty frames pe chalta hai, PS5 Pro pe bhi. Pro zyada sharp dikhta hai... lekin sixty FPS mode? Nahi hai.",
+   "keywords": {},
+   "hits": [
+    {
+     "frame": 9.5,
+     "sfx": "tap",
+     "note": "source line",
+     "db": -4
+    },
+    {
+     "frame": 36.0,
+     "sfx": "pop",
+     "note": "GTA VI logo badge",
+     "db": -3
+    },
+    {
+     "frame": 54.5,
+     "sfx": "hit",
+     "note": "30 FPS plates",
+     "db": -2
+    },
+    {
+     "frame": 122.5,
+     "sfx": "swish",
+     "note": "Pro card lifts",
+     "db": -2
+    },
+    {
+     "frame": 137.0,
+     "sfx": "swish",
+     "note": "slider sweeps sharp",
+     "db": -3
+    },
+    {
+     "frame": 167.5,
+     "sfx": "pop",
+     "note": "60 FPS mode toggle",
+     "db": -2
+    },
+    {
+     "frame": 197.5,
+     "sfx": "click",
+     "note": "lock closes",
+     "db": -1
+    }
+   ],
+   "visual": "PS5 and PS5 Pro side by side, both stamped '30 FPS'; the Pro frame sharpens with a slider; a '60 FPS' toggle is greyed and locked. Footnote: Source: Digital Foundry.",
+   "transition": "cut"
+  },
+  {
+   "id": "S16",
+   "section": "payoff",
+   "bg": "dark",
+   "text": "[impressed] Six saal purana console... aur decade ka sabse awaited game chala raha hai.",
+   "keywords": {
+    "Six": "select"
+   },
+   "hits": [
+    {
+     "frame": 0.5,
+     "sfx": "tick",
+     "note": "six blocks",
+     "db": -6,
+     "run": {
+      "n": 4,
+      "dur": 0.5
+     }
+    },
+    {
+     "frame": 85.0,
+     "sfx": "glint",
+     "note": "strip runs",
+     "db": -4
+    },
+    {
+     "frame": 81.0,
+     "sfx": "hit",
+     "note": "game case rises",
+     "db": -1
+    },
+    {
+     "frame": 44.5,
+     "sfx": "glint",
+     "note": "final sweep",
+     "db": -3
+    }
+   ],
+   "visual": "Payoff: the 2020 PS5 on a pedestal, the GTA 6 logo behind it glowing; '6 YEARS OLD' stamp.",
+   "transition": "cut"
+  },
+  {
+   "id": "S17",
+   "section": "cta",
+   "bg": "dark",
+   "text": "[playful] Aap kya choose karoge, better graphics ya sixty FPS? Comment karo: thirty ya sixty.",
+   "keywords": {},
+   "hits": [
+    {
+     "frame": 34.0,
+     "sfx": "pop",
+     "note": "30 button lights",
+     "db": -2
+    },
+    {
+     "frame": 54.5,
+     "sfx": "pop",
+     "note": "60 button lights",
+     "db": -2
+    },
+    {
+     "frame": 82.0,
+     "sfx": "notify",
+     "note": "comment box",
+     "db": -5
+    },
+    {
+     "frame": 88.0,
+     "sfx": "type_run",
+     "note": "typing",
+     "db": -8
+    },
+    {
+     "frame": 97.5,
+     "sfx": "click",
+     "note": "30 pressed",
+     "db": -2
+    },
+    {
+     "frame": 117.5,
+     "sfx": "click",
+     "note": "60 pressed",
+     "db": -2
+    },
+    {
+     "frame": 123.5,
+     "sfx": "success",
+     "note": "send lights",
+     "db": -4
+    }
+   ],
+   "visual": "CTA: two giant buttons '30' vs '60' face off, a comment bubble types; no channel name.",
+   "transition": "cut"
+  }
+ ],
+ "watermark": {
+  "text": "Explivolt"
+ },
+ "sound": {
+  "auto_transitions": false,
+  "hit_sub": false,
+  "jitter_db": 0.8,
+  "jitter_rate": 0.04,
+  "mix": {
+   "lufs": -14,
+   "tp_db": -1.0,
+   "fx_db": -6,
+   "duck_voice_db": 8,
+   "duck_fx_db": 3
+  }
+ },
+ "music": {
+  "key": "E minor",
+  "chosen": "A synthwave (compose_music.py A, Ved 4 Dec) - music.wav = music_A.wav; do not re-run sound_design music"
+ },
+ "caption_bg": "pill",
+ "safe": {
+  "fadeTo": 0
+ }
+}

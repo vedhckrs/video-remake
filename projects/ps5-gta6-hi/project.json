@@ -1,0 +1,5462 @@
+{
+  "id": "ps5-gta6-hi",
+  "title": "PS5 ke andar kya hai jo GTA 6 chalata hai",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60
+  },
+  "baseFps": 30,
+  "output": {
+    "width": 1080,
+    "height": 1920
+  },
+  "durationInFrames": 5125,
+  "theme": {
+    "dark": {
+      "bg": "#0E0F11",
+      "fg": "#FFFFFF",
+      "mute": "#8E9196",
+      "grid": "rgba(255,255,255,0.045)",
+      "card": "#1A1C21",
+      "cardBorder": "rgba(255,255,255,0.08)"
+    },
+    "light": {
+      "bg": "#F6F7F9",
+      "fg": "#0E0F11",
+      "mute": "#6B6E73",
+      "grid": "rgba(14,15,17,0.06)",
+      "card": "#FFFFFF",
+      "cardBorder": "rgba(14,15,17,0.08)"
+    },
+    "accent": "#3B8CFF",
+    "accent2": "#DC1E30",
+    "select": {
+      "fill": "rgba(59,140,255,0.16)",
+      "border": "#3B8CFF"
+    },
+    "fontSans": "Poppins",
+    "fontSerif": "Instrument Serif",
+    "fontMono": "JetBrains Mono"
+  },
+  "watermark": {
+    "text": "Explivolt"
+  },
+  "audio": {
+    "vo": "ps5-gta6-hi/vo.mp3",
+    "voVolume": 1.0,
+    "music": {
+      "src": "ps5-gta6-hi/music.wav",
+      "volume": 0.104,
+      "fadeOutFrames": 60
+    },
+    "sfx": []
+  },
+  "captions": {
+    "y": 0.115,
+    "size": 54,
+    "pages": [
+      {
+        "from": 9,
+        "to": 73,
+        "words": [
+          {
+            "w": "GTA",
+            "frame": 9,
+            "style": "normal"
+          },
+          {
+            "w": "6",
+            "frame": 32,
+            "style": "normal"
+          },
+          {
+            "w": "aaya",
+            "frame": 45,
+            "style": "normal"
+          },
+          {
+            "w": "twenty",
+            "frame": 62,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 74,
+        "to": 125,
+        "words": [
+          {
+            "w": "twenty-six",
+            "frame": 74,
+            "style": "normal"
+          },
+          {
+            "w": "mein.",
+            "frame": 97,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 126,
+        "to": 190,
+        "words": [
+          {
+            "w": "Aapka",
+            "frame": 126,
+            "style": "normal"
+          },
+          {
+            "w": "PS5?",
+            "frame": 139,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 191,
+        "to": 234,
+        "words": [
+          {
+            "w": "Twenty",
+            "frame": 191,
+            "style": "normal"
+          },
+          {
+            "w": "twenty.",
+            "frame": 201,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 235,
+        "to": 292,
+        "words": [
+          {
+            "w": "Toh",
+            "frame": 235,
+            "style": "normal"
+          },
+          {
+            "w": "six",
+            "frame": 250,
+            "style": "normal"
+          },
+          {
+            "w": "saal",
+            "frame": 264,
+            "style": "normal"
+          },
+          {
+            "w": "purana",
+            "frame": 277,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 293,
+        "to": 349,
+        "words": [
+          {
+            "w": "console",
+            "frame": 293,
+            "style": "normal"
+          },
+          {
+            "w": "ise",
+            "frame": 314,
+            "style": "normal"
+          },
+          {
+            "w": "chala",
+            "frame": 323,
+            "style": "normal"
+          },
+          {
+            "w": "kaise",
+            "frame": 337,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 350,
+        "to": 387,
+        "words": [
+          {
+            "w": "raha",
+            "frame": 350,
+            "style": "normal"
+          },
+          {
+            "w": "hai?",
+            "frame": 358,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 389,
+        "to": 443,
+        "words": [
+          {
+            "w": "Game",
+            "frame": 389,
+            "style": "normal"
+          },
+          {
+            "w": "two",
+            "frame": 400,
+            "style": "normal"
+          },
+          {
+            "w": "hundred",
+            "frame": 408,
+            "style": "normal"
+          },
+          {
+            "w": "gigabytes",
+            "frame": 423,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 444,
+        "to": 485,
+        "words": [
+          {
+            "w": "se",
+            "frame": 444,
+            "style": "normal"
+          },
+          {
+            "w": "bhi",
+            "frame": 448,
+            "style": "normal"
+          },
+          {
+            "w": "bada",
+            "frame": 452,
+            "style": "normal"
+          },
+          {
+            "w": "hai...",
+            "frame": 471,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 486,
+        "to": 541,
+        "words": [
+          {
+            "w": "aur",
+            "frame": 486,
+            "style": "normal"
+          },
+          {
+            "w": "PS5",
+            "frame": 492,
+            "style": "normal"
+          },
+          {
+            "w": "ki",
+            "frame": 515,
+            "style": "normal"
+          },
+          {
+            "w": "memory",
+            "frame": 529,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 542,
+        "to": 589,
+        "words": [
+          {
+            "w": "ek",
+            "frame": 542,
+            "style": "normal"
+          },
+          {
+            "w": "time",
+            "frame": 554,
+            "style": "normal"
+          },
+          {
+            "w": "pe",
+            "frame": 561,
+            "style": "normal"
+          },
+          {
+            "w": "sirf",
+            "frame": 572,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 590,
+        "to": 643,
+        "words": [
+          {
+            "w": "sixteen",
+            "frame": 590,
+            "style": "normal"
+          },
+          {
+            "w": "GB",
+            "frame": 608,
+            "style": "normal"
+          },
+          {
+            "w": "hold",
+            "frame": 623,
+            "style": "normal"
+          },
+          {
+            "w": "karti",
+            "frame": 631,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 644,
+        "to": 671,
+        "words": [
+          {
+            "w": "hai.",
+            "frame": 644,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 672,
+        "to": 706,
+        "words": [
+          {
+            "w": "Toh",
+            "frame": 672,
+            "style": "normal"
+          },
+          {
+            "w": "chalo,",
+            "frame": 675,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 707,
+        "to": 754,
+        "words": [
+          {
+            "w": "box",
+            "frame": 707,
+            "style": "normal"
+          },
+          {
+            "w": "kholte",
+            "frame": 715,
+            "style": "normal"
+          },
+          {
+            "w": "hain.",
+            "frame": 734,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 755,
+        "to": 818,
+        "words": [
+          {
+            "w": "Plastic",
+            "frame": 755,
+            "style": "normal"
+          },
+          {
+            "w": "hatao...",
+            "frame": 779,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 819,
+        "to": 895,
+        "words": [
+          {
+            "w": "ek",
+            "frame": 819,
+            "style": "bold"
+          },
+          {
+            "w": "huge",
+            "frame": 834,
+            "style": "normal"
+          },
+          {
+            "w": "fan.",
+            "frame": 871,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 896,
+        "to": 958,
+        "words": [
+          {
+            "w": "Ek",
+            "frame": 896,
+            "style": "bold"
+          },
+          {
+            "w": "heavy",
+            "frame": 903,
+            "style": "normal"
+          },
+          {
+            "w": "heatsink.",
+            "frame": 919,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 959,
+        "to": 1002,
+        "words": [
+          {
+            "w": "Aur",
+            "frame": 959,
+            "style": "normal"
+          },
+          {
+            "w": "neeche,",
+            "frame": 969,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1003,
+        "to": 1056,
+        "words": [
+          {
+            "w": "ek",
+            "frame": 1003,
+            "style": "bold"
+          },
+          {
+            "w": "chhoti",
+            "frame": 1009,
+            "style": "normal"
+          },
+          {
+            "w": "si",
+            "frame": 1026,
+            "style": "normal"
+          },
+          {
+            "w": "chip,",
+            "frame": 1040,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1057,
+        "to": 1119,
+        "words": [
+          {
+            "w": "jo",
+            "frame": 1057,
+            "style": "normal"
+          },
+          {
+            "w": "almost",
+            "frame": 1068,
+            "style": "normal"
+          },
+          {
+            "w": "saara",
+            "frame": 1095,
+            "style": "normal"
+          },
+          {
+            "w": "kaam",
+            "frame": 1111,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1120,
+        "to": 1163,
+        "words": [
+          {
+            "w": "karti",
+            "frame": 1120,
+            "style": "normal"
+          },
+          {
+            "w": "hai.",
+            "frame": 1134,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1164,
+        "to": 1225,
+        "words": [
+          {
+            "w": "Ye",
+            "frame": 1164,
+            "style": "normal"
+          },
+          {
+            "w": "chip",
+            "frame": 1176,
+            "style": "normal"
+          },
+          {
+            "w": "actually",
+            "frame": 1191,
+            "style": "normal"
+          },
+          {
+            "w": "do",
+            "frame": 1214,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1226,
+        "to": 1267,
+        "words": [
+          {
+            "w": "brains",
+            "frame": 1226,
+            "style": "normal"
+          },
+          {
+            "w": "hai.",
+            "frame": 1253,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1268,
+        "to": 1321,
+        "words": [
+          {
+            "w": "Ek",
+            "frame": 1268,
+            "style": "normal"
+          },
+          {
+            "w": "sochta",
+            "frame": 1280,
+            "style": "select"
+          },
+          {
+            "w": "hai...",
+            "frame": 1306,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1322,
+        "to": 1386,
+        "words": [
+          {
+            "w": "ek",
+            "frame": 1322,
+            "style": "normal"
+          },
+          {
+            "w": "draw",
+            "frame": 1333,
+            "style": "select"
+          },
+          {
+            "w": "karta",
+            "frame": 1345,
+            "style": "normal"
+          },
+          {
+            "w": "hai.",
+            "frame": 1370,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1387,
+        "to": 1448,
+        "words": [
+          {
+            "w": "Sochne",
+            "frame": 1387,
+            "style": "normal"
+          },
+          {
+            "w": "wala",
+            "frame": 1406,
+            "style": "normal"
+          },
+          {
+            "w": "brain",
+            "frame": 1418,
+            "style": "normal"
+          },
+          {
+            "w": "hai",
+            "frame": 1435,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1449,
+        "to": 1486,
+        "words": [
+          {
+            "w": "CPU.",
+            "frame": 1449,
+            "style": "select"
+          }
+        ]
+      },
+      {
+        "from": 1487,
+        "to": 1544,
+        "words": [
+          {
+            "w": "Aap",
+            "frame": 1487,
+            "style": "normal"
+          },
+          {
+            "w": "gas",
+            "frame": 1500,
+            "style": "normal"
+          },
+          {
+            "w": "dabate",
+            "frame": 1508,
+            "style": "normal"
+          },
+          {
+            "w": "ho,",
+            "frame": 1525,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1545,
+        "to": 1593,
+        "words": [
+          {
+            "w": "aur",
+            "frame": 1545,
+            "style": "normal"
+          },
+          {
+            "w": "ye",
+            "frame": 1552,
+            "style": "normal"
+          },
+          {
+            "w": "har",
+            "frame": 1560,
+            "style": "normal"
+          },
+          {
+            "w": "car,",
+            "frame": 1571,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1594,
+        "to": 1652,
+        "words": [
+          {
+            "w": "road",
+            "frame": 1594,
+            "style": "normal"
+          },
+          {
+            "w": "pe",
+            "frame": 1606,
+            "style": "normal"
+          },
+          {
+            "w": "har",
+            "frame": 1614,
+            "style": "normal"
+          },
+          {
+            "w": "insaan,",
+            "frame": 1621,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1653,
+        "to": 1705,
+        "words": [
+          {
+            "w": "aur",
+            "frame": 1653,
+            "style": "normal"
+          },
+          {
+            "w": "peeche",
+            "frame": 1660,
+            "style": "normal"
+          },
+          {
+            "w": "aate",
+            "frame": 1675,
+            "style": "normal"
+          },
+          {
+            "w": "har",
+            "frame": 1694,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1706,
+        "to": 1747,
+        "words": [
+          {
+            "w": "cop",
+            "frame": 1706,
+            "style": "bold"
+          },
+          {
+            "w": "ko",
+            "frame": 1717,
+            "style": "normal"
+          },
+          {
+            "w": "track",
+            "frame": 1727,
+            "style": "normal"
+          },
+          {
+            "w": "karta",
+            "frame": 1735,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1748,
+        "to": 1776,
+        "words": [
+          {
+            "w": "hai.",
+            "frame": 1748,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1777,
+        "to": 1826,
+        "words": [
+          {
+            "w": "Draw",
+            "frame": 1777,
+            "style": "normal"
+          },
+          {
+            "w": "karne",
+            "frame": 1786,
+            "style": "normal"
+          },
+          {
+            "w": "wala",
+            "frame": 1798,
+            "style": "normal"
+          },
+          {
+            "w": "brain",
+            "frame": 1809,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1827,
+        "to": 1874,
+        "words": [
+          {
+            "w": "hai",
+            "frame": 1827,
+            "style": "normal"
+          },
+          {
+            "w": "GPU.",
+            "frame": 1836,
+            "style": "select"
+          }
+        ]
+      },
+      {
+        "from": 1875,
+        "to": 1935,
+        "words": [
+          {
+            "w": "Aur",
+            "frame": 1875,
+            "style": "normal"
+          },
+          {
+            "w": "sabse",
+            "frame": 1888,
+            "style": "normal"
+          },
+          {
+            "w": "tough",
+            "frame": 1907,
+            "style": "bold"
+          },
+          {
+            "w": "job",
+            "frame": 1925,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1936,
+        "to": 1983,
+        "words": [
+          {
+            "w": "isi",
+            "frame": 1936,
+            "style": "normal"
+          },
+          {
+            "w": "ki",
+            "frame": 1948,
+            "style": "normal"
+          },
+          {
+            "w": "hai.",
+            "frame": 1955,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1984,
+        "to": 2027,
+        "words": [
+          {
+            "w": "Jo",
+            "frame": 1984,
+            "style": "normal"
+          },
+          {
+            "w": "poori",
+            "frame": 1990,
+            "style": "normal"
+          },
+          {
+            "w": "picture",
+            "frame": 2009,
+            "style": "normal"
+          },
+          {
+            "w": "aap",
+            "frame": 2019,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2028,
+        "to": 2064,
+        "words": [
+          {
+            "w": "dekh",
+            "frame": 2028,
+            "style": "normal"
+          },
+          {
+            "w": "rahe",
+            "frame": 2036,
+            "style": "normal"
+          },
+          {
+            "w": "ho,",
+            "frame": 2048,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2065,
+        "to": 2114,
+        "words": [
+          {
+            "w": "ye",
+            "frame": 2065,
+            "style": "normal"
+          },
+          {
+            "w": "use",
+            "frame": 2071,
+            "style": "normal"
+          },
+          {
+            "w": "scratch",
+            "frame": 2086,
+            "style": "normal"
+          },
+          {
+            "w": "se",
+            "frame": 2105,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2115,
+        "to": 2154,
+        "words": [
+          {
+            "w": "paint",
+            "frame": 2115,
+            "style": "normal"
+          },
+          {
+            "w": "karta",
+            "frame": 2122,
+            "style": "normal"
+          },
+          {
+            "w": "hai,",
+            "frame": 2136,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2155,
+        "to": 2246,
+        "words": [
+          {
+            "w": "thirty",
+            "frame": 2155,
+            "style": "normal"
+          },
+          {
+            "w": "times",
+            "frame": 2174,
+            "style": "normal"
+          },
+          {
+            "w": "every",
+            "frame": 2197,
+            "style": "normal"
+          },
+          {
+            "w": "second.",
+            "frame": 2213,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2247,
+        "to": 2296,
+        "words": [
+          {
+            "w": "Har",
+            "frame": 2247,
+            "style": "normal"
+          },
+          {
+            "w": "street",
+            "frame": 2259,
+            "style": "normal"
+          },
+          {
+            "w": "light.",
+            "frame": 2282,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2297,
+        "to": 2378,
+        "words": [
+          {
+            "w": "Baarish",
+            "frame": 2297,
+            "style": "normal"
+          },
+          {
+            "w": "mein",
+            "frame": 2314,
+            "style": "normal"
+          },
+          {
+            "w": "har",
+            "frame": 2328,
+            "style": "normal"
+          },
+          {
+            "w": "reflection.",
+            "frame": 2336,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "from": 2379,
+        "to": 2442,
+        "words": [
+          {
+            "w": "Matlab",
+            "frame": 2379,
+            "style": "normal"
+          },
+          {
+            "w": "ek",
+            "frame": 2401,
+            "style": "normal"
+          },
+          {
+            "w": "picture...",
+            "frame": 2410,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2443,
+        "to": 2527,
+        "words": [
+          {
+            "w": "thirty-three",
+            "frame": 2443,
+            "style": "normal"
+          },
+          {
+            "w": "milliseconds",
+            "frame": 2478,
+            "style": "normal"
+          },
+          {
+            "w": "mein.",
+            "frame": 2501,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2528,
+        "to": 2573,
+        "words": [
+          {
+            "w": "Aapke",
+            "frame": 2528,
+            "style": "normal"
+          },
+          {
+            "w": "blink",
+            "frame": 2548,
+            "style": "bold"
+          },
+          {
+            "w": "se",
+            "frame": 2560,
+            "style": "normal"
+          },
+          {
+            "w": "bhi",
+            "frame": 2566,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2574,
+        "to": 2607,
+        "words": [
+          {
+            "w": "fast.",
+            "frame": 2574,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2608,
+        "to": 2672,
+        "words": [
+          {
+            "w": "Lekin",
+            "frame": 2608,
+            "style": "normal"
+          },
+          {
+            "w": "asli",
+            "frame": 2627,
+            "style": "normal"
+          },
+          {
+            "w": "magic",
+            "frame": 2645,
+            "style": "select"
+          },
+          {
+            "w": "ab",
+            "frame": 2666,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2673,
+        "to": 2703,
+        "words": [
+          {
+            "w": "hai.",
+            "frame": 2673,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2704,
+        "to": 2752,
+        "words": [
+          {
+            "w": "Wo",
+            "frame": 2704,
+            "style": "normal"
+          },
+          {
+            "w": "two",
+            "frame": 2712,
+            "style": "normal"
+          },
+          {
+            "w": "hundred",
+            "frame": 2720,
+            "style": "normal"
+          },
+          {
+            "w": "gigabytes",
+            "frame": 2731,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2753,
+        "to": 2808,
+        "words": [
+          {
+            "w": "wali",
+            "frame": 2753,
+            "style": "normal"
+          },
+          {
+            "w": "problem",
+            "frame": 2762,
+            "style": "normal"
+          },
+          {
+            "w": "yaad",
+            "frame": 2777,
+            "style": "normal"
+          },
+          {
+            "w": "hai?",
+            "frame": 2794,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2809,
+        "to": 2888,
+        "words": [
+          {
+            "w": "PS5",
+            "frame": 2809,
+            "style": "normal"
+          },
+          {
+            "w": "poori",
+            "frame": 2842,
+            "style": "select"
+          },
+          {
+            "w": "city",
+            "frame": 2858,
+            "style": "normal"
+          },
+          {
+            "w": "kabhi",
+            "frame": 2872,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2889,
+        "to": 2937,
+        "words": [
+          {
+            "w": "load",
+            "frame": 2889,
+            "style": "normal"
+          },
+          {
+            "w": "hi",
+            "frame": 2896,
+            "style": "normal"
+          },
+          {
+            "w": "nahi",
+            "frame": 2900,
+            "style": "normal"
+          },
+          {
+            "w": "karta.",
+            "frame": 2908,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2938,
+        "to": 2981,
+        "words": [
+          {
+            "w": "Sirf",
+            "frame": 2938,
+            "style": "normal"
+          },
+          {
+            "w": "utna...",
+            "frame": 2954,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2982,
+        "to": 3054,
+        "words": [
+          {
+            "w": "jitna",
+            "frame": 2982,
+            "style": "normal"
+          },
+          {
+            "w": "aapke",
+            "frame": 2990,
+            "style": "normal"
+          },
+          {
+            "w": "aas-paas",
+            "frame": 3008,
+            "style": "bold"
+          },
+          {
+            "w": "hai.",
+            "frame": 3031,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3055,
+        "to": 3095,
+        "words": [
+          {
+            "w": "Jab",
+            "frame": 3055,
+            "style": "normal"
+          },
+          {
+            "w": "aap",
+            "frame": 3059,
+            "style": "normal"
+          },
+          {
+            "w": "drive",
+            "frame": 3073,
+            "style": "normal"
+          },
+          {
+            "w": "karte",
+            "frame": 3082,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3096,
+        "to": 3120,
+        "words": [
+          {
+            "w": "ho,",
+            "frame": 3096,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3121,
+        "to": 3222,
+        "words": [
+          {
+            "w": "iska",
+            "frame": 3121,
+            "style": "normal"
+          },
+          {
+            "w": "super-fast",
+            "frame": 3130,
+            "style": "normal"
+          },
+          {
+            "w": "SSD",
+            "frame": 3165,
+            "style": "normal"
+          },
+          {
+            "w": "chupchaap",
+            "frame": 3190,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3223,
+        "to": 3275,
+        "words": [
+          {
+            "w": "aage",
+            "frame": 3223,
+            "style": "normal"
+          },
+          {
+            "w": "ki",
+            "frame": 3234,
+            "style": "normal"
+          },
+          {
+            "w": "streets",
+            "frame": 3242,
+            "style": "normal"
+          },
+          {
+            "w": "pehle",
+            "frame": 3263,
+            "style": "select"
+          }
+        ]
+      },
+      {
+        "from": 3276,
+        "to": 3316,
+        "words": [
+          {
+            "w": "se",
+            "frame": 3276,
+            "style": "normal"
+          },
+          {
+            "w": "load",
+            "frame": 3284,
+            "style": "normal"
+          },
+          {
+            "w": "kar",
+            "frame": 3292,
+            "style": "normal"
+          },
+          {
+            "w": "leta",
+            "frame": 3301,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3317,
+        "to": 3329,
+        "words": [
+          {
+            "w": "hai.",
+            "frame": 3317,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3330,
+        "to": 3377,
+        "words": [
+          {
+            "w": "Every",
+            "frame": 3330,
+            "style": "normal"
+          },
+          {
+            "w": "second,",
+            "frame": 3345,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3378,
+        "to": 3441,
+        "words": [
+          {
+            "w": "gigabytes.",
+            "frame": 3378,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "from": 3455,
+        "to": 3502,
+        "words": [
+          {
+            "w": "Isliye",
+            "frame": 3455,
+            "style": "normal"
+          },
+          {
+            "w": "aap",
+            "frame": 3466,
+            "style": "normal"
+          },
+          {
+            "w": "bas",
+            "frame": 3478,
+            "style": "normal"
+          },
+          {
+            "w": "drive",
+            "frame": 3491,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3503,
+        "to": 3548,
+        "words": [
+          {
+            "w": "karte",
+            "frame": 3503,
+            "style": "normal"
+          },
+          {
+            "w": "rehte",
+            "frame": 3513,
+            "style": "normal"
+          },
+          {
+            "w": "ho.",
+            "frame": 3526,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3549,
+        "to": 3595,
+        "words": [
+          {
+            "w": "No",
+            "frame": 3549,
+            "style": "normal"
+          },
+          {
+            "w": "waiting.",
+            "frame": 3557,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3596,
+        "to": 3635,
+        "words": [
+          {
+            "w": "Itna",
+            "frame": 3596,
+            "style": "normal"
+          },
+          {
+            "w": "kaam,",
+            "frame": 3610,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3636,
+        "to": 3694,
+        "words": [
+          {
+            "w": "toh",
+            "frame": 3636,
+            "style": "normal"
+          },
+          {
+            "w": "heat",
+            "frame": 3651,
+            "style": "normal"
+          },
+          {
+            "w": "bhi",
+            "frame": 3658,
+            "style": "normal"
+          },
+          {
+            "w": "bahut.",
+            "frame": 3664,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3695,
+        "to": 3753,
+        "words": [
+          {
+            "w": "Isliye",
+            "frame": 3695,
+            "style": "normal"
+          },
+          {
+            "w": "Sony",
+            "frame": 3714,
+            "style": "normal"
+          },
+          {
+            "w": "ne",
+            "frame": 3729,
+            "style": "normal"
+          },
+          {
+            "w": "chip",
+            "frame": 3741,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3754,
+        "to": 3815,
+        "words": [
+          {
+            "w": "pe",
+            "frame": 3754,
+            "style": "normal"
+          },
+          {
+            "w": "liquid",
+            "frame": 3768,
+            "style": "select"
+          },
+          {
+            "w": "metal",
+            "frame": 3779,
+            "style": "normal"
+          },
+          {
+            "w": "lagaya...",
+            "frame": 3791,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3816,
+        "to": 3874,
+        "words": [
+          {
+            "w": "aur",
+            "frame": 3816,
+            "style": "normal"
+          },
+          {
+            "w": "ek",
+            "frame": 3822,
+            "style": "normal"
+          },
+          {
+            "w": "giant",
+            "frame": 3835,
+            "style": "normal"
+          },
+          {
+            "w": "fan,",
+            "frame": 3852,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3875,
+        "to": 3932,
+        "words": [
+          {
+            "w": "jo",
+            "frame": 3875,
+            "style": "normal"
+          },
+          {
+            "w": "sab",
+            "frame": 3889,
+            "style": "normal"
+          },
+          {
+            "w": "cool",
+            "frame": 3902,
+            "style": "normal"
+          },
+          {
+            "w": "rakhta",
+            "frame": 3910,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3933,
+        "to": 3948,
+        "words": [
+          {
+            "w": "hai.",
+            "frame": 3933,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3949,
+        "to": 4007,
+        "words": [
+          {
+            "w": "Toh",
+            "frame": 3949,
+            "style": "normal"
+          },
+          {
+            "w": "kya",
+            "frame": 3955,
+            "style": "normal"
+          },
+          {
+            "w": "aapka",
+            "frame": 3962,
+            "style": "normal"
+          },
+          {
+            "w": "PS5",
+            "frame": 3977,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4008,
+        "to": 4089,
+        "words": [
+          {
+            "w": "maxed",
+            "frame": 4008,
+            "style": "select"
+          },
+          {
+            "w": "out",
+            "frame": 4017,
+            "style": "normal"
+          },
+          {
+            "w": "hai?",
+            "frame": 4041,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4090,
+        "to": 4140,
+        "words": [
+          {
+            "w": "Almost.",
+            "frame": 4090,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4141,
+        "to": 4212,
+        "words": [
+          {
+            "w": "Digital",
+            "frame": 4141,
+            "style": "normal"
+          },
+          {
+            "w": "Foundry",
+            "frame": 4160,
+            "style": "normal"
+          },
+          {
+            "w": "ke",
+            "frame": 4175,
+            "style": "normal"
+          },
+          {
+            "w": "according,",
+            "frame": 4194,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4213,
+        "to": 4276,
+        "words": [
+          {
+            "w": "GTA",
+            "frame": 4213,
+            "style": "normal"
+          },
+          {
+            "w": "6",
+            "frame": 4240,
+            "style": "normal"
+          },
+          {
+            "w": "thirty",
+            "frame": 4250,
+            "style": "normal"
+          },
+          {
+            "w": "frames",
+            "frame": 4269,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4277,
+        "to": 4315,
+        "words": [
+          {
+            "w": "pe",
+            "frame": 4277,
+            "style": "normal"
+          },
+          {
+            "w": "chalta",
+            "frame": 4282,
+            "style": "normal"
+          },
+          {
+            "w": "hai,",
+            "frame": 4304,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4316,
+        "to": 4385,
+        "words": [
+          {
+            "w": "PS5",
+            "frame": 4316,
+            "style": "normal"
+          },
+          {
+            "w": "Pro",
+            "frame": 4340,
+            "style": "normal"
+          },
+          {
+            "w": "pe",
+            "frame": 4350,
+            "style": "normal"
+          },
+          {
+            "w": "bhi.",
+            "frame": 4355,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4386,
+        "to": 4443,
+        "words": [
+          {
+            "w": "Pro",
+            "frame": 4386,
+            "style": "normal"
+          },
+          {
+            "w": "zyada",
+            "frame": 4394,
+            "style": "normal"
+          },
+          {
+            "w": "sharp",
+            "frame": 4415,
+            "style": "normal"
+          },
+          {
+            "w": "dikhta",
+            "frame": 4423,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4444,
+        "to": 4456,
+        "words": [
+          {
+            "w": "hai...",
+            "frame": 4444,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4457,
+        "to": 4535,
+        "words": [
+          {
+            "w": "lekin",
+            "frame": 4457,
+            "style": "normal"
+          },
+          {
+            "w": "sixty",
+            "frame": 4476,
+            "style": "normal"
+          },
+          {
+            "w": "FPS",
+            "frame": 4490,
+            "style": "normal"
+          },
+          {
+            "w": "mode?",
+            "frame": 4509,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4536,
+        "to": 4577,
+        "words": [
+          {
+            "w": "Nahi",
+            "frame": 4536,
+            "style": "normal"
+          },
+          {
+            "w": "hai.",
+            "frame": 4547,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4578,
+        "to": 4659,
+        "words": [
+          {
+            "w": "Six",
+            "frame": 4578,
+            "style": "select"
+          },
+          {
+            "w": "saal",
+            "frame": 4593,
+            "style": "normal"
+          },
+          {
+            "w": "purana",
+            "frame": 4605,
+            "style": "normal"
+          },
+          {
+            "w": "console...",
+            "frame": 4638,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4660,
+        "to": 4715,
+        "words": [
+          {
+            "w": "aur",
+            "frame": 4660,
+            "style": "normal"
+          },
+          {
+            "w": "decade",
+            "frame": 4666,
+            "style": "normal"
+          },
+          {
+            "w": "ka",
+            "frame": 4688,
+            "style": "normal"
+          },
+          {
+            "w": "sabse",
+            "frame": 4695,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4716,
+        "to": 4775,
+        "words": [
+          {
+            "w": "awaited",
+            "frame": 4716,
+            "style": "normal"
+          },
+          {
+            "w": "game",
+            "frame": 4739,
+            "style": "normal"
+          },
+          {
+            "w": "chala",
+            "frame": 4747,
+            "style": "normal"
+          },
+          {
+            "w": "raha",
+            "frame": 4759,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4776,
+        "to": 4789,
+        "words": [
+          {
+            "w": "hai.",
+            "frame": 4776,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4790,
+        "to": 4850,
+        "words": [
+          {
+            "w": "Aap",
+            "frame": 4790,
+            "style": "normal"
+          },
+          {
+            "w": "kya",
+            "frame": 4800,
+            "style": "normal"
+          },
+          {
+            "w": "choose",
+            "frame": 4809,
+            "style": "normal"
+          },
+          {
+            "w": "karoge,",
+            "frame": 4816,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4851,
+        "to": 4911,
+        "words": [
+          {
+            "w": "better",
+            "frame": 4851,
+            "style": "normal"
+          },
+          {
+            "w": "graphics",
+            "frame": 4858,
+            "style": "normal"
+          },
+          {
+            "w": "ya",
+            "frame": 4889,
+            "style": "normal"
+          },
+          {
+            "w": "sixty",
+            "frame": 4899,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4912,
+        "to": 4953,
+        "words": [
+          {
+            "w": "FPS?",
+            "frame": 4912,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4954,
+        "to": 4984,
+        "words": [
+          {
+            "w": "Comment",
+            "frame": 4954,
+            "style": "normal"
+          },
+          {
+            "w": "karo:",
+            "frame": 4962,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4985,
+        "to": 5124,
+        "words": [
+          {
+            "w": "thirty",
+            "frame": 4985,
+            "style": "normal"
+          },
+          {
+            "w": "ya",
+            "frame": 5016,
+            "style": "normal"
+          },
+          {
+            "w": "sixty.",
+            "frame": 5025,
+            "style": "normal"
+          }
+        ]
+      }
+    ],
+    "bg": "pill",
+    "mode": "explainer"
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "from": 0,
+      "to": 388,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 6.0,
+        "w:gta": 6.0,
+        "i:1": 17.5,
+        "w:6": 17.5,
+        "i:2": 24.0,
+        "w:aaya": 24.0,
+        "i:3": 32.5,
+        "w:twenty": 32.5,
+        "i:4": 38.5,
+        "w:twenty-six": 38.5,
+        "i:5": 50.0,
+        "w:mein": 50.0,
+        "i:6": 64.5,
+        "w:aapka": 64.5,
+        "i:7": 71.0,
+        "w:ps5": 71.0,
+        "i:8": 97.0,
+        "i:9": 102.0,
+        "i:10": 119.0,
+        "w:toh": 119.0,
+        "i:11": 126.5,
+        "w:six": 126.5,
+        "i:12": 133.5,
+        "w:saal": 133.5,
+        "i:13": 140.0,
+        "w:purana": 140.0,
+        "i:14": 148.0,
+        "w:console": 148.0,
+        "i:15": 158.5,
+        "w:ise": 158.5,
+        "i:16": 163.0,
+        "w:chala": 163.0,
+        "i:17": 170.0,
+        "w:kaise": 170.0,
+        "i:18": 176.5,
+        "w:raha": 176.5,
+        "i:19": 180.5,
+        "w:hai": 180.5
+      },
+      "beats": [
+        {
+          "t": 5.0,
+          "w": "GTA",
+          "word": "gta",
+          "kind": "object",
+          "s": 1,
+          "i": 0
+        },
+        {
+          "t": 16.5,
+          "w": "6",
+          "word": "6",
+          "kind": "number",
+          "s": 3,
+          "i": 1
+        },
+        {
+          "t": 23.0,
+          "w": "aaya",
+          "word": "aaya",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 31.5,
+          "w": "twenty",
+          "word": "twenty",
+          "kind": "number",
+          "s": 3,
+          "i": 3
+        },
+        {
+          "t": 37.5,
+          "w": "twenty-six",
+          "word": "twentysix",
+          "kind": "object",
+          "s": 2,
+          "i": 4
+        },
+        {
+          "t": 49.0,
+          "w": "mein.",
+          "word": "mein",
+          "kind": "object",
+          "s": 3,
+          "i": 5
+        },
+        {
+          "t": 63.5,
+          "w": "Aapka",
+          "word": "aapka",
+          "kind": "object",
+          "s": 1,
+          "i": 6
+        },
+        {
+          "t": 70.0,
+          "w": "PS5?",
+          "word": "ps5",
+          "kind": "number",
+          "s": 3,
+          "i": 7
+        },
+        {
+          "t": 84.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 96.0,
+          "w": "Twenty",
+          "word": "twenty",
+          "kind": "number",
+          "s": 3,
+          "i": 8
+        },
+        {
+          "t": 101.0,
+          "w": "twenty.",
+          "word": "twenty",
+          "kind": "number",
+          "s": 3,
+          "i": 9
+        },
+        {
+          "t": 118.0,
+          "w": "Toh",
+          "word": "toh",
+          "kind": "object",
+          "s": 1,
+          "i": 10
+        },
+        {
+          "t": 125.5,
+          "w": "six",
+          "word": "six",
+          "kind": "number",
+          "s": 3,
+          "i": 11
+        },
+        {
+          "t": 132.5,
+          "w": "saal",
+          "word": "saal",
+          "kind": "object",
+          "s": 1,
+          "i": 12
+        },
+        {
+          "t": 139.0,
+          "w": "purana",
+          "word": "purana",
+          "kind": "object",
+          "s": 1,
+          "i": 13
+        },
+        {
+          "t": 147.0,
+          "w": "console",
+          "word": "console",
+          "kind": "object",
+          "s": 2,
+          "i": 14
+        },
+        {
+          "t": 157.5,
+          "w": "ise",
+          "word": "ise",
+          "kind": "object",
+          "s": 1,
+          "i": 15
+        },
+        {
+          "t": 162.0,
+          "w": "chala",
+          "word": "chala",
+          "kind": "object",
+          "s": 1,
+          "i": 16
+        },
+        {
+          "t": 169.0,
+          "w": "kaise",
+          "word": "kaise",
+          "kind": "object",
+          "s": 1,
+          "i": 17
+        },
+        {
+          "t": 175.5,
+          "w": "raha",
+          "word": "raha",
+          "kind": "object",
+          "s": 1,
+          "i": 18
+        },
+        {
+          "t": 179.5,
+          "w": "hai?",
+          "word": "hai",
+          "kind": "object",
+          "s": 3,
+          "i": 19
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "from": 388,
+      "to": 756,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 2.0,
+        "w:game": 2.0,
+        "i:1": 7.5,
+        "w:two": 7.5,
+        "i:2": 11.5,
+        "w:hundred": 11.5,
+        "i:3": 19.0,
+        "w:gigabytes": 19.0,
+        "i:4": 29.5,
+        "w:se": 29.5,
+        "i:5": 31.5,
+        "w:bhi": 31.5,
+        "i:6": 33.5,
+        "w:bada": 33.5,
+        "i:7": 43.0,
+        "w:hai": 43.0,
+        "i:8": 50.5,
+        "w:aur": 50.5,
+        "i:9": 53.5,
+        "w:ps5": 53.5,
+        "i:10": 65.0,
+        "w:ki": 65.0,
+        "i:11": 72.0,
+        "w:memory": 72.0,
+        "i:12": 78.5,
+        "w:ek": 78.5,
+        "i:13": 84.5,
+        "w:time": 84.5,
+        "i:14": 88.0,
+        "w:pe": 88.0,
+        "i:15": 93.5,
+        "w:sirf": 93.5,
+        "i:16": 102.5,
+        "w:sixteen": 102.5,
+        "i:17": 111.5,
+        "w:gb": 111.5,
+        "i:18": 119.0,
+        "w:hold": 119.0,
+        "i:19": 123.0,
+        "w:karti": 123.0,
+        "i:20": 129.5,
+        "i:21": 143.5,
+        "w:toh": 143.5,
+        "i:22": 145.0,
+        "w:chalo": 145.0,
+        "i:23": 161.0,
+        "w:box": 161.0,
+        "i:24": 165.0,
+        "w:kholte": 165.0,
+        "i:25": 174.5,
+        "w:hain": 174.5
+      },
+      "beats": [
+        {
+          "t": 1.0,
+          "w": "Game",
+          "word": "game",
+          "kind": "object",
+          "s": 1,
+          "i": 0
+        },
+        {
+          "t": 6.5,
+          "w": "two",
+          "word": "two",
+          "kind": "number",
+          "s": 3,
+          "i": 1
+        },
+        {
+          "t": 10.5,
+          "w": "hundred",
+          "word": "hundred",
+          "kind": "number",
+          "s": 3,
+          "i": 2
+        },
+        {
+          "t": 18.0,
+          "w": "gigabytes",
+          "word": "gigabytes",
+          "kind": "object",
+          "s": 2,
+          "i": 3
+        },
+        {
+          "t": 28.5,
+          "w": "se",
+          "word": "se",
+          "kind": "object",
+          "s": 1,
+          "i": 4
+        },
+        {
+          "t": 30.5,
+          "w": "bhi",
+          "word": "bhi",
+          "kind": "object",
+          "s": 1,
+          "i": 5
+        },
+        {
+          "t": 32.5,
+          "w": "bada",
+          "word": "bada",
+          "kind": "object",
+          "s": 1,
+          "i": 6
+        },
+        {
+          "t": 42.0,
+          "w": "hai...",
+          "word": "hai",
+          "kind": "object",
+          "s": 3,
+          "i": 7
+        },
+        {
+          "t": 49.5,
+          "w": "aur",
+          "word": "aur",
+          "kind": "object",
+          "s": 1,
+          "i": 8
+        },
+        {
+          "t": 52.5,
+          "w": "PS5",
+          "word": "ps5",
+          "kind": "number",
+          "s": 3,
+          "i": 9
+        },
+        {
+          "t": 64.0,
+          "w": "ki",
+          "word": "ki",
+          "kind": "object",
+          "s": 1,
+          "i": 10
+        },
+        {
+          "t": 71.0,
+          "w": "memory",
+          "word": "memory",
+          "kind": "object",
+          "s": 1,
+          "i": 11
+        },
+        {
+          "t": 77.5,
+          "w": "ek",
+          "word": "ek",
+          "kind": "object",
+          "s": 1,
+          "i": 12
+        },
+        {
+          "t": 83.5,
+          "w": "time",
+          "word": "time",
+          "kind": "object",
+          "s": 1,
+          "i": 13
+        },
+        {
+          "t": 87.0,
+          "w": "pe",
+          "word": "pe",
+          "kind": "object",
+          "s": 1,
+          "i": 14
+        },
+        {
+          "t": 92.5,
+          "w": "sirf",
+          "word": "sirf",
+          "kind": "object",
+          "s": 1,
+          "i": 15
+        },
+        {
+          "t": 101.5,
+          "w": "sixteen",
+          "word": "sixteen",
+          "kind": "object",
+          "s": 2,
+          "i": 16
+        },
+        {
+          "t": 110.5,
+          "w": "GB",
+          "word": "gb",
+          "kind": "object",
+          "s": 1,
+          "i": 17
+        },
+        {
+          "t": 118.0,
+          "w": "hold",
+          "word": "hold",
+          "kind": "action",
+          "s": 2,
+          "i": 18
+        },
+        {
+          "t": 122.0,
+          "w": "karti",
+          "word": "karti",
+          "kind": "object",
+          "s": 1,
+          "i": 19
+        },
+        {
+          "t": 128.5,
+          "w": "hai.",
+          "word": "hai",
+          "kind": "object",
+          "s": 3,
+          "i": 20
+        },
+        {
+          "t": 142.5,
+          "w": "Toh",
+          "word": "toh",
+          "kind": "object",
+          "s": 1,
+          "i": 21
+        },
+        {
+          "t": 144.0,
+          "w": "chalo,",
+          "word": "chalo",
+          "kind": "object",
+          "s": 1,
+          "i": 22
+        },
+        {
+          "t": 160.0,
+          "w": "box",
+          "word": "box",
+          "kind": "object",
+          "s": 1,
+          "i": 23
+        },
+        {
+          "t": 164.0,
+          "w": "kholte",
+          "word": "kholte",
+          "kind": "object",
+          "s": 1,
+          "i": 24
+        },
+        {
+          "t": 173.5,
+          "w": "hain.",
+          "word": "hain",
+          "kind": "object",
+          "s": 3,
+          "i": 25
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "from": 756,
+      "to": 1164,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 1.0,
+        "w:plastic": 1.0,
+        "i:1": 13.0,
+        "w:hatao": 13.0,
+        "i:2": 33.0,
+        "w:ek": 33.0,
+        "i:3": 40.5,
+        "w:huge": 40.5,
+        "i:4": 59.0,
+        "w:fan": 59.0,
+        "i:5": 71.5,
+        "i:6": 75.0,
+        "w:heavy": 75.0,
+        "i:7": 83.0,
+        "w:heatsink": 83.0,
+        "i:8": 103.0,
+        "w:aur": 103.0,
+        "i:9": 108.0,
+        "w:neeche": 108.0,
+        "i:10": 125.0,
+        "i:11": 128.0,
+        "w:chhoti": 128.0,
+        "i:12": 136.5,
+        "w:si": 136.5,
+        "i:13": 143.5,
+        "w:chip": 143.5,
+        "i:14": 152.0,
+        "w:jo": 152.0,
+        "i:15": 157.5,
+        "w:almost": 157.5,
+        "i:16": 171.0,
+        "w:saara": 171.0,
+        "i:17": 179.0,
+        "w:kaam": 179.0,
+        "i:18": 183.5,
+        "w:karti": 183.5,
+        "i:19": 190.5,
+        "w:hai": 190.5
+      },
+      "beats": [
+        {
+          "t": 0.0,
+          "w": "Plastic",
+          "word": "plastic",
+          "kind": "object",
+          "s": 2,
+          "i": 0
+        },
+        {
+          "t": 12.0,
+          "w": "hatao...",
+          "word": "hatao",
+          "kind": "object",
+          "s": 3,
+          "i": 1
+        },
+        {
+          "t": 26.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 32.0,
+          "w": "ek",
+          "word": "ek",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 39.5,
+          "w": "huge",
+          "word": "huge",
+          "kind": "state",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 53.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 58.0,
+          "w": "fan.",
+          "word": "fan",
+          "kind": "object",
+          "s": 3,
+          "i": 4
+        },
+        {
+          "t": 70.5,
+          "w": "Ek",
+          "word": "ek",
+          "kind": "object",
+          "s": 1,
+          "i": 5
+        },
+        {
+          "t": 74.0,
+          "w": "heavy",
+          "word": "heavy",
+          "kind": "object",
+          "s": 1,
+          "i": 6
+        },
+        {
+          "t": 82.0,
+          "w": "heatsink.",
+          "word": "heatsink",
+          "kind": "object",
+          "s": 3,
+          "i": 7
+        },
+        {
+          "t": 96.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 102.0,
+          "w": "Aur",
+          "word": "aur",
+          "kind": "object",
+          "s": 1,
+          "i": 8
+        },
+        {
+          "t": 107.0,
+          "w": "neeche,",
+          "word": "neeche",
+          "kind": "object",
+          "s": 1,
+          "i": 9
+        },
+        {
+          "t": 124.0,
+          "w": "ek",
+          "word": "ek",
+          "kind": "object",
+          "s": 1,
+          "i": 10
+        },
+        {
+          "t": 127.0,
+          "w": "chhoti",
+          "word": "chhoti",
+          "kind": "object",
+          "s": 3,
+          "i": 11
+        },
+        {
+          "t": 135.5,
+          "w": "si",
+          "word": "si",
+          "kind": "object",
+          "s": 1,
+          "i": 12
+        },
+        {
+          "t": 142.5,
+          "w": "chip,",
+          "word": "chip",
+          "kind": "object",
+          "s": 1,
+          "i": 13
+        },
+        {
+          "t": 151.0,
+          "w": "jo",
+          "word": "jo",
+          "kind": "object",
+          "s": 1,
+          "i": 14
+        },
+        {
+          "t": 156.5,
+          "w": "almost",
+          "word": "almost",
+          "kind": "object",
+          "s": 1,
+          "i": 15
+        },
+        {
+          "t": 170.0,
+          "w": "saara",
+          "word": "saara",
+          "kind": "object",
+          "s": 1,
+          "i": 16
+        },
+        {
+          "t": 178.0,
+          "w": "kaam",
+          "word": "kaam",
+          "kind": "object",
+          "s": 1,
+          "i": 17
+        },
+        {
+          "t": 182.5,
+          "w": "karti",
+          "word": "karti",
+          "kind": "object",
+          "s": 1,
+          "i": 18
+        },
+        {
+          "t": 189.5,
+          "w": "hai.",
+          "word": "hai",
+          "kind": "object",
+          "s": 3,
+          "i": 19
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "from": 1164,
+      "to": 1388,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 1.5,
+        "w:ye": 1.5,
+        "i:1": 7.5,
+        "w:chip": 7.5,
+        "i:2": 15.0,
+        "w:actually": 15.0,
+        "i:3": 26.5,
+        "w:do": 26.5,
+        "i:4": 32.5,
+        "w:brains": 32.5,
+        "i:5": 46.0,
+        "w:hai": 46.0,
+        "i:6": 53.5,
+        "w:ek": 53.5,
+        "i:7": 59.5,
+        "w:sochta": 59.5,
+        "i:8": 72.5,
+        "i:9": 80.5,
+        "i:10": 86.0,
+        "w:draw": 86.0,
+        "i:11": 92.0,
+        "w:karta": 92.0,
+        "i:12": 104.5
+      },
+      "beats": [
+        {
+          "t": 0.5,
+          "w": "Ye",
+          "word": "ye",
+          "kind": "object",
+          "s": 1,
+          "i": 0
+        },
+        {
+          "t": 6.5,
+          "w": "chip",
+          "word": "chip",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 14.0,
+          "w": "actually",
+          "word": "actually",
+          "kind": "object",
+          "s": 2,
+          "i": 2
+        },
+        {
+          "t": 31.5,
+          "w": "brains",
+          "word": "brains",
+          "kind": "object",
+          "s": 1,
+          "i": 4
+        },
+        {
+          "t": 45.0,
+          "w": "hai.",
+          "word": "hai",
+          "kind": "object",
+          "s": 3,
+          "i": 5
+        },
+        {
+          "t": 52.5,
+          "w": "Ek",
+          "word": "ek",
+          "kind": "object",
+          "s": 1,
+          "i": 6
+        },
+        {
+          "t": 58.5,
+          "w": "sochta",
+          "word": "sochta",
+          "kind": "object",
+          "s": 3,
+          "i": 7
+        },
+        {
+          "t": 71.5,
+          "w": "hai...",
+          "word": "hai",
+          "kind": "object",
+          "s": 3,
+          "i": 8
+        },
+        {
+          "t": 79.5,
+          "w": "ek",
+          "word": "ek",
+          "kind": "object",
+          "s": 1,
+          "i": 9
+        },
+        {
+          "t": 85.0,
+          "w": "draw",
+          "word": "draw",
+          "kind": "object",
+          "s": 3,
+          "i": 10
+        },
+        {
+          "t": 91.0,
+          "w": "karta",
+          "word": "karta",
+          "kind": "object",
+          "s": 1,
+          "i": 11
+        },
+        {
+          "t": 103.5,
+          "w": "hai.",
+          "word": "hai",
+          "kind": "object",
+          "s": 3,
+          "i": 12
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "from": 1388,
+      "to": 1777,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 1.0,
+        "w:sochne": 1.0,
+        "i:1": 10.5,
+        "w:wala": 10.5,
+        "i:2": 16.5,
+        "w:brain": 16.5,
+        "i:3": 25.0,
+        "w:hai": 25.0,
+        "i:4": 32.0,
+        "w:cpu": 32.0,
+        "i:5": 51.0,
+        "w:aap": 51.0,
+        "i:6": 57.5,
+        "w:gas": 57.5,
+        "i:7": 61.5,
+        "w:dabate": 61.5,
+        "i:8": 70.0,
+        "w:ho": 70.0,
+        "i:9": 80.0,
+        "w:aur": 80.0,
+        "i:10": 83.5,
+        "w:ye": 83.5,
+        "i:11": 87.5,
+        "w:har": 87.5,
+        "i:12": 93.0,
+        "w:car": 93.0,
+        "i:13": 104.5,
+        "w:road": 104.5,
+        "i:14": 110.5,
+        "w:pe": 110.5,
+        "i:15": 114.5,
+        "i:16": 118.0,
+        "w:insaan": 118.0,
+        "i:17": 134.0,
+        "i:18": 137.5,
+        "w:peeche": 137.5,
+        "i:19": 145.0,
+        "w:aate": 145.0,
+        "i:20": 154.5,
+        "i:21": 160.5,
+        "w:cop": 160.5,
+        "i:22": 166.0,
+        "w:ko": 166.0,
+        "i:23": 171.0,
+        "w:track": 171.0,
+        "i:24": 175.0,
+        "w:karta": 175.0,
+        "i:25": 181.5
+      },
+      "beats": [
+        {
+          "t": 0.0,
+          "w": "Sochne",
+          "word": "sochne",
+          "kind": "object",
+          "s": 1,
+          "i": 0
+        },
+        {
+          "t": 9.5,
+          "w": "wala",
+          "word": "wala",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 15.5,
+          "w": "brain",
+          "word": "brain",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 24.0,
+          "w": "hai",
+          "word": "hai",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 31.0,
+          "w": "CPU.",
+          "word": "cpu",
+          "kind": "object",
+          "s": 3,
+          "i": 4
+        },
+        {
+          "t": 45.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 50.0,
+          "w": "Aap",
+          "word": "aap",
+          "kind": "object",
+          "s": 1,
+          "i": 5
+        },
+        {
+          "t": 56.5,
+          "w": "gas",
+          "word": "gas",
+          "kind": "object",
+          "s": 1,
+          "i": 6
+        },
+        {
+          "t": 60.5,
+          "w": "dabate",
+          "word": "dabate",
+          "kind": "object",
+          "s": 1,
+          "i": 7
+        },
+        {
+          "t": 69.0,
+          "w": "ho,",
+          "word": "ho",
+          "kind": "object",
+          "s": 1,
+          "i": 8
+        },
+        {
+          "t": 79.0,
+          "w": "aur",
+          "word": "aur",
+          "kind": "object",
+          "s": 1,
+          "i": 9
+        },
+        {
+          "t": 82.5,
+          "w": "ye",
+          "word": "ye",
+          "kind": "object",
+          "s": 1,
+          "i": 10
+        },
+        {
+          "t": 86.5,
+          "w": "har",
+          "word": "har",
+          "kind": "object",
+          "s": 1,
+          "i": 11
+        },
+        {
+          "t": 92.0,
+          "w": "car,",
+          "word": "car",
+          "kind": "object",
+          "s": 1,
+          "i": 12
+        },
+        {
+          "t": 103.5,
+          "w": "road",
+          "word": "road",
+          "kind": "object",
+          "s": 1,
+          "i": 13
+        },
+        {
+          "t": 109.5,
+          "w": "pe",
+          "word": "pe",
+          "kind": "object",
+          "s": 1,
+          "i": 14
+        },
+        {
+          "t": 113.5,
+          "w": "har",
+          "word": "har",
+          "kind": "object",
+          "s": 1,
+          "i": 15
+        },
+        {
+          "t": 117.0,
+          "w": "insaan,",
+          "word": "insaan",
+          "kind": "object",
+          "s": 1,
+          "i": 16
+        },
+        {
+          "t": 133.0,
+          "w": "aur",
+          "word": "aur",
+          "kind": "object",
+          "s": 1,
+          "i": 17
+        },
+        {
+          "t": 136.5,
+          "w": "peeche",
+          "word": "peeche",
+          "kind": "object",
+          "s": 1,
+          "i": 18
+        },
+        {
+          "t": 144.0,
+          "w": "aate",
+          "word": "aate",
+          "kind": "object",
+          "s": 1,
+          "i": 19
+        },
+        {
+          "t": 153.5,
+          "w": "har",
+          "word": "har",
+          "kind": "object",
+          "s": 1,
+          "i": 20
+        },
+        {
+          "t": 159.5,
+          "w": "cop",
+          "word": "cop",
+          "kind": "object",
+          "s": 1,
+          "i": 21
+        },
+        {
+          "t": 165.0,
+          "w": "ko",
+          "word": "ko",
+          "kind": "object",
+          "s": 1,
+          "i": 22
+        },
+        {
+          "t": 170.0,
+          "w": "track",
+          "word": "track",
+          "kind": "object",
+          "s": 1,
+          "i": 23
+        },
+        {
+          "t": 174.0,
+          "w": "karta",
+          "word": "karta",
+          "kind": "object",
+          "s": 1,
+          "i": 24
+        },
+        {
+          "t": 180.5,
+          "w": "hai.",
+          "word": "hai",
+          "kind": "object",
+          "s": 3,
+          "i": 25
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "from": 1777,
+      "to": 1985,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 1.5,
+        "w:draw": 1.5,
+        "i:1": 6.0,
+        "w:karne": 6.0,
+        "i:2": 12.0,
+        "w:wala": 12.0,
+        "i:3": 17.5,
+        "w:brain": 17.5,
+        "i:4": 26.5,
+        "w:hai": 26.5,
+        "i:5": 31.0,
+        "w:gpu": 31.0,
+        "i:6": 50.5,
+        "w:aur": 50.5,
+        "i:7": 57.0,
+        "w:sabse": 57.0,
+        "i:8": 66.5,
+        "w:tough": 66.5,
+        "i:9": 75.5,
+        "w:job": 75.5,
+        "i:10": 81.0,
+        "w:isi": 81.0,
+        "i:11": 87.0,
+        "w:ki": 87.0,
+        "i:12": 90.5
+      },
+      "beats": [
+        {
+          "t": 0.5,
+          "w": "Draw",
+          "word": "draw",
+          "kind": "object",
+          "s": 1,
+          "i": 0
+        },
+        {
+          "t": 5.0,
+          "w": "karne",
+          "word": "karne",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 11.0,
+          "w": "wala",
+          "word": "wala",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 16.5,
+          "w": "brain",
+          "word": "brain",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 25.5,
+          "w": "hai",
+          "word": "hai",
+          "kind": "object",
+          "s": 1,
+          "i": 4
+        },
+        {
+          "t": 30.0,
+          "w": "GPU.",
+          "word": "gpu",
+          "kind": "object",
+          "s": 3,
+          "i": 5
+        },
+        {
+          "t": 44.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 49.5,
+          "w": "Aur",
+          "word": "aur",
+          "kind": "object",
+          "s": 1,
+          "i": 6
+        },
+        {
+          "t": 56.0,
+          "w": "sabse",
+          "word": "sabse",
+          "kind": "object",
+          "s": 1,
+          "i": 7
+        },
+        {
+          "t": 65.5,
+          "w": "tough",
+          "word": "tough",
+          "kind": "object",
+          "s": 1,
+          "i": 8
+        },
+        {
+          "t": 74.5,
+          "w": "job",
+          "word": "job",
+          "kind": "object",
+          "s": 1,
+          "i": 9
+        },
+        {
+          "t": 80.0,
+          "w": "isi",
+          "word": "isi",
+          "kind": "object",
+          "s": 1,
+          "i": 10
+        },
+        {
+          "t": 86.0,
+          "w": "ki",
+          "word": "ki",
+          "kind": "object",
+          "s": 1,
+          "i": 11
+        },
+        {
+          "t": 89.5,
+          "w": "hai.",
+          "word": "hai",
+          "kind": "object",
+          "s": 3,
+          "i": 12
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "from": 1985,
+      "to": 2380,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 1.0,
+        "w:jo": 1.0,
+        "i:1": 4.0,
+        "w:poori": 4.0,
+        "i:2": 13.5,
+        "w:picture": 13.5,
+        "i:3": 18.5,
+        "w:aap": 18.5,
+        "i:4": 23.0,
+        "w:dekh": 23.0,
+        "i:5": 27.0,
+        "w:rahe": 27.0,
+        "i:6": 33.0,
+        "w:ho": 33.0,
+        "i:7": 41.5,
+        "w:ye": 41.5,
+        "i:8": 44.5,
+        "w:use": 44.5,
+        "i:9": 52.0,
+        "w:scratch": 52.0,
+        "i:10": 61.5,
+        "w:se": 61.5,
+        "i:11": 66.5,
+        "w:paint": 66.5,
+        "i:12": 70.0,
+        "w:karta": 70.0,
+        "i:13": 77.0,
+        "w:hai": 77.0,
+        "i:14": 86.5,
+        "w:thirty": 86.5,
+        "i:15": 96.0,
+        "w:times": 96.0,
+        "i:16": 107.5,
+        "w:every": 107.5,
+        "i:17": 115.5,
+        "w:second": 115.5,
+        "i:18": 132.5,
+        "w:har": 132.5,
+        "i:19": 138.5,
+        "w:street": 138.5,
+        "i:20": 150.0,
+        "w:light": 150.0,
+        "i:21": 157.5,
+        "w:baarish": 157.5,
+        "i:22": 166.0,
+        "w:mein": 166.0,
+        "i:23": 173.0,
+        "i:24": 177.0,
+        "w:reflection": 177.0
+      },
+      "beats": [
+        {
+          "t": 0.0,
+          "w": "Jo",
+          "word": "jo",
+          "kind": "object",
+          "s": 1,
+          "i": 0
+        },
+        {
+          "t": 3.0,
+          "w": "poori",
+          "word": "poori",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 12.5,
+          "w": "picture",
+          "word": "picture",
+          "kind": "object",
+          "s": 2,
+          "i": 2
+        },
+        {
+          "t": 17.5,
+          "w": "aap",
+          "word": "aap",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 22.0,
+          "w": "dekh",
+          "word": "dekh",
+          "kind": "object",
+          "s": 1,
+          "i": 4
+        },
+        {
+          "t": 26.0,
+          "w": "rahe",
+          "word": "rahe",
+          "kind": "object",
+          "s": 1,
+          "i": 5
+        },
+        {
+          "t": 32.0,
+          "w": "ho,",
+          "word": "ho",
+          "kind": "object",
+          "s": 1,
+          "i": 6
+        },
+        {
+          "t": 40.5,
+          "w": "ye",
+          "word": "ye",
+          "kind": "object",
+          "s": 1,
+          "i": 7
+        },
+        {
+          "t": 43.5,
+          "w": "use",
+          "word": "use",
+          "kind": "object",
+          "s": 1,
+          "i": 8
+        },
+        {
+          "t": 51.0,
+          "w": "scratch",
+          "word": "scratch",
+          "kind": "object",
+          "s": 2,
+          "i": 9
+        },
+        {
+          "t": 60.5,
+          "w": "se",
+          "word": "se",
+          "kind": "object",
+          "s": 1,
+          "i": 10
+        },
+        {
+          "t": 65.5,
+          "w": "paint",
+          "word": "paint",
+          "kind": "object",
+          "s": 1,
+          "i": 11
+        },
+        {
+          "t": 69.0,
+          "w": "karta",
+          "word": "karta",
+          "kind": "object",
+          "s": 1,
+          "i": 12
+        },
+        {
+          "t": 76.0,
+          "w": "hai,",
+          "word": "hai",
+          "kind": "object",
+          "s": 1,
+          "i": 13
+        },
+        {
+          "t": 85.5,
+          "w": "thirty",
+          "word": "thirty",
+          "kind": "number",
+          "s": 3,
+          "i": 14
+        },
+        {
+          "t": 95.0,
+          "w": "times",
+          "word": "times",
+          "kind": "object",
+          "s": 1,
+          "i": 15
+        },
+        {
+          "t": 106.5,
+          "w": "every",
+          "word": "every",
+          "kind": "state",
+          "s": 1,
+          "i": 16
+        },
+        {
+          "t": 114.5,
+          "w": "second.",
+          "word": "second",
+          "kind": "object",
+          "s": 3,
+          "i": 17
+        },
+        {
+          "t": 131.5,
+          "w": "Har",
+          "word": "har",
+          "kind": "object",
+          "s": 1,
+          "i": 18
+        },
+        {
+          "t": 137.5,
+          "w": "street",
+          "word": "street",
+          "kind": "object",
+          "s": 1,
+          "i": 19
+        },
+        {
+          "t": 149.0,
+          "w": "light.",
+          "word": "light",
+          "kind": "object",
+          "s": 3,
+          "i": 20
+        },
+        {
+          "t": 156.5,
+          "w": "Baarish",
+          "word": "baarish",
+          "kind": "object",
+          "s": 2,
+          "i": 21
+        },
+        {
+          "t": 165.0,
+          "w": "mein",
+          "word": "mein",
+          "kind": "object",
+          "s": 1,
+          "i": 22
+        },
+        {
+          "t": 172.0,
+          "w": "har",
+          "word": "har",
+          "kind": "object",
+          "s": 1,
+          "i": 23
+        },
+        {
+          "t": 176.0,
+          "w": "reflection.",
+          "word": "reflection",
+          "kind": "object",
+          "s": 3,
+          "i": 24
+        },
+        {
+          "t": 190.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "from": 2380,
+      "to": 2609,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 0.5,
+        "w:matlab": 0.5,
+        "i:1": 12.0,
+        "w:ek": 12.0,
+        "i:2": 16.5,
+        "w:picture": 16.5,
+        "i:3": 33.0,
+        "w:thirty-three": 33.0,
+        "i:4": 50.5,
+        "w:milliseconds": 50.5,
+        "i:5": 62.0,
+        "w:mein": 62.0,
+        "i:6": 75.5,
+        "w:aapke": 75.5,
+        "i:7": 85.5,
+        "w:blink": 85.5,
+        "i:8": 91.5,
+        "w:se": 91.5,
+        "i:9": 94.5,
+        "w:bhi": 94.5,
+        "i:10": 98.5,
+        "w:fast": 98.5
+      },
+      "beats": [
+        {
+          "t": -0.5,
+          "w": "Matlab",
+          "word": "matlab",
+          "kind": "object",
+          "s": 1,
+          "i": 0
+        },
+        {
+          "t": 11.0,
+          "w": "ek",
+          "word": "ek",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 15.5,
+          "w": "picture...",
+          "word": "picture",
+          "kind": "object",
+          "s": 3,
+          "i": 2
+        },
+        {
+          "t": 32.0,
+          "w": "thirty-three",
+          "word": "thirtythree",
+          "kind": "object",
+          "s": 2,
+          "i": 3
+        },
+        {
+          "t": 49.5,
+          "w": "milliseconds",
+          "word": "milliseconds",
+          "kind": "object",
+          "s": 2,
+          "i": 4
+        },
+        {
+          "t": 61.0,
+          "w": "mein.",
+          "word": "mein",
+          "kind": "object",
+          "s": 3,
+          "i": 5
+        },
+        {
+          "t": 74.5,
+          "w": "Aapke",
+          "word": "aapke",
+          "kind": "object",
+          "s": 1,
+          "i": 6
+        },
+        {
+          "t": 84.5,
+          "w": "blink",
+          "word": "blink",
+          "kind": "object",
+          "s": 1,
+          "i": 7
+        },
+        {
+          "t": 90.5,
+          "w": "se",
+          "word": "se",
+          "kind": "object",
+          "s": 1,
+          "i": 8
+        },
+        {
+          "t": 93.5,
+          "w": "bhi",
+          "word": "bhi",
+          "kind": "object",
+          "s": 1,
+          "i": 9
+        },
+        {
+          "t": 97.5,
+          "w": "fast.",
+          "word": "fast",
+          "kind": "state",
+          "s": 3,
+          "i": 10
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "from": 2609,
+      "to": 2810,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 1.0,
+        "w:lekin": 1.0,
+        "i:1": 10.5,
+        "w:asli": 10.5,
+        "i:2": 19.5,
+        "w:magic": 19.5,
+        "i:3": 30.0,
+        "w:ab": 30.0,
+        "i:4": 33.5,
+        "w:hai": 33.5,
+        "i:5": 49.0,
+        "w:wo": 49.0,
+        "i:6": 53.0,
+        "w:two": 53.0,
+        "i:7": 57.0,
+        "w:hundred": 57.0,
+        "i:8": 62.5,
+        "w:gigabytes": 62.5,
+        "i:9": 73.5,
+        "w:wali": 73.5,
+        "i:10": 78.0,
+        "w:problem": 78.0,
+        "i:11": 85.5,
+        "w:yaad": 85.5,
+        "i:12": 94.0
+      },
+      "beats": [
+        {
+          "t": 0.0,
+          "w": "Lekin",
+          "word": "lekin",
+          "kind": "object",
+          "s": 1,
+          "i": 0
+        },
+        {
+          "t": 9.5,
+          "w": "asli",
+          "word": "asli",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 18.5,
+          "w": "magic",
+          "word": "magic",
+          "kind": "object",
+          "s": 3,
+          "i": 2
+        },
+        {
+          "t": 29.0,
+          "w": "ab",
+          "word": "ab",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 32.5,
+          "w": "hai.",
+          "word": "hai",
+          "kind": "object",
+          "s": 3,
+          "i": 4
+        },
+        {
+          "t": 48.0,
+          "w": "Wo",
+          "word": "wo",
+          "kind": "object",
+          "s": 1,
+          "i": 5
+        },
+        {
+          "t": 52.0,
+          "w": "two",
+          "word": "two",
+          "kind": "number",
+          "s": 3,
+          "i": 6
+        },
+        {
+          "t": 56.0,
+          "w": "hundred",
+          "word": "hundred",
+          "kind": "number",
+          "s": 3,
+          "i": 7
+        },
+        {
+          "t": 61.5,
+          "w": "gigabytes",
+          "word": "gigabytes",
+          "kind": "object",
+          "s": 2,
+          "i": 8
+        },
+        {
+          "t": 72.5,
+          "w": "wali",
+          "word": "wali",
+          "kind": "object",
+          "s": 1,
+          "i": 9
+        },
+        {
+          "t": 77.0,
+          "w": "problem",
+          "word": "problem",
+          "kind": "object",
+          "s": 2,
+          "i": 10
+        },
+        {
+          "t": 84.5,
+          "w": "yaad",
+          "word": "yaad",
+          "kind": "object",
+          "s": 1,
+          "i": 11
+        },
+        {
+          "t": 93.0,
+          "w": "hai?",
+          "word": "hai",
+          "kind": "object",
+          "s": 3,
+          "i": 12
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "from": 2810,
+      "to": 3056,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 0.5,
+        "w:ps5": 0.5,
+        "i:1": 17.5,
+        "w:poori": 17.5,
+        "i:2": 25.5,
+        "w:city": 25.5,
+        "i:3": 32.5,
+        "w:kabhi": 32.5,
+        "i:4": 41.0,
+        "w:load": 41.0,
+        "i:5": 44.5,
+        "w:hi": 44.5,
+        "i:6": 46.5,
+        "w:nahi": 46.5,
+        "i:7": 50.5,
+        "w:karta": 50.5,
+        "i:8": 65.5,
+        "w:sirf": 65.5,
+        "i:9": 73.5,
+        "w:utna": 73.5,
+        "i:10": 87.5,
+        "w:jitna": 87.5,
+        "i:11": 91.5,
+        "w:aapke": 91.5,
+        "i:12": 100.5,
+        "w:aas-paas": 100.5,
+        "i:13": 112.0,
+        "w:hai": 112.0
+      },
+      "beats": [
+        {
+          "t": -0.5,
+          "w": "PS5",
+          "word": "ps5",
+          "kind": "number",
+          "s": 3,
+          "i": 0
+        },
+        {
+          "t": 16.5,
+          "w": "poori",
+          "word": "poori",
+          "kind": "object",
+          "s": 3,
+          "i": 1
+        },
+        {
+          "t": 24.5,
+          "w": "city",
+          "word": "city",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 31.5,
+          "w": "kabhi",
+          "word": "kabhi",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 40.0,
+          "w": "load",
+          "word": "load",
+          "kind": "object",
+          "s": 1,
+          "i": 4
+        },
+        {
+          "t": 43.5,
+          "w": "hi",
+          "word": "hi",
+          "kind": "object",
+          "s": 1,
+          "i": 5
+        },
+        {
+          "t": 45.5,
+          "w": "nahi",
+          "word": "nahi",
+          "kind": "object",
+          "s": 1,
+          "i": 6
+        },
+        {
+          "t": 49.5,
+          "w": "karta.",
+          "word": "karta",
+          "kind": "object",
+          "s": 3,
+          "i": 7
+        },
+        {
+          "t": 64.5,
+          "w": "Sirf",
+          "word": "sirf",
+          "kind": "object",
+          "s": 1,
+          "i": 8
+        },
+        {
+          "t": 72.5,
+          "w": "utna...",
+          "word": "utna",
+          "kind": "object",
+          "s": 3,
+          "i": 9
+        },
+        {
+          "t": 86.5,
+          "w": "jitna",
+          "word": "jitna",
+          "kind": "object",
+          "s": 1,
+          "i": 10
+        },
+        {
+          "t": 90.5,
+          "w": "aapke",
+          "word": "aapke",
+          "kind": "object",
+          "s": 1,
+          "i": 11
+        },
+        {
+          "t": 99.5,
+          "w": "aas-paas",
+          "word": "aaspaas",
+          "kind": "object",
+          "s": 2,
+          "i": 12
+        },
+        {
+          "t": 111.0,
+          "w": "hai.",
+          "word": "hai",
+          "kind": "object",
+          "s": 3,
+          "i": 13
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "from": 3056,
+      "to": 3442,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 0.5,
+        "w:jab": 0.5,
+        "i:1": 3.0,
+        "w:aap": 3.0,
+        "i:2": 10.0,
+        "w:drive": 10.0,
+        "i:3": 14.5,
+        "w:karte": 14.5,
+        "i:4": 21.5,
+        "w:ho": 21.5,
+        "i:5": 34.0,
+        "w:iska": 34.0,
+        "i:6": 38.5,
+        "w:super-fast": 38.5,
+        "i:7": 56.0,
+        "w:ssd": 56.0,
+        "i:8": 68.5,
+        "w:chupchaap": 68.5,
+        "i:9": 85.0,
+        "w:aage": 85.0,
+        "i:10": 90.5,
+        "w:ki": 90.5,
+        "i:11": 94.5,
+        "w:streets": 94.5,
+        "i:12": 105.0,
+        "w:pehle": 105.0,
+        "i:13": 111.5,
+        "w:se": 111.5,
+        "i:14": 115.5,
+        "w:load": 115.5,
+        "i:15": 119.5,
+        "w:kar": 119.5,
+        "i:16": 124.0,
+        "w:leta": 124.0,
+        "i:17": 132.0,
+        "w:hai": 132.0,
+        "i:18": 138.5,
+        "w:every": 138.5,
+        "i:19": 146.0,
+        "w:second": 146.0,
+        "i:20": 162.5,
+        "w:gigabytes": 162.5
+      },
+      "beats": [
+        {
+          "t": -0.5,
+          "w": "Jab",
+          "word": "jab",
+          "kind": "object",
+          "s": 1,
+          "i": 0
+        },
+        {
+          "t": 2.0,
+          "w": "aap",
+          "word": "aap",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 9.0,
+          "w": "drive",
+          "word": "drive",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 13.5,
+          "w": "karte",
+          "word": "karte",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 20.5,
+          "w": "ho,",
+          "word": "ho",
+          "kind": "object",
+          "s": 1,
+          "i": 4
+        },
+        {
+          "t": 33.0,
+          "w": "iska",
+          "word": "iska",
+          "kind": "object",
+          "s": 1,
+          "i": 5
+        },
+        {
+          "t": 37.5,
+          "w": "super-fast",
+          "word": "superfast",
+          "kind": "object",
+          "s": 2,
+          "i": 6
+        },
+        {
+          "t": 55.0,
+          "w": "SSD",
+          "word": "ssd",
+          "kind": "object",
+          "s": 1,
+          "i": 7
+        },
+        {
+          "t": 67.5,
+          "w": "chupchaap",
+          "word": "chupchaap",
+          "kind": "object",
+          "s": 2,
+          "i": 8
+        },
+        {
+          "t": 84.0,
+          "w": "aage",
+          "word": "aage",
+          "kind": "object",
+          "s": 1,
+          "i": 9
+        },
+        {
+          "t": 89.5,
+          "w": "ki",
+          "word": "ki",
+          "kind": "object",
+          "s": 1,
+          "i": 10
+        },
+        {
+          "t": 93.5,
+          "w": "streets",
+          "word": "streets",
+          "kind": "object",
+          "s": 2,
+          "i": 11
+        },
+        {
+          "t": 104.0,
+          "w": "pehle",
+          "word": "pehle",
+          "kind": "object",
+          "s": 3,
+          "i": 12
+        },
+        {
+          "t": 110.5,
+          "w": "se",
+          "word": "se",
+          "kind": "object",
+          "s": 1,
+          "i": 13
+        },
+        {
+          "t": 114.5,
+          "w": "load",
+          "word": "load",
+          "kind": "object",
+          "s": 1,
+          "i": 14
+        },
+        {
+          "t": 118.5,
+          "w": "kar",
+          "word": "kar",
+          "kind": "object",
+          "s": 1,
+          "i": 15
+        },
+        {
+          "t": 123.0,
+          "w": "leta",
+          "word": "leta",
+          "kind": "object",
+          "s": 1,
+          "i": 16
+        },
+        {
+          "t": 131.0,
+          "w": "hai.",
+          "word": "hai",
+          "kind": "object",
+          "s": 3,
+          "i": 17
+        },
+        {
+          "t": 137.5,
+          "w": "Every",
+          "word": "every",
+          "kind": "state",
+          "s": 1,
+          "i": 18
+        },
+        {
+          "t": 145.0,
+          "w": "second,",
+          "word": "second",
+          "kind": "object",
+          "s": 1,
+          "i": 19
+        },
+        {
+          "t": 161.5,
+          "w": "gigabytes.",
+          "word": "gigabytes",
+          "kind": "object",
+          "s": 3,
+          "i": 20
+        },
+        {
+          "t": 175.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "from": 3442,
+      "to": 3597,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 8.0,
+        "w:isliye": 8.0,
+        "i:1": 13.5,
+        "w:aap": 13.5,
+        "i:2": 19.5,
+        "w:bas": 19.5,
+        "i:3": 26.0,
+        "w:drive": 26.0,
+        "i:4": 32.0,
+        "w:karte": 32.0,
+        "i:5": 37.0,
+        "w:rehte": 37.0,
+        "i:6": 43.5,
+        "w:ho": 43.5,
+        "i:7": 55.0,
+        "w:no": 55.0,
+        "i:8": 59.0,
+        "w:waiting": 59.0
+      },
+      "beats": [
+        {
+          "t": 7.0,
+          "w": "Isliye",
+          "word": "isliye",
+          "kind": "object",
+          "s": 1,
+          "i": 0
+        },
+        {
+          "t": 12.5,
+          "w": "aap",
+          "word": "aap",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 18.5,
+          "w": "bas",
+          "word": "bas",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 25.0,
+          "w": "drive",
+          "word": "drive",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 31.0,
+          "w": "karte",
+          "word": "karte",
+          "kind": "object",
+          "s": 1,
+          "i": 4
+        },
+        {
+          "t": 36.0,
+          "w": "rehte",
+          "word": "rehte",
+          "kind": "object",
+          "s": 1,
+          "i": 5
+        },
+        {
+          "t": 42.5,
+          "w": "ho.",
+          "word": "ho",
+          "kind": "object",
+          "s": 3,
+          "i": 6
+        },
+        {
+          "t": 54.0,
+          "w": "No",
+          "word": "no",
+          "kind": "object",
+          "s": 1,
+          "i": 7
+        },
+        {
+          "t": 58.0,
+          "w": "waiting.",
+          "word": "waiting",
+          "kind": "object",
+          "s": 3,
+          "i": 8
+        },
+        {
+          "t": 72.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "from": 3597,
+      "to": 3950,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 0.5,
+        "w:itna": 0.5,
+        "i:1": 8.0,
+        "w:kaam": 8.0,
+        "i:2": 21.0,
+        "w:toh": 21.0,
+        "i:3": 28.5,
+        "w:heat": 28.5,
+        "i:4": 32.0,
+        "w:bhi": 32.0,
+        "i:5": 35.0,
+        "w:bahut": 35.0,
+        "i:6": 50.5,
+        "w:isliye": 50.5,
+        "i:7": 60.0,
+        "w:sony": 60.0,
+        "i:8": 67.5,
+        "w:ne": 67.5,
+        "i:9": 73.5,
+        "w:chip": 73.5,
+        "i:10": 80.0,
+        "w:pe": 80.0,
+        "i:11": 87.0,
+        "w:liquid": 87.0,
+        "i:12": 92.5,
+        "w:metal": 92.5,
+        "i:13": 98.5,
+        "w:lagaya": 98.5,
+        "i:14": 111.0,
+        "w:aur": 111.0,
+        "i:15": 114.0,
+        "w:ek": 114.0,
+        "i:16": 120.5,
+        "w:giant": 120.5,
+        "i:17": 129.0,
+        "w:fan": 129.0,
+        "i:18": 140.5,
+        "w:jo": 140.5,
+        "i:19": 147.5,
+        "w:sab": 147.5,
+        "i:20": 154.0,
+        "w:cool": 154.0,
+        "i:21": 158.0,
+        "w:rakhta": 158.0,
+        "i:22": 169.5,
+        "w:hai": 169.5
+      },
+      "beats": [
+        {
+          "t": -0.5,
+          "w": "Itna",
+          "word": "itna",
+          "kind": "object",
+          "s": 1,
+          "i": 0
+        },
+        {
+          "t": 7.0,
+          "w": "kaam,",
+          "word": "kaam",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 20.0,
+          "w": "toh",
+          "word": "toh",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 27.5,
+          "w": "heat",
+          "word": "heat",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 31.0,
+          "w": "bhi",
+          "word": "bhi",
+          "kind": "object",
+          "s": 1,
+          "i": 4
+        },
+        {
+          "t": 34.0,
+          "w": "bahut.",
+          "word": "bahut",
+          "kind": "object",
+          "s": 3,
+          "i": 5
+        },
+        {
+          "t": 49.5,
+          "w": "Isliye",
+          "word": "isliye",
+          "kind": "object",
+          "s": 1,
+          "i": 6
+        },
+        {
+          "t": 59.0,
+          "w": "Sony",
+          "word": "sony",
+          "kind": "object",
+          "s": 1,
+          "i": 7
+        },
+        {
+          "t": 66.5,
+          "w": "ne",
+          "word": "ne",
+          "kind": "object",
+          "s": 1,
+          "i": 8
+        },
+        {
+          "t": 72.5,
+          "w": "chip",
+          "word": "chip",
+          "kind": "object",
+          "s": 1,
+          "i": 9
+        },
+        {
+          "t": 79.0,
+          "w": "pe",
+          "word": "pe",
+          "kind": "object",
+          "s": 1,
+          "i": 10
+        },
+        {
+          "t": 86.0,
+          "w": "liquid",
+          "word": "liquid",
+          "kind": "object",
+          "s": 3,
+          "i": 11
+        },
+        {
+          "t": 91.5,
+          "w": "metal",
+          "word": "metal",
+          "kind": "object",
+          "s": 3,
+          "i": 12
+        },
+        {
+          "t": 97.5,
+          "w": "lagaya...",
+          "word": "lagaya",
+          "kind": "object",
+          "s": 3,
+          "i": 13
+        },
+        {
+          "t": 110.0,
+          "w": "aur",
+          "word": "aur",
+          "kind": "object",
+          "s": 1,
+          "i": 14
+        },
+        {
+          "t": 113.0,
+          "w": "ek",
+          "word": "ek",
+          "kind": "object",
+          "s": 1,
+          "i": 15
+        },
+        {
+          "t": 119.5,
+          "w": "giant",
+          "word": "giant",
+          "kind": "object",
+          "s": 1,
+          "i": 16
+        },
+        {
+          "t": 128.0,
+          "w": "fan,",
+          "word": "fan",
+          "kind": "object",
+          "s": 1,
+          "i": 17
+        },
+        {
+          "t": 139.5,
+          "w": "jo",
+          "word": "jo",
+          "kind": "object",
+          "s": 1,
+          "i": 18
+        },
+        {
+          "t": 146.5,
+          "w": "sab",
+          "word": "sab",
+          "kind": "object",
+          "s": 1,
+          "i": 19
+        },
+        {
+          "t": 153.0,
+          "w": "cool",
+          "word": "cool",
+          "kind": "object",
+          "s": 1,
+          "i": 20
+        },
+        {
+          "t": 157.0,
+          "w": "rakhta",
+          "word": "rakhta",
+          "kind": "object",
+          "s": 1,
+          "i": 21
+        },
+        {
+          "t": 168.5,
+          "w": "hai.",
+          "word": "hai",
+          "kind": "object",
+          "s": 3,
+          "i": 22
+        }
+      ]
+    },
+    {
+      "id": "S14",
+      "from": 3950,
+      "to": 4142,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 0.5,
+        "w:toh": 0.5,
+        "i:1": 4.0,
+        "w:kya": 4.0,
+        "i:2": 7.5,
+        "w:aapka": 7.5,
+        "i:3": 15.0,
+        "w:ps5": 15.0,
+        "i:4": 30.5,
+        "w:maxed": 30.5,
+        "i:5": 35.0,
+        "w:out": 35.0,
+        "i:6": 47.0,
+        "w:hai": 47.0,
+        "i:7": 71.5,
+        "w:almost": 71.5
+      },
+      "beats": [
+        {
+          "t": -0.5,
+          "w": "Toh",
+          "word": "toh",
+          "kind": "object",
+          "s": 1,
+          "i": 0
+        },
+        {
+          "t": 3.0,
+          "w": "kya",
+          "word": "kya",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 6.5,
+          "w": "aapka",
+          "word": "aapka",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 14.0,
+          "w": "PS5",
+          "word": "ps5",
+          "kind": "number",
+          "s": 3,
+          "i": 3
+        },
+        {
+          "t": 29.5,
+          "w": "maxed",
+          "word": "maxed",
+          "kind": "object",
+          "s": 3,
+          "i": 4
+        },
+        {
+          "t": 46.0,
+          "w": "hai?",
+          "word": "hai",
+          "kind": "object",
+          "s": 3,
+          "i": 6
+        },
+        {
+          "t": 60.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 70.5,
+          "w": "Almost.",
+          "word": "almost",
+          "kind": "object",
+          "s": 3,
+          "i": 7
+        },
+        {
+          "t": 84.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S15",
+      "from": 4142,
+      "to": 4578,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 0.5,
+        "w:digital": 0.5,
+        "i:1": 10.5,
+        "w:foundry": 10.5,
+        "i:2": 18.0,
+        "w:ke": 18.0,
+        "i:3": 27.5,
+        "w:according": 27.5,
+        "i:4": 37.0,
+        "w:gta": 37.0,
+        "i:5": 50.5,
+        "w:6": 50.5,
+        "i:6": 55.5,
+        "w:thirty": 55.5,
+        "i:7": 65.0,
+        "w:frames": 65.0,
+        "i:8": 69.0,
+        "w:pe": 69.0,
+        "i:9": 71.5,
+        "w:chalta": 71.5,
+        "i:10": 82.5,
+        "w:hai": 82.5,
+        "i:11": 88.5,
+        "w:ps5": 88.5,
+        "i:12": 100.5,
+        "w:pro": 100.5,
+        "i:13": 105.5,
+        "i:14": 108.0,
+        "w:bhi": 108.0,
+        "i:15": 123.5,
+        "i:16": 127.5,
+        "w:zyada": 127.5,
+        "i:17": 138.0,
+        "w:sharp": 138.0,
+        "i:18": 142.0,
+        "w:dikhta": 142.0,
+        "i:19": 152.5,
+        "i:20": 159.0,
+        "w:lekin": 159.0,
+        "i:21": 168.5,
+        "w:sixty": 168.5,
+        "i:22": 175.5,
+        "w:fps": 175.5,
+        "i:23": 185.0,
+        "w:mode": 185.0,
+        "i:24": 198.5,
+        "w:nahi": 198.5,
+        "i:25": 204.0
+      },
+      "beats": [
+        {
+          "t": -0.5,
+          "w": "Digital",
+          "word": "digital",
+          "kind": "object",
+          "s": 2,
+          "i": 0
+        },
+        {
+          "t": 9.5,
+          "w": "Foundry",
+          "word": "foundry",
+          "kind": "object",
+          "s": 2,
+          "i": 1
+        },
+        {
+          "t": 17.0,
+          "w": "ke",
+          "word": "ke",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 26.5,
+          "w": "according,",
+          "word": "according",
+          "kind": "object",
+          "s": 2,
+          "i": 3
+        },
+        {
+          "t": 36.0,
+          "w": "GTA",
+          "word": "gta",
+          "kind": "object",
+          "s": 1,
+          "i": 4
+        },
+        {
+          "t": 49.5,
+          "w": "6",
+          "word": "6",
+          "kind": "number",
+          "s": 3,
+          "i": 5
+        },
+        {
+          "t": 54.5,
+          "w": "thirty",
+          "word": "thirty",
+          "kind": "number",
+          "s": 3,
+          "i": 6
+        },
+        {
+          "t": 64.0,
+          "w": "frames",
+          "word": "frames",
+          "kind": "object",
+          "s": 1,
+          "i": 7
+        },
+        {
+          "t": 68.0,
+          "w": "pe",
+          "word": "pe",
+          "kind": "object",
+          "s": 1,
+          "i": 8
+        },
+        {
+          "t": 70.5,
+          "w": "chalta",
+          "word": "chalta",
+          "kind": "object",
+          "s": 1,
+          "i": 9
+        },
+        {
+          "t": 81.5,
+          "w": "hai,",
+          "word": "hai",
+          "kind": "object",
+          "s": 1,
+          "i": 10
+        },
+        {
+          "t": 87.5,
+          "w": "PS5",
+          "word": "ps5",
+          "kind": "number",
+          "s": 3,
+          "i": 11
+        },
+        {
+          "t": 99.5,
+          "w": "Pro",
+          "word": "pro",
+          "kind": "object",
+          "s": 1,
+          "i": 12
+        },
+        {
+          "t": 104.5,
+          "w": "pe",
+          "word": "pe",
+          "kind": "object",
+          "s": 1,
+          "i": 13
+        },
+        {
+          "t": 107.0,
+          "w": "bhi.",
+          "word": "bhi",
+          "kind": "object",
+          "s": 3,
+          "i": 14
+        },
+        {
+          "t": 122.5,
+          "w": "Pro",
+          "word": "pro",
+          "kind": "object",
+          "s": 1,
+          "i": 15
+        },
+        {
+          "t": 126.5,
+          "w": "zyada",
+          "word": "zyada",
+          "kind": "object",
+          "s": 1,
+          "i": 16
+        },
+        {
+          "t": 137.0,
+          "w": "sharp",
+          "word": "sharp",
+          "kind": "object",
+          "s": 1,
+          "i": 17
+        },
+        {
+          "t": 141.0,
+          "w": "dikhta",
+          "word": "dikhta",
+          "kind": "object",
+          "s": 1,
+          "i": 18
+        },
+        {
+          "t": 151.5,
+          "w": "hai...",
+          "word": "hai",
+          "kind": "object",
+          "s": 3,
+          "i": 19
+        },
+        {
+          "t": 158.0,
+          "w": "lekin",
+          "word": "lekin",
+          "kind": "object",
+          "s": 1,
+          "i": 20
+        },
+        {
+          "t": 167.5,
+          "w": "sixty",
+          "word": "sixty",
+          "kind": "object",
+          "s": 1,
+          "i": 21
+        },
+        {
+          "t": 174.5,
+          "w": "FPS",
+          "word": "fps",
+          "kind": "object",
+          "s": 1,
+          "i": 22
+        },
+        {
+          "t": 184.0,
+          "w": "mode?",
+          "word": "mode",
+          "kind": "object",
+          "s": 3,
+          "i": 23
+        },
+        {
+          "t": 197.5,
+          "w": "Nahi",
+          "word": "nahi",
+          "kind": "object",
+          "s": 1,
+          "i": 24
+        },
+        {
+          "t": 203.0,
+          "w": "hai.",
+          "word": "hai",
+          "kind": "object",
+          "s": 3,
+          "i": 25
+        }
+      ]
+    },
+    {
+      "id": "S16",
+      "from": 4578,
+      "to": 4791,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 1.5,
+        "w:six": 1.5,
+        "i:1": 9.0,
+        "w:saal": 9.0,
+        "i:2": 15.0,
+        "w:purana": 15.0,
+        "i:3": 31.5,
+        "w:console": 31.5,
+        "i:4": 42.5,
+        "w:aur": 42.5,
+        "i:5": 45.5,
+        "w:decade": 45.5,
+        "i:6": 56.5,
+        "w:ka": 56.5,
+        "i:7": 60.0,
+        "w:sabse": 60.0,
+        "i:8": 70.5,
+        "w:awaited": 70.5,
+        "i:9": 82.0,
+        "w:game": 82.0,
+        "i:10": 86.0,
+        "w:chala": 86.0,
+        "i:11": 92.0,
+        "w:raha": 92.0,
+        "i:12": 100.5,
+        "w:hai": 100.5
+      },
+      "beats": [
+        {
+          "t": 0.5,
+          "w": "Six",
+          "word": "six",
+          "kind": "number",
+          "s": 3,
+          "i": 0
+        },
+        {
+          "t": 8.0,
+          "w": "saal",
+          "word": "saal",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 14.0,
+          "w": "purana",
+          "word": "purana",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 30.5,
+          "w": "console...",
+          "word": "console",
+          "kind": "object",
+          "s": 3,
+          "i": 3
+        },
+        {
+          "t": 41.5,
+          "w": "aur",
+          "word": "aur",
+          "kind": "object",
+          "s": 1,
+          "i": 4
+        },
+        {
+          "t": 44.5,
+          "w": "decade",
+          "word": "decade",
+          "kind": "object",
+          "s": 1,
+          "i": 5
+        },
+        {
+          "t": 55.5,
+          "w": "ka",
+          "word": "ka",
+          "kind": "object",
+          "s": 1,
+          "i": 6
+        },
+        {
+          "t": 59.0,
+          "w": "sabse",
+          "word": "sabse",
+          "kind": "object",
+          "s": 1,
+          "i": 7
+        },
+        {
+          "t": 69.5,
+          "w": "awaited",
+          "word": "awaited",
+          "kind": "object",
+          "s": 2,
+          "i": 8
+        },
+        {
+          "t": 81.0,
+          "w": "game",
+          "word": "game",
+          "kind": "object",
+          "s": 1,
+          "i": 9
+        },
+        {
+          "t": 85.0,
+          "w": "chala",
+          "word": "chala",
+          "kind": "object",
+          "s": 1,
+          "i": 10
+        },
+        {
+          "t": 91.0,
+          "w": "raha",
+          "word": "raha",
+          "kind": "object",
+          "s": 1,
+          "i": 11
+        },
+        {
+          "t": 99.5,
+          "w": "hai.",
+          "word": "hai",
+          "kind": "object",
+          "s": 3,
+          "i": 12
+        }
+      ]
+    },
+    {
+      "id": "S17",
+      "from": 4791,
+      "to": 5125,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 0.5,
+        "w:aap": 0.5,
+        "i:1": 6.0,
+        "w:kya": 6.0,
+        "i:2": 10.5,
+        "w:choose": 10.5,
+        "i:3": 14.0,
+        "w:karoge": 14.0,
+        "i:4": 31.5,
+        "w:better": 31.5,
+        "i:5": 35.0,
+        "w:graphics": 35.0,
+        "i:6": 50.5,
+        "w:ya": 50.5,
+        "i:7": 55.5,
+        "w:sixty": 55.5,
+        "i:8": 62.0,
+        "w:fps": 62.0,
+        "i:9": 83.0,
+        "w:comment": 83.0,
+        "i:10": 87.0,
+        "w:karo": 87.0,
+        "i:11": 98.5,
+        "w:thirty": 98.5,
+        "i:12": 114.0,
+        "i:13": 118.5
+      },
+      "beats": [
+        {
+          "t": -0.5,
+          "w": "Aap",
+          "word": "aap",
+          "kind": "object",
+          "s": 1,
+          "i": 0
+        },
+        {
+          "t": 5.0,
+          "w": "kya",
+          "word": "kya",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 9.5,
+          "w": "choose",
+          "word": "choose",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 13.0,
+          "w": "karoge,",
+          "word": "karoge",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 30.5,
+          "w": "better",
+          "word": "better",
+          "kind": "object",
+          "s": 1,
+          "i": 4
+        },
+        {
+          "t": 34.0,
+          "w": "graphics",
+          "word": "graphics",
+          "kind": "object",
+          "s": 2,
+          "i": 5
+        },
+        {
+          "t": 49.5,
+          "w": "ya",
+          "word": "ya",
+          "kind": "object",
+          "s": 1,
+          "i": 6
+        },
+        {
+          "t": 54.5,
+          "w": "sixty",
+          "word": "sixty",
+          "kind": "object",
+          "s": 1,
+          "i": 7
+        },
+        {
+          "t": 61.0,
+          "w": "FPS?",
+          "word": "fps",
+          "kind": "object",
+          "s": 3,
+          "i": 8
+        },
+        {
+          "t": 75.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 82.0,
+          "w": "Comment",
+          "word": "comment",
+          "kind": "object",
+          "s": 2,
+          "i": 9
+        },
+        {
+          "t": 86.0,
+          "w": "karo:",
+          "word": "karo",
+          "kind": "object",
+          "s": 1,
+          "i": 10
+        },
+        {
+          "t": 97.5,
+          "w": "thirty",
+          "word": "thirty",
+          "kind": "number",
+          "s": 3,
+          "i": 11
+        },
+        {
+          "t": 113.0,
+          "w": "ya",
+          "word": "ya",
+          "kind": "object",
+          "s": 1,
+          "i": 12
+        },
+        {
+          "t": 117.5,
+          "w": "sixty.",
+          "word": "sixty",
+          "kind": "object",
+          "s": 3,
+          "i": 13
+        },
+        {
+          "t": 131.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 145.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 159.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    }
+  ],
+  "style": "explainer",
+  "safe": {
+    "focusY": 0.44,
+    "zoom": 0.86,
+    "fadeTo": 0
+  },
+  "beats": {
+    "count": 308,
+    "words": 293,
+    "per_s": 3.61
+  }
+}

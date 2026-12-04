@@ -1,0 +1,4423 @@
+{
+  "id": "ps5-gta6",
+  "title": "What's inside the PS5 that runs GTA 6",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60
+  },
+  "baseFps": 30,
+  "output": {
+    "width": 1080,
+    "height": 1920
+  },
+  "durationInFrames": 4926,
+  "theme": {
+    "dark": {
+      "bg": "#0E0F11",
+      "fg": "#FFFFFF",
+      "mute": "#8E9196",
+      "grid": "rgba(255,255,255,0.045)",
+      "card": "#1A1C21",
+      "cardBorder": "rgba(255,255,255,0.08)"
+    },
+    "light": {
+      "bg": "#F6F7F9",
+      "fg": "#0E0F11",
+      "mute": "#6B6E73",
+      "grid": "rgba(14,15,17,0.06)",
+      "card": "#FFFFFF",
+      "cardBorder": "rgba(14,15,17,0.08)"
+    },
+    "accent": "#3B8CFF",
+    "accent2": "#DC1E30",
+    "select": {
+      "fill": "rgba(59,140,255,0.16)",
+      "border": "#3B8CFF"
+    },
+    "fontSans": "Poppins",
+    "fontSerif": "Instrument Serif",
+    "fontMono": "JetBrains Mono"
+  },
+  "watermark": {
+    "text": "Explivolt"
+  },
+  "audio": {
+    "vo": "ps5-gta6/vo.mp3",
+    "voVolume": 1.0,
+    "music": {
+      "src": "ps5-gta6/music.wav",
+      "volume": 0.104,
+      "fadeOutFrames": 60
+    },
+    "sfx": []
+  },
+  "captions": {
+    "y": 0.115,
+    "size": 54,
+    "pages": [
+      {
+        "from": 5,
+        "to": 65,
+        "words": [
+          {
+            "w": "GTA",
+            "frame": 5,
+            "style": "normal"
+          },
+          {
+            "w": "6",
+            "frame": 32,
+            "style": "normal"
+          },
+          {
+            "w": "came",
+            "frame": 51,
+            "style": "normal"
+          },
+          {
+            "w": "out",
+            "frame": 58,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 66,
+        "to": 146,
+        "words": [
+          {
+            "w": "in",
+            "frame": 66,
+            "style": "normal"
+          },
+          {
+            "w": "2026.",
+            "frame": 74,
+            "style": "select"
+          }
+        ]
+      },
+      {
+        "from": 147,
+        "to": 203,
+        "words": [
+          {
+            "w": "Your",
+            "frame": 147,
+            "style": "normal"
+          },
+          {
+            "w": "PS5?",
+            "frame": 154,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 204,
+        "to": 253,
+        "words": [
+          {
+            "w": "2020.",
+            "frame": 204,
+            "style": "select"
+          }
+        ]
+      },
+      {
+        "from": 254,
+        "to": 292,
+        "words": [
+          {
+            "w": "So",
+            "frame": 254,
+            "style": "normal"
+          },
+          {
+            "w": "how",
+            "frame": 266,
+            "style": "normal"
+          },
+          {
+            "w": "is",
+            "frame": 273,
+            "style": "normal"
+          },
+          {
+            "w": "a",
+            "frame": 283,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 293,
+        "to": 391,
+        "words": [
+          {
+            "w": "six-year-old",
+            "frame": 293,
+            "style": "normal"
+          },
+          {
+            "w": "console",
+            "frame": 323,
+            "style": "normal"
+          },
+          {
+            "w": "running",
+            "frame": 350,
+            "style": "normal"
+          },
+          {
+            "w": "it?",
+            "frame": 366,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 392,
+        "to": 434,
+        "words": [
+          {
+            "w": "The",
+            "frame": 392,
+            "style": "normal"
+          },
+          {
+            "w": "game",
+            "frame": 398,
+            "style": "normal"
+          },
+          {
+            "w": "is",
+            "frame": 408,
+            "style": "normal"
+          },
+          {
+            "w": "over",
+            "frame": 419,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 435,
+        "to": 501,
+        "words": [
+          {
+            "w": "200",
+            "frame": 435,
+            "style": "select"
+          },
+          {
+            "w": "gigabytes...",
+            "frame": 444,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 502,
+        "to": 551,
+        "words": [
+          {
+            "w": "and",
+            "frame": 502,
+            "style": "normal"
+          },
+          {
+            "w": "your",
+            "frame": 508,
+            "style": "normal"
+          },
+          {
+            "w": "PS5",
+            "frame": 513,
+            "style": "normal"
+          },
+          {
+            "w": "can",
+            "frame": 542,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 552,
+        "to": 624,
+        "words": [
+          {
+            "w": "only",
+            "frame": 552,
+            "style": "normal"
+          },
+          {
+            "w": "hold",
+            "frame": 565,
+            "style": "normal"
+          },
+          {
+            "w": "16",
+            "frame": 581,
+            "style": "select"
+          },
+          {
+            "w": "gigabytes",
+            "frame": 600,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 625,
+        "to": 695,
+        "words": [
+          {
+            "w": "in",
+            "frame": 625,
+            "style": "normal"
+          },
+          {
+            "w": "memory",
+            "frame": 631,
+            "style": "normal"
+          },
+          {
+            "w": "at",
+            "frame": 646,
+            "style": "normal"
+          },
+          {
+            "w": "once.",
+            "frame": 654,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 696,
+        "to": 764,
+        "words": [
+          {
+            "w": "So",
+            "frame": 696,
+            "style": "normal"
+          },
+          {
+            "w": "let's",
+            "frame": 723,
+            "style": "normal"
+          },
+          {
+            "w": "open",
+            "frame": 740,
+            "style": "normal"
+          },
+          {
+            "w": "the",
+            "frame": 750,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 765,
+        "to": 799,
+        "words": [
+          {
+            "w": "box.",
+            "frame": 765,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 800,
+        "to": 864,
+        "words": [
+          {
+            "w": "Plastic",
+            "frame": 800,
+            "style": "normal"
+          },
+          {
+            "w": "off...",
+            "frame": 826,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 865,
+        "to": 941,
+        "words": [
+          {
+            "w": "a",
+            "frame": 865,
+            "style": "normal"
+          },
+          {
+            "w": "huge",
+            "frame": 880,
+            "style": "normal"
+          },
+          {
+            "w": "fan.",
+            "frame": 903,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 942,
+        "to": 1012,
+        "words": [
+          {
+            "w": "A",
+            "frame": 942,
+            "style": "normal"
+          },
+          {
+            "w": "heavy",
+            "frame": 953,
+            "style": "normal"
+          },
+          {
+            "w": "heatsink.",
+            "frame": 969,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1013,
+        "to": 1060,
+        "words": [
+          {
+            "w": "And",
+            "frame": 1013,
+            "style": "normal"
+          },
+          {
+            "w": "underneath,",
+            "frame": 1018,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1061,
+        "to": 1133,
+        "words": [
+          {
+            "w": "one",
+            "frame": 1061,
+            "style": "select"
+          },
+          {
+            "w": "small",
+            "frame": 1076,
+            "style": "normal"
+          },
+          {
+            "w": "chip",
+            "frame": 1091,
+            "style": "normal"
+          },
+          {
+            "w": "doing",
+            "frame": 1107,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1134,
+        "to": 1198,
+        "words": [
+          {
+            "w": "almost",
+            "frame": 1134,
+            "style": "normal"
+          },
+          {
+            "w": "all",
+            "frame": 1149,
+            "style": "normal"
+          },
+          {
+            "w": "the",
+            "frame": 1157,
+            "style": "normal"
+          },
+          {
+            "w": "work.",
+            "frame": 1170,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1199,
+        "to": 1261,
+        "words": [
+          {
+            "w": "That",
+            "frame": 1199,
+            "style": "normal"
+          },
+          {
+            "w": "chip",
+            "frame": 1210,
+            "style": "normal"
+          },
+          {
+            "w": "is",
+            "frame": 1222,
+            "style": "normal"
+          },
+          {
+            "w": "actually",
+            "frame": 1233,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1262,
+        "to": 1317,
+        "words": [
+          {
+            "w": "two",
+            "frame": 1262,
+            "style": "normal"
+          },
+          {
+            "w": "brains.",
+            "frame": 1272,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1318,
+        "to": 1371,
+        "words": [
+          {
+            "w": "One",
+            "frame": 1318,
+            "style": "normal"
+          },
+          {
+            "w": "thinks...",
+            "frame": 1329,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1372,
+        "to": 1432,
+        "words": [
+          {
+            "w": "one",
+            "frame": 1372,
+            "style": "normal"
+          },
+          {
+            "w": "draws.",
+            "frame": 1383,
+            "style": "select"
+          }
+        ]
+      },
+      {
+        "from": 1433,
+        "to": 1482,
+        "words": [
+          {
+            "w": "The",
+            "frame": 1433,
+            "style": "normal"
+          },
+          {
+            "w": "thinking",
+            "frame": 1441,
+            "style": "normal"
+          },
+          {
+            "w": "brain",
+            "frame": 1464,
+            "style": "normal"
+          },
+          {
+            "w": "is",
+            "frame": 1475,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1483,
+        "to": 1534,
+        "words": [
+          {
+            "w": "the",
+            "frame": 1483,
+            "style": "normal"
+          },
+          {
+            "w": "CPU.",
+            "frame": 1491,
+            "style": "select"
+          }
+        ]
+      },
+      {
+        "from": 1535,
+        "to": 1572,
+        "words": [
+          {
+            "w": "You",
+            "frame": 1535,
+            "style": "normal"
+          },
+          {
+            "w": "hit",
+            "frame": 1541,
+            "style": "normal"
+          },
+          {
+            "w": "the",
+            "frame": 1548,
+            "style": "normal"
+          },
+          {
+            "w": "gas,",
+            "frame": 1560,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1573,
+        "to": 1624,
+        "words": [
+          {
+            "w": "and",
+            "frame": 1573,
+            "style": "normal"
+          },
+          {
+            "w": "it's",
+            "frame": 1577,
+            "style": "normal"
+          },
+          {
+            "w": "tracking",
+            "frame": 1587,
+            "style": "normal"
+          },
+          {
+            "w": "every",
+            "frame": 1610,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1625,
+        "to": 1651,
+        "words": [
+          {
+            "w": "car,",
+            "frame": 1625,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1652,
+        "to": 1689,
+        "words": [
+          {
+            "w": "every",
+            "frame": 1652,
+            "style": "normal"
+          },
+          {
+            "w": "person",
+            "frame": 1669,
+            "style": "normal"
+          },
+          {
+            "w": "on",
+            "frame": 1679,
+            "style": "normal"
+          },
+          {
+            "w": "the",
+            "frame": 1685,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1690,
+        "to": 1716,
+        "words": [
+          {
+            "w": "street,",
+            "frame": 1690,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1717,
+        "to": 1778,
+        "words": [
+          {
+            "w": "every",
+            "frame": 1717,
+            "style": "normal"
+          },
+          {
+            "w": "cop",
+            "frame": 1738,
+            "style": "bold"
+          },
+          {
+            "w": "coming",
+            "frame": 1748,
+            "style": "normal"
+          },
+          {
+            "w": "after",
+            "frame": 1763,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1779,
+        "to": 1805,
+        "words": [
+          {
+            "w": "you.",
+            "frame": 1779,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1806,
+        "to": 1855,
+        "words": [
+          {
+            "w": "The",
+            "frame": 1806,
+            "style": "normal"
+          },
+          {
+            "w": "drawing",
+            "frame": 1819,
+            "style": "normal"
+          },
+          {
+            "w": "brain",
+            "frame": 1833,
+            "style": "normal"
+          },
+          {
+            "w": "is",
+            "frame": 1848,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1856,
+        "to": 1908,
+        "words": [
+          {
+            "w": "the",
+            "frame": 1856,
+            "style": "normal"
+          },
+          {
+            "w": "GPU.",
+            "frame": 1867,
+            "style": "select"
+          }
+        ]
+      },
+      {
+        "from": 1909,
+        "to": 1951,
+        "words": [
+          {
+            "w": "And",
+            "frame": 1909,
+            "style": "normal"
+          },
+          {
+            "w": "it",
+            "frame": 1921,
+            "style": "normal"
+          },
+          {
+            "w": "has",
+            "frame": 1932,
+            "style": "normal"
+          },
+          {
+            "w": "the",
+            "frame": 1940,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1952,
+        "to": 1989,
+        "words": [
+          {
+            "w": "hardest",
+            "frame": 1952,
+            "style": "bold"
+          },
+          {
+            "w": "job",
+            "frame": 1973,
+            "style": "normal"
+          },
+          {
+            "w": "in",
+            "frame": 1980,
+            "style": "normal"
+          },
+          {
+            "w": "the",
+            "frame": 1984,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 1990,
+        "to": 2024,
+        "words": [
+          {
+            "w": "box.",
+            "frame": 1990,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2025,
+        "to": 2077,
+        "words": [
+          {
+            "w": "It",
+            "frame": 2025,
+            "style": "normal"
+          },
+          {
+            "w": "paints",
+            "frame": 2038,
+            "style": "normal"
+          },
+          {
+            "w": "the",
+            "frame": 2048,
+            "style": "normal"
+          },
+          {
+            "w": "whole",
+            "frame": 2059,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2078,
+        "to": 2127,
+        "words": [
+          {
+            "w": "picture",
+            "frame": 2078,
+            "style": "normal"
+          },
+          {
+            "w": "you",
+            "frame": 2090,
+            "style": "normal"
+          },
+          {
+            "w": "see",
+            "frame": 2097,
+            "style": "normal"
+          },
+          {
+            "w": "from",
+            "frame": 2111,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2128,
+        "to": 2154,
+        "words": [
+          {
+            "w": "scratch,",
+            "frame": 2128,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2155,
+        "to": 2253,
+        "words": [
+          {
+            "w": "30",
+            "frame": 2155,
+            "style": "select"
+          },
+          {
+            "w": "times",
+            "frame": 2170,
+            "style": "normal"
+          },
+          {
+            "w": "every",
+            "frame": 2193,
+            "style": "normal"
+          },
+          {
+            "w": "second.",
+            "frame": 2226,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2254,
+        "to": 2300,
+        "words": [
+          {
+            "w": "Every",
+            "frame": 2254,
+            "style": "normal"
+          },
+          {
+            "w": "street",
+            "frame": 2263,
+            "style": "normal"
+          },
+          {
+            "w": "light.",
+            "frame": 2278,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2301,
+        "to": 2361,
+        "words": [
+          {
+            "w": "Every",
+            "frame": 2301,
+            "style": "normal"
+          },
+          {
+            "w": "reflection",
+            "frame": 2324,
+            "style": "normal"
+          },
+          {
+            "w": "in",
+            "frame": 2337,
+            "style": "normal"
+          },
+          {
+            "w": "the",
+            "frame": 2343,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2362,
+        "to": 2383,
+        "words": [
+          {
+            "w": "rain.",
+            "frame": 2362,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "from": 2384,
+        "to": 2448,
+        "words": [
+          {
+            "w": "That's",
+            "frame": 2384,
+            "style": "normal"
+          },
+          {
+            "w": "one",
+            "frame": 2397,
+            "style": "normal"
+          },
+          {
+            "w": "picture",
+            "frame": 2409,
+            "style": "normal"
+          },
+          {
+            "w": "every",
+            "frame": 2428,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2449,
+        "to": 2527,
+        "words": [
+          {
+            "w": "33",
+            "frame": 2449,
+            "style": "select"
+          },
+          {
+            "w": "milliseconds.",
+            "frame": 2499,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2528,
+        "to": 2561,
+        "words": [
+          {
+            "w": "Faster",
+            "frame": 2528,
+            "style": "normal"
+          },
+          {
+            "w": "than",
+            "frame": 2543,
+            "style": "normal"
+          },
+          {
+            "w": "you",
+            "frame": 2549,
+            "style": "normal"
+          },
+          {
+            "w": "can",
+            "frame": 2554,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2562,
+        "to": 2596,
+        "words": [
+          {
+            "w": "blink.",
+            "frame": 2562,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "from": 2597,
+        "to": 2649,
+        "words": [
+          {
+            "w": "But",
+            "frame": 2597,
+            "style": "normal"
+          },
+          {
+            "w": "here's",
+            "frame": 2608,
+            "style": "normal"
+          },
+          {
+            "w": "the",
+            "frame": 2627,
+            "style": "normal"
+          },
+          {
+            "w": "real",
+            "frame": 2641,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2650,
+        "to": 2688,
+        "words": [
+          {
+            "w": "magic.",
+            "frame": 2650,
+            "style": "select"
+          }
+        ]
+      },
+      {
+        "from": 2689,
+        "to": 2795,
+        "words": [
+          {
+            "w": "Remember",
+            "frame": 2689,
+            "style": "normal"
+          },
+          {
+            "w": "that",
+            "frame": 2704,
+            "style": "normal"
+          },
+          {
+            "w": "200-gigabyte",
+            "frame": 2716,
+            "style": "normal"
+          },
+          {
+            "w": "problem?",
+            "frame": 2758,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2796,
+        "to": 2866,
+        "words": [
+          {
+            "w": "Your",
+            "frame": 2796,
+            "style": "normal"
+          },
+          {
+            "w": "PS5",
+            "frame": 2804,
+            "style": "normal"
+          },
+          {
+            "w": "never",
+            "frame": 2839,
+            "style": "select"
+          },
+          {
+            "w": "loads",
+            "frame": 2854,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2867,
+        "to": 2911,
+        "words": [
+          {
+            "w": "the",
+            "frame": 2867,
+            "style": "normal"
+          },
+          {
+            "w": "whole",
+            "frame": 2875,
+            "style": "normal"
+          },
+          {
+            "w": "city.",
+            "frame": 2894,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2912,
+        "to": 2977,
+        "words": [
+          {
+            "w": "Only",
+            "frame": 2912,
+            "style": "normal"
+          },
+          {
+            "w": "what's",
+            "frame": 2925,
+            "style": "normal"
+          },
+          {
+            "w": "around",
+            "frame": 2935,
+            "style": "bold"
+          },
+          {
+            "w": "you.",
+            "frame": 2961,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 2978,
+        "to": 3018,
+        "words": [
+          {
+            "w": "As",
+            "frame": 2978,
+            "style": "normal"
+          },
+          {
+            "w": "you",
+            "frame": 2985,
+            "style": "normal"
+          },
+          {
+            "w": "drive,",
+            "frame": 3002,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3019,
+        "to": 3103,
+        "words": [
+          {
+            "w": "its",
+            "frame": 3019,
+            "style": "normal"
+          },
+          {
+            "w": "super-fast",
+            "frame": 3038,
+            "style": "normal"
+          },
+          {
+            "w": "SSD",
+            "frame": 3069,
+            "style": "normal"
+          },
+          {
+            "w": "is",
+            "frame": 3092,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3104,
+        "to": 3156,
+        "words": [
+          {
+            "w": "quietly",
+            "frame": 3104,
+            "style": "normal"
+          },
+          {
+            "w": "pulling",
+            "frame": 3130,
+            "style": "normal"
+          },
+          {
+            "w": "in",
+            "frame": 3142,
+            "style": "normal"
+          },
+          {
+            "w": "the",
+            "frame": 3150,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3157,
+        "to": 3210,
+        "words": [
+          {
+            "w": "next",
+            "frame": 3157,
+            "style": "normal"
+          },
+          {
+            "w": "streets",
+            "frame": 3169,
+            "style": "normal"
+          },
+          {
+            "w": "before",
+            "frame": 3190,
+            "style": "select"
+          },
+          {
+            "w": "you",
+            "frame": 3203,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3211,
+        "to": 3247,
+        "words": [
+          {
+            "w": "get",
+            "frame": 3211,
+            "style": "normal"
+          },
+          {
+            "w": "there.",
+            "frame": 3219,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3248,
+        "to": 3287,
+        "words": [
+          {
+            "w": "Gigabytes,",
+            "frame": 3248,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3288,
+        "to": 3345,
+        "words": [
+          {
+            "w": "every",
+            "frame": 3288,
+            "style": "normal"
+          },
+          {
+            "w": "second.",
+            "frame": 3321,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3346,
+        "to": 3383,
+        "words": [
+          {
+            "w": "That's",
+            "frame": 3346,
+            "style": "normal"
+          },
+          {
+            "w": "why",
+            "frame": 3357,
+            "style": "normal"
+          },
+          {
+            "w": "you",
+            "frame": 3365,
+            "style": "normal"
+          },
+          {
+            "w": "just",
+            "frame": 3372,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3384,
+        "to": 3425,
+        "words": [
+          {
+            "w": "keep",
+            "frame": 3384,
+            "style": "normal"
+          },
+          {
+            "w": "driving.",
+            "frame": 3392,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3426,
+        "to": 3472,
+        "words": [
+          {
+            "w": "No",
+            "frame": 3426,
+            "style": "select"
+          },
+          {
+            "w": "waiting.",
+            "frame": 3451,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3473,
+        "to": 3510,
+        "words": [
+          {
+            "w": "All",
+            "frame": 3473,
+            "style": "normal"
+          },
+          {
+            "w": "of",
+            "frame": 3480,
+            "style": "normal"
+          },
+          {
+            "w": "this",
+            "frame": 3488,
+            "style": "normal"
+          },
+          {
+            "w": "gets",
+            "frame": 3495,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3511,
+        "to": 3544,
+        "words": [
+          {
+            "w": "hot.",
+            "frame": 3511,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3545,
+        "to": 3596,
+        "words": [
+          {
+            "w": "So",
+            "frame": 3545,
+            "style": "normal"
+          },
+          {
+            "w": "Sony",
+            "frame": 3555,
+            "style": "normal"
+          },
+          {
+            "w": "put",
+            "frame": 3566,
+            "style": "normal"
+          },
+          {
+            "w": "liquid",
+            "frame": 3582,
+            "style": "select"
+          }
+        ]
+      },
+      {
+        "from": 3597,
+        "to": 3643,
+        "words": [
+          {
+            "w": "metal",
+            "frame": 3597,
+            "style": "select"
+          },
+          {
+            "w": "on",
+            "frame": 3607,
+            "style": "normal"
+          },
+          {
+            "w": "that",
+            "frame": 3614,
+            "style": "normal"
+          },
+          {
+            "w": "chip...",
+            "frame": 3622,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3644,
+        "to": 3692,
+        "words": [
+          {
+            "w": "and",
+            "frame": 3644,
+            "style": "normal"
+          },
+          {
+            "w": "a",
+            "frame": 3657,
+            "style": "normal"
+          },
+          {
+            "w": "giant",
+            "frame": 3660,
+            "style": "normal"
+          },
+          {
+            "w": "fan",
+            "frame": 3685,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3693,
+        "to": 3759,
+        "words": [
+          {
+            "w": "to",
+            "frame": 3693,
+            "style": "normal"
+          },
+          {
+            "w": "keep",
+            "frame": 3699,
+            "style": "normal"
+          },
+          {
+            "w": "it",
+            "frame": 3706,
+            "style": "normal"
+          },
+          {
+            "w": "cool.",
+            "frame": 3726,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3765,
+        "to": 3817,
+        "words": [
+          {
+            "w": "So",
+            "frame": 3765,
+            "style": "normal"
+          },
+          {
+            "w": "is",
+            "frame": 3772,
+            "style": "normal"
+          },
+          {
+            "w": "your",
+            "frame": 3779,
+            "style": "normal"
+          },
+          {
+            "w": "PS5",
+            "frame": 3787,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3818,
+        "to": 3892,
+        "words": [
+          {
+            "w": "maxed",
+            "frame": 3818,
+            "style": "select"
+          },
+          {
+            "w": "out?",
+            "frame": 3833,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3893,
+        "to": 3941,
+        "words": [
+          {
+            "w": "Pretty",
+            "frame": 3893,
+            "style": "normal"
+          },
+          {
+            "w": "much.",
+            "frame": 3902,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 3942,
+        "to": 4016,
+        "words": [
+          {
+            "w": "Digital",
+            "frame": 3942,
+            "style": "normal"
+          },
+          {
+            "w": "Foundry",
+            "frame": 3960,
+            "style": "normal"
+          },
+          {
+            "w": "found",
+            "frame": 3979,
+            "style": "normal"
+          },
+          {
+            "w": "GTA",
+            "frame": 3993,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4017,
+        "to": 4078,
+        "words": [
+          {
+            "w": "6",
+            "frame": 4017,
+            "style": "normal"
+          },
+          {
+            "w": "runs",
+            "frame": 4033,
+            "style": "normal"
+          },
+          {
+            "w": "at",
+            "frame": 4041,
+            "style": "normal"
+          },
+          {
+            "w": "30",
+            "frame": 4054,
+            "style": "select"
+          }
+        ]
+      },
+      {
+        "from": 4079,
+        "to": 4093,
+        "words": [
+          {
+            "w": "frames,",
+            "frame": 4079,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4094,
+        "to": 4160,
+        "words": [
+          {
+            "w": "even",
+            "frame": 4094,
+            "style": "normal"
+          },
+          {
+            "w": "on",
+            "frame": 4108,
+            "style": "normal"
+          },
+          {
+            "w": "the",
+            "frame": 4112,
+            "style": "normal"
+          },
+          {
+            "w": "PS5",
+            "frame": 4117,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4161,
+        "to": 4180,
+        "words": [
+          {
+            "w": "Pro.",
+            "frame": 4161,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4181,
+        "to": 4253,
+        "words": [
+          {
+            "w": "The",
+            "frame": 4181,
+            "style": "normal"
+          },
+          {
+            "w": "Pro",
+            "frame": 4186,
+            "style": "normal"
+          },
+          {
+            "w": "looks",
+            "frame": 4200,
+            "style": "normal"
+          },
+          {
+            "w": "sharper...",
+            "frame": 4209,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4254,
+        "to": 4308,
+        "words": [
+          {
+            "w": "but",
+            "frame": 4254,
+            "style": "normal"
+          },
+          {
+            "w": "a",
+            "frame": 4263,
+            "style": "normal"
+          },
+          {
+            "w": "60",
+            "frame": 4273,
+            "style": "normal"
+          },
+          {
+            "w": "FPS",
+            "frame": 4290,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4309,
+        "to": 4339,
+        "words": [
+          {
+            "w": "mode?",
+            "frame": 4309,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4340,
+        "to": 4390,
+        "words": [
+          {
+            "w": "Not",
+            "frame": 4340,
+            "style": "normal"
+          },
+          {
+            "w": "there.",
+            "frame": 4352,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4392,
+        "to": 4462,
+        "words": [
+          {
+            "w": "A",
+            "frame": 4392,
+            "style": "normal"
+          },
+          {
+            "w": "six-year-old",
+            "frame": 4398,
+            "style": "select"
+          },
+          {
+            "w": "console...",
+            "frame": 4428,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4463,
+        "to": 4520,
+        "words": [
+          {
+            "w": "running",
+            "frame": 4463,
+            "style": "normal"
+          },
+          {
+            "w": "the",
+            "frame": 4474,
+            "style": "normal"
+          },
+          {
+            "w": "most",
+            "frame": 4482,
+            "style": "normal"
+          },
+          {
+            "w": "awaited",
+            "frame": 4497,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4521,
+        "to": 4585,
+        "words": [
+          {
+            "w": "game",
+            "frame": 4521,
+            "style": "normal"
+          },
+          {
+            "w": "of",
+            "frame": 4528,
+            "style": "normal"
+          },
+          {
+            "w": "the",
+            "frame": 4536,
+            "style": "normal"
+          },
+          {
+            "w": "decade.",
+            "frame": 4544,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4586,
+        "to": 4619,
+        "words": [
+          {
+            "w": "So",
+            "frame": 4586,
+            "style": "normal"
+          },
+          {
+            "w": "what",
+            "frame": 4599,
+            "style": "normal"
+          },
+          {
+            "w": "would",
+            "frame": 4605,
+            "style": "normal"
+          },
+          {
+            "w": "you",
+            "frame": 4613,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4620,
+        "to": 4648,
+        "words": [
+          {
+            "w": "pick,",
+            "frame": 4620,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4649,
+        "to": 4715,
+        "words": [
+          {
+            "w": "better",
+            "frame": 4649,
+            "style": "normal"
+          },
+          {
+            "w": "graphics",
+            "frame": 4668,
+            "style": "normal"
+          },
+          {
+            "w": "or",
+            "frame": 4686,
+            "style": "normal"
+          },
+          {
+            "w": "60",
+            "frame": 4703,
+            "style": "select"
+          }
+        ]
+      },
+      {
+        "from": 4716,
+        "to": 4774,
+        "words": [
+          {
+            "w": "FPS?",
+            "frame": 4716,
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "from": 4775,
+        "to": 4925,
+        "words": [
+          {
+            "w": "Comment",
+            "frame": 4775,
+            "style": "normal"
+          },
+          {
+            "w": "30",
+            "frame": 4785,
+            "style": "select"
+          },
+          {
+            "w": "or",
+            "frame": 4809,
+            "style": "normal"
+          },
+          {
+            "w": "60.",
+            "frame": 4816,
+            "style": "normal"
+          }
+        ]
+      }
+    ],
+    "bg": "pill",
+    "mode": "explainer"
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "from": 0,
+      "to": 393,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 4.0,
+        "w:gta": 4.0,
+        "i:1": 17.5,
+        "w:6": 17.5,
+        "i:2": 27.0,
+        "w:came": 27.0,
+        "i:3": 30.5,
+        "w:out": 30.5,
+        "i:4": 34.5,
+        "w:in": 34.5,
+        "i:5": 38.5,
+        "w:2026": 38.5,
+        "i:6": 75.0,
+        "w:your": 75.0,
+        "i:7": 78.5,
+        "w:ps5": 78.5,
+        "i:8": 103.5,
+        "w:2020": 103.5,
+        "i:9": 128.5,
+        "w:so": 128.5,
+        "i:10": 134.5,
+        "w:how": 134.5,
+        "i:11": 138.0,
+        "w:is": 138.0,
+        "i:12": 143.0,
+        "w:a": 143.0,
+        "i:13": 148.0,
+        "w:six-year-old": 148.0,
+        "i:14": 163.0,
+        "w:console": 163.0,
+        "i:15": 176.5,
+        "w:running": 176.5,
+        "i:16": 184.5,
+        "w:it": 184.5
+      },
+      "beats": [
+        {
+          "t": 3.0,
+          "w": "GTA",
+          "word": "gta",
+          "kind": "object",
+          "s": 1,
+          "i": 0
+        },
+        {
+          "t": 16.5,
+          "w": "6",
+          "word": "6",
+          "kind": "number",
+          "s": 3,
+          "i": 1
+        },
+        {
+          "t": 26.0,
+          "w": "came",
+          "word": "came",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 37.5,
+          "w": "2026.",
+          "word": "2026",
+          "kind": "number",
+          "s": 3,
+          "i": 5
+        },
+        {
+          "t": 51.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 65.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 77.5,
+          "w": "PS5?",
+          "word": "ps5",
+          "kind": "number",
+          "s": 3,
+          "i": 7
+        },
+        {
+          "t": 91.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 102.5,
+          "w": "2020.",
+          "word": "2020",
+          "kind": "number",
+          "s": 3,
+          "i": 8
+        },
+        {
+          "t": 116.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 133.5,
+          "w": "how",
+          "word": "how",
+          "kind": "object",
+          "s": 1,
+          "i": 10
+        },
+        {
+          "t": 147.0,
+          "w": "six-year-old",
+          "word": "sixyearold",
+          "kind": "object",
+          "s": 2,
+          "i": 13
+        },
+        {
+          "t": 162.0,
+          "w": "console",
+          "word": "console",
+          "kind": "object",
+          "s": 2,
+          "i": 14
+        },
+        {
+          "t": 175.5,
+          "w": "running",
+          "word": "running",
+          "kind": "object",
+          "s": 2,
+          "i": 15
+        },
+        {
+          "t": 189.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "from": 393,
+      "to": 801,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 0.5,
+        "w:the": 0.5,
+        "i:1": 4.0,
+        "w:game": 4.0,
+        "i:2": 9.0,
+        "w:is": 9.0,
+        "i:3": 14.5,
+        "w:over": 14.5,
+        "i:4": 22.5,
+        "w:200": 22.5,
+        "i:5": 27.0,
+        "w:gigabytes": 27.0,
+        "i:6": 56.0,
+        "w:and": 56.0,
+        "i:7": 59.0,
+        "w:your": 59.0,
+        "i:8": 61.5,
+        "w:ps5": 61.5,
+        "i:9": 76.0,
+        "w:can": 76.0,
+        "i:10": 81.0,
+        "w:only": 81.0,
+        "i:11": 87.5,
+        "w:hold": 87.5,
+        "i:12": 95.5,
+        "w:16": 95.5,
+        "i:13": 105.0,
+        "i:14": 117.5,
+        "w:in": 117.5,
+        "i:15": 120.5,
+        "w:memory": 120.5,
+        "i:16": 128.0,
+        "w:at": 128.0,
+        "i:17": 132.0,
+        "w:once": 132.0,
+        "i:18": 153.0,
+        "w:so": 153.0,
+        "i:19": 166.5,
+        "w:lets": 166.5,
+        "i:20": 175.0,
+        "w:open": 175.0,
+        "i:21": 180.0,
+        "i:22": 187.5,
+        "w:box": 187.5
+      },
+      "beats": [
+        {
+          "t": 3.0,
+          "w": "game",
+          "word": "game",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 17.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 21.5,
+          "w": "200",
+          "word": "200",
+          "kind": "number",
+          "s": 3,
+          "i": 4
+        },
+        {
+          "t": 26.0,
+          "w": "gigabytes...",
+          "word": "gigabytes",
+          "kind": "object",
+          "s": 3,
+          "i": 5
+        },
+        {
+          "t": 40.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 54.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 60.5,
+          "w": "PS5",
+          "word": "ps5",
+          "kind": "number",
+          "s": 3,
+          "i": 8
+        },
+        {
+          "t": 74.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 80.0,
+          "w": "only",
+          "word": "only",
+          "kind": "object",
+          "s": 1,
+          "i": 10
+        },
+        {
+          "t": 86.5,
+          "w": "hold",
+          "word": "hold",
+          "kind": "action",
+          "s": 2,
+          "i": 11
+        },
+        {
+          "t": 94.5,
+          "w": "16",
+          "word": "16",
+          "kind": "number",
+          "s": 3,
+          "i": 12
+        },
+        {
+          "t": 104.0,
+          "w": "gigabytes",
+          "word": "gigabytes",
+          "kind": "object",
+          "s": 2,
+          "i": 13
+        },
+        {
+          "t": 119.5,
+          "w": "memory",
+          "word": "memory",
+          "kind": "object",
+          "s": 1,
+          "i": 15
+        },
+        {
+          "t": 131.0,
+          "w": "once.",
+          "word": "once",
+          "kind": "object",
+          "s": 3,
+          "i": 17
+        },
+        {
+          "t": 145.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 159.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 174.0,
+          "w": "open",
+          "word": "open",
+          "kind": "action",
+          "s": 2,
+          "i": 20
+        },
+        {
+          "t": 186.5,
+          "w": "box.",
+          "word": "box",
+          "kind": "object",
+          "s": 3,
+          "i": 22
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "from": 801,
+      "to": 1200,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 1.0,
+        "w:plastic": 1.0,
+        "i:1": 14.0,
+        "w:off": 14.0,
+        "i:2": 33.5,
+        "w:a": 33.5,
+        "i:3": 41.0,
+        "w:huge": 41.0,
+        "i:4": 52.5,
+        "w:fan": 52.5,
+        "i:5": 72.0,
+        "i:6": 77.5,
+        "w:heavy": 77.5,
+        "i:7": 85.5,
+        "w:heatsink": 85.5,
+        "i:8": 107.5,
+        "w:and": 107.5,
+        "i:9": 110.0,
+        "w:underneath": 110.0,
+        "i:10": 131.5,
+        "w:one": 131.5,
+        "i:11": 139.0,
+        "w:small": 139.0,
+        "i:12": 146.5,
+        "w:chip": 146.5,
+        "i:13": 154.5,
+        "w:doing": 154.5,
+        "i:14": 168.0,
+        "w:almost": 168.0,
+        "i:15": 175.5,
+        "w:all": 175.5,
+        "i:16": 179.5,
+        "w:the": 179.5,
+        "i:17": 186.0,
+        "w:work": 186.0
+      },
+      "beats": [
+        {
+          "t": 0.0,
+          "w": "Plastic",
+          "word": "plastic",
+          "kind": "object",
+          "s": 2,
+          "i": 0
+        },
+        {
+          "t": 13.0,
+          "w": "off...",
+          "word": "off",
+          "kind": "object",
+          "s": 3,
+          "i": 1
+        },
+        {
+          "t": 27.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 40.0,
+          "w": "huge",
+          "word": "huge",
+          "kind": "state",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 51.5,
+          "w": "fan.",
+          "word": "fan",
+          "kind": "object",
+          "s": 3,
+          "i": 4
+        },
+        {
+          "t": 65.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 76.5,
+          "w": "heavy",
+          "word": "heavy",
+          "kind": "object",
+          "s": 1,
+          "i": 6
+        },
+        {
+          "t": 84.5,
+          "w": "heatsink.",
+          "word": "heatsink",
+          "kind": "object",
+          "s": 3,
+          "i": 7
+        },
+        {
+          "t": 98.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 109.0,
+          "w": "underneath,",
+          "word": "underneath",
+          "kind": "object",
+          "s": 2,
+          "i": 9
+        },
+        {
+          "t": 123.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 130.5,
+          "w": "one",
+          "word": "one",
+          "kind": "number",
+          "s": 3,
+          "i": 10
+        },
+        {
+          "t": 138.0,
+          "w": "small",
+          "word": "small",
+          "kind": "state",
+          "s": 1,
+          "i": 11
+        },
+        {
+          "t": 145.5,
+          "w": "chip",
+          "word": "chip",
+          "kind": "object",
+          "s": 1,
+          "i": 12
+        },
+        {
+          "t": 153.5,
+          "w": "doing",
+          "word": "doing",
+          "kind": "object",
+          "s": 1,
+          "i": 13
+        },
+        {
+          "t": 167.0,
+          "w": "almost",
+          "word": "almost",
+          "kind": "object",
+          "s": 1,
+          "i": 14
+        },
+        {
+          "t": 174.5,
+          "w": "all",
+          "word": "all",
+          "kind": "object",
+          "s": 1,
+          "i": 15
+        },
+        {
+          "t": 185.0,
+          "w": "work.",
+          "word": "work",
+          "kind": "object",
+          "s": 3,
+          "i": 17
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "from": 1200,
+      "to": 1434,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 1.0,
+        "w:that": 1.0,
+        "i:1": 6.5,
+        "w:chip": 6.5,
+        "i:2": 12.5,
+        "w:is": 12.5,
+        "i:3": 18.0,
+        "w:actually": 18.0,
+        "i:4": 32.5,
+        "w:two": 32.5,
+        "i:5": 37.5,
+        "w:brains": 37.5,
+        "i:6": 60.5,
+        "w:one": 60.5,
+        "i:7": 66.0,
+        "w:thinks": 66.0,
+        "i:8": 87.5,
+        "i:9": 93.0,
+        "w:draws": 93.0
+      },
+      "beats": [
+        {
+          "t": 5.5,
+          "w": "chip",
+          "word": "chip",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 17.0,
+          "w": "actually",
+          "word": "actually",
+          "kind": "object",
+          "s": 2,
+          "i": 3
+        },
+        {
+          "t": 31.5,
+          "w": "two",
+          "word": "two",
+          "kind": "number",
+          "s": 3,
+          "i": 4
+        },
+        {
+          "t": 36.5,
+          "w": "brains.",
+          "word": "brains",
+          "kind": "object",
+          "s": 3,
+          "i": 5
+        },
+        {
+          "t": 50.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 59.5,
+          "w": "One",
+          "word": "one",
+          "kind": "number",
+          "s": 3,
+          "i": 6
+        },
+        {
+          "t": 65.0,
+          "w": "thinks...",
+          "word": "thinks",
+          "kind": "object",
+          "s": 3,
+          "i": 7
+        },
+        {
+          "t": 79.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 86.5,
+          "w": "one",
+          "word": "one",
+          "kind": "number",
+          "s": 3,
+          "i": 8
+        },
+        {
+          "t": 92.0,
+          "w": "draws.",
+          "word": "draws",
+          "kind": "object",
+          "s": 3,
+          "i": 9
+        },
+        {
+          "t": 106.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "from": 1434,
+      "to": 1807,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 1.0,
+        "w:the": 1.0,
+        "i:1": 5.0,
+        "w:thinking": 5.0,
+        "i:2": 16.5,
+        "w:brain": 16.5,
+        "i:3": 22.0,
+        "w:is": 22.0,
+        "i:4": 26.0,
+        "i:5": 30.0,
+        "w:cpu": 30.0,
+        "i:6": 52.0,
+        "w:you": 52.0,
+        "i:7": 55.0,
+        "w:hit": 55.0,
+        "i:8": 58.5,
+        "i:9": 64.5,
+        "w:gas": 64.5,
+        "i:10": 71.0,
+        "w:and": 71.0,
+        "i:11": 73.0,
+        "w:its": 73.0,
+        "i:12": 78.0,
+        "w:tracking": 78.0,
+        "i:13": 89.5,
+        "w:every": 89.5,
+        "i:14": 97.0,
+        "w:car": 97.0,
+        "i:15": 110.5,
+        "i:16": 119.0,
+        "w:person": 119.0,
+        "i:17": 124.0,
+        "w:on": 124.0,
+        "i:18": 127.0,
+        "i:19": 129.5,
+        "w:street": 129.5,
+        "i:20": 143.0,
+        "i:21": 153.5,
+        "w:cop": 153.5,
+        "i:22": 158.5,
+        "w:coming": 158.5,
+        "i:23": 166.0,
+        "w:after": 166.0,
+        "i:24": 174.0
+      },
+      "beats": [
+        {
+          "t": 4.0,
+          "w": "thinking",
+          "word": "thinking",
+          "kind": "object",
+          "s": 2,
+          "i": 1
+        },
+        {
+          "t": 15.5,
+          "w": "brain",
+          "word": "brain",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 29.0,
+          "w": "CPU.",
+          "word": "cpu",
+          "kind": "object",
+          "s": 3,
+          "i": 5
+        },
+        {
+          "t": 43.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 54.0,
+          "w": "hit",
+          "word": "hit",
+          "kind": "action",
+          "s": 2,
+          "i": 7
+        },
+        {
+          "t": 63.5,
+          "w": "gas,",
+          "word": "gas",
+          "kind": "object",
+          "s": 1,
+          "i": 9
+        },
+        {
+          "t": 77.0,
+          "w": "tracking",
+          "word": "tracking",
+          "kind": "object",
+          "s": 2,
+          "i": 12
+        },
+        {
+          "t": 88.5,
+          "w": "every",
+          "word": "every",
+          "kind": "state",
+          "s": 1,
+          "i": 13
+        },
+        {
+          "t": 96.0,
+          "w": "car,",
+          "word": "car",
+          "kind": "object",
+          "s": 1,
+          "i": 14
+        },
+        {
+          "t": 109.5,
+          "w": "every",
+          "word": "every",
+          "kind": "state",
+          "s": 1,
+          "i": 15
+        },
+        {
+          "t": 118.0,
+          "w": "person",
+          "word": "person",
+          "kind": "object",
+          "s": 1,
+          "i": 16
+        },
+        {
+          "t": 128.5,
+          "w": "street,",
+          "word": "street",
+          "kind": "object",
+          "s": 1,
+          "i": 19
+        },
+        {
+          "t": 142.0,
+          "w": "every",
+          "word": "every",
+          "kind": "state",
+          "s": 1,
+          "i": 20
+        },
+        {
+          "t": 152.5,
+          "w": "cop",
+          "word": "cop",
+          "kind": "object",
+          "s": 1,
+          "i": 21
+        },
+        {
+          "t": 157.5,
+          "w": "coming",
+          "word": "coming",
+          "kind": "object",
+          "s": 1,
+          "i": 22
+        },
+        {
+          "t": 165.0,
+          "w": "after",
+          "word": "after",
+          "kind": "object",
+          "s": 1,
+          "i": 23
+        },
+        {
+          "t": 179.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "from": 1807,
+      "to": 2026,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 1.0,
+        "w:the": 1.0,
+        "i:1": 7.5,
+        "w:drawing": 7.5,
+        "i:2": 14.5,
+        "w:brain": 14.5,
+        "i:3": 22.0,
+        "w:is": 22.0,
+        "i:4": 26.0,
+        "i:5": 31.5,
+        "w:gpu": 31.5,
+        "i:6": 52.5,
+        "w:and": 52.5,
+        "i:7": 58.5,
+        "w:it": 58.5,
+        "i:8": 64.0,
+        "w:has": 64.0,
+        "i:9": 68.0,
+        "i:10": 74.0,
+        "w:hardest": 74.0,
+        "i:11": 84.5,
+        "w:job": 84.5,
+        "i:12": 88.0,
+        "w:in": 88.0,
+        "i:13": 90.0,
+        "i:14": 93.0,
+        "w:box": 93.0
+      },
+      "beats": [
+        {
+          "t": 6.5,
+          "w": "drawing",
+          "word": "drawing",
+          "kind": "object",
+          "s": 2,
+          "i": 1
+        },
+        {
+          "t": 13.5,
+          "w": "brain",
+          "word": "brain",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 30.5,
+          "w": "GPU.",
+          "word": "gpu",
+          "kind": "object",
+          "s": 3,
+          "i": 5
+        },
+        {
+          "t": 44.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 58.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 73.0,
+          "w": "hardest",
+          "word": "hardest",
+          "kind": "object",
+          "s": 2,
+          "i": 10
+        },
+        {
+          "t": 83.5,
+          "w": "job",
+          "word": "job",
+          "kind": "object",
+          "s": 1,
+          "i": 11
+        },
+        {
+          "t": 92.0,
+          "w": "box.",
+          "word": "box",
+          "kind": "object",
+          "s": 3,
+          "i": 14
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "from": 2026,
+      "to": 2385,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 1.0,
+        "w:it": 1.0,
+        "i:1": 7.5,
+        "w:paints": 7.5,
+        "i:2": 12.5,
+        "w:the": 12.5,
+        "i:3": 18.0,
+        "w:whole": 18.0,
+        "i:4": 27.5,
+        "w:picture": 27.5,
+        "i:5": 33.5,
+        "w:you": 33.5,
+        "i:6": 37.0,
+        "w:see": 37.0,
+        "i:7": 44.0,
+        "w:from": 44.0,
+        "i:8": 52.5,
+        "w:scratch": 52.5,
+        "i:9": 66.0,
+        "w:30": 66.0,
+        "i:10": 73.5,
+        "w:times": 73.5,
+        "i:11": 85.0,
+        "w:every": 85.0,
+        "i:12": 101.5,
+        "w:second": 101.5,
+        "i:13": 115.5,
+        "i:14": 120.0,
+        "w:street": 120.0,
+        "i:15": 127.5,
+        "w:light": 127.5,
+        "i:16": 139.0,
+        "i:17": 150.5,
+        "w:reflection": 150.5,
+        "i:18": 157.0,
+        "w:in": 157.0,
+        "i:19": 160.0,
+        "i:20": 169.5,
+        "w:rain": 169.5
+      },
+      "beats": [
+        {
+          "t": 6.5,
+          "w": "paints",
+          "word": "paints",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 17.0,
+          "w": "whole",
+          "word": "whole",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 26.5,
+          "w": "picture",
+          "word": "picture",
+          "kind": "object",
+          "s": 2,
+          "i": 4
+        },
+        {
+          "t": 36.0,
+          "w": "see",
+          "word": "see",
+          "kind": "object",
+          "s": 1,
+          "i": 6
+        },
+        {
+          "t": 51.5,
+          "w": "scratch,",
+          "word": "scratch",
+          "kind": "object",
+          "s": 2,
+          "i": 8
+        },
+        {
+          "t": 65.0,
+          "w": "30",
+          "word": "30",
+          "kind": "number",
+          "s": 3,
+          "i": 9
+        },
+        {
+          "t": 72.5,
+          "w": "times",
+          "word": "times",
+          "kind": "object",
+          "s": 1,
+          "i": 10
+        },
+        {
+          "t": 84.0,
+          "w": "every",
+          "word": "every",
+          "kind": "state",
+          "s": 1,
+          "i": 11
+        },
+        {
+          "t": 100.5,
+          "w": "second.",
+          "word": "second",
+          "kind": "object",
+          "s": 3,
+          "i": 12
+        },
+        {
+          "t": 114.5,
+          "w": "Every",
+          "word": "every",
+          "kind": "state",
+          "s": 1,
+          "i": 13
+        },
+        {
+          "t": 119.0,
+          "w": "street",
+          "word": "street",
+          "kind": "object",
+          "s": 1,
+          "i": 14
+        },
+        {
+          "t": 126.5,
+          "w": "light.",
+          "word": "light",
+          "kind": "object",
+          "s": 3,
+          "i": 15
+        },
+        {
+          "t": 138.0,
+          "w": "Every",
+          "word": "every",
+          "kind": "state",
+          "s": 1,
+          "i": 16
+        },
+        {
+          "t": 149.5,
+          "w": "reflection",
+          "word": "reflection",
+          "kind": "object",
+          "s": 2,
+          "i": 17
+        },
+        {
+          "t": 163.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 168.5,
+          "w": "rain.",
+          "word": "rain",
+          "kind": "object",
+          "s": 3,
+          "i": 20
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "from": 2385,
+      "to": 2598,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 0.5,
+        "w:thats": 0.5,
+        "i:1": 7.5,
+        "w:one": 7.5,
+        "i:2": 13.5,
+        "w:picture": 13.5,
+        "i:3": 23.0,
+        "w:every": 23.0,
+        "i:4": 33.5,
+        "w:33": 33.5,
+        "i:5": 58.5,
+        "w:milliseconds": 58.5,
+        "i:6": 73.0,
+        "w:faster": 73.0,
+        "i:7": 80.5,
+        "w:than": 80.5,
+        "i:8": 83.5,
+        "w:you": 83.5,
+        "i:9": 86.0,
+        "w:can": 86.0,
+        "i:10": 90.0,
+        "w:blink": 90.0
+      },
+      "beats": [
+        {
+          "t": 6.5,
+          "w": "one",
+          "word": "one",
+          "kind": "number",
+          "s": 3,
+          "i": 1
+        },
+        {
+          "t": 12.5,
+          "w": "picture",
+          "word": "picture",
+          "kind": "object",
+          "s": 2,
+          "i": 2
+        },
+        {
+          "t": 22.0,
+          "w": "every",
+          "word": "every",
+          "kind": "state",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 32.5,
+          "w": "33",
+          "word": "33",
+          "kind": "number",
+          "s": 3,
+          "i": 4
+        },
+        {
+          "t": 46.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 57.5,
+          "w": "milliseconds.",
+          "word": "milliseconds",
+          "kind": "object",
+          "s": 3,
+          "i": 5
+        },
+        {
+          "t": 72.0,
+          "w": "Faster",
+          "word": "faster",
+          "kind": "state",
+          "s": 1,
+          "i": 6
+        },
+        {
+          "t": 89.0,
+          "w": "blink.",
+          "word": "blink",
+          "kind": "object",
+          "s": 3,
+          "i": 10
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "from": 2598,
+      "to": 2797,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 1.0,
+        "w:but": 1.0,
+        "i:1": 6.5,
+        "w:heres": 6.5,
+        "i:2": 16.0,
+        "w:the": 16.0,
+        "i:3": 23.0,
+        "w:real": 23.0,
+        "i:4": 27.5,
+        "w:magic": 27.5,
+        "i:5": 47.0,
+        "w:remember": 47.0,
+        "i:6": 54.5,
+        "w:that": 54.5,
+        "i:7": 60.5,
+        "w:200-gigabyte": 60.5,
+        "i:8": 81.5,
+        "w:problem": 81.5
+      },
+      "beats": [
+        {
+          "t": 5.5,
+          "w": "here's",
+          "word": "here's",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 22.0,
+          "w": "real",
+          "word": "real",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 26.5,
+          "w": "magic.",
+          "word": "magic",
+          "kind": "object",
+          "s": 3,
+          "i": 4
+        },
+        {
+          "t": 40.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 46.0,
+          "w": "Remember",
+          "word": "remember",
+          "kind": "object",
+          "s": 2,
+          "i": 5
+        },
+        {
+          "t": 59.5,
+          "w": "200-gigabyte",
+          "word": "200gigabyte",
+          "kind": "number",
+          "s": 3,
+          "i": 7
+        },
+        {
+          "t": 73.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 80.5,
+          "w": "problem?",
+          "word": "problem",
+          "kind": "object",
+          "s": 3,
+          "i": 8
+        },
+        {
+          "t": 94.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "from": 2797,
+      "to": 2979,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 1.0,
+        "w:your": 1.0,
+        "i:1": 5.0,
+        "w:ps5": 5.0,
+        "i:2": 22.5,
+        "w:never": 22.5,
+        "i:3": 30.0,
+        "w:loads": 30.0,
+        "i:4": 36.5,
+        "w:the": 36.5,
+        "i:5": 40.5,
+        "w:whole": 40.5,
+        "i:6": 50.0,
+        "w:city": 50.0,
+        "i:7": 59.0,
+        "w:only": 59.0,
+        "i:8": 65.5,
+        "w:whats": 65.5,
+        "i:9": 70.5,
+        "w:around": 70.5,
+        "i:10": 83.5,
+        "w:you": 83.5
+      },
+      "beats": [
+        {
+          "t": 4.0,
+          "w": "PS5",
+          "word": "ps5",
+          "kind": "number",
+          "s": 3,
+          "i": 1
+        },
+        {
+          "t": 21.5,
+          "w": "never",
+          "word": "never",
+          "kind": "object",
+          "s": 3,
+          "i": 2
+        },
+        {
+          "t": 29.0,
+          "w": "loads",
+          "word": "loads",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 39.5,
+          "w": "whole",
+          "word": "whole",
+          "kind": "object",
+          "s": 1,
+          "i": 5
+        },
+        {
+          "t": 49.0,
+          "w": "city.",
+          "word": "city",
+          "kind": "object",
+          "s": 3,
+          "i": 6
+        },
+        {
+          "t": 58.0,
+          "w": "Only",
+          "word": "only",
+          "kind": "object",
+          "s": 1,
+          "i": 7
+        },
+        {
+          "t": 69.5,
+          "w": "around",
+          "word": "around",
+          "kind": "object",
+          "s": 1,
+          "i": 9
+        },
+        {
+          "t": 83.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "from": 2979,
+      "to": 3347,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 0.5,
+        "w:as": 0.5,
+        "i:1": 4.5,
+        "w:you": 4.5,
+        "i:2": 13.0,
+        "w:drive": 13.0,
+        "i:3": 21.5,
+        "w:its": 21.5,
+        "i:4": 31.0,
+        "w:super-fast": 31.0,
+        "i:5": 46.5,
+        "w:ssd": 46.5,
+        "i:6": 58.0,
+        "w:is": 58.0,
+        "i:7": 64.0,
+        "w:quietly": 64.0,
+        "i:8": 77.0,
+        "w:pulling": 77.0,
+        "i:9": 83.0,
+        "w:in": 83.0,
+        "i:10": 87.0,
+        "w:the": 87.0,
+        "i:11": 90.5,
+        "w:next": 90.5,
+        "i:12": 96.5,
+        "w:streets": 96.5,
+        "i:13": 107.0,
+        "w:before": 107.0,
+        "i:14": 113.5,
+        "i:15": 117.5,
+        "w:get": 117.5,
+        "i:16": 121.5,
+        "w:there": 121.5,
+        "i:17": 136.0,
+        "w:gigabytes": 136.0,
+        "i:18": 156.0,
+        "w:every": 156.0,
+        "i:19": 172.5,
+        "w:second": 172.5
+      },
+      "beats": [
+        {
+          "t": 12.0,
+          "w": "drive,",
+          "word": "drive",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 30.0,
+          "w": "super-fast",
+          "word": "superfast",
+          "kind": "object",
+          "s": 2,
+          "i": 4
+        },
+        {
+          "t": 45.5,
+          "w": "SSD",
+          "word": "ssd",
+          "kind": "object",
+          "s": 1,
+          "i": 5
+        },
+        {
+          "t": 63.0,
+          "w": "quietly",
+          "word": "quietly",
+          "kind": "state",
+          "s": 2,
+          "i": 7
+        },
+        {
+          "t": 76.0,
+          "w": "pulling",
+          "word": "pulling",
+          "kind": "object",
+          "s": 2,
+          "i": 8
+        },
+        {
+          "t": 89.5,
+          "w": "next",
+          "word": "next",
+          "kind": "object",
+          "s": 1,
+          "i": 11
+        },
+        {
+          "t": 95.5,
+          "w": "streets",
+          "word": "streets",
+          "kind": "object",
+          "s": 2,
+          "i": 12
+        },
+        {
+          "t": 106.0,
+          "w": "before",
+          "word": "before",
+          "kind": "object",
+          "s": 3,
+          "i": 13
+        },
+        {
+          "t": 116.5,
+          "w": "get",
+          "word": "get",
+          "kind": "object",
+          "s": 1,
+          "i": 15
+        },
+        {
+          "t": 130.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 135.0,
+          "w": "Gigabytes,",
+          "word": "gigabytes",
+          "kind": "object",
+          "s": 2,
+          "i": 17
+        },
+        {
+          "t": 149.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 155.0,
+          "w": "every",
+          "word": "every",
+          "kind": "state",
+          "s": 1,
+          "i": 18
+        },
+        {
+          "t": 171.5,
+          "w": "second.",
+          "word": "second",
+          "kind": "object",
+          "s": 3,
+          "i": 19
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "from": 3347,
+      "to": 3474,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 0.5,
+        "w:thats": 0.5,
+        "i:1": 6.5,
+        "w:why": 6.5,
+        "i:2": 10.5,
+        "w:you": 10.5,
+        "i:3": 14.0,
+        "w:just": 14.0,
+        "i:4": 20.0,
+        "w:keep": 20.0,
+        "i:5": 24.0,
+        "w:driving": 24.0,
+        "i:6": 41.0,
+        "w:no": 41.0,
+        "i:7": 53.5,
+        "w:waiting": 53.5
+      },
+      "beats": [
+        {
+          "t": 5.5,
+          "w": "why",
+          "word": "why",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 19.0,
+          "w": "keep",
+          "word": "keep",
+          "kind": "object",
+          "s": 1,
+          "i": 4
+        },
+        {
+          "t": 23.0,
+          "w": "driving.",
+          "word": "driving",
+          "kind": "object",
+          "s": 3,
+          "i": 5
+        },
+        {
+          "t": 40.0,
+          "w": "No",
+          "word": "no",
+          "kind": "object",
+          "s": 3,
+          "i": 6
+        },
+        {
+          "t": 52.5,
+          "w": "waiting.",
+          "word": "waiting",
+          "kind": "object",
+          "s": 3,
+          "i": 7
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "from": 3474,
+      "to": 3760,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 0.5,
+        "w:all": 0.5,
+        "i:1": 4.5,
+        "w:of": 4.5,
+        "i:2": 8.5,
+        "w:this": 8.5,
+        "i:3": 12.0,
+        "w:gets": 12.0,
+        "i:4": 20.0,
+        "w:hot": 20.0,
+        "i:5": 37.0,
+        "w:so": 37.0,
+        "i:6": 42.0,
+        "w:sony": 42.0,
+        "i:7": 47.5,
+        "w:put": 47.5,
+        "i:8": 55.5,
+        "w:liquid": 55.5,
+        "i:9": 63.0,
+        "w:metal": 63.0,
+        "i:10": 68.0,
+        "w:on": 68.0,
+        "i:11": 71.5,
+        "w:that": 71.5,
+        "i:12": 75.5,
+        "w:chip": 75.5,
+        "i:13": 86.5,
+        "w:and": 86.5,
+        "i:14": 93.0,
+        "w:a": 93.0,
+        "i:15": 94.5,
+        "w:giant": 94.5,
+        "i:16": 107.0,
+        "w:fan": 107.0,
+        "i:17": 111.0,
+        "w:to": 111.0,
+        "i:18": 114.0,
+        "w:keep": 114.0,
+        "i:19": 117.5,
+        "w:it": 117.5,
+        "i:20": 127.5,
+        "w:cool": 127.5
+      },
+      "beats": [
+        {
+          "t": -0.5,
+          "w": "All",
+          "word": "all",
+          "kind": "object",
+          "s": 1,
+          "i": 0
+        },
+        {
+          "t": 11.0,
+          "w": "gets",
+          "word": "gets",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 19.0,
+          "w": "hot.",
+          "word": "hot",
+          "kind": "state",
+          "s": 3,
+          "i": 4
+        },
+        {
+          "t": 33.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 41.0,
+          "w": "Sony",
+          "word": "sony",
+          "kind": "object",
+          "s": 1,
+          "i": 6
+        },
+        {
+          "t": 46.5,
+          "w": "put",
+          "word": "put",
+          "kind": "object",
+          "s": 1,
+          "i": 7
+        },
+        {
+          "t": 54.5,
+          "w": "liquid",
+          "word": "liquid",
+          "kind": "object",
+          "s": 3,
+          "i": 8
+        },
+        {
+          "t": 62.0,
+          "w": "metal",
+          "word": "metal",
+          "kind": "object",
+          "s": 3,
+          "i": 9
+        },
+        {
+          "t": 74.5,
+          "w": "chip...",
+          "word": "chip",
+          "kind": "object",
+          "s": 3,
+          "i": 12
+        },
+        {
+          "t": 88.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 93.5,
+          "w": "giant",
+          "word": "giant",
+          "kind": "object",
+          "s": 1,
+          "i": 15
+        },
+        {
+          "t": 106.0,
+          "w": "fan",
+          "word": "fan",
+          "kind": "object",
+          "s": 1,
+          "i": 16
+        },
+        {
+          "t": 113.0,
+          "w": "keep",
+          "word": "keep",
+          "kind": "object",
+          "s": 1,
+          "i": 18
+        },
+        {
+          "t": 126.5,
+          "w": "cool.",
+          "word": "cool",
+          "kind": "object",
+          "s": 3,
+          "i": 20
+        }
+      ]
+    },
+    {
+      "id": "S14",
+      "from": 3760,
+      "to": 3943,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 4.0,
+        "w:so": 4.0,
+        "i:1": 7.5,
+        "w:is": 7.5,
+        "i:2": 11.0,
+        "w:your": 11.0,
+        "i:3": 15.0,
+        "w:ps5": 15.0,
+        "i:4": 30.5,
+        "w:maxed": 30.5,
+        "i:5": 38.0,
+        "w:out": 38.0,
+        "i:6": 68.0,
+        "w:pretty": 68.0,
+        "i:7": 72.5,
+        "w:much": 72.5
+      },
+      "beats": [
+        {
+          "t": 14.0,
+          "w": "PS5",
+          "word": "ps5",
+          "kind": "number",
+          "s": 3,
+          "i": 3
+        },
+        {
+          "t": 29.5,
+          "w": "maxed",
+          "word": "maxed",
+          "kind": "object",
+          "s": 3,
+          "i": 4
+        },
+        {
+          "t": 43.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 57.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 67.0,
+          "w": "Pretty",
+          "word": "pretty",
+          "kind": "object",
+          "s": 1,
+          "i": 6
+        },
+        {
+          "t": 71.5,
+          "w": "much.",
+          "word": "much",
+          "kind": "object",
+          "s": 3,
+          "i": 7
+        },
+        {
+          "t": 85.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S15",
+      "from": 3943,
+      "to": 4391,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 0.5,
+        "w:digital": 0.5,
+        "i:1": 10.0,
+        "w:foundry": 10.0,
+        "i:2": 19.5,
+        "w:found": 19.5,
+        "i:3": 26.5,
+        "w:gta": 26.5,
+        "i:4": 38.5,
+        "w:6": 38.5,
+        "i:5": 46.5,
+        "w:runs": 46.5,
+        "i:6": 50.5,
+        "w:at": 50.5,
+        "i:7": 57.0,
+        "w:30": 57.0,
+        "i:8": 69.5,
+        "w:frames": 69.5,
+        "i:9": 77.0,
+        "w:even": 77.0,
+        "i:10": 84.0,
+        "w:on": 84.0,
+        "i:11": 86.0,
+        "w:the": 86.0,
+        "i:12": 88.5,
+        "w:ps5": 88.5,
+        "i:13": 110.5,
+        "w:pro": 110.5,
+        "i:14": 120.5,
+        "i:15": 123.0,
+        "i:16": 130.0,
+        "w:looks": 130.0,
+        "i:17": 134.5,
+        "w:sharper": 134.5,
+        "i:18": 157.0,
+        "w:but": 157.0,
+        "i:19": 161.5,
+        "w:a": 161.5,
+        "i:20": 166.5,
+        "w:60": 166.5,
+        "i:21": 175.0,
+        "w:fps": 175.0,
+        "i:22": 184.5,
+        "w:mode": 184.5,
+        "i:23": 200.0,
+        "w:not": 200.0,
+        "i:24": 206.0,
+        "w:there": 206.0
+      },
+      "beats": [
+        {
+          "t": -0.5,
+          "w": "Digital",
+          "word": "digital",
+          "kind": "object",
+          "s": 2,
+          "i": 0
+        },
+        {
+          "t": 9.0,
+          "w": "Foundry",
+          "word": "foundry",
+          "kind": "object",
+          "s": 2,
+          "i": 1
+        },
+        {
+          "t": 18.5,
+          "w": "found",
+          "word": "found",
+          "kind": "object",
+          "s": 1,
+          "i": 2
+        },
+        {
+          "t": 25.5,
+          "w": "GTA",
+          "word": "gta",
+          "kind": "object",
+          "s": 1,
+          "i": 3
+        },
+        {
+          "t": 37.5,
+          "w": "6",
+          "word": "6",
+          "kind": "number",
+          "s": 3,
+          "i": 4
+        },
+        {
+          "t": 45.5,
+          "w": "runs",
+          "word": "runs",
+          "kind": "action",
+          "s": 2,
+          "i": 5
+        },
+        {
+          "t": 56.0,
+          "w": "30",
+          "word": "30",
+          "kind": "number",
+          "s": 3,
+          "i": 7
+        },
+        {
+          "t": 68.5,
+          "w": "frames,",
+          "word": "frames",
+          "kind": "object",
+          "s": 1,
+          "i": 8
+        },
+        {
+          "t": 76.0,
+          "w": "even",
+          "word": "even",
+          "kind": "object",
+          "s": 1,
+          "i": 9
+        },
+        {
+          "t": 87.5,
+          "w": "PS5",
+          "word": "ps5",
+          "kind": "number",
+          "s": 3,
+          "i": 12
+        },
+        {
+          "t": 101.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 109.5,
+          "w": "Pro.",
+          "word": "pro",
+          "kind": "object",
+          "s": 3,
+          "i": 13
+        },
+        {
+          "t": 122.0,
+          "w": "Pro",
+          "word": "pro",
+          "kind": "object",
+          "s": 1,
+          "i": 15
+        },
+        {
+          "t": 129.0,
+          "w": "looks",
+          "word": "looks",
+          "kind": "action",
+          "s": 2,
+          "i": 16
+        },
+        {
+          "t": 133.5,
+          "w": "sharper...",
+          "word": "sharper",
+          "kind": "object",
+          "s": 3,
+          "i": 17
+        },
+        {
+          "t": 147.5,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 165.5,
+          "w": "60",
+          "word": "60",
+          "kind": "number",
+          "s": 3,
+          "i": 20
+        },
+        {
+          "t": 174.0,
+          "w": "FPS",
+          "word": "fps",
+          "kind": "object",
+          "s": 1,
+          "i": 21
+        },
+        {
+          "t": 183.5,
+          "w": "mode?",
+          "word": "mode",
+          "kind": "object",
+          "s": 3,
+          "i": 22
+        },
+        {
+          "t": 199.0,
+          "w": "Not",
+          "word": "not",
+          "kind": "object",
+          "s": 1,
+          "i": 23
+        },
+        {
+          "t": 213.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S16",
+      "from": 4391,
+      "to": 4587,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 2.0,
+        "w:a": 2.0,
+        "i:1": 5.0,
+        "w:six-year-old": 5.0,
+        "i:2": 20.0,
+        "w:console": 20.0,
+        "i:3": 37.5,
+        "w:running": 37.5,
+        "i:4": 43.0,
+        "w:the": 43.0,
+        "i:5": 47.0,
+        "w:most": 47.0,
+        "i:6": 54.5,
+        "w:awaited": 54.5,
+        "i:7": 66.5,
+        "w:game": 66.5,
+        "i:8": 70.0,
+        "w:of": 70.0,
+        "i:9": 74.0,
+        "i:10": 78.0,
+        "w:decade": 78.0
+      },
+      "beats": [
+        {
+          "t": 4.0,
+          "w": "six-year-old",
+          "word": "sixyearold",
+          "kind": "object",
+          "s": 3,
+          "i": 1
+        },
+        {
+          "t": 19.0,
+          "w": "console...",
+          "word": "console",
+          "kind": "object",
+          "s": 3,
+          "i": 2
+        },
+        {
+          "t": 36.5,
+          "w": "running",
+          "word": "running",
+          "kind": "object",
+          "s": 2,
+          "i": 3
+        },
+        {
+          "t": 46.0,
+          "w": "most",
+          "word": "most",
+          "kind": "object",
+          "s": 1,
+          "i": 5
+        },
+        {
+          "t": 53.5,
+          "w": "awaited",
+          "word": "awaited",
+          "kind": "object",
+          "s": 2,
+          "i": 6
+        },
+        {
+          "t": 65.5,
+          "w": "game",
+          "word": "game",
+          "kind": "object",
+          "s": 1,
+          "i": 7
+        },
+        {
+          "t": 77.0,
+          "w": "decade.",
+          "word": "decade",
+          "kind": "object",
+          "s": 3,
+          "i": 10
+        },
+        {
+          "t": 91.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "S17",
+      "from": 4587,
+      "to": 4926,
+      "bg": "dark",
+      "transitionIn": {
+        "type": "cut",
+        "frames": 0,
+        "origin": [
+          0.5,
+          0.42
+        ]
+      },
+      "props": {},
+      "cues": {
+        "i:0": 1.0,
+        "w:so": 1.0,
+        "i:1": 7.5,
+        "w:what": 7.5,
+        "i:2": 10.5,
+        "w:would": 10.5,
+        "i:3": 14.5,
+        "w:you": 14.5,
+        "i:4": 18.0,
+        "w:pick": 18.0,
+        "i:5": 32.5,
+        "w:better": 32.5,
+        "i:6": 42.0,
+        "w:graphics": 42.0,
+        "i:7": 51.0,
+        "w:or": 51.0,
+        "i:8": 59.5,
+        "w:60": 59.5,
+        "i:9": 66.0,
+        "w:fps": 66.0,
+        "i:10": 95.5,
+        "w:comment": 95.5,
+        "i:11": 100.5,
+        "w:30": 100.5,
+        "i:12": 112.5,
+        "i:13": 116.0
+      },
+      "beats": [
+        {
+          "t": 6.5,
+          "w": "what",
+          "word": "what",
+          "kind": "object",
+          "s": 1,
+          "i": 1
+        },
+        {
+          "t": 17.0,
+          "w": "pick,",
+          "word": "pick",
+          "kind": "object",
+          "s": 1,
+          "i": 4
+        },
+        {
+          "t": 31.5,
+          "w": "better",
+          "word": "better",
+          "kind": "object",
+          "s": 1,
+          "i": 5
+        },
+        {
+          "t": 41.0,
+          "w": "graphics",
+          "word": "graphics",
+          "kind": "object",
+          "s": 2,
+          "i": 6
+        },
+        {
+          "t": 58.5,
+          "w": "60",
+          "word": "60",
+          "kind": "number",
+          "s": 3,
+          "i": 8
+        },
+        {
+          "t": 65.0,
+          "w": "FPS?",
+          "word": "fps",
+          "kind": "object",
+          "s": 3,
+          "i": 9
+        },
+        {
+          "t": 79.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 94.5,
+          "w": "Comment",
+          "word": "comment",
+          "kind": "object",
+          "s": 2,
+          "i": 10
+        },
+        {
+          "t": 99.5,
+          "w": "30",
+          "word": "30",
+          "kind": "number",
+          "s": 3,
+          "i": 11
+        },
+        {
+          "t": 115.0,
+          "w": "60.",
+          "word": "60",
+          "kind": "number",
+          "s": 3,
+          "i": 13
+        },
+        {
+          "t": 129.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 143.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        },
+        {
+          "t": 157.0,
+          "w": "",
+          "word": "",
+          "kind": "drift",
+          "s": 1
+        }
+      ]
+    }
+  ],
+  "style": "explainer",
+  "safe": {
+    "focusY": 0.44,
+    "zoom": 0.86,
+    "fadeTo": 0
+  },
+  "beats": {
+    "count": 210,
+    "words": 167,
+    "per_s": 2.56
+  }
+}
