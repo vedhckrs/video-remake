@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from rmcommon import ENGINE, project_paths  # noqa: E402
+from rmcommon import ENGINE, NPX, project_paths  # noqa: E402
 import new_project  # noqa: E402
 
 
@@ -31,7 +31,7 @@ def master(src, dst, lufs=-14.0, tp=-1.5):
 
 
 def npx(args):
-    return subprocess.run(["npx.cmd", "remotion", *args], cwd=ENGINE, check=True, stdin=subprocess.DEVNULL)
+    return subprocess.run([NPX, "remotion", *args], cwd=ENGINE, check=True, stdin=subprocess.DEVNULL)
 
 
 def main():

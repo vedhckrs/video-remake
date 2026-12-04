@@ -19,7 +19,9 @@ SAME scenes (own voice take, own timeline, worlds keyed with `cue(beats, ['engli
 Works in `<VB>\remakes\engine` (one shared Remotion 4.0.544 project; VB = `%VB_HOME%` or
 `D:\VideoBlueprint`) - never in Ved's Remotion repo. Run every script here with the core env:
 `<VB>\envs\core\Scripts\python.exe <skill>\scripts\<script>.py ...` where `<skill>` is this folder
-(normally `%USERPROFILE%\.claude\skills\video-remake`) - below: `rm/<script>`. Analysis uses the
+(normally `%USERPROFILE%\.claude\skills\video-remake`) - below: `rm/<script>`. On Ved's Mac (MacBook Air M5) the
+same scripts run with `~/VideoBlueprint/envs/core/bin/python` (VB defaults to `~/VideoBlueprint`; `npx`/`npm`, venv paths
+and earshot are picked per OS by `rmcommon`) - setup and the two-machine Git routine: INSTALL.md section 7. Analysis uses the
 **video-blueprint** skill (installed beside this one) and its toolchain; read its SKILL.md when you
 run it. First time on a PC: `INSTALL.md` at the zip root, then `rm/new_project setup`.
 

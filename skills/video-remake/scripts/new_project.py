@@ -17,7 +17,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from rmcommon import ENGINE, SKILL  # noqa: E402
+from rmcommon import ENGINE, NPM, SKILL  # noqa: E402
 
 TEMPLATE = SKILL / "assets" / "engine"
 
@@ -38,7 +38,7 @@ def setup():
     (ENGINE / "public").mkdir(exist_ok=True)
     if not (ENGINE / "node_modules" / "remotion").exists():
         print("[video-remake] npm install (first time, ~1-2 min)...", flush=True)
-        subprocess.run(["npm.cmd", "install", "--no-audit", "--no-fund"], cwd=ENGINE, check=True)
+        subprocess.run([NPM, "install", "--no-audit", "--no-fund"], cwd=ENGINE, check=True)
     print(f"[video-remake] engine ready: {ENGINE}")
 
 

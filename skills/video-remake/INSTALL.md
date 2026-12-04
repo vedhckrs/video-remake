@@ -7,8 +7,9 @@ Two skills that work together:
   (ElevenLabs voice, Remotion render at 1080x1920 / 60 fps, real brand logos and screenshots), then
   re-analyses it and scores it against the reference.
 
-They run locally in **Claude Code** (desktop app Code tab or terminal) on a **Windows PC with an NVIDIA GPU**.
-They do not run inside claude.ai's web chat sandbox (no GPU, no local tools).
+They run locally in **Claude Code** (desktop app Code tab or terminal) on a **Windows PC with an NVIDIA GPU**
+(sections 1-6) or on a **Mac with Apple silicon** (section 7 - Ved's MacBook Air M5; video making works fully, the
+heaviest analysis models run on the CPU or are skipped). They do not run inside claude.ai's web chat sandbox.
 
 ## 1. Requirements (check / install with winget)
 - Windows 10/11, NVIDIA GPU with 8 GB+ VRAM and a current driver, ~45 GB free disk
@@ -79,6 +80,61 @@ The script and the voice cost are shown for your OK before anything paid is gene
 After you approve a video: "make the upload package" → final 1080p60 master (120 fps blended to 60), a cover built
 from the video's own real art (GPT Image 2.6 only if you ask - cost shown first), captions, and one zip with YouTube /
 Instagram folders and step-by-step upload guides.
+
+## 7. macOS (Apple silicon - e.g. MacBook Air M5)
+Same skills, same GitHub repo, different machine. Everything that matters travels through Git; media, envs and keys
+do not (see "Two machines" below).
+
+**7.1 Requirements** (Homebrew, https://brew.sh):
+```bash
+brew install git gh node ffmpeg imagemagick uv python@3.12 python@3.10
+```
+
+**7.2 Skills from the repo** (not a zip - so `git pull` keeps them current):
+```bash
+mkdir -p ~/Developer && cd ~/Developer
+git clone https://github.com/vedhckrs/video-remake.git      # sign in as vedhckrs when asked
+mkdir -p ~/.claude/skills
+ln -s ~/Developer/video-remake/skills/video-remake    ~/.claude/skills/video-remake
+ln -s ~/Developer/video-remake/skills/video-blueprint ~/.claude/skills/video-blueprint
+cd ~/Developer/video-remake && git config user.name "VED" && git config user.email "85392668+vedhckrs@users.noreply.github.com"
+```
+
+**7.3 Tools** (default root `~/VideoBlueprint`; another place: `export VB_HOME=...` in `~/.zshrc`):
+```bash
+bash ~/.claude/skills/video-blueprint/scripts/setup_mac.sh            # core, ocr, speech, music envs (CPU)
+~/VideoBlueprint/envs/core/bin/python ~/.claude/skills/video-remake/scripts/new_project.py setup   # Remotion engine + npm install
+~/VideoBlueprint/envs/core/bin/python ~/.claude/skills/video-blueprint/scripts/blueprint.py doctor
+```
+The scripts pick the right commands on their own (`npx` / `npm` instead of the Windows `.cmd` shims, `envs/<name>/bin/python`
+instead of `Scripts\python.exe`, `~/VideoBlueprint` instead of `D:\VideoBlueprint`).
+
+**7.4 earshot** (sound design + listening):
+```bash
+git clone --depth 1 https://github.com/Leonxlnx/earshot ~/VideoBlueprint/tools/earshot
+cd ~/VideoBlueprint/tools/earshot && python3.12 -m venv .venv
+.venv/bin/python -m pip install torch && .venv/bin/python -m pip install -e ".[listen,measure,images,mcp]" soundfile scipy
+.venv/bin/python -m earshot doctor --fetch
+```
+
+**7.5 Keys** - the same files under your Mac home folder: `~/.config/elevenlabs/api_key`, `~/.config/higgsfield/api_key`,
+`~/.config/anthropic/api_key`, optional `~/.config/huggingface/token` (`chmod 600` each). Never paste them into chat.
+
+**7.6 What is different on the Mac**
+- No NVIDIA GPU: every torch stage (whisperX, demucs, beat-this, OmniShotCut) runs on the CPU - slower but correct.
+  SAM 3, AudioSep and All-In-One are not built on the Mac (CUDA-only pins); video-blueprint skips stages whose env is
+  missing, so a breakdown has fewer layers there. Do heavy analyses on the PC.
+- Remotion renders fine on Apple silicon; `--gl=angle` (used by `render120.py` and 3D scenes) runs on Metal.
+- Adobe apps / ExtendScript, PowerShell and Windows paths in old briefs do not apply on the Mac.
+- `gh` on the Mac: sign in as vedhckrs only (`gh auth login`); on the PC gh has two accounts (see ved-preferences).
+
+**7.7 Two machines, one repo** (Ved works on the PC and the Mac, not at the same time):
+1. **Start** every session: `git switch main && git pull` (the skills are the repo - the pull IS the update).
+2. **End** every session: branch -> commit -> push -> PR -> merge (Ved's rule), so nothing lives on one machine only.
+3. Media never goes into Git (voices, music, renders, the GTA / Apple art): to continue a video on the other machine,
+   copy `<VB>/remakes/engine/public/<id>/` across (Google Drive / AirDrop) or re-create it. The project code
+   (`<VB>/remakes/engine/projects/<id>`) comes from the repo's `projects/<id>` - copy it back into the engine.
+4. Claude's memory is per machine; everything that matters is in the skills (`README.md`, `references/ved-preferences.md`).
 
 ## Licences to know
 - All-In-One music-section weights are CC-BY-NC-SA (internal analysis only); SAM 3 uses Meta's SAM License.

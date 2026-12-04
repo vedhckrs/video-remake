@@ -65,7 +65,7 @@ DENY = [r"\bgit\s+(commit|push|switch|checkout|branch|merge|reset|rebase)\b", r"
 
 
 def vb_home():
-    return Path(os.environ.get("VB_HOME") or r"D:\VideoBlueprint")
+    return Path(os.environ.get("VB_HOME") or (r"D:\VideoBlueprint" if os.name == "nt" else Path.home() / "VideoBlueprint"))
 
 
 def ledger_path(act):
