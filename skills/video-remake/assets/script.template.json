@@ -3,8 +3,8 @@
   "title": "Working title",
   "handle": "@yourhandle",
   "voice": {
-    "name": "Liam",
-    "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+    "name": "Mark - Natural Conversations",
+    "voice_id": "UgBBYS2sOqTuMpoF3BR0",
     "model": "eleven_multilingual_v2",
     "stability": 0.4,
     "similarity": 0.8,
