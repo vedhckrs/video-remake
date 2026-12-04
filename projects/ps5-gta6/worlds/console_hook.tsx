@@ -1,12 +1,11 @@
-// S01 - the HOOK (v3, round 3): hard one-frame CUTS between pictures, a slow steady push inside each picture, no
-// whip-zooms and no camera kicks (big art that moves fast reads as a camera jump). Every cut sits on a spoken word
-// (EN / HI) or halfway between two words, so no picture holds longer than ~17 design frames.
-//  A  frame 0        poster: a fast push, already moving          B  '6'            the push lands on the logo (no cut)
-//  C  'came'/'aaya'  cut: the GAME CASE, big                      D  '2026'         cut: case + a giant 2026 under it
-//  E  halfway        cut: giant 2026 on top, case below, tilted   F  'ps5'          cut: the console, HUGE; strip ignites
-//  F2 halfway        cut: close on the lit strip + PS5 mark       G  '2020'         cut: console + a giant 2020 band
-//  G2 halfway        cut: punched in on the 2020                   H  'how'/'toh'    cut: split-screen VERSUS (+ 'six': 6 YEARS)
-//  I  'console'      cut: the light strip close-up, runs up        J  'running'/'chala'  cut: the case lands on the console; "how?"
+// S01 - the HOOK (v4, round 4): FIVE pictures, FOUR cuts. Every cut goes to a new subject (never two framings of the
+// same object). Inside a picture there is ONE continuous slow camera move (log zoom); the pace comes from things
+// animating inside it. Appearances ramp in over a few frames so no single frame jumps. Cues are EN / HI words.
+//  1 poster          frame 0 -> 'came'/'aaya'    one push from wide into the logo, already moving on frame 0
+//  2 case + 2026     'came' -> 'ps5'             case big; '2026' slams in under it; the case tilts with its sweep
+//  3 PS5 + 2020      'ps5' -> 'how'/'toh'        console lands, dust, strip ignites, room floods blue; '2020' band slams
+//  4 VS split        'how' -> 'console'          split-screen + VS plate; 'six': six blocks land, "6 YEARS"
+//  5 case on console 'console' -> end            strip runs up; 'running'/'chala': the case drops on; "how?"
 import React from 'react';
 import type {SceneProps} from '../../../src/kit/types';
 import {sp} from '../../../src/kit/explainer/tokens';
@@ -14,25 +13,23 @@ import {cue, cueOr} from './cue';
 import {Backdrop, CASE_AR, COL, Credit, FONT, GameCase, MONO, PS5, Plate, PosterWindow, clamp01, decay, lerp, mix, outC, ps5Proj, rnd, smooth} from './console_parts';
 
 const first = (...v: number[]) => { for (const x of v) if (x >= 0) return x; return v[v.length - 1]; };
-const PUSH = 0.0016;   // slow steady push per design frame inside every picture (constant speed = no jiggle)
 
-/** hero number: ONE whole value, revealed by a left-to-right wipe with a light pass (no rolling, no in-between value) */
-const Giant: React.FC<{id: string; x: number; y: number; text: string; size: number; width: number; p: number; fill?: string}> = ({id, x, y, text, size, width, p, fill = '#FFFFFF'}) => {
-  if (p <= 0.001) return null;
+/** hero number: ONE whole value (no rolling). It slams in: scales down into place with an ease-out, opacity ramps over
+ *  ~3 frames (never a one-frame pop), one light pass. (x, y) = centre / baseline. */
+const Giant: React.FC<{id: string; x: number; y: number; text: string; size: number; width: number; t: number; at: number; from?: number; fill?: string}> = ({id, x, y, text, size, width, t, at, from = 1.5, fill = '#FFFFFF'}) => {
+  const o = clamp01((t - at) / 3);
+  if (o <= 0.001) return null;
+  const p = outC((t - at) / 8), sw = (t - at - 5) / 11;
   const tp = {x, y, textAnchor: 'middle' as const, fontFamily: FONT, fontWeight: 800, fontSize: size, textLength: width, lengthAdjust: 'spacing' as const};
-  const x0 = x - width / 2 - 40, ww = (width + 80) * clamp01(p * 1.15);
   return (
-    <g transform={`translate(${x} ${y - size * 0.36}) scale(${lerp(1.045, 1, p)}) translate(${-x} ${-(y - size * 0.36)})`}>
+    <g transform={`translate(${x} ${y - size * 0.36}) scale(${lerp(from, 1, p)}) translate(${-x} ${-(y - size * 0.36)})`} opacity={o}>
       <defs>
-        <clipPath id={`${id}-w`}><rect x={x0} y={y - size * 1.05} width={ww} height={size * 1.4} /></clipPath>
         <clipPath id={`${id}-c`}><text {...tp}>{text}</text></clipPath>
-        <linearGradient id={`${id}-g`} x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#FFF" stopOpacity="0" /><stop offset="0.6" stopColor="#BFD9FF" stopOpacity="0.95" /><stop offset="1" stopColor="#FFF" stopOpacity="0" /></linearGradient>
+        <linearGradient id={`${id}-g`} x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#FFF" stopOpacity="0" /><stop offset="0.5" stopColor="#BFD9FF" stopOpacity="0.95" /><stop offset="1" stopColor="#FFF" stopOpacity="0" /></linearGradient>
       </defs>
-      <g clipPath={`url(#${id}-w)`}>
-        <text {...tp} x={x + size * 0.022} y={y + size * 0.03} fill="#02030A" opacity={0.7}>{text}</text>
-        <text {...tp} fill={fill}>{text}</text>
-        {p < 0.999 ? <g clipPath={`url(#${id}-c)`}><rect x={x0 + ww - size * 0.5} y={y - size} width={size * 0.5} height={size * 1.3} fill={`url(#${id}-g)`} /></g> : null}
-      </g>
+      <text {...tp} x={x + size * 0.022} y={y + size * 0.03} fill="#02030A" opacity={0.7}>{text}</text>
+      <text {...tp} fill={fill}>{text}</text>
+      {sw > -0.2 && sw < 1.2 ? <g clipPath={`url(#${id}-c)`}><polygon points={`${x - width * 0.75 + sw * width * 1.5},${y - size} ${x - width * 0.5 + sw * width * 1.5},${y - size} ${x - width * 0.62 + sw * width * 1.5},${y + size * 0.2} ${x - width * 0.87 + sw * width * 1.5},${y + size * 0.2}`} fill={`url(#${id}-g)`} /></g> : null}
     </g>
   );
 };
@@ -52,31 +49,38 @@ export const S01: React.FC<SceneProps> = ({t, dur, W, H, spec}) => {
   const tPs = cueOr(b, ['ps5'], dur, 0.39), t20 = first(cue(b, ['2020']), cue(b, ['twenty'], 1), Math.round(dur * 0.52));
   const tHow = cueOr(b, ['how', 'toh'], dur, 0.66), tSix = cueOr(b, ['sixyearold', 'six'], dur, 0.73);
   const tCon = cueOr(b, ['console'], dur, 0.81), tRun = cueOr(b, ['running', 'chala'], dur, 0.88);
-  const tQ = Math.max(cue(b, ['kaise']), tRun + 7);
-  // the cuts
-  const cE = (t26 + tPs) / 2, cF2 = (tPs + t20) / 2, cG2 = (t20 + tHow) / 2, cJ2 = dur - tQ > 21 ? tQ + 12 : dur + 99;
+  const tQ = Math.max(cue(b, ['kaise']), tRun + 9);
   const pic = (a: number, z: number) => t >= a && t < z;
-  const push = (t0: number, cx: number, cy: number) => `translate(${cx} ${cy}) scale(${1 + PUSH * Math.max(0, t - t0)}) translate(${-cx} ${-cy})`;
-  const zin = 1 - Math.pow(1 - clamp01((t + 1) / (t6 + 4)), 1.7);   // poster push: fastest on frame 0, eases into the logo
-  const blueRoom = t >= tPs;
-  const tIgn = tPs + 5, flood = smooth((t - tIgn) / 9);
+  /** the ONE camera move of a picture: log zoom from 1 to `to` over its whole span, about (cx, cy); a touch faster at the start */
+  const cam = (a: number, z: number, to: number, cx: number, cy: number, sine = false) => {
+    const x = clamp01((t - a) / Math.max(1, z - a)), p = sine ? 0.5 - 0.5 * Math.cos(Math.PI * x) : 1 - Math.pow(1 - x, 1.35);
+    return `translate(${cx} ${cy}) scale(${Math.pow(to, p)}) translate(${-cx} ${-cy})`;
+  };
 
-  // strip programs
-  const ign = (u: number) => { const f = ((t - tIgn) / 8) * 1.25 - u; return f < 0 ? 0 : 0.5 + 0.5 * Math.exp(-f * 3); };
+  // 1 poster: fastest on frame 0, eases into the logo around '6', then keeps a slow push
+  const zin = 1 - Math.pow(1 - clamp01((t + 1) / (t6 + 4)), 1.7);
+  // 2 case + 2026
+  const tTilt = t26 + 13, tilt = 0.5 - 0.5 * Math.cos(Math.PI * clamp01((t - tTilt) / 16));
+  // 3 PS5 + 2020
+  const land = 1 - outC((t - tPs) / 10), ripple = (t - tPs - 8) / 16;
+  const tIgn = tPs + 8, flood = smooth((t - tIgn) / 10);
+  const ign = (u: number) => { const f = ((t - tIgn) / 9) * 1.25 - u; return f < 0 ? 0 : 0.55 + 0.3 * Math.exp(-f * 3) + 0.15 * Math.pow(0.5 + 0.5 * Math.sin(t * 0.5 - u * 6), 2); };
+  const rise = 0.5 - 0.5 * Math.cos(Math.PI * clamp01((t - tPs) / Math.max(1, tHow - tPs)));
+  const bandO = clamp01((t - t20 + 1) / 4), bandS = lerp(1.07, 1, outC((t - t20 + 1) / 8));
+  // 4 VS split
+  const vs = sp(t, tHow + 4, 'pop') * (1 - smooth((t - tSix + 1) / 5)), seam = outC((t - tSix) / 7), yrsO = clamp01((t - tSix - 3) / 3), yrs = outC((t - tSix - 3) / 8);
   const lit = (u: number) => 0.62 + 0.3 * Math.pow(0.5 + 0.5 * Math.sin(t * 0.5 - u * 6), 2);
-  const runU = (t - tCon - 1) / Math.max(6, tRun - tCon - 2);
-  const run = (u: number) => { const f = runU * 1.15 - u; return f < 0 ? 0.03 : 0.55 + 0.45 * Math.exp(-f * 5); };
-  const loadK = smooth((t - tRun - 6) / 5), surge = decay(t, tQ + 9, 12);
-  const load = (u: number) => Math.max(0.35 + 0.65 * loadK * Math.pow(0.5 + 0.5 * Math.sin(t * 0.9 - u * 7), 2), surge);
+  // 5 case on console
+  const runU = (t - tCon - 2) / 10;
+  const loadK = smooth((t - tRun - 7) / 6), surge = decay(t, tQ + 10, 14);
+  const strip5 = (u: number) => {
+    const f = runU * 1.2 - u, run = f < 0 ? 0.06 : 0.6 + 0.4 * Math.exp(-f * 4);
+    return Math.max(run * (1 - 0.35 * loadK) + loadK * (0.3 + 0.7 * Math.pow(0.5 + 0.5 * Math.sin(t * 0.8 - u * 7), 2)), surge);
+  };
+  const drop = outC((t - tRun) / 11), dropO = clamp01((t - tRun + 0.5) / 3), dip = smooth((t - tRun - 3) / 10);   // the console gives 10 px under the case and stays (no rebound)
+  const c5 = aim(2.7, 26, 2, 0, 195, 130, 560, 960);
 
-  const n26 = outC((t - t26) / 9), n20 = outC((t - t20) / 9);
-  const vs = sp(t, tHow + 3, 'pop') * (1 - smooth((t - tSix + 1) / 4)), seam = outC((t - tSix) / 7), yrs = outC((t - tSix - 3) / 8);
-  const drop = outC((t - tRun) / 10), dip = Math.sin(Math.PI * clamp01((t - tRun - 4) / 10));
-  const settle = 1 - outC((t - tPs) / 9), ripple = (t - tPs - 2) / 16;
-
-  const f2 = aim(5.2, 24, 2, 0, 292, 8, 620, 820), ic = aim(6.4, 12, 0, 34, 190, 0, 600, 1060), g2c = aim(5.0, 24, 2, 0, 300, 8, 660, 620);
-  const j2 = aim(5.6, 14, 0, 20, 215, 0, 560, 900);   // last picture (a cut, only when the voice leaves room after "how?"): the strip under load, close
-
+  const blue = t >= tPs ? (t >= tHow ? 1 : flood) : 0;
   return (
     <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', left: 0, top: 0, background: COL.bg1}}>
       <defs>
@@ -84,112 +88,85 @@ export const S01: React.FC<SceneProps> = ({t, dur, W, H, spec}) => {
         <linearGradient id={`${id}-ptop`} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#4A1450" /><stop offset="0.6" stopColor="#2A0D3A" /><stop offset="1" stopColor="#170A28" /></linearGradient>
         <linearGradient id={`${id}-pbot`} x1="1" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#123A7E" /><stop offset="0.6" stopColor="#0A1F4A" /><stop offset="1" stopColor="#060E22" /></linearGradient>
       </defs>
-      <Backdrop id={id} t={t} W={W} H={H} accent={blueRoom ? mix(COL.pink, COL.ps, t >= cF2 ? 1 : flood) : COL.pink} accent2={blueRoom ? mix(COL.pink, COL.ps, t >= cF2 ? 1 : flood) : COL.pink}
-                floorY={pic(tPs, cF2) || pic(t20, tHow) ? 1470 : t >= tRun ? 1470 : 1500} pool={{x: 560, y: blueRoom ? 1720 : 1620, rx: 640, ry: 120, o: 0.7}} />
-      {blueRoom ? <rect x={0} y={t >= cF2 ? -200 : lerp(1920, -200, flood)} width={1080} height={2400} fill={`url(#${id}-flood)`} /> : null}
+      <Backdrop id={id} t={t} W={W} H={H} accent={mix(COL.pink, COL.ps, blue)} accent2={mix(COL.pink, COL.ps, blue)} floorY={t >= tCon ? 1400 : t >= tPs ? 1250 + 210 * rise : 1500}
+                pool={{x: 560, y: t >= tCon ? 1530 : t >= tPs ? 1480 + 210 * rise : 1620, rx: 640, ry: 120, o: 0.7}} />
+      {t >= tPs ? <rect x={0} y={t >= tHow ? -200 : lerp(1920, -200, flood)} width={1080} height={2400} fill={`url(#${id}-flood)`} /> : null}
 
-      {/* A / B: the poster through a tall window - wide, then cut to the logo */}
+      {/* 1. the poster through a tall window: one push, wide -> logo */}
       {pic(-9, tCame) ? (
         <g>
-          <PosterWindow id={`${id}-poster`} top={150} bottom={1560} s={1.262 * Math.pow(1.62 / 1.262, zin) * (1 + PUSH * Math.max(0, t))} yc={lerp(902, 872, zin)} />
-          <Credit x={40} y={1574} />
+          <PosterWindow id={`${id}-poster`} top={150} bottom={1560} s={1.262 * Math.pow(1.62 / 1.262, zin) * (1 + 0.0016 * Math.max(0, t))} yc={lerp(902, 872, zin)} />
+          {/* accent on '6': the window's edges light up (outside the art) */}
+          <rect x={0} y={140} width={1080} height={10} fill={COL.pink} opacity={0.9 * decay(t, t6, 10)} />
+          <rect x={0} y={1560} width={1080} height={10} fill={COL.pink} opacity={0.9 * decay(t, t6, 10)} />
+          <Credit x={40} y={1578} />
         </g>
       ) : null}
 
-      {/* C: the game case, big */}
-      {pic(tCame, t26) ? (
-        <g transform={push(tCame, 540, 900)}>
-          <GameCase id={`${id}-caseC`} cx={540} cy={892} w={790} />
-          <Credit x={145} y={1392} />
+      {/* 2. the game case + a giant 2026 under it. One slow push; the case tilts with its one sweep */}
+      {pic(tCame, tPs) ? (
+        <g transform={cam(tCame, tPs, 1.05, 540, 1000)}>
+          <Giant id={`${id}-g26`} x={540} y={1584} text="2026" size={388} width={950} t={t} at={t26} />
+          {[0, 1, 2, 3].map((i) => <rect key={i} x={72 + i * 240} y={1596} width={216} height={10} rx={5} fill={COL.pink} opacity={smooth((t - tTilt - 8 - i * 2.5) / 4)} />)}
+          <GameCase id={`${id}-case2`} cx={540 + 12 * tilt} cy={770 + 8 * tilt} w={600} rot={-4 * tilt} sweep={(t - tTilt - 2) / 15} />
+          <Credit x={240} y={1150 + 22 * tilt} />
+          <Eyebrow x={664} y={1180 + 22 * tilt} text="GTA 6 RELEASED" color={COL.pink} o={clamp01((t - t26) / 4)} />
         </g>
       ) : null}
 
-      {/* D: case + giant 2026 under it */}
-      {pic(t26, cE) ? (
-        <g transform={push(t26, 540, 1000)}>
-          <GameCase id={`${id}-caseD`} cx={540} cy={758} w={600} sweep={(t - t26 - 3) / 14} />
-          <Credit x={240} y={1140} />
-          <Eyebrow x={660} y={1170} text="GTA 6 RELEASED" color={COL.pink} />
-          <Giant id={`${id}-g26`} x={540} y={1584} text="2026" size={388} width={950} p={n26} />
-        </g>
-      ) : null}
-
-      {/* E: giant 2026 on top, the case below it, tilted */}
-      {pic(cE, tPs) ? (
-        <g transform={push(cE, 540, 1000)}>
-          <Giant id={`${id}-g26e`} x={540} y={704} text="2026" size={388} width={950} p={1} />
-          {[0, 1, 2, 3].map((i) => <rect key={i} x={72 + i * 240} y={722} width={216} height={12} rx={6} fill={mix('#2A1230', COL.pink, smooth((t - cE - 1 - i * 2.5) / 3))} />)}
-          <Credit x={60} y={756} />
-          <Eyebrow x={690} y={786} text="GTA 6 RELEASED" color={COL.pink} />
-          <GameCase id={`${id}-caseE`} cx={600} cy={1252} w={650} rot={-5} />
-        </g>
-      ) : null}
-
-      {/* F: the console, huge, low angle: it settles with weight, dust ripple, the strip ignites and the room floods blue */}
-      {pic(tPs, cF2) ? (
-        <g transform={push(tPs, 560, 1100)}>
-          {ripple > 0 && ripple < 1 ? [0, 0.25].map((d, i) => { const r = clamp01(ripple - d) / (1 - d); return r > 0 ? <ellipse key={i} cx={560} cy={1724} rx={340 + 560 * outC(r)} ry={(340 + 560 * outC(r)) * 0.14} fill="none" stroke="#C9D8F0" strokeWidth={30 - 16 * r} opacity={0.2 * (1 - r)} /> : null; }) : null}
-          {ripple > 0 && ripple < 1.3 ? Array.from({length: 18}).map((_, i) => { const an = (i / 18) * Math.PI * 2 + rnd(i) * 0.3, r = clamp01(ripple / 1.3), rr = 340 + (300 + rnd(i * 3) * 260) * outC(r);
-            return <rect key={i} x={560 + Math.cos(an) * rr} y={1724 + Math.sin(an) * rr * 0.14 - 46 * Math.sin(r * Math.PI) * rnd(i * 7)} width={12 + rnd(i * 5) * 14} height={9 + rnd(i * 5) * 9} rx={3} fill="#C9D8F0" opacity={0.4 * (1 - r)} />; }) : null}
-          <g transform={`translate(0 ${-30 * settle})`}>
-            <PS5 id={`${id}-psF`} cx={560} cy={1080} k={3.3} yaw={36} pitch={-4} strip={ign} load={flood * 0.6} sweep={(t - tIgn - 1) / 13} shadow={1} />
-          </g>
-        </g>
-      ) : null}
-
-      {/* F2: close on the lit strip and the PS5 mark */}
-      {pic(cF2, t20) ? (
-        <g transform={push(cF2, 620, 900)}>
-          <PS5 id={`${id}-psF2`} cx={f2.cx} cy={f2.cy} k={5.2} yaw={24} pitch={2} strip={lit} load={0.5 + 0.2 * Math.sin(t * 0.5)} shadow={0} />
-        </g>
-      ) : null}
-
-      {/* G / G2: a giant 2020 across the console (G2 = the same picture punched in, by a cut) */}
-      {pic(t20, tHow) ? (() => {
-        const g2 = t >= cG2, t0 = g2 ? cG2 : t20;
-        return (
-          <g transform={push(t0, 540, 1100)}>
-            {g2 ? <PS5 id={`${id}-psG2`} cx={g2c.cx} cy={g2c.cy} k={5.0} yaw={24} pitch={2} strip={lit} load={0.6} shadow={0} />
-              : <PS5 id={`${id}-psG`} cx={560} cy={1080} k={3.3} yaw={30} pitch={-3} strip={lit} load={0.5} shadow={1} />}
-            <rect x={g2 ? -40 : 36} y={g2 ? 1118 : 1150} width={g2 ? 1160 : 1008} height={g2 ? 404 : 324} rx={22} fill="rgba(8,12,22,0.86)" stroke={mix('#39445A', COL.ps, decay(t, t0 + 2, 10))} strokeWidth={2 + 2 * decay(t, t0 + 2, 10)} />
-            <Eyebrow x={g2 ? 60 : 72} y={g2 ? 1180 : 1208} text="PS5 RELEASED" color={COL.cpu} />
-            <Giant id={`${id}-g20`} x={540} y={g2 ? 1486 : 1442} text="2020" size={g2 ? 388 : 300} width={g2 ? 980 : 760} p={g2 ? 1 : n20} />
-          </g>
-        );
-      })() : null}
-
-      {/* H: split-screen VERSUS. Nothing slides: the seam band wipes in on 'six', blocks land one by one, 6 YEARS */}
-      {pic(tHow, tCon) ? (
+      {/* 3. the console lands big, dust, the strip ignites, the room floods blue; a giant 2020 band slams across it */}
+      {pic(tPs, tHow) ? (
         <g>
-          <rect x={0} y={-10} width={1080} height={1006} fill={`url(#${id}-ptop)`} />
-          <g transform={push(tHow, 400, 700)}>
-            <GameCase id={`${id}-caseH`} cx={266} cy={696} w={400} shadow={0.7} />
-            <Eyebrow x={490} y={570} text="GTA 6 RELEASED" color={COL.pink} />
-            <Giant id={`${id}-g26b`} x={757} y={776} text="2026" size={236} width={540} p={1} />
-            <Credit x={490} y={810} />
+          <g transform={`translate(0 ${-210 * (1 - rise)})`}>
+            {ripple > 0 && ripple < 1 ? [0, 0.25].map((d, i) => { const r = clamp01(ripple - d) / (1 - d); return r > 0 ? <ellipse key={i} cx={560} cy={1690} rx={360 + 560 * outC(r)} ry={(360 + 560 * outC(r)) * 0.14} fill="none" stroke="#C9D8F0" strokeWidth={30 - 16 * r} opacity={0.2 * Math.sin(Math.PI * r)} /> : null; }) : null}
+            {ripple > 0 && ripple < 1.3 ? Array.from({length: 18}).map((_, i) => { const an = (i / 18) * Math.PI * 2 + rnd(i) * 0.3, r = clamp01(ripple / 1.3), rr = 360 + (300 + rnd(i * 3) * 260) * outC(r);
+              return <rect key={i} x={560 + Math.cos(an) * rr} y={1690 + Math.sin(an) * rr * 0.14 - 46 * Math.sin(r * Math.PI) * rnd(i * 7)} width={12 + rnd(i * 5) * 14} height={9 + rnd(i * 5) * 9} rx={3} fill="#C9D8F0" opacity={0.4 * Math.sin(Math.PI * r)} />; }) : null}
+            <g transform={`translate(0 ${-120 * land})`}>
+              <PS5 id={`${id}-ps3`} cx={560} cy={1010} k={3.5} yaw={34} pitch={-3} strip={ign} load={flood * (0.5 + 0.2 * Math.sin(t * 0.4))} sweep={(t - t20 - 12) / 15} shadow={1 - land} />
+            </g>
           </g>
-          <rect x={0} y={1020} width={1080} height={1000} fill={`url(#${id}-pbot)`} />
-          <rect x={0} y={996} width={1080} height={24} fill="#05070D" />
-          <rect x={0} y={992} width={1080} height={4} fill={COL.pink} opacity={0.8} /><rect x={0} y={1020} width={1080} height={4} fill={COL.ps} opacity={0.9} />
-          <g transform={push(tHow, 700, 1500)}>
-            <Eyebrow x={44} y={1346} text="PS5 RELEASED" color={COL.cpu} />
-            <Giant id={`${id}-g20b`} x={280} y={1552} text="2020" size={228} width={470} p={1} />
-            {(() => { const c = aim(2.3, 30, 9, 0, 195, 130, 832, 1671); return <PS5 id={`${id}-psH`} cx={c.cx} cy={c.cy} k={2.3} yaw={30} strip={lit} shadow={0} />; })()}
-          </g>
+          {bandO > 0.001 ? (
+            <g>
+              <g transform={`translate(540 1300) scale(${bandS}) translate(-540 -1300)`} opacity={bandO}>
+                <rect x={36} y={1118} width={1008} height={366} rx={22} fill="#000" opacity={0.35} transform="translate(6 10)" />
+                <rect x={36} y={1118} width={1008} height={366} rx={22} fill="rgba(8,12,22,0.86)" stroke={mix('#39445A', COL.ps, decay(t, t20 + 3, 12))} strokeWidth={2 + 2 * decay(t, t20 + 3, 12)} />
+                <Eyebrow x={72} y={1172} text="PS5 RELEASED" color={COL.cpu} />
+                {[0, 1, 2, 3].map((i) => <rect key={i} x={166 + i * 192} y={1460} width={172} height={8} rx={4} fill={COL.ps} opacity={smooth((t - t20 - 18 - i * 2.5) / 4)} />)}
+              </g>
+              <Giant id={`${id}-g20`} x={540} y={1442} text="2020" size={300} width={760} t={t} at={t20} from={1.3} />
+            </g>
+          ) : null}
+        </g>
+      ) : null}
+
+      {/* 4. split-screen VERSUS. Nothing slides: VS plate; on 'six' the seam band wipes in, six blocks land, 6 YEARS */}
+      {pic(tHow, tCon) ? (
+        <g transform={cam(tHow, tCon, 1.035, 540, 1008)}>
+          <rect x={-40} y={-60} width={1160} height={1056} fill={`url(#${id}-ptop)`} />
+          <GameCase id={`${id}-caseH`} cx={280} cy={700} w={400} shadow={0.7} />
+          <Eyebrow x={504} y={574} text="GTA 6 RELEASED" color={COL.pink} />
+          <Giant id={`${id}-g26b`} x={764} y={780} text="2026" size={236} width={520} t={t} at={-99} />
+          <Credit x={504} y={814} />
+          <rect x={-40} y={1020} width={1160} height={1000} fill={`url(#${id}-pbot)`} />
+          <rect x={-40} y={996} width={1160} height={24} fill="#05070D" />
+          <rect x={-40} y={992} width={1160} height={4} fill={COL.pink} opacity={0.8} /><rect x={-40} y={1020} width={1160} height={4} fill={COL.ps} opacity={0.9} />
+          <Eyebrow x={64} y={1346} text="PS5 RELEASED" color={COL.cpu} />
+          <Giant id={`${id}-g20b`} x={296} y={1552} text="2020" size={228} width={470} t={t} at={-99} />
+          {(() => { const c = aim(2.3, 30, 9, 0, 195, 130, 836, 1671); return <PS5 id={`${id}-psH`} cx={c.cx} cy={c.cy} k={2.3} yaw={30} strip={lit} shadow={0} />; })()}
           {seam > 0.001 ? (
             <g>
-              <rect x={0} y={996} width={1080 * seam} height={186} fill="#05070D" />
-              <rect x={0} y={1178} width={1080 * seam} height={4} fill={COL.ps} opacity={0.9} />
-              {Array.from({length: 6}).map((_, i) => { const a = outC((t - tSix - 2 - i * 3) / 6); if (a <= 0.001) return null;
-                return <g key={i} opacity={Math.min(1, a * 2)} transform={`translate(0 ${-44 * (1 - a)})`}>
-                  <rect x={58 + i * 72} y={1054} width={62} height={68} rx={10} fill={mix(COL.ps, COL.pink, i / 5)} stroke="rgba(255,255,255,0.3)" strokeWidth={1.5} />
-                  <rect x={65 + i * 72} y={1061} width={48} height={12} rx={5} fill="#FFFFFF" opacity={0.35} />
+              <rect x={-40} y={996} width={1160 * seam} height={186} fill="#05070D" />
+              <rect x={-40} y={1178} width={1160 * seam} height={4} fill={COL.ps} opacity={0.9} />
+              {Array.from({length: 6}).map((_, i) => { const a = outC((t - tSix - 2 - i * 3) / 7), o = clamp01((t - tSix - 2 - i * 3) / 2.5); if (o <= 0.001) return null;
+                return <g key={i} opacity={o} transform={`translate(0 ${-48 * (1 - a)})`}>
+                  <rect x={66 + i * 72} y={1054} width={62} height={68} rx={10} fill={mix(COL.ps, COL.pink, i / 5)} stroke="rgba(255,255,255,0.3)" strokeWidth={1.5} />
+                  <rect x={73 + i * 72} y={1061} width={48} height={12} rx={5} fill="#FFFFFF" opacity={0.35} />
                 </g>; })}
-              {yrs > 0.001 ? <text x={0} y={0} transform={`translate(766 1130) scale(${lerp(1.16, 1, yrs)})`} textAnchor="middle" opacity={Math.min(1, yrs * 2.5)} fontFamily={FONT} fontWeight={800} fontSize={116} letterSpacing={1} fill="#FFFFFF">6 YEARS</text> : null}
+              {yrsO > 0.001 ? <text x={0} y={0} transform={`translate(770 1130) scale(${lerp(1.3, 1, yrs)})`} textAnchor="middle" opacity={yrsO} fontFamily={FONT} fontWeight={800} fontSize={116} letterSpacing={1} fill="#FFFFFF">6 YEARS</text> : null}
             </g>
           ) : null}
           {vs > 0.01 ? (
-            <g transform={`translate(540 1100) scale(${0.9 + 0.1 * vs})`} opacity={Math.min(1, vs * 2)}>
+            <g transform={`translate(540 1100) scale(${0.86 + 0.14 * vs})`} opacity={Math.min(1, vs * 1.6)}>
               <rect x={-124} y={-78} width={248} height={156} rx={16} fill="#000" opacity={0.4} transform="translate(6 10)" />
               <rect x={-124} y={-78} width={248} height={156} rx={16} fill="rgba(10,14,22,0.92)" stroke="rgba(255,255,255,0.18)" strokeWidth={1.5} />
               <rect x={-124} y={-78} width={248} height={6} rx={3} fill={COL.pink} /><rect x={-124} y={72} width={248} height={6} rx={3} fill={COL.ps} />
@@ -199,29 +176,21 @@ export const S01: React.FC<SceneProps> = ({t, dur, W, H, spec}) => {
         </g>
       ) : null}
 
-      {/* I: the light strip, close: blocks light bottom to top */}
-      {pic(tCon, tRun) ? (
-        <g transform={push(tCon, 600, 1000)}>
-          <PS5 id={`${id}-psI`} cx={ic.cx} cy={ic.cy} k={6.4} yaw={12} pitch={0} strip={run} load={clamp01(runU)} shadow={0} />
-        </g>
-      ) : null}
-
-      {/* J: the case lands on the console (short eased drop, no camera kick); the strip pulses; how? */}
-      {t >= cJ2 ? (
-        <g transform={push(cJ2, 560, 900)}>
-          <PS5 id={`${id}-psJ2`} cx={j2.cx} cy={j2.cy} k={5.6} yaw={14} pitch={0} strip={load} load={0.6 + 0.4 * Math.sin(t * 0.9)} shadow={0} />
-        </g>
-      ) : null}
-      {t >= tRun ? (
+      {/* 5. the whole console, medium: the strip runs bottom to top; the case drops onto it; how? */}
+      {t >= tCon ? (
         <g>
-          <g transform={push(tRun, 540, 1100)} opacity={t >= cJ2 ? 0 : 1}>
-            <g transform={`translate(0 ${12 * dip})`}>
-              <PS5 id={`${id}-psJ`} cx={560} cy={1020} k={3.0} yaw={22} pitch={-4} strip={load} load={Math.max(loadK * (0.5 + 0.5 * Math.sin(t * 0.9)), surge)} shadow={0.9} />
+          <g transform={cam(tCon, dur, 1.05, 150, 100)}>
+            <g transform={`translate(0 ${10 * dip})`}>
+              <PS5 id={`${id}-ps5`} cx={c5.cx} cy={c5.cy} k={2.7} yaw={26} pitch={2} strip={strip5} load={Math.max(clamp01(runU) * 0.4, loadK * (0.5 + 0.5 * Math.sin(t * 0.8)), surge)} shadow={0.9} />
             </g>
-            <GameCase id={`${id}-caseJ`} cx={540} cy={766 - 84 * (1 - drop) + 12 * dip} w={500} rot={-6 - 3 * (1 - drop)} sweep={(t - tRun - 9) / 14} />
-            <Credit x={270} y={766 + (500 * CASE_AR) / 2 + 34 - 84 * (1 - drop) + 12 * dip} />
+            {dropO > 0.001 ? (
+              <g>
+                <GameCase id={`${id}-case5`} cx={540} cy={750 - 84 * (1 - drop) + 10 * dip} w={460} rot={-6} sweep={(t - Math.max(tRun + 9, tQ + 8)) / 15} o={dropO} />
+                <Credit x={300} y={750 + (460 * CASE_AR) / 2 + 30 - 84 * (1 - drop) + 10 * dip} o={dropO} />
+              </g>
+            ) : null}
           </g>
-          <Plate x={540} y={1404} anchor="c" title="how?" size={150} p={sp(t, tQ, 'pop')} accent={COL.ps} flash={surge} />
+          <Plate x={540} y={1404} anchor="c" title="how?" size={150} p={sp(t, tQ, 'settle')} accent={COL.ps} flash={surge} />
         </g>
       ) : null}
     </svg>
