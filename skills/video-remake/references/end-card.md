@@ -27,8 +27,9 @@ Every video this skill makes ends with the Explivolt end card: the **KIT card** 
   `assets/brand/endcard_voice/<id>.mp3` + `<id>.json` (Roman word timings). Never re-voice them per video. A NEW bank
   line needs `rm/end_card voice` (estimate) then `--yes` after Ved's OK; the take is saved, then deleted from ElevenLabs.
   The voice estimate shown to Ved covers the film only.
-- Upload package: the Instagram caption's first line is "Comment kit and get the exact workflow behind this reel 🚀";
-  the YouTube description's last line is `vedikageneration.com`.
+- Upload package: the Instagram caption's FIRST line is the video's title (Ved, 5 Dec 2026 - it shows before
+  "...more"); the "kit" line comes after the story, just before the hashtags (e.g. 'Aise videos ka exact workflow
+  chahiye? Comment karo "kit" 👇'). The YouTube description's last line is `vedikageneration.com`.
 - The "no handle / channel name" rule does not apply to the end card: the card is Ved's own channel branding.
 
 ---

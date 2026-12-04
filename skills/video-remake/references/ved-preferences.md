@@ -307,4 +307,6 @@ Quotes are Ved's words. Apply them every time without asking again.
   snapped between 60 fps frames so the blend never leaves a ghost frame.
 - **Working style:** "so you waste my time and token right?" - start the scene agents in parallel right after the script
   is approved, review ONE contact sheet per round for all scenes, never stills one by one; status answers are short.
+- **Instagram caption:** "first need to have video title" -> the caption opens with the video's title; the "kit" line
+  comes after the story (replaces the 3 Dec "kit line first").
 - **Posting times:** English Short on YouTube at 5:00-6:30 AM IST (US evening); Hinglish Reel on Instagram 7-10 PM IST.

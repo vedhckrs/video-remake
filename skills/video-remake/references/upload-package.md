@@ -229,6 +229,8 @@ In practice GPT 2.6 put the headline top at about y = 245 (of 1920) even when as
 
 ## End card lines in the package (Ved, 3 Dec 2026)
 Every film ends on the Explivolt end card (`references/end-card.md`). In the guides:
-- **Instagram (Hinglish, KIT card):** the caption's first line is "Comment kit and get the exact workflow behind this
-  reel 🚀" (Ved's Instagram auto-reply answers "kit" with the workflow link).
+- **Instagram (Hinglish, KIT card):** the caption's FIRST line is the video's title in Hinglish (Ved, 5 Dec 2026: "first
+  need to have video title" - only the first line shows before "...more"; replaces the 3 Dec "kit first" line). Then
+  the hook and story, then the "kit" line ('Aise videos ka exact workflow chahiye? Comment karo "kit" 👇' - Ved's
+  auto-reply answers "kit" with the workflow link), then exactly 5 hashtags.
 - **YouTube (English, WEBSITE card):** the description's last line is `vedikageneration.com`.
