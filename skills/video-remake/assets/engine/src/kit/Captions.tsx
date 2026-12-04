@@ -1,5 +1,6 @@
 import React from 'react';
 import {useCurrentFrame} from 'remotion';
+import {SUBFRAME} from './subframe';
 import type {CaptionWord, Project} from './types';
 import {EASE, clamp01} from './motion';
 import {SANS, SERIF} from './fonts';
@@ -12,7 +13,7 @@ import {SANS, SERIF} from './fonts';
  *   select - italic serif inside a text-selection box with corner handles
  */
 export const Captions: React.FC<{project: Project}> = ({project}) => {
-  const frame = useCurrentFrame();
+  const frame = useCurrentFrame() + SUBFRAME;
   const {captions, theme, canvas} = project;
   const k = project.canvas.fps / (project.baseFps ?? project.canvas.fps); // same feel at 30 or 60 fps
   const page = captions.pages.find((p) => frame >= p.from - 1 && frame < p.to + 6 * k);

@@ -27,6 +27,9 @@ export type WorldDef = {
   aliases?: Record<string, string>;
   /** where the camera starts */
   home: string;
+  /** false = no opening 0.9 -> 1 push (29 Nov 2026, Face ID reel: a scene that follows another at the same framing
+   *  read that push as a camera jump through the dissolve). Default true. */
+  openPush?: boolean;
   palette?: {bg0?: string; bg1?: string; fog?: string; particles?: string; glow?: string};
   /** draw the world in world px (origin top-left). Rendered under the camera transform. */
   Draw: React.FC<WorldDrawProps>;
@@ -74,7 +77,8 @@ export const direct = (beats: Beat[], def: WorldDef): Seg[] => {
   const segs: Seg[] = [];
   const base = h.zoom ?? 1;
   // open already moving: slow push-in from 90 % starting on frame 0
-  segs.push({t0: 0, dur: 60, x0: h.x, y0: h.y + 30, s0: base * 0.9, x1: h.x, y1: h.y, s1: base, focus: def.home, big: false});
+  const push = def.openPush !== false;
+  segs.push({t0: 0, dur: 60, x0: h.x, y0: push ? h.y + 30 : h.y, s0: base * (push ? 0.9 : 1), x1: h.x, y1: h.y, s1: base, focus: def.home, big: false});
   // requests: anchor words (or explicit camera targets); 'hold' suppresses a move
   const req: {t: number; a: string; force: boolean}[] = [];
   let focus = def.home;

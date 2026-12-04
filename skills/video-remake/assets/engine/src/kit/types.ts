@@ -47,9 +47,9 @@ export type Project = {
    *  Leave out for 2D-only projects (they keep Chrome's default GL and render exactly as before). */
   gl?: string;
   theme: Theme;
-  handle?: string;
   /** channel watermark on every frame (script.json "watermark"), e.g. {text: 'Explivolt'} - top-right by default */
   watermark?: {text: string; x?: number; y?: number; size?: number; opacity?: number; align?: 'left' | 'right'};
+  handle?: string;
   audio: {
     vo?: string;
     voVolume?: number;

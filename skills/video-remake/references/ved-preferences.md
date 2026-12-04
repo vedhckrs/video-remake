@@ -45,6 +45,19 @@ Quotes are Ved's words. Apply them every time without asking again.
 - Target: earshot `critique` "launch-grade" with no critical/major issues (achieved 0.974).
 - After the earshot checks, ask Ved for one human listen on headphones (earshot's ears are models).
 
+## Voice - decided 3 Dec 2026
+- **English = "Mark - Natural Conversations" `UgBBYS2sOqTuMpoF3BR0`, Hinglish = "Bunty - Punchy, Crisp and Reel King"
+  `FZkK3TvQ0pjyDmT8fzIW`** (Ved, 3 Dec 2026: "for hinglish always use bunty and for youtube english always use Mark").
+  They replace "Task" `l7xeWgfGox5BLolkctWd` (a designed voice: its Hindi sounded English), Liam, Viraj and the clone
+  `PvHlRtSEvXTDXri5NjCz`. Every video: English -> YouTube (global audience), Hinglish -> Instagram (India).
+  The voice lives on the ElevenLabs account whose key is in the key file since 3 Dec 2026 (the old account's key gives
+  404 voice_not_found). Settings: English (Mark) eleven_v4 with tags since 4 Dec 2026 (was eleven_multilingual_v2),
+  speed 1.0; Hinglish (Bunty) eleven_v4 with tags, speed 1.0 - never speed a voice up (Hindi lost its accent at 1.23x).
+- **After every take: keep it locally, delete it from ElevenLabs** ("after generating voice download local and delete
+  from elevenlabs also"). `tts.py` does it automatically (vo.mp3 written first, then the history item deleted + checked;
+  only this voice + this text, never other generations on the account). Same idea as Magnific covers: local copy,
+  then remove it from the service.
+
 ## Money and approvals
 - Show the script + ElevenLabs cost and **wait for Ved's yes** before generating the voice; any re-voice
   is asked again (re-voice of one line ≈ 266–604 characters). One recommended option, cost shown first.
@@ -233,3 +246,69 @@ Quotes are Ved's words. Apply them every time without asking again.
   output frame at 0.25 scale) and fix obvious snaps; the every-frame camera measurement (`camera_motion.py`) runs ONCE,
   on the act's full render, per scene with `jig.py`. Agents never run more than one stills render at a time (one GPU).
   Only a scene that fails the gate on the full render is fixed and re-rendered on its own.
+
+- **Explivolt end card on every video (3 Dec 2026):** English / YouTube film ends on the WEBSITE card
+  (vedikageneration.com, Mark), Hinglish / Instagram film on the KIT card (Comment "kit", Bunty, "kar dunga").
+  A new line from the bank every video. `references/end-card.md`, `scripts/end_card.py`.
+
+## Face ID reel decisions - 29 Nov 2026 ("How Face ID sees your face in the dark", 55 s + Hinglish 75 s)
+- **Topic first when Ved asks for one** ("give me topic"): offer 5 short topics with a hook line each, one recommended
+  (the "no topic suggestions" rule is for when he hands over a reference video).
+- **Hook = microscopic world + rewind** (Ved: "camera module microscopic world shot ... first 3 sec hook like rewind"):
+  open ON THE PAYOFF (the phone unlocks), a VHS "REWIND" (backwards timecode, tracking lines, RGB split) scrubs back
+  while ONE continuous dive enters the part, a microscopic macro of it (the dot projector's laser die) does the key
+  action on the key word, then one pull-back to the next scene's framing. Fast but one smooth curve, never cuts.
+- **"too much camera jump"** (twice): run `scripts/camera_jumps.py <project> --from A --to B --strips`, tell Ved the
+  moments (time, scene, word, cause), fix after his OK. Rules that came out of it (also in the style guide):
+  shot-camera punch-ins <= 1.08x with 2 s sine eases; a big object/phone move that covers the frame >= 1 s with ONE
+  ease (never smooth(easeIO(..))); a scene that follows another at the same framing gets `openPush: false`;
+  NanoZoom dives >= 2 s for a 3-4x span. The rewind hook may stay fast (it is the hook) - say so in the hand-over.
+- **Real iPhone everywhere the phone is the hero** (Ved: "use my real iphone 18 pro ... real interface of display",
+  then "use real iphone 18 pro wallpaper on screen"): kit `cine3d/phone2d.tsx` places the real model at any 2D pose
+  inside SVG/World scenes, `cine3d/ios.tsx` draws the iOS UI (lock screen, Face ID in the Dynamic Island, unlock,
+  home screen with generic tiles) over the model's OWN wallpaper texture. No Apple icons or app names. On this Mac the
+  GLB came from `~/Remotion/project/downloads/iphone-18-pro-ar/` (read only) -> `<VB>/remakes/engine/public/models/`.
+  Projects with it set `"gl": "angle"`; a 55 s Short then renders in ~4 min on the M-series GPU.
+- **Sound "too much same"**: every dissolve used to be the same swish + accent (11x). Now story roles on the matching
+  moments (rewind, laser, scan, data, glitch, vault, padlock, unlock_ok, power_down/up, paper, stamp, sub_drop) and the
+  palette's `transition_pool` (a different whoosh/suck/sweep/reverse swell per scene change, or script.json
+  `trans_sfx`). Face ID: 36 sounds from 22 designs, none more than 3 times; density 6.3 / 10 s.
+- **Hindi = professional Hinglish** (Ved: "less hindi word and more pro tech english word"), written only after the
+  English cut is final, same scene split. `scripts/translate_version.py create/warp/hits` re-uses the English scenes
+  on a warped clock (kit `warp.tsx`), so visuals keep their order. Voice **Viraj - Energetic, Clear Narrator**
+  (`FmBhnvP58BK0vz65OOj7`, in Ved's ElevenLabs library); transcribe the take in Hindi AND English to catch stumbles
+  ("se bhi k- se bhi kam" was fixed with `tts.py --redo`). Captions stay Roman; YouTube: upload as Hindi (Latin).
+- **One cover can serve both language versions** (English headline "30,000 DOTS / ON YOUR FACE" reads for both).
+- **Magnific: after downloading the cover, delete it AND purge it from the trash** (Ved: "delete from Magnific and
+  even in trash"): `creations_trash` then `trash_purge` (items). A `creations_get` right after may still list it.
+- **API key on this Mac**: Ved saved his agent key himself in `~/.config/anthropic/api_key_video` (never pasted in
+  chat). Launch agents with `ANTHROPIC_API_KEY="$(cat ~/.config/anthropic/api_key_video)"` on the command only; never
+  print it. A normal key can't read the credit balance - Ved checks Console -> Billing. Act cap still $25.
+- **Plan Fable limit**: when Claude Code's Fable quota is used up, plan agents continue on Opus 5.5 (no API cost) -
+  say so in the status. (29 Nov: Fable reset 1 Dec 14:30 IST.)
+- **Repos (Ved, 28-29 Nov)**: this reel's code lives on `vedhckrs/video-remake` branch `feat/short-reel` (clone
+  `~/Desktop/Reverse/video-remake-shorts`, never merged into main there); skill updates go to the private
+  `vedv0987-cloud/video-remake` (branch -> PR -> merge).
+
+- **Explivolt end card on every video (3 Dec 2026):** English / YouTube film ends on the WEBSITE card
+  (vedikageneration.com, Mark), Hinglish / Instagram film on the KIT card (Comment "kit", Bunty, "kar dunga").
+  A new line from the bank every video. `references/end-card.md`, `scripts/end_card.py`.
+
+## Nvidia decisions - 5 Dec 2026 ("Why Nvidia sells 9 of 10 graphics cards", 109 s English + 113 s Hinglish)
+- **Pacing:** "more shots ... dont hold visual above 1.5 sec ... scene changes as per word but think like human" -> every
+  shot 0.45-1.5 s, cut on the word that names something new, `hold_check.py` is a must-pass gate (SKILL.md "Shot pacing").
+- **Hero:** "hero in factory and graphics card design details" -> one hero scene (where the product is made) with its own
+  voiced line, and one detailed hero object drawn once and reused, also on the cover. Local glows, no full-frame flashes.
+- **Music:** two code-made options with the voice; Ved picked **B** (96 BPM felt piano, half-time drums) - `compose_music.py`.
+- **End card voice:** "use same voice for end card also" -> same voice, model and settings as the film (eleven_v4).
+- **Render:** `~/.claude/RENDER_SETUP.md` for every final (120 fps blended to 60, -14 LUFS, true peak <= -1.5); the
+  package step iterates gain + an oversampled limiter until both hold (the old limiter pass landed at -15.6 LUFS).
+- **Hinglish twin:** the warp follows Hindi word order and stretched shots to 3.4 s -> `fit_cuts.py` after `warp`; cuts are
+  snapped between 60 fps frames so the blend never leaves a ghost frame.
+- **Working style:** "so you waste my time and token right?" - start the scene agents in parallel right after the script
+  is approved, review ONE contact sheet per round for all scenes, never stills one by one; status answers are short.
+- **Instagram caption:** "first need to have video title" -> the caption opens with the video's title; the "kit" line
+  comes after the story (replaces the 3 Dec "kit line first").
+- **Package = a FOLDER, no zip** ("from next time i dont want zip file i want only fodler"): `build` writes and verifies
+  `<Name>_Final_Upload/` only; `--zip` only when he asks (replaces the 25 Nov "one zip").
+- **Posting times:** English Short on YouTube at 5:00-6:30 AM IST (US evening); Hinglish Reel on Instagram 7-10 PM IST.

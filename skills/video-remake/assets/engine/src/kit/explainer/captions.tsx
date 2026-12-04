@@ -6,6 +6,7 @@
 // previous keyword to the next instead of re-spawning when they are < 1.5 s apart.
 import React, {useEffect, useState} from 'react';
 import {continueRender, delayRender, useCurrentFrame} from 'remotion';
+import {SUBFRAME} from '../subframe';
 import {measureText} from '@remotion/layout-utils';
 import {loadFont as loadPoppins} from '@remotion/google-fonts/Poppins';
 import type {CaptionPage, Project} from '../types';
@@ -65,7 +66,7 @@ const layoutPage = (page: CaptionPage, size: number, left: number, maxW: number,
 };
 
 export const ExplainerCaptions: React.FC<{project: Project}> = ({project}) => {
-  const frame = useCurrentFrame();
+  const frame = useCurrentFrame() + SUBFRAME;
   const ready = useFontsReady();
   if (!ready) return null;
   const {captions, canvas} = project;
@@ -154,8 +155,8 @@ export const ExplainerCaptions: React.FC<{project: Project}> = ({project}) => {
   return (
     <>
     {scrim}
-    <div style={{position: 'absolute', inset: 0, zIndex: 1000, opacity: 1 - out, filter: out > 0 ? `blur(${out * 10}px)` : undefined, pointerEvents: 'none'}}>
       {pill}
+    <div style={{position: 'absolute', inset: 0, zIndex: 1000, opacity: 1 - out, filter: out > 0 ? `blur(${out * 10}px)` : undefined, pointerEvents: 'none'}}>
       {box}
       {visible.map((w, i) => {
         const p = Math.min(1, Math.max(0, (frame - w.frame) / (3.5 * k)));

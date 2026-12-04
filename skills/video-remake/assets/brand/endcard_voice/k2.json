@@ -1,0 +1,90 @@
+{
+ "id": "k2",
+ "kind": "kit",
+ "voice": "Bunty - Punchy, Crisp and Reel King",
+ "text": "आप भी ऐसी reels बनाना सीखना चाहते हो? पूरा workflow DM कर दूंगा। Comment करो kit.",
+ "caption": "Aap bhi aisi reels banana seekhna chahte ho? Poora workflow DM kar dunga. Comment karo kit.",
+ "words": [
+  {
+   "w": "Aap",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "w": "bhi",
+   "start": 0.28,
+   "end": 0.36
+  },
+  {
+   "w": "aisi",
+   "start": 0.4,
+   "end": 0.6
+  },
+  {
+   "w": "reels",
+   "start": 0.64,
+   "end": 0.8
+  },
+  {
+   "w": "banana",
+   "start": 0.88,
+   "end": 1.12
+  },
+  {
+   "w": "seekhna",
+   "start": 1.2,
+   "end": 1.44
+  },
+  {
+   "w": "chahte",
+   "start": 1.48,
+   "end": 1.72
+  },
+  {
+   "w": "ho?",
+   "start": 1.76,
+   "end": 2.32
+  },
+  {
+   "w": "Poora",
+   "start": 2.36,
+   "end": 2.72
+  },
+  {
+   "w": "workflow",
+   "start": 2.8,
+   "end": 3.2
+  },
+  {
+   "w": "DM",
+   "start": 3.24,
+   "end": 3.44
+  },
+  {
+   "w": "kar",
+   "start": 3.48,
+   "end": 3.6
+  },
+  {
+   "w": "dunga.",
+   "start": 3.64,
+   "end": 4.12
+  },
+  {
+   "w": "Comment",
+   "start": 4.32,
+   "end": 4.56
+  },
+  {
+   "w": "karo",
+   "start": 4.64,
+   "end": 4.88
+  },
+  {
+   "w": "kit.",
+   "start": 5.12,
+   "end": 5.6
+  }
+ ],
+ "model": "eleven_v4"
+}

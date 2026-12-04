@@ -3,7 +3,7 @@ Instagram upload package, thumbnail from Magnific, .md upload guide"; 25 Nov 202
 updated thumbnail and both separate folder Instagram and YouTube .md upload detailed ... in one zip file").
 
 One master MP4 that suits both YouTube Shorts and Instagram Reels, English captions, the cover, and by default ONE
-verified zip, <Name>_Final_Upload.zip:
+verified FOLDER (Ved, 5 Dec 2026: "I don't want zip file, I want only folder"; `build --zip` adds a zip on request):
   <Name>_Final_Upload/
     README.md                                  what's inside, specs, before-you-upload steps (written by `build`)
     <Name>_1080x1920_60fps.mp4                 the final video, once, for both platforms
@@ -11,16 +11,16 @@ verified zip, <Name>_Final_Upload.zip:
     <Name>_Thumbnail_master_<WxH>.png          the untouched full-size original
     YouTube/    UPLOAD_YOUTUBE.md, captions_en.srt, frame_pick_<m>m<ss>s.jpg
     Instagram/  UPLOAD_INSTAGRAM.md, grid_preview_1080x1440.jpg
-`build --layout split` makes the older two zips instead (<Name>_YouTube.zip / <Name>_Instagram.zip, each with its
-own copy of the video). The whole step (cover prompt for GPT Image 2.6, guide checklists, platform rules) is in
+`build --layout split` makes two folders instead (<Name>_YouTube/ / <Name>_Instagram/, each with its own copy of
+the video). The whole step (cover prompt for GPT Image 2.6, guide checklists, platform rules) is in
 references/upload-package.md - read it first.
 
 usage (core python):
   upload_package.py <project> master [--name NAME] [--title TEXT]   # master MP4 + captions_en.srt + checks
   upload_package.py <project> frames [--every 3]                    # contact sheet for picking a fallback frame
   upload_package.py <project> cover <image> [--frame SEC]           # 1080x1920 cover, 3:4 grid preview, frame pick
-  upload_package.py <project> build [--dest DIR] [--force] [--layout combined|split] [--note TEXT ...]
-                                                                    # the zip(s), verified
+  upload_package.py <project> build [--dest DIR] [--force] [--layout combined|split] [--note TEXT ...] [--add REL=FILE] [--zip]
+                                                                    # the package folder(s), verified
 Everything is written to <project>/upload/ until `build` copies it to --dest (default <VB>/upload-packages).
 """
 import argparse
@@ -37,7 +37,7 @@ from fractions import Fraction
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from rmcommon import MASTER_AF, VB_HOME, project_paths, spoken  # noqa: E402
+from rmcommon import MASTER_AF, VB_HOME, project_paths  # noqa: E402
 
 W, H = 1080, 1920
 SHORTS_TOP_UI = int(0.12 * H)       # top ~12 % is covered by app buttons on Shorts / Reels
@@ -179,8 +179,7 @@ def write_srt(words_json, srt_path, video_dur):
         end = min(end, video_dur)
         blocks.append(f"{i + 1}\n{_ts(start)} --> {_ts(end)}\n{_txt(c)}\n")
     Path(srt_path).write_text("\n".join(blocks), encoding="utf-8", newline="\n")
-    # Eleven v3/v4 [audio tags] are in the voice text but not spoken (tts.py drops them from the words)
-    said = spoken(data.get("text", " ".join(w["w"] for w in words))).split()
+    said = data.get("text", " ".join(w["w"] for w in words)).split()
     back = " ".join(_txt(c) for c in cues).split()
     return len(cues), max(len(_txt(c)) for c in cues), said == back
 
@@ -219,6 +218,26 @@ def cmd_master(P, a):
     r = run(args)
     if r.returncode:
         die(r.stderr[-800:])
+    if mixwav.exists():
+        # ~/.claude/RENDER_SETUP.md (Ved, 5 Dec 2026): -14 LUFS (+-0.5), true peak <= -1.5. MASTER_AF's limiter can land
+        # the AAC file near -15.6, so trim the gain from the measured result: gain -> 4x oversampled limiter -> 48 kHz.
+        g = None
+        for _ in range(4):
+            lufs, tp = loudness(dst)
+            if lufs is not None and abs(lufs + 14) <= 0.3 and tp is not None and tp <= -1.5:
+                break
+            if g is None:
+                g = round(-14 - (loudness(mixwav)[0] or -14) + 0.5, 2)
+            else:
+                g = round(g + (-14 - lufs) + (min(0, -1.6 - tp) if tp is not None else 0), 2)
+            af = f"aresample=192000,volume={g}dB,alimiter=limit=0.78:attack=1:release=60:level=disabled,aresample=48000"
+            args = ["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(src), "-i", str(mixwav), "-filter_complex",
+                    f"[1:a]{af},atrim=0:{vdur:.6f}[a]", "-map", "0:v:0", "-map", "[a]", "-c:v", "copy",
+                    "-c:a", "aac", "-b:a", "320k", "-aac_pns", "0", "-ar", "48000", "-ac", "2", "-t", f"{vdur:.6f}", *meta, str(dst)]
+            r = run(args)
+            if r.returncode:
+                die(r.stderr[-800:])
+            how = f"audio mastered from the mix WAV to -14 LUFS (gain {g:+.1f} dB, limiter -2.2 dBFS) at AAC 320k"
     # ---- checks: what both platforms want
     v, au, fm = probe(dst)
     errs = []
@@ -238,10 +257,10 @@ def cmd_master(P, a):
     if "moov" not in atoms or "mdat" not in atoms or atoms.index("moov") > atoms.index("mdat"):
         errs.append(f"not faststart: {atoms}")
     lufs, tp = loudness(dst)
-    if lufs is None or not -15.5 <= lufs <= -13.0:
-        errs.append(f"loudness {lufs} LUFS (want about -14)")
-    if tp is None or tp > -1.0:
-        errs.append(f"true peak {tp} dB (want <= -1)")
+    if lufs is None or not -14.5 <= lufs <= -13.5:
+        errs.append(f"loudness {lufs} LUFS (want -14 +-0.5, RENDER_SETUP.md)")
+    if tp is None or tp > -1.5:
+        errs.append(f"true peak {tp} dB (want <= -1.5, RENDER_SETUP.md)")
     if vdur > 180:
         errs.append(f"{vdur:.1f}s is longer than 3 min: YouTube will not treat it as a Short")
     # ---- captions
@@ -385,7 +404,14 @@ def readme_text(st, top, files, thumb, notes):
             "YouTube/captions_en.srt": f"English subtitles with exact timing ({(st.get('captions') or {}).get('cues', '?')} lines)",
             "Instagram/UPLOAD_INSTAGRAM.md": "step-by-step Instagram Reels guide + copy-paste caption",
             "Instagram/grid_preview_1080x1440.jpg": "how the cover should look in your profile grid (3:4 crop)"}
+    two = [r for r in files if r.endswith(".mp4") and r != st["master"]]
+    if two:                               # two languages: English master -> YouTube, the other MP4 -> Instagram
+        what[st["master"]] = "THE ENGLISH VIDEO (upload this to YouTube)"
+        for r in two:
+            what[r] = "THE HINGLISH VIDEO (upload this to Instagram)" if "Hinglish" in r else "the second-language video"
     for rel in files:
+        if rel.endswith(".srt") and rel != "YouTube/captions_en.srt":
+            what[rel] = "subtitles for the second-language video"
         if "_Thumbnail_master_" in rel:
             what[rel] = "full-size original of the thumbnail (keep for edits)"
         if rel.startswith("YouTube/frame_pick_"):
@@ -408,7 +434,7 @@ def readme_text(st, top, files, thumb, notes):
              f"Made {made}. One package for both platforms. Start with the guide for the platform you're posting to.", "",
              "## What's inside", "", "```", *tree, "```", "",
              "The video and the thumbnail are kept once in the main folder (not copied into each platform folder) "
-             "so the zip stays small. Both guides point to them.", "",
+             "so the package stays small. Both guides point to them.", "",
              "## The final video", "", "| | |", "|---|---|", f"| File | `{st['master']}` |",
              f"| Picture | {W} × {H} vertical (9:16), 60 fps, H.264, about {st.get('video_mbps', '?')} Mbps |",
              f"| Length | {st.get('duration', 0):.1f} seconds |",
@@ -423,16 +449,18 @@ def readme_text(st, top, files, thumb, notes):
     return "\n".join(lines)
 
 
-def pack(dest, top, files, master_rel, force):
-    """Write dest/top/ and dest/top.zip from {relative path: source Path | generated text}, then verify the zip:
-    CRC, every file extracted and SHA-256-compared, the video re-probed, text files decoded as UTF-8."""
+def pack(dest, top, files, master_rel, force, make_zip=False):
+    """Write dest/top/ from {relative path: source Path | generated text} and verify the FOLDER (Ved, 5 Dec 2026: "from
+    next time I don't want zip file, I want only folder"): exactly the expected files, every copy SHA-256-identical to
+    its source, every video re-probed, text files decoded as UTF-8. With make_zip (`build --zip`, only when Ved asks)
+    also dest/top.zip, verified the same way after a CRC test and a full extract."""
     folder, zp = dest / top, dest / f"{top}.zip"
-    if folder.exists() or zp.exists():
+    if folder.exists() or (make_zip and zp.exists()):
         if not force:
-            die(f"{folder} or its zip exists - pass --force to replace them")
+            die(f"{folder}{' or its zip' if make_zip else ''} exists - pass --force to replace it")
         if folder.exists():
             shutil.rmtree(folder)
-        if zp.exists():
+        if make_zip and zp.exists():
             zp.unlink()
     folder.mkdir()
     for rel, src in files.items():
@@ -442,32 +470,45 @@ def pack(dest, top, files, master_rel, force):
             out.write_text(src, encoding="utf-8", newline="\n")
         else:
             shutil.copy2(src, out)
-    with zipfile.ZipFile(zp, "w") as z:
-        for rel in sorted(files):
-            comp = zipfile.ZIP_DEFLATED if rel.endswith((".md", ".srt")) else zipfile.ZIP_STORED
-            z.write(folder / rel, arcname=f"{top}/{rel}", compress_type=comp)
-    with zipfile.ZipFile(zp) as z:
-        crc = z.testzip()
-        names = set(z.namelist())
-        tmp = Path(tempfile.mkdtemp())
-        z.extractall(tmp)
-    try:
-        complete = names == {f"{top}/{rel}" for rel in files}
-        same = complete and all(sha(folder / rel) == sha(tmp / top / rel) for rel in files)
-        v, au, _ = probe(tmp / top / master_rel)
-        vid_ok = bool(v and v["codec_name"] == "h264" and (int(v["width"]), int(v["height"])) == (W, H) and au)
+
+    def check(root):
+        present = {p.relative_to(root).as_posix() for p in root.rglob("*") if p.is_file() and p.name != ".DS_Store"}
+        complete = present == set(files)
+        same = complete and all(sha(root / rel) == (sha(src) if not isinstance(src, str) else sha(folder / rel))
+                                for rel, src in files.items())
+        vid_ok = True
+        for rel in [master_rel] + [r for r in files if r.endswith(".mp4") and r != master_rel]:   # every video
+            v, au, _ = probe(root / rel)
+            vid_ok = vid_ok and bool(v and v["codec_name"] == "h264" and (int(v["width"]), int(v["height"])) == (W, H) and au)
         for rel in files:
             if rel.endswith((".md", ".srt")):
-                (tmp / top / rel).read_text(encoding="utf-8")
-    finally:
-        shutil.rmtree(tmp, ignore_errors=True)
-    ok = crc is None and same and vid_ok
-    print(f"{'OK ' if ok else 'BAD'} {zp}  {zp.stat().st_size / 1e6:.1f} MB  {len(files)} files:")
+                (root / rel).read_text(encoding="utf-8")
+        return complete, same, vid_ok
+
+    complete, same, vid_ok = check(folder)
+    ok, crc, out = complete and same and vid_ok, None, folder
+    if make_zip:
+        with zipfile.ZipFile(zp, "w") as z:
+            for rel in sorted(files):
+                comp = zipfile.ZIP_DEFLATED if rel.endswith((".md", ".srt")) else zipfile.ZIP_STORED
+                z.write(folder / rel, arcname=f"{top}/{rel}", compress_type=comp)
+        tmp = Path(tempfile.mkdtemp())
+        try:
+            with zipfile.ZipFile(zp) as z:
+                crc = z.testzip()
+                z.extractall(tmp)
+            zc, zs, zv = check(tmp / top)
+            ok = ok and crc is None and zc and zs and zv
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+        out = zp
+    size = sum(p.stat().st_size for p in folder.rglob("*") if p.is_file()) if not make_zip else zp.stat().st_size
+    print(f"{'OK ' if ok else 'BAD'} {out}{'/' if not make_zip else ''}  {size / 1e6:.1f} MB  {len(files)} files:")
     for rel in sorted(files):
         print(f"      {top}/{rel}")
     if not ok:
-        die(f"verification failed for {zp} (crc={crc}, all files present={complete}, identical={same}, video={vid_ok})")
-    return zp
+        die(f"verification failed for {out} (crc={crc}, all files present={complete}, identical={same}, video={vid_ok})")
+    return out
 
 
 def cmd_build(P, a):
@@ -498,9 +539,18 @@ def cmd_build(P, a):
             files[f"YouTube/{fp.name}"] = fp
         files["Instagram/UPLOAD_INSTAGRAM.md"] = up / "UPLOAD_INSTAGRAM.md"
         files["Instagram/grid_preview_1080x1440.jpg"] = up / "grid_preview_1080x1440.jpg"
+        for spec in a.add or []:          # second language (5 Dec 2026): --add Instagram/<Name>_Hinglish_...mp4=<path>
+            rel, _, src = spec.partition("=")
+            if not rel or not src or not Path(src).exists():
+                die(f"--add needs <path in the package>=<existing file>, got '{spec}'")
+            files[rel] = Path(src)
+        for rel in files:                 # a guide must name every video it sits next to
+            if rel.endswith(".mp4") and rel.startswith("Instagram/") and \
+                    Path(rel).name not in (up / "UPLOAD_INSTAGRAM.md").read_text(encoding="utf-8"):
+                die(f"UPLOAD_INSTAGRAM.md never names {Path(rel).name} - update the guide first")
         top = f"{name}_Final_Upload"
         files = {"README.md": readme_text(st, top, files, thumb, a.note or []), **files}
-        zips.append(pack(dest, top, files, st["master"], a.force))
+        zips.append(pack(dest, top, files, st["master"], a.force, a.zip))
     else:
         yt = {st["master"]: up / st["master"], SPLIT_THUMB["YouTube"]: up / "cover_1080x1920.jpg",
               "UPLOAD_YOUTUBE.md": up / "UPLOAD_YOUTUBE.md"}
@@ -513,8 +563,8 @@ def cmd_build(P, a):
         ig = {st["master"]: up / st["master"], SPLIT_THUMB["Instagram"]: up / "cover_1080x1920.jpg",
               "grid_preview_1080x1440.jpg": up / "grid_preview_1080x1440.jpg", "UPLOAD_INSTAGRAM.md": up / "UPLOAD_INSTAGRAM.md"}
         for plat, files in (("YouTube", yt), ("Instagram", ig)):
-            zips.append(pack(dest, f"{name}_{plat}", files, st["master"], a.force))
-    st["built"] = {"dest": str(dest), "layout": a.layout, "zips": [str(z) for z in zips]}
+            zips.append(pack(dest, f"{name}_{plat}", files, st["master"], a.force, a.zip))
+    st["built"] = {"dest": str(dest), "layout": a.layout, "outputs": [str(z) for z in zips], "zip": bool(a.zip)}
     save_state(P, st)
 
 
@@ -534,11 +584,16 @@ def main():
     b = sub.add_parser("build")
     b.add_argument("--dest", help="output folder (default <VB>/upload-packages)")
     b.add_argument("--force", action="store_true", help="replace existing package folders/zips of this project")
+    b.add_argument("--zip", action="store_true", help="also make a verified zip of the folder - only when Ved asks "
+                   "(5 Dec 2026: folder only by default)")
     b.add_argument("--layout", choices=("combined", "split"), default="combined",
-                   help="combined (default, Ved 25 Nov 2026): ONE <Name>_Final_Upload.zip with the video + thumbnail "
-                        "once and YouTube/ + Instagram/ folders; split: <Name>_YouTube.zip + <Name>_Instagram.zip")
+                   help="combined (default, Ved 25 Nov 2026): ONE <Name>_Final_Upload/ folder with the video + thumbnail "
+                        "once and YouTube/ + Instagram/ folders; split: <Name>_YouTube/ + <Name>_Instagram/")
     b.add_argument("--note", action="append", help="extra line for the README specs table (combined), e.g. "
                    "'v2, the final: the safe-area version Ved approved' or 'QA 17/18, safe-area check PASS'")
+    b.add_argument("--add", action="append", help="combined layout: extra file '<path in the package>=<file>', e.g. the Hinglish "
+                   "master: 'Instagram/<Name>_Hinglish_1080x1920_60fps.mp4=<hi project>/upload/<...>.mp4' (re-probed "
+                   "in the package; UPLOAD_INSTAGRAM.md must name it)")
     a = ap.parse_args()
     P = project_paths(a.project)
     {"master": cmd_master, "frames": cmd_frames, "cover": cmd_cover, "build": cmd_build}[a.cmd](P, a)

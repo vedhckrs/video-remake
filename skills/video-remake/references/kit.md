@@ -343,3 +343,28 @@ v.point('chip')   // px of a named point, or of any [x, y, z] in base-space mm (
 
 Proof project: `projects/cine3d-demo` (10 scenes, previews in `previews/cine3d-demo/`). Render cost: see the cine3d
 entry in `ved-preferences.md`.
+
+### Phone2D + iOS screen (`cine3d/phone2d.tsx`, `cine3d/ios.tsx`, 29 Nov 2026)
+The REAL iPhone 18 Pro as a 2D prop inside SVG/World scenes (Ved rejected code-drawn phones). Exports from
+`kit/cine3d`: `Phone2D`, `Pose2D {x, y, rx, ry, rz, s}` (centre in the parent's px, degrees, scale of a 640 x 1320 box
+`PHONE2D_W/H`), `mixPose`, `phonePoint(pose, lx, ly, depth?)`, `notchOf(pose)` (the real Dynamic Island - start beams
+and dots there), `PhoneScreen {on, open, slide, green, fire, glare, label?}`, `IOSScreen`.
+```tsx
+<Phone2D uid="s02p" pose={pose} t={t} scr={{on: 1, open, slide, green, fire: 0, glare: t / 60}} />
+```
+- One small three.js canvas per phone, sized to the projected body; inside a NanoZoom / big zoom pass `view` (visible
+  world rect) and `res` (canvas px per world px) so it stays sharp and cheap.
+- The display shows the model's own wallpaper; `IOSScreen` (drawn by Phone2D) adds status bar, date + 9:41, Face ID
+  glyphs in the island (`fire` = scanning, `green` = unlocked), flashlight/camera, home indicator, the unlock slide and
+  a home screen (widgets, generic tiles, dock) - no Apple icons, logos or app names.
+- Needs `"gl": "angle"`; about 1.6-2.4 s per still at 0.4 scale on the Mac. Worked example: `projects/faceid-reel` on the `vedhckrs/video-remake` branch `feat/short-reel`
+  (S01 hook, S02, S03, S04 dive start, S11, S12).
+
+## Warp: other-language versions (`kit/warp.tsx`, 29 Nov 2026)
+`warpScenes(SRC_SCENES, warp.json)` plays a finished project's scenes on a warped clock (`t_src = warp(t_new)`,
+piecewise linear through matched words) with the SOURCE beats/cues/dur, so every word-cued animation lands on the
+translated word. Made by `scripts/translate_version.py` (create -> tts -> plan_timeline -> warp -> hits).
+
+## World: `openPush` (29 Nov 2026)
+`WorldDef.openPush = false` removes the 0.9 -> 1 opening push of a World - use it for a scene that follows another at
+the same framing (the push read as a camera jump through the dissolve in the Face ID reel).

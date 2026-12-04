@@ -1,0 +1,70 @@
+{
+ "id": "k7",
+ "kind": "kit",
+ "voice": "Bunty - Punchy, Crisp and Reel King",
+ "text": "ऐसे videos बनाना सीखोगे? पूरा workflow DM कर दूंगा। Comment करो kit.",
+ "caption": "Aise videos banana seekhoge? Poora workflow DM kar dunga. Comment karo kit.",
+ "words": [
+  {
+   "w": "Aise",
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "w": "videos",
+   "start": 0.32,
+   "end": 0.64
+  },
+  {
+   "w": "banana",
+   "start": 0.68,
+   "end": 0.96
+  },
+  {
+   "w": "seekhoge?",
+   "start": 1.0,
+   "end": 1.64
+  },
+  {
+   "w": "Poora",
+   "start": 1.84,
+   "end": 2.16
+  },
+  {
+   "w": "workflow",
+   "start": 2.32,
+   "end": 2.72
+  },
+  {
+   "w": "DM",
+   "start": 2.76,
+   "end": 2.96
+  },
+  {
+   "w": "kar",
+   "start": 3.0,
+   "end": 3.08
+  },
+  {
+   "w": "dunga.",
+   "start": 3.12,
+   "end": 3.6
+  },
+  {
+   "w": "Comment",
+   "start": 3.76,
+   "end": 4.0
+  },
+  {
+   "w": "karo",
+   "start": 4.08,
+   "end": 4.36
+  },
+  {
+   "w": "kit.",
+   "start": 4.48,
+   "end": 4.96
+  }
+ ],
+ "model": "eleven_v4"
+}

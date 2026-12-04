@@ -1,0 +1,74 @@
+{
+  "id": "s1",
+  "kind": "site",
+  "voice": "Mark - Natural Conversations",
+  "text": "Want to make videos like this? The website link is in the description.",
+  "caption": "Want to make videos like this? The website link is in the description.",
+  "words": [
+    {
+      "w": "Want",
+      "start": 0.0,
+      "end": 0.197
+    },
+    {
+      "w": "to",
+      "start": 0.221,
+      "end": 0.267
+    },
+    {
+      "w": "make",
+      "start": 0.29,
+      "end": 0.406
+    },
+    {
+      "w": "videos",
+      "start": 0.43,
+      "end": 0.685
+    },
+    {
+      "w": "like",
+      "start": 0.72,
+      "end": 0.836
+    },
+    {
+      "w": "this?",
+      "start": 0.871,
+      "end": 1.265
+    },
+    {
+      "w": "The",
+      "start": 2.078,
+      "end": 2.194
+    },
+    {
+      "w": "website",
+      "start": 2.252,
+      "end": 2.694
+    },
+    {
+      "w": "link",
+      "start": 2.74,
+      "end": 2.926
+    },
+    {
+      "w": "is",
+      "start": 2.984,
+      "end": 3.077
+    },
+    {
+      "w": "in",
+      "start": 3.135,
+      "end": 3.193
+    },
+    {
+      "w": "the",
+      "start": 3.228,
+      "end": 3.297
+    },
+    {
+      "w": "description.",
+      "start": 3.332,
+      "end": 4.18
+    }
+  ]
+}

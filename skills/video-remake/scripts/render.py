@@ -3,6 +3,7 @@
 usage:
   render.py <project dir> stills [--at mid|start|end]   # one frame per scene -> out/stills/*.png + out/stills_sheet.jpg
   render.py <project dir> video [--scale 1]              # out/<id>.mp4 (H.264, AAC)
+  render.py <project dir> video --blend120               # FINAL render: 120 fps blended 50/50 into 60 fps (motion blur)
 Runs `npx remotion` inside the shared engine (registers projects first).
 """
 import argparse
@@ -12,7 +13,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from rmcommon import ENGINE, NPX, project_paths  # noqa: E402
+from rmcommon import ENGINE, npm_cmd, project_paths  # noqa: E402
 import new_project  # noqa: E402
 
 
@@ -27,11 +28,29 @@ def master(src, dst, lufs=-14.0, tp=-1.5):
     af = (f"loudnorm=I={lufs}:TP={tp}:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:"
           f"measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true")
     subprocess.run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-i", str(src), "-c:v", "copy", "-af", af,
-                    "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(dst)], check=True)
+                    "-ar", "48000", "-c:a", "aac", "-b:a", "320k", "-movflags", "+faststart", str(dst)], check=True)
+
+
+def blend120(raw, video_args):
+    """Ved's final-render spec (3 Dec 2026): render at 120 fps, blend each pair 50/50 into 60 fps (tmix=frames=2),
+    H.264 CRF 16 slow, BT.709. Done as two 60 fps passes: A at the normal frame times (with audio) and B half a frame
+    later (inputProps {subframe: 0.5}, kit/subframe.ts shifts the one clock every scene runs from). A+B is exactly
+    every frame of a 120 fps render; averaging A[n] with B[n] is the same as tmix=frames=2 + fps=60 on it, at half the
+    disk use. Every moving thing gets a soft one-frame motion blur; still frames stay identical."""
+    a, b = raw.with_name(raw.stem + "_A.mp4"), raw.with_name(raw.stem + "_B.mp4")
+    npx(["render", "src/index.ts", *video_args[:1], str(a), *video_args[1:], "--crf=12"])
+    npx(["render", "src/index.ts", *video_args[:1], str(b), *video_args[1:], "--crf=12", "--muted",
+         '--props={"subframe":0.5}'])
+    bt = ["-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv"]
+    subprocess.run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-i", str(a), "-i", str(b), "-filter_complex",
+                    "[0:v]format=yuv444p[x];[1:v]format=yuv444p[y];[x][y]blend=all_mode=average,format=yuv420p[v]",
+                    "-map", "[v]", "-map", "0:a?", "-c:v", "libx264", "-crf", "16", "-preset", "slow", *bt,
+                    "-c:a", "copy", "-movflags", "+faststart", str(raw)], check=True)
+    a.unlink(), b.unlink()
 
 
 def npx(args):
-    return subprocess.run([NPX, "remotion", *args], cwd=ENGINE, check=True, stdin=subprocess.DEVNULL)
+    return subprocess.run([npm_cmd("npx"), "remotion", *args], cwd=ENGINE, check=True, stdin=subprocess.DEVNULL)
 
 
 def main():
@@ -42,6 +61,7 @@ def main():
     ap.add_argument("--at", default="mid", choices=["start", "mid", "end"])
     ap.add_argument("--scale", type=float, default=None, help="default: project.output.width / canvas.width")
     ap.add_argument("--concurrency", default="50%", help="Remotion render concurrency (tabs): a number or a share of the CPU threads, default 50%%")
+    ap.add_argument("--blend120", action="store_true", help="final render: 120 fps blended pairs -> 60 fps (motion blur)")
     ap.add_argument("--frames", help="comma list of frames for stills instead of one per scene")
     a = ap.parse_args()
     P = project_paths(a.project)
@@ -58,8 +78,12 @@ def main():
         if a.what == "video":
             # --scale renders the design canvas at a higher device scale: vectors, text and 2x screenshots stay sharp
             scale = a.scale or round((pj.get("output") or {}).get("width", pj["canvas"]["width"]) / pj["canvas"]["width"], 4)
-            npx(["render", "src/index.ts", P.id, str(raw), "--codec=h264", "--audio-codec=aac", f"--scale={scale}",
-                 "--crf=16", "--x264-preset=slow", "--color-space=bt709", f"--concurrency={a.concurrency}", *gl])
+            args = [P.id, "--codec=h264", "--audio-codec=aac", f"--scale={scale}", "--x264-preset=slow",
+                    "--color-space=bt709", f"--concurrency={a.concurrency}", *gl]
+            if a.blend120:
+                blend120(raw, args)
+            else:
+                npx(["render", "src/index.ts", args[0], str(raw), *args[1:], "--crf=16"])
         master(raw, out, a.lufs)
         print(f"[video-remake] rendered + mastered to {a.lufs} LUFS -> {out}")
         return

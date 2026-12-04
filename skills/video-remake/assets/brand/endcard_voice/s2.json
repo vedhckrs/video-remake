@@ -1,0 +1,90 @@
+{
+  "id": "s2",
+  "kind": "site",
+  "voice": "Mark - Natural Conversations",
+  "model": "eleven_v4",
+  "text": "Want to build videos like this one? Visit the website, the link is in the description.",
+  "caption": "Want to build videos like this one? Visit the website, the link is in the description.",
+  "words": [
+    {
+      "w": "Want",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "w": "to",
+      "start": 0.2,
+      "end": 0.24
+    },
+    {
+      "w": "build",
+      "start": 0.32,
+      "end": 0.48
+    },
+    {
+      "w": "videos",
+      "start": 0.56,
+      "end": 0.88
+    },
+    {
+      "w": "like",
+      "start": 0.96,
+      "end": 1.04
+    },
+    {
+      "w": "this",
+      "start": 1.12,
+      "end": 1.28
+    },
+    {
+      "w": "one?",
+      "start": 1.36,
+      "end": 1.92
+    },
+    {
+      "w": "Visit",
+      "start": 2.0,
+      "end": 2.24
+    },
+    {
+      "w": "the",
+      "start": 2.28,
+      "end": 2.32
+    },
+    {
+      "w": "website,",
+      "start": 2.4,
+      "end": 3.12
+    },
+    {
+      "w": "the",
+      "start": 3.2,
+      "end": 3.28
+    },
+    {
+      "w": "link",
+      "start": 3.4,
+      "end": 3.52
+    },
+    {
+      "w": "is",
+      "start": 3.6,
+      "end": 3.68
+    },
+    {
+      "w": "in",
+      "start": 3.76,
+      "end": 3.8
+    },
+    {
+      "w": "the",
+      "start": 3.84,
+      "end": 3.88
+    },
+    {
+      "w": "description.",
+      "start": 3.92,
+      "end": 4.8
+    }
+  ]
+}

@@ -174,6 +174,28 @@ every frame" and "I want nanoscopic zoom continue inside the chip world and make
 - **QA** (`camera_motion.py`, tracked features + RANSAC camera fit, transitions excluded): "Camera smooth: jiggle"
   rms <= 0.9 and "direction reversals" <= 6/min. v2 measured 5.2 rms / 45 reversals per min.
 
+### Camera-jump review (Face ID reel, 29 Nov 2026) - adds to the rules above
+Ved: "too much camera jump" -> `scripts/camera_jumps.py <project> --from A --to B --strips` lists each moment (time,
+scene, word, speed, pan/zoom, likely cause) with frame strips; look before fixing (a big bright object crossing the frame
+also measures as camera). Fixes that worked (5-15 s shake rms 1.06 -> 0.60 on the quarter-size check):
+- shot camera (`shots.json`): punch-ins <= 1.08x, x/y pull halved, 60-frame (2 s) sine eases;
+- an object/phone that covers most of the frame moves >= 1 s with ONE ease (`smooth(easeIO(x))` peaks at 2.25x);
+- the next scene at the same framing: `openPush: false` (or cancel the push), never a 10 % zoom through a dissolve;
+- NanoZoom: >= 2 s (60+ design frames) for a 3-4x span; a portal zoom-through: <= ~1.6x on the outgoing world under the
+  crossfade (a 9x door zoom measured 12 %/frame);
+- the hook may keep ONE fast designed move (rewind dive / microscope plunge) - name it in the hand-over.
+
+### Text fit (Ved, 3 Dec 2026) - applies to every video
+Ved found in bot-scan-reel v2: "remote control over the network" running out of the Docker API card, "EXPOSED TO THE
+INTERNET" spilling past the 2375 card and the "pi" wordlist chip hanging off its panel. Cause: world code typed
+card widths by hand, SVG text never wraps or clips, and no gate measured it. Rules: size every box from its text
+(`src/kit/fit.ts`: `plateW`, `fitSize`, `rowFit`; widest state of a changing label, finished text of a typed line);
+no callout/chip/cursor tag on top of another text; scrolling lists clip below their header. Gate:
+`scripts/text_fit.py` renders every 6th frame with a probe (kit/textprobe.tsx) that measures the real on-screen
+boxes and FAILs overflow / off-card / clipped / covered / text-overlap lasting >= 0.4 s (shorter = a card flying past), with a crop of each in
+`out/text_fit/`; qa_explainer runs it. A deliberate design (a digit rolling inside a counter window) goes to
+`text_fit_allow` in script.json WITH a `why`.
+
 ### Shorts/Reels safe area (Ved, 25 Nov 2026) - applies to every video
 Ved: "bottom part ... YouTube username and description come - safe area - shift entire video above 15 %; also
 caption make 20 % decrease size so top area also safe". The apps draw over three zones of a 9:16 frame:

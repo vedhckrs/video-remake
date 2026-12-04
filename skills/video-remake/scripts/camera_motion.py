@@ -69,12 +69,14 @@ def _smooth(v, k=9):
 
 
 def metrics(path, fps=30, v=None, cuts=None, guard=0.4):
-    """cuts: scene-boundary times (s); +-guard s around each is skipped (transitions blend two worlds on purpose)."""
+    """cuts: scene-boundary times (s), or (time, guard) pairs; +-guard s around each is skipped (transitions blend two
+    worlds on purpose)."""
     v = motion(path, fps) if v is None else v
     if cuts:
         keep = np.ones(len(v), bool)
         for c in cuts:
-            keep[max(0, int((c - guard) * fps)):int((c + guard) * fps)] = False
+            c, g = c if isinstance(c, (tuple, list)) else (c, guard)   # (time, own guard) for long transitions
+            keep[max(0, int((c - g) * fps)):int((c + g) * fps)] = False
         v = v[keep]
     mins = len(v) / fps / 60
     spd = np.linalg.norm(v, axis=1)

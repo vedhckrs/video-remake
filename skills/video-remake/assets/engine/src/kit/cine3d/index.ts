@@ -6,6 +6,8 @@ export * from './innards';
 export * from './transistor';
 export * from './macbook';
 export * from './macinnards';
+export {Phone as Phone2D, PW as PHONE2D_W, PH as PHONE2D_H, mixPose, phonePoint, notchOf, NOTCH as PHONE2D_NOTCH, GLASS_Z, type Pose as Pose2D, type Screen as PhoneScreen, type PhoneView as Phone2DView} from './phone2d';
+export {IOSScreen} from './ios';
 export * from './internals';
 export * from './wafer';
 export * from './stack';
