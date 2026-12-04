@@ -8,14 +8,23 @@
 // lands in the clear left two-thirds, two lines; held, then a slow fade to black over the last ~0.8 s. No channel name.
 import React from 'react';
 import type {SceneProps} from '../../../src/kit/types';
-import {LayerStack3D, PhoneShot} from '../../../src/kit/cine3d';
-import {APPLE_STACK} from './finale_s09';
-import {Backdrop, CPU, Eyebrow, FONT, Feed, Frame, GPU, GlassCard, INK, Lens, MONO, MUTE, TickMark, Title, cl, lerp, moves, okey, out3, q5, roll, seg, sm, wordAt, type O} from './finale_kit';
+import {LayerStack3D, PhoneShot, Stage3D, WaferStudio, camAt, phoneView, type PoseKey, type V3} from '../../../src/kit/cine3d';
+import {ActTimer} from './chip_timer';
+import {APPLE_STACK, C2 as S09_END, ST_SC, ST_X} from './finale_s09';
+import {Backdrop, CPU, Eyebrow, FONT, Feed, Frame, GPU, GlassCard, IllTag, INK, Lens, MONO, MUTE, TickMark, Title, cl, lerp, moves, okey, out3, q5, roll, seg, sm, wordAt, type O} from './finale_kit';
 
-const FOCUS: [number, number, number] = [0, 0, -0.455];
-const C0: O = {yaw: 104, pitch: 13, dist: 36, fov: 24, tgt: [0, 0.0, -1.4]};
-const C1: O = {yaw: 141, pitch: 10, dist: 30.5, fov: 24, tgt: [0.3, 0.2, 0]};      // Act 1's opening framing (front three-quarter)
-const C2: O = {yaw: 147, pitch: 8, dist: 27.5, fov: 24, tgt: [0.25, 0.2, 0]};    // the slow push at the end
+// One world shared with S09's end: the stack where S09 left it (x = ST_X), S09's last camera (C2 of S09) on frame 0.
+// The real iPhone stands BEHIND the stack, its back three-quarter to the camera (back normal 30 degrees off the view).
+// Fold: the stack shrinks and slides into the phone's back (one eased move, ~1.1 s) while the camera eases onto the phone
+// (one move, frames 0..80). Turn: the phone itself turns 111 degrees to Act 1's front framing (one eased turn, ~1.7 s),
+// screen lighting as it comes round. Lights stay put, so reflections sweep across the turning phone.
+const PP: V3 = [ST_X - 2.75, 3.2, -7.5];          // the phone's centre, behind the stack along the S09 view
+const CAM_YAW = S09_END.yaw;                       // 20
+const PSI0 = CAM_YAW - 30, PSI1 = CAM_YAW - 141;   // back 3/4 to the camera -> Act 1's front three-quarter (relative 141)
+const CF: O = {yaw: CAM_YAW, pitch: 10, dist: 30.5, fov: 24, tgt: [PP[0], PP[1] + 0.2, PP[2]]};   // Act 1's opening framing
+const CP: O = {yaw: CAM_YAW + 6, pitch: 8, dist: 27.5, fov: 24, tgt: [PP[0], PP[1] + 0.2, PP[2]]}; // the slow push at the end
+const STACK_LIT = [0.543, 0.543, 0.543, 0.44];    // S09's last frame
+const STACK_H = 4 * 0.8 + 3 * 0.05;               // a merged stack's height at scale 1
 
 /** feed speed (px per design frame): steady, a flick on the thumb, settling to rest at the end */
 const vel = (t: number, tThumb: number, tSettle: number) => {
@@ -46,13 +55,24 @@ export const S10: React.FC<SceneProps> = ({t, W, H, spec}) => {
   const tWhy = w('why', 318);
   const END = 402;
 
-  // camera: the turn to Act 1's front framing, then one slow push while 'you never notice a thing'
-  const o = moves(t, C0, [[-4, tScroll + 26, C1], [tNever - 12, tWhy - 22, C2]]);
-  const cam = okey(o, FOCUS);
-  // the stack slides into the phone
-  const fold = q5(seg(t, -2, 30));
+  // camera: one eased move from S09's last view onto the phone, then one slow push while 'you never notice a thing'
+  const o = moves(t, S09_END, [[0, 80, CF], [tNever - 12, tWhy - 22, CP]]);
+  const cam = okey(o);
+  // the phone: fades in behind the stack, then one eased turn to the front
+  const turn = sm(seg(t, 26, 78));
+  const psi = lerp(PSI0, PSI1, turn);
+  const pose: PoseKey[] = [{t: 0, yaw: psi, pitch: 0, pos: PP}];
+  const phoneA = sm(seg(t, 1, 18));
+  const floorK = sm(seg(t, 20, 60));
+  // the stack shrinks and slides into the phone's back (its centre ends on the back glass)
+  const fold = q5(seg(t, 2, 36));
   const stackOn = fold < 0.995;
-  const screenOn = sm(seg(t, 16, 34));
+  const back = phoneView({t, cam, pose, W, H}).world([0, 0, 0.13]);
+  const sc = ST_SC * Math.pow(0.02 / ST_SC, fold);
+  const cen: V3 = [lerp(ST_X, back.x, fold), lerp(STACK_H * ST_SC / 2, back.y, fold), lerp(0, back.z, fold)];
+  const stackPos: V3 = [cen[0], cen[1] - STACK_H * sc / 2, cen[2]];
+  const screenOn = sm(seg(t, 46, 70));
+  const timerA = 1 - sm(seg(t, 0, 12));
   const scroll = scrollAt(t, tThumb, END + 60);                       // still scrolling to the very end
   // touch point
   const tA = sm(seg(t, tThumb - 4, tThumb + 2)) * (1 - sm(seg(t, tThumb + 14, tThumb + 22)));
@@ -75,10 +95,11 @@ export const S10: React.FC<SceneProps> = ({t, W, H, spec}) => {
   const PX = 1236, PY = [330, 420, 510];
   return (
     <div style={{position: 'absolute', inset: 0, overflow: 'hidden', background: '#03050A'}}>
-      <Frame W={W}><Backdrop gx={lerp(50, 72, side)} gy={46} /></Frame>
+      <Frame W={W}><Backdrop gx={lerp(56, 72, side)} gy={48} /></Frame>
       <div style={{position: 'absolute', inset: 0, transformOrigin: '50% 0%', transform: side > 0.0005 ? `translate(${480 * side * (W / 1920)}px, ${40 * side * (W / 1920)}px) scale(${lerp(1, 0.76, side)})` : undefined,
                    filter: side > 0.003 ? `brightness(${1 - 0.28 * side})` : undefined}}>
-        <PhoneShot t={t} W={W} H={H} cam={cam} fx={{dof: {range: 7, blur: 9}}} light={{main: 1.3, fill: 1.6}} floor={{y: -5.02, shadow: 0.7, reflect: 0.3 * (1 - sm(side * 2.5))}}
+        <div style={{position: 'absolute', inset: 0, opacity: phoneA}}>
+        <PhoneShot t={t} W={W} H={H} cam={cam} pose={pose} fx={{dof: {range: 7, blur: 9}}} light={{main: 1.3, fill: 1.6}} floor={{y: PP[1] - 5.02, shadow: 0.7 * floorK, reflect: 0.3 * floorK * (1 - sm(side * 2.5))}}
           screen={
             <div style={{position: 'absolute', inset: 0}}>
               <Feed scroll={scroll} />
@@ -91,11 +112,19 @@ export const S10: React.FC<SceneProps> = ({t, W, H, spec}) => {
               <div style={{position: 'absolute', inset: 0, background: '#000', opacity: 1 - screenOn}} />
             </div>
           }>
-          {stackOn ? (
-            <LayerStack3D layers={APPLE_STACK} merge={1} lit={[0.6, 0.6, 0.6, 0.6].map((v) => v * (1 - 0.5 * fold))} scale={lerp(0.5, 0.015, fold)}
-              pose={{yaw: lerp(20, 0, fold), pitch: 0, roll: 0, pos: [lerp(0, 0, fold), lerp(-2.6, -0.1, fold), lerp(-3.4, -0.6, fold)]}} />
-          ) : null}
         </PhoneShot>
+        </div>
+        {/* the stack, lit and framed exactly as S09 left it, folding into the phone's back */}
+        {stackOn ? (
+          <Stage3D t={t} W={W} H={H} cam={camAt(cam, t)} fx={{dof: {range: 30, blur: 4}}}>
+            <WaferStudio target={[ST_X, 2.9, 0]} radius={9} top={1} sky={0.3} skyYaw={o.yaw + 180} skyPitch={o.pitch + 4} skyDist={40} skySize={[40, 16]} skyRoll={0} skyFill={0.15} />
+            <LayerStack3D layers={APPLE_STACK} merge={1} gap={0.9} lit={STACK_LIT.map((v) => v * (1 - 0.4 * fold))} scale={sc} pose={{yaw: 0, pitch: 0, roll: 0, pos: stackPos}} />
+          </Stage3D>
+        ) : null}
+        <Frame W={W}>
+          <ActTimer x={960 - 310} y={78} w={620} appear={timerA} progress={0.62} done={1} />
+          <IllTag a={timerA} />
+        </Frame>
         <Frame W={W}>
           {/* chip, iOS, app: three thin plates light in turn, then merge into one */}
           {[{at: tChip, l: 'Chip', c: CPU}, {at: tSystem, l: 'iOS', c: GPU}, {at: tApp, l: 'App', c: '#FFC766'}].map((p, i) => (
