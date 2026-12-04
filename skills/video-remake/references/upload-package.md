@@ -9,8 +9,12 @@ Changed 25 Nov 2026 to ONE zip (Ved, on the fps video):
 > "give me proper zip file for this video ... final video mp4 file 1080p with updated thumbnail and both separate
 > folder Instagram and YouTube .md upload detailed ... in one zip file", then "Yes, add to skill"
 
+Changed 5 Dec 2026 to a FOLDER, no zip (Ved, after the Nvidia package):
+> "from next time i dont want zip file i want only fodler"
+
 **When:** only after Ved approves the final cut ("good to go", "final render", "upload package", "ready to post").
-**Deliverable per video (default):** ONE zip, `<Name>_Final_Upload.zip`:
+**Deliverable per video (default):** ONE folder, `<Name>_Final_Upload/` - no zip (`build --zip` adds one only when Ved
+asks):
 ```
 <Name>_Final_Upload/
 ├── README.md                              written by `build`: the tree, the specs, before-you-upload steps
@@ -25,11 +29,12 @@ Changed 25 Nov 2026 to ONE zip (Ved, on the fps video):
     ├── UPLOAD_INSTAGRAM.md
     └── grid_preview_1080x1440.jpg
 ```
-The video and the thumbnail sit once in the main folder, so the zip is half the size of two self-contained zips.
-**Only when Ved asks for separate zips:** `build --layout split` makes the older `<Name>_YouTube.zip` and
-`<Name>_Instagram.zip`, each with its own copy of the video and its platform's cover name.
+The video and the thumbnail sit once in the main folder, so the package is half the size of two self-contained ones.
+A second language goes in with `build --add "Instagram/<Name>_Hinglish_1080x1920_60fps.mp4=<file>"`.
+**Only when Ved asks for separate packages:** `build --layout split` makes `<Name>_YouTube/` and `<Name>_Instagram/`,
+each with its own copy of the video and its platform's cover name.
 **Where:** the folder Ved names. In Nov 2026 that was `C:\Users\VED\Documents\Local\Reverse\upload-packages` (pass `--dest`); the default is `<VB>\upload-packages`.
-**Worked examples:** `references/example-upload/` (the guides, the cover prompts and preview images). Copy their structure, not their facts. `fps-explainer/` is the one-zip layout (with its README); `ssd-explainer/` and `reanimate/` are the older split layout, so their file names differ.
+**Worked examples:** `references/example-upload/` (the guides, the cover prompts and preview images). Copy their structure, not their facts. `fps-explainer/` is the one-package layout (with its README); `ssd-explainer/` and `reanimate/` are the older split layout, so their file names differ.
 
 Run with core python: `rm/upload_package <project> <command>` (see the script's docstring).
 
@@ -53,19 +58,20 @@ Run with core python: `rm/upload_package <project> <command>` (see the script's 
    It warns if the headline starts inside the top 12% (app buttons).
 6. **Write the two guides** into `<project>/upload/UPLOAD_YOUTUBE.md` and `UPLOAD_INSTAGRAM.md` (checklists below), using the file names of the layout you will build (next section). Give each guide a short **Quick start** (3 steps) at the top. `build` refuses guides that still contain template markers (`{{`, `TODO`, `TBD`, `<<`…) or that name the other layout's files.
 7. **Build:** `rm/upload_package <project> build --dest "<folder>" --note "<version line>" --note "<QA line>"` (add `--force` to replace an earlier build).
-   - It makes the `<Name>_Final_Upload/` folder (above) and its zip, and writes `README.md` from the master's specs. Each `--note` adds a row to the README's video table, e.g. `"v2, the final: the safe-area version Ved approved on 25 Nov"` and `"QA 17/18 with 0 hard fails; safe-area text check PASS"`.
-   - `--layout split` makes the two older zips instead (only when Ved asks).
-   - Media files go in stored, text files deflated.
-   - It verifies each zip: CRC test, exactly the expected files, every file extracted and SHA-256-compared with its source, the MP4 re-probed, and text files decoded as UTF-8.
+   - It makes the `<Name>_Final_Upload/` folder (above) - no zip unless `--zip` - and writes `README.md` from the master's specs. Each `--note` adds a row to the README's video table, e.g. `"v2, the final: the safe-area version Ved approved on 25 Nov"` and `"QA 17/18 with 0 hard fails; safe-area text check PASS"`.
+   - `--layout split` makes two platform folders instead (only when Ved asks).
+   - It verifies the folder: exactly the expected files, every file SHA-256-compared with its source, every MP4 re-probed, and text files decoded as UTF-8. With `--zip` it also zips (media stored, text deflated) and checks the zip the same way after a CRC test and a full extract.
 8. **Hand over:**
-   - the zip path, its size, the tree of its contents, and the specs line (resolution, fps, codec, Mbps, LUFS, true peak);
+   - the folder path, its size, the tree of its contents, and the specs line (resolution, fps, codec, Mbps, LUFS, true peak);
    - the credits spent, with the balance before and after;
    - the cover images sent with SendUserFile;
    - the steps only Ved can do: posting, the comment-to-DM tool, the cover crop;
    - no "done" claim for anything unverified.
 
 ## Two languages in one package (4 Dec 2026)
-English video for YouTube + Hinglish twin for Instagram: run `master` in both projects, then assemble by hand -
+**Since 5 Dec 2026:** `master` both projects, then `build --add "Instagram/<Name>_Hinglish_1080x1920_60fps.mp4=<hi project>/upload/<file>.mp4"`
+(the English master stays in the main folder for YouTube; UPLOAD_INSTAGRAM.md must name the Hinglish file).
+The older hand-assembled layout (4 Dec 2026):
 `<Name>_Thumbnail_1080x1920.jpg` + master PNG in the main folder, `YouTube/<Name>_YouTube_English_1080x1920_60fps.mp4`
 + `UPLOAD_YOUTUBE.md` + `captions_en.srt` + `frame_pick_*.jpg`, `Instagram/<Name>_Instagram_Hinglish_1080x1920_60fps.mp4`
 + `UPLOAD_INSTAGRAM.md` (Hinglish caption, 5 hashtags) + `grid_preview_1080x1440.jpg`, a README; zip (media stored,
@@ -74,9 +80,9 @@ fallback frame by LOOKING (0:05 caught a plate mid-swap; 0:04.7 was clean).
 
 ## File names in the guides (checked by `build`)
 
-The guides must name the files exactly as they appear in the zip, and say where each one is.
+The guides must name the files exactly as they appear in the package, and say where each one is.
 
-| | One zip (default) | `--layout split` |
+| | One folder (default) | `--layout split` |
 |---|---|---|
 | Video | `<Name>_1080x1920_60fps.mp4`, "main folder" | same name, in each platform folder |
 | Thumbnail / cover | `<Name>_Thumbnail_1080x1920.jpg`, "main folder", in BOTH guides | YouTube `thumbnail_shorts_1080x1920.jpg`, Instagram `reel_cover_1080x1920.jpg` |
@@ -84,7 +90,7 @@ The guides must name the files exactly as they appear in the zip, and say where 
 | Captions, fallback frame | `captions_en.srt`, `frame_pick_*.jpg`, "this folder" (YouTube) | same names |
 | Grid preview | `grid_preview_1080x1440.jpg`, "this folder" (Instagram) | same name |
 
-In the one-zip layout the "Files you'll use" table gets a **Where** column ("main folder" / "this folder").
+In the one-folder layout the "Files you'll use" table gets a **Where** column ("main folder" / "this folder").
 `build` stops when a guide never names the master MP4 or its thumbnail, or still names the other layout's thumbnail.
 
 ## Cover (Ved, latest 4 Dec 2026)
@@ -158,7 +164,7 @@ In practice GPT 2.6 put the headline top at about y = 245 (of 1920) even when as
 
 ## YouTube guide checklist (`UPLOAD_YOUTUBE.md`)
 
-1. **Quick start** (3 steps), then the **files table** (with a Where column in the one-zip layout), the specs line, and that a vertical video ≤ 3 min becomes a Short automatically.
+1. **Quick start** (3 steps), then the **files table** (with a Where column in the one-folder layout), the specs line, and that a vertical video ≤ 3 min becomes a Short automatically.
 2. **Upload flow: phone first, then desktop Studio.**
    - Desktop Studio can't change a Short's thumbnail. In the app, the ✏️ on the thumbnail allows an image upload where it's rolled out; otherwise use the fallback frame at m:ss.
    - Upload as Private, finish the details on desktop, upload the captions (Subtitles → English → Upload file → **With timing**), check on the phone, then go Public or Scheduled ("When your viewers are on YouTube" in Analytics → Audience; never invent a "best time").
@@ -190,7 +196,7 @@ In practice GPT 2.6 put the headline top at about y = 245 (of 1920) even when as
 
 ## Instagram guide checklist (`UPLOAD_INSTAGRAM.md`)
 
-1. **Quick start** (3 steps), then the **files table** (with a Where column in the one-zip layout), the specs line (Reels up to 3 min; burned-in captions inside the safe zone), and "no other app's watermark".
+1. **Quick start** (3 steps), then the **files table** (with a Where column in the one-folder layout), the specs line (Reels up to 3 min; burned-in captions inside the safe zone), and "no other app's watermark".
 2. **Comment-keyword promise** (if the CTA uses one): set up the comment-to-DM automation **before** posting. Give:
    - ManyChat (free plan, Instagram professional account) steps: trigger "comments on post/reel", the keyword, a public reply and the DM text;
    - a test from a second account;

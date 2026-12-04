@@ -3,7 +3,7 @@ Instagram upload package, thumbnail from Magnific, .md upload guide"; 25 Nov 202
 updated thumbnail and both separate folder Instagram and YouTube .md upload detailed ... in one zip file").
 
 One master MP4 that suits both YouTube Shorts and Instagram Reels, English captions, the cover, and by default ONE
-verified zip, <Name>_Final_Upload.zip:
+verified FOLDER (Ved, 5 Dec 2026: "I don't want zip file, I want only folder"; `build --zip` adds a zip on request):
   <Name>_Final_Upload/
     README.md                                  what's inside, specs, before-you-upload steps (written by `build`)
     <Name>_1080x1920_60fps.mp4                 the final video, once, for both platforms
@@ -11,16 +11,16 @@ verified zip, <Name>_Final_Upload.zip:
     <Name>_Thumbnail_master_<WxH>.png          the untouched full-size original
     YouTube/    UPLOAD_YOUTUBE.md, captions_en.srt, frame_pick_<m>m<ss>s.jpg
     Instagram/  UPLOAD_INSTAGRAM.md, grid_preview_1080x1440.jpg
-`build --layout split` makes the older two zips instead (<Name>_YouTube.zip / <Name>_Instagram.zip, each with its
-own copy of the video). The whole step (cover prompt for GPT Image 2.6, guide checklists, platform rules) is in
+`build --layout split` makes two folders instead (<Name>_YouTube/ / <Name>_Instagram/, each with its own copy of
+the video). The whole step (cover prompt for GPT Image 2.6, guide checklists, platform rules) is in
 references/upload-package.md - read it first.
 
 usage (core python):
   upload_package.py <project> master [--name NAME] [--title TEXT]   # master MP4 + captions_en.srt + checks
   upload_package.py <project> frames [--every 3]                    # contact sheet for picking a fallback frame
   upload_package.py <project> cover <image> [--frame SEC]           # 1080x1920 cover, 3:4 grid preview, frame pick
-  upload_package.py <project> build [--dest DIR] [--force] [--layout combined|split] [--note TEXT ...]
-                                                                    # the zip(s), verified
+  upload_package.py <project> build [--dest DIR] [--force] [--layout combined|split] [--note TEXT ...] [--add REL=FILE] [--zip]
+                                                                    # the package folder(s), verified
 Everything is written to <project>/upload/ until `build` copies it to --dest (default <VB>/upload-packages).
 """
 import argparse
@@ -434,7 +434,7 @@ def readme_text(st, top, files, thumb, notes):
              f"Made {made}. One package for both platforms. Start with the guide for the platform you're posting to.", "",
              "## What's inside", "", "```", *tree, "```", "",
              "The video and the thumbnail are kept once in the main folder (not copied into each platform folder) "
-             "so the zip stays small. Both guides point to them.", "",
+             "so the package stays small. Both guides point to them.", "",
              "## The final video", "", "| | |", "|---|---|", f"| File | `{st['master']}` |",
              f"| Picture | {W} × {H} vertical (9:16), 60 fps, H.264, about {st.get('video_mbps', '?')} Mbps |",
              f"| Length | {st.get('duration', 0):.1f} seconds |",
@@ -449,16 +449,18 @@ def readme_text(st, top, files, thumb, notes):
     return "\n".join(lines)
 
 
-def pack(dest, top, files, master_rel, force):
-    """Write dest/top/ and dest/top.zip from {relative path: source Path | generated text}, then verify the zip:
-    CRC, every file extracted and SHA-256-compared, the video re-probed, text files decoded as UTF-8."""
+def pack(dest, top, files, master_rel, force, make_zip=False):
+    """Write dest/top/ from {relative path: source Path | generated text} and verify the FOLDER (Ved, 5 Dec 2026: "from
+    next time I don't want zip file, I want only folder"): exactly the expected files, every copy SHA-256-identical to
+    its source, every video re-probed, text files decoded as UTF-8. With make_zip (`build --zip`, only when Ved asks)
+    also dest/top.zip, verified the same way after a CRC test and a full extract."""
     folder, zp = dest / top, dest / f"{top}.zip"
-    if folder.exists() or zp.exists():
+    if folder.exists() or (make_zip and zp.exists()):
         if not force:
-            die(f"{folder} or its zip exists - pass --force to replace them")
+            die(f"{folder}{' or its zip' if make_zip else ''} exists - pass --force to replace it")
         if folder.exists():
             shutil.rmtree(folder)
-        if zp.exists():
+        if make_zip and zp.exists():
             zp.unlink()
     folder.mkdir()
     for rel, src in files.items():
@@ -468,34 +470,45 @@ def pack(dest, top, files, master_rel, force):
             out.write_text(src, encoding="utf-8", newline="\n")
         else:
             shutil.copy2(src, out)
-    with zipfile.ZipFile(zp, "w") as z:
-        for rel in sorted(files):
-            comp = zipfile.ZIP_DEFLATED if rel.endswith((".md", ".srt")) else zipfile.ZIP_STORED
-            z.write(folder / rel, arcname=f"{top}/{rel}", compress_type=comp)
-    with zipfile.ZipFile(zp) as z:
-        crc = z.testzip()
-        names = set(z.namelist())
-        tmp = Path(tempfile.mkdtemp())
-        z.extractall(tmp)
-    try:
-        complete = names == {f"{top}/{rel}" for rel in files}
-        same = complete and all(sha(folder / rel) == sha(tmp / top / rel) for rel in files)
+
+    def check(root):
+        present = {p.relative_to(root).as_posix() for p in root.rglob("*") if p.is_file() and p.name != ".DS_Store"}
+        complete = present == set(files)
+        same = complete and all(sha(root / rel) == (sha(src) if not isinstance(src, str) else sha(folder / rel))
+                                for rel, src in files.items())
         vid_ok = True
         for rel in [master_rel] + [r for r in files if r.endswith(".mp4") and r != master_rel]:   # every video
-            v, au, _ = probe(tmp / top / rel)
+            v, au, _ = probe(root / rel)
             vid_ok = vid_ok and bool(v and v["codec_name"] == "h264" and (int(v["width"]), int(v["height"])) == (W, H) and au)
         for rel in files:
             if rel.endswith((".md", ".srt")):
-                (tmp / top / rel).read_text(encoding="utf-8")
-    finally:
-        shutil.rmtree(tmp, ignore_errors=True)
-    ok = crc is None and same and vid_ok
-    print(f"{'OK ' if ok else 'BAD'} {zp}  {zp.stat().st_size / 1e6:.1f} MB  {len(files)} files:")
+                (root / rel).read_text(encoding="utf-8")
+        return complete, same, vid_ok
+
+    complete, same, vid_ok = check(folder)
+    ok, crc, out = complete and same and vid_ok, None, folder
+    if make_zip:
+        with zipfile.ZipFile(zp, "w") as z:
+            for rel in sorted(files):
+                comp = zipfile.ZIP_DEFLATED if rel.endswith((".md", ".srt")) else zipfile.ZIP_STORED
+                z.write(folder / rel, arcname=f"{top}/{rel}", compress_type=comp)
+        tmp = Path(tempfile.mkdtemp())
+        try:
+            with zipfile.ZipFile(zp) as z:
+                crc = z.testzip()
+                z.extractall(tmp)
+            zc, zs, zv = check(tmp / top)
+            ok = ok and crc is None and zc and zs and zv
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+        out = zp
+    size = sum(p.stat().st_size for p in folder.rglob("*") if p.is_file()) if not make_zip else zp.stat().st_size
+    print(f"{'OK ' if ok else 'BAD'} {out}{'/' if not make_zip else ''}  {size / 1e6:.1f} MB  {len(files)} files:")
     for rel in sorted(files):
         print(f"      {top}/{rel}")
     if not ok:
-        die(f"verification failed for {zp} (crc={crc}, all files present={complete}, identical={same}, video={vid_ok})")
-    return zp
+        die(f"verification failed for {out} (crc={crc}, all files present={complete}, identical={same}, video={vid_ok})")
+    return out
 
 
 def cmd_build(P, a):
@@ -529,7 +542,7 @@ def cmd_build(P, a):
         for spec in a.add or []:          # second language (5 Dec 2026): --add Instagram/<Name>_Hinglish_...mp4=<path>
             rel, _, src = spec.partition("=")
             if not rel or not src or not Path(src).exists():
-                die(f"--add needs <path in zip>=<existing file>, got '{spec}'")
+                die(f"--add needs <path in the package>=<existing file>, got '{spec}'")
             files[rel] = Path(src)
         for rel in files:                 # a guide must name every video it sits next to
             if rel.endswith(".mp4") and rel.startswith("Instagram/") and \
@@ -537,7 +550,7 @@ def cmd_build(P, a):
                 die(f"UPLOAD_INSTAGRAM.md never names {Path(rel).name} - update the guide first")
         top = f"{name}_Final_Upload"
         files = {"README.md": readme_text(st, top, files, thumb, a.note or []), **files}
-        zips.append(pack(dest, top, files, st["master"], a.force))
+        zips.append(pack(dest, top, files, st["master"], a.force, a.zip))
     else:
         yt = {st["master"]: up / st["master"], SPLIT_THUMB["YouTube"]: up / "cover_1080x1920.jpg",
               "UPLOAD_YOUTUBE.md": up / "UPLOAD_YOUTUBE.md"}
@@ -550,8 +563,8 @@ def cmd_build(P, a):
         ig = {st["master"]: up / st["master"], SPLIT_THUMB["Instagram"]: up / "cover_1080x1920.jpg",
               "grid_preview_1080x1440.jpg": up / "grid_preview_1080x1440.jpg", "UPLOAD_INSTAGRAM.md": up / "UPLOAD_INSTAGRAM.md"}
         for plat, files in (("YouTube", yt), ("Instagram", ig)):
-            zips.append(pack(dest, f"{name}_{plat}", files, st["master"], a.force))
-    st["built"] = {"dest": str(dest), "layout": a.layout, "zips": [str(z) for z in zips]}
+            zips.append(pack(dest, f"{name}_{plat}", files, st["master"], a.force, a.zip))
+    st["built"] = {"dest": str(dest), "layout": a.layout, "outputs": [str(z) for z in zips], "zip": bool(a.zip)}
     save_state(P, st)
 
 
@@ -571,14 +584,16 @@ def main():
     b = sub.add_parser("build")
     b.add_argument("--dest", help="output folder (default <VB>/upload-packages)")
     b.add_argument("--force", action="store_true", help="replace existing package folders/zips of this project")
+    b.add_argument("--zip", action="store_true", help="also make a verified zip of the folder - only when Ved asks "
+                   "(5 Dec 2026: folder only by default)")
     b.add_argument("--layout", choices=("combined", "split"), default="combined",
-                   help="combined (default, Ved 25 Nov 2026): ONE <Name>_Final_Upload.zip with the video + thumbnail "
-                        "once and YouTube/ + Instagram/ folders; split: <Name>_YouTube.zip + <Name>_Instagram.zip")
+                   help="combined (default, Ved 25 Nov 2026): ONE <Name>_Final_Upload/ folder with the video + thumbnail "
+                        "once and YouTube/ + Instagram/ folders; split: <Name>_YouTube/ + <Name>_Instagram/")
     b.add_argument("--note", action="append", help="extra line for the README specs table (combined), e.g. "
                    "'v2, the final: the safe-area version Ved approved' or 'QA 17/18, safe-area check PASS'")
-    b.add_argument("--add", action="append", help="combined layout: extra file '<path in zip>=<file>', e.g. the Hinglish "
+    b.add_argument("--add", action="append", help="combined layout: extra file '<path in the package>=<file>', e.g. the Hinglish "
                    "master: 'Instagram/<Name>_Hinglish_1080x1920_60fps.mp4=<hi project>/upload/<...>.mp4' (re-probed "
-                   "in the zip; UPLOAD_INSTAGRAM.md must name it)")
+                   "in the package; UPLOAD_INSTAGRAM.md must name it)")
     a = ap.parse_args()
     P = project_paths(a.project)
     {"master": cmd_master, "frames": cmd_frames, "cover": cmd_cover, "build": cmd_build}[a.cmd](P, a)

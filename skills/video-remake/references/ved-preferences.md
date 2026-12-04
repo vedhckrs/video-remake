@@ -309,4 +309,6 @@ Quotes are Ved's words. Apply them every time without asking again.
   is approved, review ONE contact sheet per round for all scenes, never stills one by one; status answers are short.
 - **Instagram caption:** "first need to have video title" -> the caption opens with the video's title; the "kit" line
   comes after the story (replaces the 3 Dec "kit line first").
+- **Package = a FOLDER, no zip** ("from next time i dont want zip file i want only fodler"): `build` writes and verifies
+  `<Name>_Final_Upload/` only; `--zip` only when he asks (replaces the 25 Nov "one zip").
 - **Posting times:** English Short on YouTube at 5:00-6:30 AM IST (US evening); Hinglish Reel on Instagram 7-10 PM IST.

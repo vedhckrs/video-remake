@@ -1,6 +1,6 @@
 ---
 name: video-remake
-description: Makes a NEW English video (1080x1920, 60 fps; on request also a Hinglish twin for Instagram from the same scenes) that edits like a reference video - same pacing, shot lengths, transitions, captions, voice pace, music tempo and SFX - on Ved's topic - script, ElevenLabs voice, code-drawn Remotion scenes with real logos and screenshots, earshot sound, render, then a metric-by-metric compare with the reference (via video-blueprint). Also makes 2.5D code-drawn tech explainers from a topic alone (a visual change on every spoken word, smooth cinematic camera, nanoscopic zoom dives), and after approval builds the upload package - 1080p60 master (120 fps blended to 60), a cover built from the video's own real art, captions, one zip with YouTube and Instagram folders and guides. Use whenever Ved says "make a video like this", "remake this format", "make an explainer on" a topic, "final render", "upload package", or gives a reel plus a new topic, repo or product - even without naming the skill. Not for a breakdown only (video-blueprint), an exact rebuild (reverse-any-video) or Hinglish AlphaTech Shorts (remotion-video-producer).
+description: Makes a NEW English video (1080x1920, 60 fps; on request also a Hinglish twin for Instagram from the same scenes) that edits like a reference video - same pacing, shot lengths, transitions, captions, voice pace, music tempo and SFX - on Ved's topic - script, ElevenLabs voice, code-drawn Remotion scenes with real logos and screenshots, earshot sound, render, then a metric-by-metric compare with the reference (via video-blueprint). Also makes 2.5D code-drawn tech explainers from a topic alone (a visual change on every spoken word, smooth cinematic camera, nanoscopic zoom dives), and after approval builds the upload package - 1080p60 master (120 fps blended to 60), a cover built from the video's own real art, captions, one package folder (no zip) with YouTube and Instagram folders and guides. Use whenever Ved says "make a video like this", "remake this format", "make an explainer on" a topic, "final render", "upload package", or gives a reel plus a new topic, repo or product - even without naming the skill. Not for a breakdown only (video-blueprint), an exact rebuild (reverse-any-video) or Hinglish AlphaTech Shorts (remotion-video-producer).
 ---
 
 > **Render:** follow `~/.claude/RENDER_SETUP.md` (120 fps master → blended 60 fps → 1080p60 H.264 CRF 16 BT.709,
@@ -300,20 +300,23 @@ the second half a frame later via inputProps `{subframe: 0.5}` / `kit/subframe.t
 must read `useCurrentFrame() + SUBFRAME`), H.264 CRF 16 slow, BT.709; audio mastered to -14 LUFS, AAC 320k. Same for
 Shorts (1080x1920) and long videos (their own size). Takes about 2x a normal render.
 Read `references/upload-package.md` first; worked examples are in `references/example-upload/`. Per video,
-ONE verified zip, `<Name>_Final_Upload.zip` (Ved, 25 Nov 2026): the master MP4 (1080x1920 60 fps, picture
+ONE verified FOLDER, `<Name>_Final_Upload/` - **no zip** (Ved, 5 Dec 2026: "from next time I don't want zip file, I
+want only folder"; `build --zip` only when he asks): the master MP4 (1080x1920 60 fps, picture
 stream-copied, audio re-mastered at AAC 320k) and the final thumbnail once in the main folder, a generated
 `README.md`, and `YouTube/` (detailed `UPLOAD_YOUTUBE.md`, `captions_en.srt`, fallback frame) and `Instagram/`
 (detailed `UPLOAD_INSTAGRAM.md`, grid preview) folders. Two languages: the English MP4 goes in `YouTube/`, the
 Hinglish MP4 in `Instagram/`: `master` both projects, then `build --add "Instagram/<Name>_Hinglish_1080x1920_60fps.mp4=<hi
-project>/upload/<...>.mp4"` (re-probed in the zip; UPLOAD_INSTAGRAM.md must name it; example `Nvidia_Number_One_Final_Upload`). Separate zips only when Ved asks (`build --layout split`):
+project>/upload/<...>.mp4"` (re-probed in the package; UPLOAD_INSTAGRAM.md must name it; example `Nvidia_Number_One_Final_Upload`). Two separate
+folders only when Ved asks (`build --layout split`):
 `rm/upload_package <project> master --name <Name> --title "<title>"` → cover: **no person, no AI face** (Ved, 4 Dec
 2026) - build it in code from the video's own REAL elements (the product, the official game/box art, unaltered and
 credited) plus the hook's headline, as a 1-frame composition (`projects/ps5-gta6-cover`, `worlds/cover.tsx`); never two
 copies of the same art (a box cover already carries the poster). GPT Image 2.6 on Magnific only when Ved asks
 (`simulate_cost` first - 175 credits - then download and delete from Magnific) →
 `frames` (pick a fallback frame) → `cover <png> --frame <sec>` → write the two guides into `<project>/upload/`
-with the one-zip file names → `build --dest "<Ved's folder>" --note "<version>" --note "<QA>"` (checks specs,
-loudness, faststart, captions, guide file names, zip CRC + byte-identical round trip).
+with the one-folder file names → `build --dest "<Ved's folder>" --note "<version>" --note "<QA>"` (checks specs,
+loudness, faststart, captions, guide file names; every file in the folder SHA-256-identical to its source, every
+video re-probed).
 
 ## Other-language versions (Hinglish) - 29 Nov 2026, process 3 Dec 2026
 Read `references/hinglish-version.md` first (Ved's 9-step process). After the English cut is approved: write the same
