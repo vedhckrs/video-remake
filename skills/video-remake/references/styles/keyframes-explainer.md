@@ -140,7 +140,9 @@ animation and new world design". So, unless a script says `"presenter": {"enable
   light pulse on every beat, motion blur at speed, parallax particles + foreground bokeh, per-world palette.
   `Draw` must ALSO react to the words (`onWord`, `wordAt`, `pulseOn`, `countOn`, `nthBeat`, `step`, `Burst`,
   `Ripple`, `SpeedLines`) - camera alone is not enough.
-- **Worlds connect** with the `portal` transition (zoom-through: the old world flies into `origin`, the new one grows
+- **Scene joins (Ved, 2 and 4 Dec 2026 - overrides the portal default):** HARD CUTS between clearly different pictures
+  (`"transition": "cut"`), or one continuous eased move inside a scene. Never cut between two framings of the same
+  subject. The old default: worlds connect with the `portal` transition (zoom-through: the old world flies into `origin`, the new one grows
   out of it); push for chapter jumps, iris into a light act, short dissolves inside one world.
 - **Scenes file** = wiring only: `S03: scene(cellsWorld)`; worlds live in `projects/<id>/worlds/*.tsx`.
 - **World art with Fable 5.2 agents** (Claude Code subagents, `model: fable` - NOT Ved's API): one isolated engine
@@ -177,6 +179,9 @@ Ved: "bottom part ... YouTube username and description come - safe area - shift 
 caption make 20 % decrease size so top area also safe". The apps draw over three zones of a 9:16 frame:
 top 0-8 % (back / search / menu icons), bottom 85-100 % (avatar, @name, Subscribe, title/description, music) and a
 right action column (x 86-98 %, y 50-86 %: like, comment, share, remix).
+- **4 Dec 2026: full frame + caption pill** (planner default): `safe.fadeTo` 0 (no dark top band - Ved: "use entire
+  frame for visual") and `captions.bg` "pill" (frosted rounded box behind each phrase). Art may run behind the captions;
+  readable text may not. Set `"caption_bg": "none"` + `"safe": {"fadeTo": 0.21}` to get the old look back.
 - **Engine default (explainer style) - the HIGHER framing since 25 Nov 2026** (Ved on six-agents v1: "why above blank
   area ... shift all visual above", then "Yes, make it default"): plan_timeline writes `project.safe = {focusY: 0.44,
   zoom: 0.86, fadeTo: 0.21}` and caption `y` 0.115. World cameras land their anchor at 44 % of the height and the
@@ -239,6 +244,13 @@ Landscape = output wider than tall; everything below is automatic and portrait o
 - Worked example: `landscape-demo` in the engine (board world + NanoZoom + Photo with a scene credit).
 
 ### Hook (Ved, 25 Nov 2026: "start 6 second no visual change, no powerful hook")
+**4 Dec 2026 - read this first, it overrides the paragraph below:** Ved: "start 6 sec camera jump multiple times". A hook
+of 10 one-frame cuts (6 of them reframing the same case or console) reads as camera jumps. Use 4-6 genuinely different
+pictures in ~6 s, ONE smooth eased camera move inside each, and get the 0.5-0.7 s change from animation inside the
+picture (slams, numbers, lights, blocks landing). Cut only to a NEW subject; no whip-zooms. `rm/cut_audit` lists every
+jump inside a scene. Approved: `projects/ps5-gta6/worlds/console_hook.tsx` (poster -> case + 2026 -> PS5 + 2020 -> VS
+split -> case on console + "how?").
+
 In the first ~6 s the picture must change BIG at least every 0.5-0.7 s - a full-screen hero per word, then a build,
 a flip, a payoff - and every pause in the voice gets its own picture event. One layout holding > 1 s is a fail even
 if details inside it move. Worked example: `six-agents` `frame_wall.tsx`. A whip-cut montage in the first ~2 s is

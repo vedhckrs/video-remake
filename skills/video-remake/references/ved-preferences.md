@@ -1,16 +1,22 @@
 # Ved's standing preferences and decisions (read before any video)
 
-These came from Ved in the sessions that built this skill (23–24 Nov 2026). They override defaults.
+These came from Ved in the sessions that built this skill (23 Nov - 4 Dec 2026). They override defaults. When two
+entries disagree, the one with the later date wins (later entries say what they replace).
 Quotes are Ved's words. Apply them every time without asking again.
 
 ## Output
-- **English only** for video-remake videos. (Hinglish AlphaTech Shorts belong to remotion-video-producer.)
+- **English** for video-remake videos. (Hinglish AlphaTech Shorts belong to remotion-video-producer.) 4 Dec 2026: when
+  Ved asks, a **Hinglish twin** of the same video for Instagram (voice Bunty, mostly English tech words, numbers written as
+  English words) - same scenes, own voice and timeline (SKILL.md "Two languages").
 - **1080×1920, 60 fps MP4**, mastered to about −14 LUFS. ("give me 1080p 60fps mp4 file")
 - **No creator handle and no channel name** on screen or in the CTA unless Ved gives one
   ("without handles @alphatechofficials and name of channel"). `"handle": null` in script.json.
+  4 Dec 2026, Explivolt channel: "Explivolt small white on top right safe area entire video transparent watermark" ->
+  `"watermark": {"text": "Explivolt"}` (top-right, below the apps' icons, 55 % white).
 - A fresh standalone skill: **never build inside Ved's Remotion repo** (`D:\AlphaTech Youtube\Remotion`)
   and never add to remotion-video-producer ("new skill dont add anything"). Work in `<VB>\remakes\engine`.
-- Never touch the `vedhckrs` GitHub account or `vedhckrs/Remotion`.
+- Never touch the `vedhckrs` GitHub account or `vedhckrs/Remotion` - the one exception is this skill's repo
+  `vedhckrs/video-remake` (below).
 
 ## Look and motion
 - Make it look real: **real SVG brand logos** (Simple Icons) and **real screenshots / feature images**
@@ -30,7 +36,11 @@ Quotes are Ved's words. Apply them every time without asking again.
 - "for listening sound use always this repo" — **earshot** (github.com/Leonxlnx/earshot). Effects and
   music are **made in code with earshot**, not AI-generated, and **earshot's ears check them**
   (`sound_design.py palette/cues/music/mix/listen`). Ved asked for "next level" sound design.
-- Every visible action gets a sound; every shot change is audible (earshot timeline: no "without a hit").
+- Every visible action gets a sound. 4 Dec 2026 ("sfx too loud"): fewer and quieter - about 1-2 sounds per event, no
+  accent on a plain cut (the next hit carries it), short tick runs, sub only under the biggest impacts, effects bus -6 dB.
+  (Replaces the 25 Nov line "every shot change is audible".)
+- Music: the default bed read as "corporate" to Ved -> compose a per-project score and give TWO 20 s previews; he chose
+  synthwave (100 BPM, E minor) for the PS5 / GTA 6 Short.
 - Prefer real-action and product-UI designs; no long chimes/bells as effects (from meta-ads-video).
 - Target: earshot `critique` "launch-grade" with no critical/major issues (achieved 0.974).
 - After the earshot checks, ask Ved for one human listen on headphones (earshot's ears are models).
@@ -65,7 +75,7 @@ Quotes are Ved's words. Apply them every time without asking again.
   else on vedhckrs stay off-limits, and none of this goes into creative2-cyber. Per-repo remote
   `https://vedhckrs@github.com/vedhckrs/video-remake.git`, local user VED / `85392668+vedhckrs@users.noreply.github.com`.
   Never change the global identity or the saved sign-ins.
-- GitHub CLI (`C:\Program Files\GitHub CLI\gh.exe`, logged in as vedhckrs) is only for `gh repo` / `gh pr`. It must
+- GitHub CLI (`C:\Program Files\GitHub CLI\gh.exe`; switch it to vedhckrs for this repo, see PC facts) is only for `gh repo` / `gh pr`. It must
   NOT be Git's credential helper (it would take over github.com and break the creative2-cyber pushes): at
   "Authenticate Git with your GitHub credentials?" answer n; check `git config --show-scope --get-all
   credential.https://github.com.helper` is empty.
@@ -86,7 +96,9 @@ Quotes are Ved's words. Apply them every time without asking again.
 - RTX 3050 8 GB, i7-14700F (28 threads), 32 GB RAM, Windows 11 Pro, work drive D:.
 - **Smart App Control is ON** since the 23 Nov 2026 restart → envs on signed python.org Python only.
 - earshot install is shared with meta-ads-video at `D:\Sumit\tools\earshot` (never reinstall).
-- No WSL; no `gh` CLI; Node 24 + Remotion 4.0.544; FFmpeg 9; Python 3.12.10 / 3.10.11 (python.org).
+- No WSL; Node 24 + Remotion 4.0.544; FFmpeg 9; Python 3.12.10 / 3.10.11 (python.org). GitHub CLI installed with TWO
+  sign-ins: the ACTIVE account is creative2-cyber (Ved's other work); for a video-remake PR run
+  `gh auth switch -h github.com -u vedhckrs`, then switch back to creative2-cyber. Commit, push and PR as separate commands.
 
 ## Explainer style (keyframes-explainer) - decided 24 Nov 2026
 - Goal (Ved): reach the level of 12 code-made 2.5D tech explainers "and even better" - "full code, no 3d
@@ -112,9 +124,14 @@ Quotes are Ved's words. Apply them every time without asking again.
   API with `scripts/api_agent.py` (`claude-fable-5-2`, effort high), one ledger per act and a hard **$25 cap per act**
   (`--act <id> --cap 25`; the runner stops an agent before a request that could cross the cap). When the cap is
   reached: SWITCH TO PLAN subagents (Claude Code Fable agents, no API) for the rest of that act and tell Ved in the status - never raise the cap (Ved, later on 26 Nov: "if Act cap hit 25$ switch to plan, no API; each Act hard cap only 25$").
-  Mind the Console's monthly spend limit too ($100; $54.50 used on 26 Nov, resets 1 Dec). Orchestration, review and
+  Mind the Console's monthly spend limit too (raised to $200 on 30 Nov). Orchestration, review and
   small fixes by the main Claude session stay on the plan. Agents already running on the plan when he said this
   (chip kit, reference pack) were left to finish.
+
+## Agents - decided 4 Dec 2026 (replaces the 26 Nov API rule above)
+- Ved: "use in our plan, don't run agent" (no API agents), then "use subagent also fable 5.2 effort high and keep my
+  opus 5.5 effort high main". -> main session Opus 5.5 / high; scene subagents Claude Code `model: "fable"`, effort high,
+  on the plan, one sandbox each; resume the same agent for fix rounds. `api_agent.py` only when Ved asks.
 
 ## Upload packages - decided 24 Nov 2026
 - After approval Ved wants: "final render file 1080p 60 fps with proper YouTube and Instagram upload package
@@ -131,8 +148,20 @@ Quotes are Ved's words. Apply them every time without asking again.
 - **"after generation thumbnail image download local AND delete from Magnific"**: save the PNG to
   `upload-packages\thumbnail-originals\`, verify it, then `creations_trash` it.
 - Delivered to `C:\Users\VED\Documents\Local\Reverse\upload-packages\` (4 zips: SSD / Reanimate × YouTube / Instagram).
-- Magnific stock (if used): `license: "premium"` + `ai_generated: "excluded"`; downloads cost 0 credits on
-  Ved's Premium plan - still check the balance before/after and tell Ved at once if it drops.
+- Magnific stock (if used): `license: "premium"` + `ai_generated: "excluded"`; downloads cost 0 credits (Plus plan since
+  27 Nov 2026) - still check the balance before/after and tell Ved at once if it drops.
+- **4 Dec 2026 (latest, overrides the GPT-face covers above):** "I don't want human in thumbnail, only real GTA poster
+  with PS5 ... or create from existing elements", then "if we show GTA poster on the case why again the same poster" ->
+  covers are built in code from the video's own REAL elements (product + official box/key art, unaltered and credited)
+  under the hook's headline; no person; never the same art twice. GPT Image 2.6 only when he asks for it.
+- Two languages: ONE zip, English MP4 in `YouTube/`, Hinglish MP4 in `Instagram/`, one shared thumbnail.
+
+## Full frame + caption pill - decided 4 Dec 2026 (overrides the dark top fade below)
+- Ved: "why the black patch on top - I want you use entire frame for visual, and for caption only make caption
+  background rounded like transparent". -> art fills 0-100 % of the height; captions on a frosted rounded pill
+  (planner default since 4 Dec: `safe.fadeTo` 0, `caption_bg` "pill"). Text still stays out of the caption band and
+  the apps' zones. Approved from before/after frames with the YouTube UI on top.
+- Text sizes on the rendered 1080 frame: labels 28 px, titles 40, hero numbers 72, credits 24; one plate style.
 
 ## Shorts/Reels safe area - decided 25 Nov 2026
 - Ved: "bottom part need 15% above shift my visual because YouTube username and description come - safe area ...
@@ -156,8 +185,14 @@ Quotes are Ved's words. Apply them every time without asking again.
   0.44, zoom: 0.86, fadeTo: 0.21}`, no scene `chapter` labels (rail off) -> captions 11.5-18.5 %, visuals ~20-84 %.
   He approved it from a before/after preview with the YouTube UI on top, and then said "Yes, make it default" -> it is
   the plan_timeline default since 25 Nov 2026 (no need to set it per video; the rail is opt-in now).
-- A whip-cut hero montage reads as "jiggle" to `camera_motion.py` (1.54 rms with it, 0.47 without); it is allowed
-  in the first ~2 s - say so in the hand-over rather than hiding it.
+- A whip-cut hero montage reads as "jiggle" to `camera_motion.py` (1.54 rms with it, 0.47 without).
+- **4 Dec 2026 (overrides the "full-screen hero per word" / whip montage above):** Ved: "start 6 sec camera jump multiple
+  times". A hook of 10 one-frame cuts, 6 of them between two framings of the SAME object, read as camera jumps. Now:
+  4-6 genuinely different pictures in the first ~6 s, one smooth eased camera move inside each, the 0.5-0.7 s change
+  coming from animation inside the picture; cut only to a new subject; no whip-zooms. `cut_audit.py` lists every jump
+  inside a scene - each must be an intended cut. Example: `projects/ps5-gta6/worlds/console_hook.tsx`.
+- Final picture (4 Dec 2026): render at 120 fps and blend to 60 (`render120.py`); blend PAIRS (2k, 2k+1) - the old
+  `tmix,fps=60` put a ghost frame on every cut.
 
 ## Real 3D for the phone and the transistor only (cine3d) - decided 26 Nov 2026
 - Ved rejected the code-drawn phones ("cheap", "poor and fake") and the flat transistor in the 16:9 iOS explainer,

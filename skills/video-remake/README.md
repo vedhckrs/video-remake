@@ -83,7 +83,9 @@ Quick health check:
 | `scripts/upload_package.py` | step 10: `master` · `frames` · `cover` · `build` → one verified `<Name>_Final_Upload.zip` (video + thumbnail, `YouTube/`, `Instagram/`, README); `--layout split` for two zips |
 | `references/upload-package.md` | step 10 guide: cover prompt (GPT 2.6 Flare 9:16), guide checklists, platform facts |
 | `references/example-upload/` | the four upload guides + cover prompts/previews from the SSD and reanimate videos |
-| `scripts/api_agent.py` | world / kit agents on Ved's Anthropic API: Fable 5.2 effort high, bash + editor + `view_image` tools, per-act ledger with a hard $ cap (`run --act <id> --cap 25 --name .. --brief .. --root <sandbox> --read <dir>`, `status --act <id>`) |
+| `scripts/render120.py` | final picture: 120 fps scene chunks (kept, `--redo` re-renders only changed scenes) blended pair-wise (2k, 2k+1) to 60 fps -> `out/<id>_raw.mp4` |
+| `scripts/cut_audit.py` | camera gate per scene + every frame jump inside a scene (jump cuts, whip-zooms) on a finished render |
+| `scripts/api_agent.py` | (only when Ved asks - default since 4 Dec 2026 is Fable subagents on the plan) world / kit agents on Ved's Anthropic API: Fable 5.2 effort high, bash + editor + `view_image` tools, per-act ledger with a hard $ cap (`run --act <id> --cap 25 --name .. --brief .. --root <sandbox> --read <dir>`, `status --act <id>`) |
 | `scripts/rmcommon.py` | paths (VB_HOME, engine, earshot, core python) |
 | `assets/engine/` | the Remotion 4.0.544 template (kit: Remake, Captions, Backdrop, ui, fx, motion, fonts) |
 | `assets/sfx_palette_ui.json` | sound roles → candidate earshot designs + plain-words `want` + level |
@@ -200,7 +202,8 @@ smoothly, not frame jiggle". So:
 - every scene is a World (`kit/explainer/world.tsx`): named anchors, a palette, Draw + Overlay; word beats come
   from `plan_timeline` (`spec.beats`); the presenter is drawn only with `"presenter": {"enabled": true}`;
 - the camera director moves only to named things, one eased move per phrase (30-54 frames), slow dolly between,
-  no shake; worlds connect with `portal` zoom-throughs; continuous dives into small things use `NanoZoom`
+  no shake; scenes join with hard cuts between different pictures (4 Dec 2026; portal zoom-throughs were the old
+  default); continuous dives into small things use `NanoZoom`
   (`kit/explainer/nano.tsx`, nested levels, one log-depth curve);
 - `qa_explainer.py` gates: a visual change on >= 90 % of spoken words, never still > 1.0 s, camera jiggle rms
   <= 0.9 and reversals <= 6/min (`camera_motion.py`);
