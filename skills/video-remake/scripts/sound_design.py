@@ -49,7 +49,7 @@ import numpy as np
 import soundfile as sf
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from rmcommon import MASTER_AF, SKILL, project_paths  # noqa: E402
+from rmcommon import IS_WIN, MASTER_AF, SKILL, project_paths  # noqa: E402
 
 SR = 48000
 os.environ.setdefault("EARSHOT_THREADS", "8")
@@ -816,7 +816,7 @@ def spot(P):
 
 # ------------------------------------------------------------------------------------------------ listen
 def listen(P, final=None):
-    exe = str(Path(sys.executable).with_name("earshot.exe"))
+    exe = str(Path(sys.executable).with_name("earshot.exe" if IS_WIN else "earshot"))
     final = Path(final) if final else P.out / f"{P.id}.mp4"
     cuesf = P.proj / "earshot_cues.json"
     rep = ["# Listening report (earshot)", ""]

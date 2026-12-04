@@ -13,8 +13,10 @@ import subprocess
 import sys
 from pathlib import Path
 
-# Root that holds envs/, models/, repos/ (override with VB_HOME).
-VB_HOME = Path(os.environ.get("VB_HOME", r"D:\VideoBlueprint"))
+# Root that holds envs/, models/, repos/ (override with VB_HOME). Windows (Ved's PC): D:\VideoBlueprint;
+# macOS (his MacBook Air M5) / Linux: ~/VideoBlueprint. No NVIDIA GPU on the Mac: every torch stage falls back to the CPU.
+IS_WIN = os.name == "nt"
+VB_HOME = Path(os.environ.get("VB_HOME") or (r"D:\VideoBlueprint" if IS_WIN else Path.home() / "VideoBlueprint"))
 ENVS = VB_HOME / "envs"
 MODELS = VB_HOME / "models"
 REPOS = VB_HOME / "repos"
@@ -35,7 +37,7 @@ def stage_environ() -> dict:
 
 
 def env_python(env: str) -> Path:
-    return ENVS / env / "Scripts" / "python.exe"
+    return ENVS / env / ("Scripts/python.exe" if IS_WIN else "bin/python")
 
 
 def env_exists(env: str) -> bool:

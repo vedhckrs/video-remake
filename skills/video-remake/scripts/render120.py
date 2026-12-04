@@ -19,7 +19,7 @@ import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from rmcommon import ENGINE, project_paths  # noqa: E402
+from rmcommon import ENGINE, NPX, project_paths  # noqa: E402
 
 BLEND = "tmix=frames=2:weights=1 1,select='mod(n,2)',setpts=N/(60*TB)"
 
@@ -64,7 +64,7 @@ def main():
         for attempt in (1, 2):   # a chunk occasionally stops with no error under load - a second run is fine
             t0 = time.time()
             with (work / "render.log").open("a", encoding="utf-8") as lf:
-                r = subprocess.run(["npx.cmd", "remotion", "render", "src/index.ts", P.id, str(c), "--codec=h264", "--muted",
+                r = subprocess.run([NPX, "remotion", "render", "src/index.ts", P.id, str(c), "--codec=h264", "--muted",
                                     "--props=" + json.dumps({"fpsScale": 2}), f"--frames={f0}-{f1}", "--crf=14",
                                     "--x264-preset=slow", "--color-space=bt709", f"--concurrency={a.tabs}",
                                     "--timeout=180000", "--gl=angle"], cwd=ENGINE, stdin=subprocess.DEVNULL,

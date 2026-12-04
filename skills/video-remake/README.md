@@ -83,6 +83,7 @@ Quick health check:
 | `scripts/upload_package.py` | step 10: `master` · `frames` · `cover` · `build` → one verified `<Name>_Final_Upload.zip` (video + thumbnail, `YouTube/`, `Instagram/`, README); `--layout split` for two zips |
 | `references/upload-package.md` | step 10 guide: cover prompt (GPT 2.6 Flare 9:16), guide checklists, platform facts |
 | `references/example-upload/` | the four upload guides + cover prompts/previews from the SSD and reanimate videos |
+| `video-blueprint/scripts/setup_mac.sh` | macOS (Apple silicon) twin of setup.ps1: core / ocr / speech / music / omnishotcut envs on the CPU (INSTALL.md section 7). All scripts pick `npx`/`npm`, `envs/<name>/bin/python`, `~/VideoBlueprint` and earshot per OS via `rmcommon` / `vbcommon` |
 | `scripts/render120.py` | final picture: 120 fps scene chunks (kept, `--redo` re-renders only changed scenes) blended pair-wise (2k, 2k+1) to 60 fps -> `out/<id>_raw.mp4` |
 | `scripts/cut_audit.py` | camera gate per scene + every frame jump inside a scene (jump cuts, whip-zooms) on a finished render |
 | `scripts/api_agent.py` | (only when Ved asks - default since 4 Dec 2026 is Fable subagents on the plan) world / kit agents on Ved's Anthropic API: Fable 5.2 effort high, bash + editor + `view_image` tools, per-act ledger with a hard $ cap (`run --act <id> --cap 25 --name .. --brief .. --root <sandbox> --read <dir>`, `status --act <id>`) |

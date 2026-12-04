@@ -4,18 +4,40 @@ import re
 from pathlib import Path
 from types import SimpleNamespace
 
-VB_HOME = Path(os.environ.get("VB_HOME", r"D:\VideoBlueprint"))
+# ---- Windows (Ved's PC) and macOS (his MacBook Air M5) - Ved, 4 Dec 2026: "I work same skill on my MacBook Air M5".
+IS_WIN = os.name == "nt"
+
+
+def default_vb_home(win: bool = IS_WIN) -> Path:
+    """<VB> root (envs, models, repos, remakes): D:\\VideoBlueprint on Windows, ~/VideoBlueprint on macOS / Linux."""
+    return Path(r"D:\VideoBlueprint") if win else Path.home() / "VideoBlueprint"
+
+
+def venv_python(venv, win: bool = IS_WIN) -> Path:
+    """The python of a virtual env folder: <venv>\\Scripts\\python.exe on Windows, <venv>/bin/python elsewhere."""
+    return Path(venv) / ("Scripts/python.exe" if win else "bin/python")
+
+
+def node_tool(name: str, win: bool = IS_WIN) -> str:
+    """npx / npm: Windows needs the .cmd shims when they are run without a shell."""
+    return f"{name}.cmd" if win else name
+
+
+NPX, NPM = node_tool("npx"), node_tool("npm")
+VB_HOME = Path(os.environ.get("VB_HOME") or default_vb_home())
 ENGINE = VB_HOME / "remakes" / "engine"          # the one Remotion project every remake renders in
 SKILL = Path(__file__).resolve().parent.parent
 BLUEPRINT_SKILL = SKILL.parent / "video-blueprint"
-CORE_PY = VB_HOME / "envs" / "core" / "Scripts" / "python.exe"
+CORE_PY = venv_python(VB_HOME / "envs" / "core")
 
 
 def _earshot_home() -> Path:
     """earshot clone with its .venv (sound design + listening). EARSHOT_HOME wins; then <VB>/tools/earshot;
-    then Ved's existing install D:\\Sumit\\tools\\earshot (shared with meta-ads-video - never reinstall it)."""
-    for c in (os.environ.get("EARSHOT_HOME"), VB_HOME / "tools" / "earshot", r"D:\Sumit\tools\earshot"):
-        if c and (Path(c) / ".venv" / "Scripts" / "python.exe").exists():
+    then Ved's existing install: D:\\Sumit\\tools\\earshot on the PC (shared with meta-ads-video - never reinstall
+    it), ~/tools/earshot on the Mac."""
+    other = r"D:\Sumit\tools\earshot" if IS_WIN else str(Path.home() / "tools" / "earshot")
+    for c in (os.environ.get("EARSHOT_HOME"), VB_HOME / "tools" / "earshot", other):
+        if c and venv_python(Path(c) / ".venv").exists():
             return Path(c)
     return VB_HOME / "tools" / "earshot"
 
@@ -26,7 +48,7 @@ MASTER_AF = ("highpass=f=30,lowshelf=f=110:g=-1.5,equalizer=f=2000:t=q:w=1.2:g=-
              "aresample=48000,alimiter=limit=0.8:attack=1:release=40:level=disabled,aresample=48000")
 
 EARSHOT = _earshot_home()
-EARSHOT_PY = EARSHOT / ".venv" / "Scripts" / "python.exe"
+EARSHOT_PY = venv_python(EARSHOT / ".venv")
 
 
 def project_paths(project_dir) -> SimpleNamespace:
