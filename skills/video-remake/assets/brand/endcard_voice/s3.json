@@ -1,0 +1,74 @@
+{
+  "id": "s3",
+  "kind": "site",
+  "voice": "Mark - Natural Conversations",
+  "text": "Learn to make videos like this. The website link is in the description.",
+  "caption": "Learn to make videos like this. The website link is in the description.",
+  "words": [
+    {
+      "w": "Learn",
+      "start": 0.0,
+      "end": 0.255
+    },
+    {
+      "w": "to",
+      "start": 0.29,
+      "end": 0.337
+    },
+    {
+      "w": "make",
+      "start": 0.372,
+      "end": 0.511
+    },
+    {
+      "w": "videos",
+      "start": 0.546,
+      "end": 0.859
+    },
+    {
+      "w": "like",
+      "start": 0.906,
+      "end": 1.057
+    },
+    {
+      "w": "this.",
+      "start": 1.091,
+      "end": 1.451
+    },
+    {
+      "w": "The",
+      "start": 1.66,
+      "end": 1.776
+    },
+    {
+      "w": "website",
+      "start": 1.823,
+      "end": 2.206
+    },
+    {
+      "w": "link",
+      "start": 2.241,
+      "end": 2.392
+    },
+    {
+      "w": "is",
+      "start": 2.438,
+      "end": 2.496
+    },
+    {
+      "w": "in",
+      "start": 2.543,
+      "end": 2.589
+    },
+    {
+      "w": "the",
+      "start": 2.612,
+      "end": 2.682
+    },
+    {
+      "w": "description.",
+      "start": 2.717,
+      "end": 3.576
+    }
+  ]
+}

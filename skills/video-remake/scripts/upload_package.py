@@ -37,7 +37,7 @@ from fractions import Fraction
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from rmcommon import MASTER_AF, VB_HOME, project_paths, spoken  # noqa: E402
+from rmcommon import MASTER_AF, VB_HOME, project_paths  # noqa: E402
 
 W, H = 1080, 1920
 SHORTS_TOP_UI = int(0.12 * H)       # top ~12 % is covered by app buttons on Shorts / Reels
@@ -179,8 +179,7 @@ def write_srt(words_json, srt_path, video_dur):
         end = min(end, video_dur)
         blocks.append(f"{i + 1}\n{_ts(start)} --> {_ts(end)}\n{_txt(c)}\n")
     Path(srt_path).write_text("\n".join(blocks), encoding="utf-8", newline="\n")
-    # Eleven v3/v4 [audio tags] are in the voice text but not spoken (tts.py drops them from the words)
-    said = spoken(data.get("text", " ".join(w["w"] for w in words))).split()
+    said = data.get("text", " ".join(w["w"] for w in words)).split()
     back = " ".join(_txt(c) for c in cues).split()
     return len(cues), max(len(_txt(c)) for c in cues), said == back
 
@@ -219,6 +218,26 @@ def cmd_master(P, a):
     r = run(args)
     if r.returncode:
         die(r.stderr[-800:])
+    if mixwav.exists():
+        # ~/.claude/RENDER_SETUP.md (Ved, 5 Dec 2026): -14 LUFS (+-0.5), true peak <= -1.5. MASTER_AF's limiter can land
+        # the AAC file near -15.6, so trim the gain from the measured result: gain -> 4x oversampled limiter -> 48 kHz.
+        g = None
+        for _ in range(4):
+            lufs, tp = loudness(dst)
+            if lufs is not None and abs(lufs + 14) <= 0.3 and tp is not None and tp <= -1.5:
+                break
+            if g is None:
+                g = round(-14 - (loudness(mixwav)[0] or -14) + 0.5, 2)
+            else:
+                g = round(g + (-14 - lufs) + (min(0, -1.6 - tp) if tp is not None else 0), 2)
+            af = f"aresample=192000,volume={g}dB,alimiter=limit=0.78:attack=1:release=60:level=disabled,aresample=48000"
+            args = ["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(src), "-i", str(mixwav), "-filter_complex",
+                    f"[1:a]{af},atrim=0:{vdur:.6f}[a]", "-map", "0:v:0", "-map", "[a]", "-c:v", "copy",
+                    "-c:a", "aac", "-b:a", "320k", "-aac_pns", "0", "-ar", "48000", "-ac", "2", "-t", f"{vdur:.6f}", *meta, str(dst)]
+            r = run(args)
+            if r.returncode:
+                die(r.stderr[-800:])
+            how = f"audio mastered from the mix WAV to -14 LUFS (gain {g:+.1f} dB, limiter -2.2 dBFS) at AAC 320k"
     # ---- checks: what both platforms want
     v, au, fm = probe(dst)
     errs = []
@@ -238,10 +257,10 @@ def cmd_master(P, a):
     if "moov" not in atoms or "mdat" not in atoms or atoms.index("moov") > atoms.index("mdat"):
         errs.append(f"not faststart: {atoms}")
     lufs, tp = loudness(dst)
-    if lufs is None or not -15.5 <= lufs <= -13.0:
-        errs.append(f"loudness {lufs} LUFS (want about -14)")
-    if tp is None or tp > -1.0:
-        errs.append(f"true peak {tp} dB (want <= -1)")
+    if lufs is None or not -14.5 <= lufs <= -13.5:
+        errs.append(f"loudness {lufs} LUFS (want -14 +-0.5, RENDER_SETUP.md)")
+    if tp is None or tp > -1.5:
+        errs.append(f"true peak {tp} dB (want <= -1.5, RENDER_SETUP.md)")
     if vdur > 180:
         errs.append(f"{vdur:.1f}s is longer than 3 min: YouTube will not treat it as a Short")
     # ---- captions

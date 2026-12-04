@@ -1,0 +1,80 @@
+{
+ "id": "k4",
+ "kind": "kit",
+ "voice": "Bunty - Punchy, Crisp and Reel King",
+ "text": "आपको भी ऐसी videos बनानी सीखनी हैं? Workflow DM कर दूंगा। Comment करो kit.",
+ "caption": "Aapko bhi aisi videos banani seekhni hain? Workflow DM kar dunga. Comment karo kit.",
+ "words": [
+  {
+   "w": "Aapko",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "w": "bhi",
+   "start": 0.36,
+   "end": 0.48
+  },
+  {
+   "w": "aisi",
+   "start": 0.56,
+   "end": 0.72
+  },
+  {
+   "w": "videos",
+   "start": 0.8,
+   "end": 1.04
+  },
+  {
+   "w": "banani",
+   "start": 1.12,
+   "end": 1.36
+  },
+  {
+   "w": "seekhni",
+   "start": 1.4,
+   "end": 1.707
+  },
+  {
+   "w": "hain?",
+   "start": 1.733,
+   "end": 2.4
+  },
+  {
+   "w": "Workflow",
+   "start": 2.64,
+   "end": 2.88
+  },
+  {
+   "w": "DM",
+   "start": 2.96,
+   "end": 3.2
+  },
+  {
+   "w": "kar",
+   "start": 3.24,
+   "end": 3.32
+  },
+  {
+   "w": "dunga.",
+   "start": 3.36,
+   "end": 3.88
+  },
+  {
+   "w": "Comment",
+   "start": 4.08,
+   "end": 4.32
+  },
+  {
+   "w": "karo",
+   "start": 4.4,
+   "end": 4.72
+  },
+  {
+   "w": "kit.",
+   "start": 4.88,
+   "end": 5.28
+  }
+ ],
+ "model": "eleven_v4"
+}

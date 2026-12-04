@@ -1,4 +1,7 @@
-"""Final picture at 120 fps blended to 60 fps (Ved, 4 Dec 2026: "120 fps frame blend into 1080p 60 fps").
+"""RETIRED 5 Dec 2026: use `render.py <project> video --blend120` (two 60 fps passes, subframe 0 / 0.5, proven on
+nvidia-number-one); this chunked version needs the engine prop fpsScale, which the kit does not have.
+
+Final picture at 120 fps blended to 60 fps (Ved, 4 Dec 2026: "120 fps frame blend into 1080p 60 fps").
 
 usage (core python):  render120.py <project dir> [--tabs 8] [--redo S01,S07]
 Renders the project at 2x its frame rate (engine input prop fpsScale 2, muted) SCENE BY SCENE into
@@ -11,6 +14,8 @@ then gets ONE half/half ghost frame. Here tmix (frame n = avg(n-1, n)) is follow
 frames = avg(2k, 2k+1), so a cut never ghosts. Measured on Ved's PC (RTX 3050, 1080x1920, 2D worlds, --gl=angle,
 8 tabs): about 1,000-1,900 frames a minute; an 82 s Short = 9,852 frames in about 8 min, the blend about 1 min.
 """
+import sys as _sys
+_sys.exit("render120.py is retired - run: render.py <project> video --blend120")
 import argparse
 import json
 import subprocess

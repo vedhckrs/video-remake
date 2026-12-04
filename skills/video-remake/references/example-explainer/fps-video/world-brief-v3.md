@@ -56,6 +56,14 @@ Apple/Samsung or any other brand logo or product name) · esports monitors up to
 ## Rules
 - Pure functions of `t`: no Math.random (sin-hash seeds), no hooks with side effects, no CSS animation, no timers.
 - TypeScript strict must pass. Unique SVG ids (prefix with your scene id, e.g. `s05-glow`).
+- **Text fits (Ved, 3 Dec 2026 - bot-scan-reel v2 had text spilling out of cards, a chip hanging off its panel and
+  labels on top of each other).** Never type a card/chip/plate width by hand (`w={210}`, `c.length * 14 + 24`):
+  size it from its text with `src/kit/fit.ts` - `plateW([every text it will ever show], size, {font, weight, ls,
+  pad})`, `fitSize()` to shrink a long line into a fixed box, `rowFit()` for a row of chips (only chips that fit are
+  drawn). A label that changes (`DOCKER API` -> `EXPOSED TO THE INTERNET`) gets the width of its LONGEST state, and a
+  typed line gets the width of its finished text. No callout, chip or cursor tag may sit on another text; a scrolling
+  list is clipped BELOW its header line. Before you report, run `<skill>/scripts/text_fit.py <sandbox>/projects/<id> --engine <sandbox>
+  --from <scene from> --to <scene to>` and fix every FAIL (`out/text_fit.md` lists them).
 - Safe area (Ved, 25 Nov): the engine already lifts + zooms worlds out (focusY 0.50, zoom 0.82) - in YOUR stills keep text, numbers and hero objects between 26 % and 84 % of the frame (the bottom 15 % carries the app's username/description; captions own 15-24 %), and avoid key text in the right 14 % below the middle (like/comment/share buttons).
 - Each world is a DIFFERENT PLACE (colour mood, environment, scale) in the same premium art direction.
 - Performance: a frame must render well under a second - a few hundred SVG elements, at most one or two small

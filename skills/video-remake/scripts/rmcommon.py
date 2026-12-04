@@ -24,6 +24,7 @@ def node_tool(name: str, win: bool = IS_WIN) -> str:
 
 
 NPX, NPM = node_tool("npx"), node_tool("npm")
+npm_cmd = node_tool            # older scripts call npm_cmd("npx")
 VB_HOME = Path(os.environ.get("VB_HOME") or default_vb_home())
 ENGINE = VB_HOME / "remakes" / "engine"          # the one Remotion project every remake renders in
 SKILL = Path(__file__).resolve().parent.parent
@@ -48,7 +49,16 @@ MASTER_AF = ("highpass=f=30,lowshelf=f=110:g=-1.5,equalizer=f=2000:t=q:w=1.2:g=-
              "aresample=48000,alimiter=limit=0.8:attack=1:release=40:level=disabled,aresample=48000")
 
 EARSHOT = _earshot_home()
-EARSHOT_PY = venv_python(EARSHOT / ".venv")
+def _earshot_python() -> Path:
+    """earshot's python. On macOS a `uv tool install earshot` venv (~/.local/share/uv/tools/earshot) also counts."""
+    p = venv_python(EARSHOT / ".venv")
+    if p.exists() or IS_WIN:
+        return p
+    uv = Path.home() / ".local" / "share" / "uv" / "tools" / "earshot"
+    return venv_python(uv) if venv_python(uv).exists() else p
+
+
+EARSHOT_PY = _earshot_python()
 
 
 def project_paths(project_dir) -> SimpleNamespace:

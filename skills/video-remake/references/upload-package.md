@@ -226,3 +226,9 @@ In practice GPT 2.6 put the headline top at about y = 245 (of 1920) even when as
 | Hashtags | 3 at the end of the description (#Shorts first) | max 5 |
 | AI disclosure | "Altered or synthetic content" only for realistic people, places or events (not needed for an AI narrator + animation) | "AI label" for realistic AI audio or imagery: ON for these videos |
 | Kids flag | Made for kids: No (COPPA, must be truthful) | — |
+
+## End card lines in the package (Ved, 3 Dec 2026)
+Every film ends on the Explivolt end card (`references/end-card.md`). In the guides:
+- **Instagram (Hinglish, KIT card):** the caption's first line is "Comment kit and get the exact workflow behind this
+  reel 🚀" (Ved's Instagram auto-reply answers "kit" with the workflow link).
+- **YouTube (English, WEBSITE card):** the description's last line is `vedikageneration.com`.

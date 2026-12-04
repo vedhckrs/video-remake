@@ -1,5 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {SUBFRAME} from './subframe';
 import type {Project, SceneProps, SceneSpec} from './types';
 import {Captions} from './Captions';
 import {Backdrop} from './Backdrop';
@@ -11,6 +12,8 @@ import {ExplainerCaptions} from './explainer/captions';
 import {SafeFrame} from './explainer/world';
 import {SourceCredit} from './explainer/media';
 import {setFrame} from './explainer/tokens';
+import {TextProbe, probeOn} from './textprobe';
+import {EndCardScene} from './endcard';
 
 /** How many frames a scene is drawn before its nominal start / after its end (transition overlap). */
 const half = (frames: number) => Math.ceil(frames / 2);
@@ -82,7 +85,7 @@ const layerStyle = (frame: number, s: SceneSpec, next: SceneSpec | undefined, W:
 };
 
 export const Remake: React.FC<{project: Project; scenes: Record<string, React.FC<SceneProps>>}> = ({project, scenes}) => {
-  const frame = useCurrentFrame();
+  const frame = useCurrentFrame() + SUBFRAME;
   const {fps, width: W, height: H} = useVideoConfig();
   const {theme} = project;
   const list = project.scenes;
@@ -112,11 +115,12 @@ export const Remake: React.FC<{project: Project; scenes: Record<string, React.FC
         const post = next && next.transitionIn.type !== 'cut' ? half(next.transitionIn.frames) : 0;
         const start = Math.max(0, s.from - pre);
         const end = Math.min(project.durationInFrames, s.to + post);
-        const Comp = scenes[s.id];
+        // the Explivolt end card (Ved, 3 Dec 2026): any scene with props.endcard is drawn by the kit (kit/endcard.tsx)
+        const Comp = s.props?.endcard ? EndCardScene : scenes[s.id];
         const pal = theme[s.bg];
         return (
           <Sequence key={s.id} from={start} durationInFrames={Math.max(1, end - start)} name={s.id}>
-            <AbsoluteFill style={{zIndex: i, ...layerStyle(frame, s, next, W, H)}}>
+            <AbsoluteFill data-scene={s.id} style={{zIndex: i, ...layerStyle(frame, s, next, W, H)}}>
               {project.style === 'explainer' ? <GridBackdrop mode={s.bg} W={W} H={H} /> : <Backdrop bg={s.bg} theme={theme} />}
               {Comp ? (
                 <Comp t={(frame - s.from) / k} dur={(s.to - s.from) / k} fps={base} spec={s} theme={theme} pal={pal} W={W} H={H} />
@@ -143,6 +147,7 @@ export const Remake: React.FC<{project: Project; scenes: Record<string, React.FC
       {project.captions.mode === 'explainer' ? <ExplainerCaptions project={project} /> : <Captions project={project} />}
       {project.handle ? <Handle project={project} /> : null}
       {project.watermark ? <Watermark project={project} /> : null}
+      {probeOn() ? <TextProbe /> : null}
       {project.audio.vo ? <Audio src={staticFile(project.audio.vo)} volume={project.audio.voVolume ?? 1} /> : null}
       {project.audio.music ? (
         <Audio
@@ -188,7 +193,7 @@ const Watermark: React.FC<{project: Project}> = ({project}) => {
 
 /** Creator handle, centred near the bottom on every shot (colour follows the scene underneath). */
 const Handle: React.FC<{project: Project}> = ({project}) => {
-  const frame = useCurrentFrame();
+  const frame = useCurrentFrame() + SUBFRAME;
   const s = project.scenes.find((x) => frame >= x.from && frame < x.to) ?? project.scenes[0];
   const pal = project.theme[s.bg];
   const H = project.canvas.height;

@@ -190,7 +190,12 @@ def main():
         gate("Never still > 1.0 s (15 fps)", best / 15 <= 1.05, f"longest {best / 15:.2f} s", "<= 1.0 s")
         # camera smoothness (Ved: no frame jiggle / hand-held jumps): optical-flow global motion
         from camera_motion import metrics as cam_metrics
-        cm = cam_metrics(vid, cuts=[sc["from"] / fps for sc in pj["scenes"][1:]])
+        # skip each transition for its own length + 0.4 s (27 Nov 2026): a fixed 0.4 s let the end of 20-frame
+        # dissolves (two worlds blending, on purpose) read as a 30 px camera jump - the same artefact sat in v2
+        base = pj.get("baseFps", fps)
+        cuts = [(sc["from"] / fps, 0.4 + (0 if sc["transitionIn"]["type"] == "cut" else sc["transitionIn"]["frames"] / base / 2))
+                for sc in pj["scenes"][1:]]
+        cm = cam_metrics(vid, cuts=cuts)
         gate("Camera smooth: jiggle", cm["jiggle_rms"] <= 0.9, f"rms {cm['jiggle_rms']} ({cm['jiggle_per_min']} frames/min)", "rms <= 0.9")
         gate("Camera smooth: direction reversals", cm["reversals_per_min"] <= 6, f"{cm['reversals_per_min']} / min", "<= 6 / min (v2 was 43)")
         lufs, tp = loudness(vid)
@@ -200,6 +205,21 @@ def main():
             gate("True peak <= -1 dBTP", tp <= -0.8, f"{tp:.1f} dBTP", "<= -1")
     else:
         gate("Rendered video present", False, str(vid), "render first")
+
+    # text fit (3 Dec 2026, Ved: text spilling out of cards, chips off their panel, labels on top of each other):
+    # measured in Chrome by text_fit.py; re-run when the scenes or the render changed since the last report
+    tf = P.out / "text_fit.json"
+    newest = max([p.stat().st_mtime for p in [P.proj / "project.json", *(P.proj / "worlds").glob("*.tsx"), P.proj / "scenes.tsx"] if p.exists()] or [0])
+    if not tf.exists() or tf.stat().st_mtime < newest or (vid.exists() and tf.stat().st_mtime < vid.stat().st_mtime):
+        subprocess.run([sys.executable, str(Path(__file__).resolve().parent / "text_fit.py"), str(P.proj)], check=False)
+    if tf.exists():
+        tfj = json.loads(tf.read_text(encoding="utf-8"))
+        fails = [x for x in tfj["findings"] if x["fail"]]
+        worst = ", ".join(f"{x['scene']} {x['kind']} '{x['text'][:24]}'" for x in fails[:3])
+        gate("Text fits its card, no cut or overlapping text", not fails, f"{len(fails)} problems" + (f" ({worst})" if worst else ""),
+             "0 (out/text_fit.md + crops)")
+    else:
+        gate("Text fits its card, no cut or overlapping text", False, "text_fit.py did not run", "0")
 
     hard_fail = [r for r in rows if r["hard"] and not r["pass"]]
     rep = {"project": P.id, "passed": sum(r["pass"] for r in rows), "total": len(rows), "hard_failures": len(hard_fail),

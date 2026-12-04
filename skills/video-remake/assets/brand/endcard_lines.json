@@ -1,0 +1,28 @@
+{
+  "_about": "Explivolt end-card line banks (Ved, 3 Dec 2026; references/end-card.md). kit = Hinglish film -> Instagram, spoken by Bunty, male 'kar dunga'; 'voice' is the Devanagari text sent to eleven_v4, 'caption' its word-for-word Roman twin (same word count). site = English film -> YouTube, spoken by Mark. end_card.py picks the least recently used line (never the last one) and logs it in ~/VideoBlueprint/remakes/endcard_lines_log.json.",
+  "kit": [
+    {"id": "k1", "caption": "Aapko bhi aise video banana seekhna hai? Pura workflow DM kar dunga. Comment karo kit.",
+     "voice": "आपको भी ऐसे video बनाना सीखना है? पूरा workflow DM कर दूंगा। Comment करो kit."},
+    {"id": "k2", "caption": "Aap bhi aisi reels banana seekhna chahte ho? Poora workflow DM kar dunga. Comment karo kit.",
+     "voice": "आप भी ऐसी reels बनाना सीखना चाहते हो? पूरा workflow DM कर दूंगा। Comment करो kit."},
+    {"id": "k3", "caption": "Aise video khud banana seekhna hai? Pura workflow DM kar dunga. Bas comment karo kit.",
+     "voice": "ऐसे video खुद बनाना सीखना है? पूरा workflow DM कर दूंगा। बस comment करो kit."},
+    {"id": "k4", "caption": "Aapko bhi aisi videos banani seekhni hain? Workflow DM kar dunga. Comment karo kit.",
+     "voice": "आपको भी ऐसी videos बनानी सीखनी हैं? Workflow DM कर दूंगा। Comment करो kit."},
+    {"id": "k5", "caption": "Aisi reels banana seekhna hai? Mera pura workflow DM kar dunga. Comment mein likho kit.",
+     "voice": "ऐसी reels बनाना सीखना है? मेरा पूरा workflow DM कर दूंगा। Comment में लिखो kit."},
+    {"id": "k6", "caption": "Aisa video banana aapko bhi seekhna hai? Pura workflow DM kar dunga. Bas kit comment karo.",
+     "voice": "ऐसा video बनाना आपको भी सीखना है? पूरा workflow DM कर दूंगा। बस kit comment करो."},
+    {"id": "k7", "caption": "Aise videos banana seekhoge? Poora workflow DM kar dunga. Comment karo kit.",
+     "voice": "ऐसे videos बनाना सीखोगे? पूरा workflow DM कर दूंगा। Comment करो kit."}
+  ],
+  "kit_sub": ["Get the reel setup in your DM", "Get my reel workflow", "My full workflow, straight to your DM"],
+  "site": [
+    {"id": "s1", "voice": "Want to make videos like this? The website link is in the description."},
+    {"id": "s2", "voice": "Want to build videos like this one? Visit the website, the link is in the description."},
+    {"id": "s3", "voice": "Learn to make videos like this. The website link is in the description."}
+  ],
+  "site_sub": "Make videos like this",
+  "website": "vedikageneration.com",
+  "handle": "explivolt"
+}

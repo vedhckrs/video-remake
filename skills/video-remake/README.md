@@ -122,6 +122,13 @@ python compare.py <project>            (explainer: python qa_explainer.py <proje
 - WhisperX 30 s chunks drop words → `--chunk-size 15`; HF symlink errors → models in plain folders.
 - FFmpeg 9 removed `-vsync` (OmniShotCut decodes itself); PaddlePaddle 3.3 CPU crash → paddle-gpu 3.2.0.
 - Stages launched from a background shell must get `stdin=DEVNULL` (ffmpeg waited on stdin).
+- Two drifted skill copies (5 Dec 2026): the loaded suite missed the end card, text fit and blend120; a recovered copy
+  missed the Mac setup, watermark, caption pill and agents rule; `new_project setup` would have copied the old kit over
+  the engine. Merged into this folder (backup `video-remake-suite-backup-2026-12-05`). Edit only here.
+- Hinglish warp stretched shots to 3.4 s (Hindi word order) -> `fit_cuts.py`; a cut inside a 120->60 blend pair left a
+  half/half ghost frame that hid the cut from `hold_check` -> cuts snapped between 60 fps frames.
+- End card took a v2 bank voice on a v4 film (sounded different) -> `end_card.py` re-voices on the film's model.
+- Package loudness landed at -15.6 LUFS (limiter after loudnorm) -> iterate gain + an oversampled limiter.
 
 ## 7. Open items (Ved's side)
 - Hugging Face: accept `pyannote/speaker-diarization-community-1` terms (token already works) →
@@ -184,6 +191,10 @@ python compare.py <project>            (explainer: python qa_explainer.py <proje
     the scene times; the default bed read as "corporate". Effects: ~140 cues, no accent on plain cuts, fx bus -6 dB.
 
 ---
+
+- 5 Dec — Nvidia standard (shots 0.45-1.5 s + `hold_check` gate, hero scene + shared hero object, local glows),
+  `compose_music.py` (per-project A/B score + sub thinning), `fit_cuts.py` (Hinglish shot fit, frame-snapped cuts),
+  one gate table in step 9, end card on the film's own voice model, RENDER_SETUP.md, skill copies merged, render120 retired.
 
 ## Explainer style (added 24 Nov 2026, Phase B)
 Topic-only 2.5D tech explainers with an original presenter, learned from 12 reference videos (Phase A:

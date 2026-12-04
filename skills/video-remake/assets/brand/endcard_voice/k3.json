@@ -1,0 +1,85 @@
+{
+ "id": "k3",
+ "kind": "kit",
+ "voice": "Bunty - Punchy, Crisp and Reel King",
+ "text": "ऐसे video खुद बनाना सीखना है? पूरा workflow DM कर दूंगा। बस comment करो kit.",
+ "caption": "Aise video khud banana seekhna hai? Pura workflow DM kar dunga. Bas comment karo kit.",
+ "words": [
+  {
+   "w": "Aise",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "w": "video",
+   "start": 0.48,
+   "end": 0.64
+  },
+  {
+   "w": "khud",
+   "start": 0.72,
+   "end": 0.88
+  },
+  {
+   "w": "banana",
+   "start": 0.92,
+   "end": 1.2
+  },
+  {
+   "w": "seekhna",
+   "start": 1.24,
+   "end": 1.52
+  },
+  {
+   "w": "hai?",
+   "start": 1.56,
+   "end": 1.88
+  },
+  {
+   "w": "Pura",
+   "start": 2.08,
+   "end": 2.4
+  },
+  {
+   "w": "workflow",
+   "start": 2.56,
+   "end": 2.96
+  },
+  {
+   "w": "DM",
+   "start": 3.0,
+   "end": 3.2
+  },
+  {
+   "w": "kar",
+   "start": 3.24,
+   "end": 3.32
+  },
+  {
+   "w": "dunga.",
+   "start": 3.36,
+   "end": 4.0
+  },
+  {
+   "w": "Bas",
+   "start": 4.08,
+   "end": 4.32
+  },
+  {
+   "w": "comment",
+   "start": 4.56,
+   "end": 4.8
+  },
+  {
+   "w": "karo",
+   "start": 4.88,
+   "end": 5.12
+  },
+  {
+   "w": "kit.",
+   "start": 5.36,
+   "end": 5.84
+  }
+ ],
+ "model": "eleven_v4"
+}
